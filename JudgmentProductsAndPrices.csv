@@ -1,0 +1,652 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extP,extT,extFlavorText
+10155,Aven Warcraft,Aven Warcraft,https://tcgplayer-cdn.tcgplayer.com/product/10155_200w.jpg,1,63,https://cpt.tcgcsv.com/756,2026-01-15T07:56:30.32,1,U,2,Instant,"Creatures you control get +0/+2 until end of turn.
+<br>
+Threshold — Creatures you control also gain protection from the color of your choice until end of turn. <em>(You have threshold if seven or more cards are in your graveyard.)</em>",0.06,0.3,7.3,0.29,0.1,Normal,,,
+10155,Aven Warcraft,Aven Warcraft,https://tcgplayer-cdn.tcgplayer.com/product/10155_200w.jpg,1,63,https://cpt.tcgcsv.com/756,2026-01-15T07:56:30.32,1,U,2,Instant,"Creatures you control get +0/+2 until end of turn.
+<br>
+Threshold — Creatures you control also gain protection from the color of your choice until end of turn. <em>(You have threshold if seven or more cards are in your graveyard.)</em>",0.48,1.02,3.28,0.82,,Foil,,,
+10156,Battle Screech,Battle Screech,https://tcgplayer-cdn.tcgplayer.com/product/10156_200w.jpg,1,63,https://cpt.tcgcsv.com/856,2025-10-25T06:01:13.327,1,U,3,Sorcery,"Put two 1/1 white Bird creature tokens with flying into play.
+<br>
+Flashback — Tap three untapped white creatures you control. <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.29,0.6,7.17,0.6,0.5,Normal,,,
+10156,Battle Screech,Battle Screech,https://tcgplayer-cdn.tcgplayer.com/product/10156_200w.jpg,1,63,https://cpt.tcgcsv.com/856,2025-10-25T06:01:13.327,1,U,3,Sorcery,"Put two 1/1 white Bird creature tokens with flying into play.
+<br>
+Flashback — Tap three untapped white creatures you control. <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",26.15,30.38,62.4,29.28,,Foil,,,
+10157,Battlewise Aven,Battlewise Aven,https://tcgplayer-cdn.tcgplayer.com/product/10157_200w.jpg,1,63,https://cpt.tcgcsv.com/956,2023-09-14T13:00:23.663,1,C,4,Creature — Bird Soldier,"Flying
+<br>
+Threshold — Battlewise Aven gets +1/+1 and has first strike. <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",0.01,0.25,2.99,0.05,,Normal,2,2,"<em>Experience is a good teacher, not a kind one.</em>"
+10157,Battlewise Aven,Battlewise Aven,https://tcgplayer-cdn.tcgplayer.com/product/10157_200w.jpg,1,63,https://cpt.tcgcsv.com/956,2023-09-14T13:00:23.663,1,C,4,Creature — Bird Soldier,"Flying
+<br>
+Threshold — Battlewise Aven gets +1/+1 and has first strike. <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",0.25,0.56,4.95,0.57,,Foil,2,2,"<em>Experience is a good teacher, not a kind one.</em>"
+10158,Benevolent Bodyguard,Benevolent Bodyguard,https://tcgplayer-cdn.tcgplayer.com/product/10158_200w.jpg,1,63,https://cpt.tcgcsv.com/b56,2023-09-14T13:01:26.387,1,C,5,Creature — Cleric,Sacrifice Benevolent Bodyguard: Target creature you control gains protection from the color of your choice until end of turn.,0.14,0.43,7.17,0.36,0.2,Normal,1,1,"<em>""My destiny is to save others so their destinies may be achieved.""</em>"
+10158,Benevolent Bodyguard,Benevolent Bodyguard,https://tcgplayer-cdn.tcgplayer.com/product/10158_200w.jpg,1,63,https://cpt.tcgcsv.com/b56,2023-09-14T13:01:26.387,1,C,5,Creature — Cleric,Sacrifice Benevolent Bodyguard: Target creature you control gains protection from the color of your choice until end of turn.,9.24,12.06,19.6,15.25,,Foil,1,1,"<em>""My destiny is to save others so their destinies may be achieved.""</em>"
+10159,Border Patrol,Border Patrol,https://tcgplayer-cdn.tcgplayer.com/product/10159_200w.jpg,1,63,https://cpt.tcgcsv.com/c56,2025-05-15T19:25:41.043,1,C,6,Creature — Nomad,Attacking doesn't cause Border Patrol to tap.,0.01,0.25,3.01,0.11,,Normal,1,6,"<em>""We have been victims of treachery, of the Cabal, and of our own ambitions. No more.""<br>—Commander Eesha</em>"
+10159,Border Patrol,Border Patrol,https://tcgplayer-cdn.tcgplayer.com/product/10159_200w.jpg,1,63,https://cpt.tcgcsv.com/c56,2025-05-15T19:25:41.043,1,C,6,Creature — Nomad,Attacking doesn't cause Border Patrol to tap.,0.22,0.56,5.99,0.29,,Foil,1,6,"<em>""We have been victims of treachery, of the Cabal, and of our own ambitions. No more.""<br>—Commander Eesha</em>"
+10160,Cagemail,Cagemail,https://tcgplayer-cdn.tcgplayer.com/product/10160_200w.jpg,1,63,https://cpt.tcgcsv.com/d56,2023-09-14T13:10:40.513,1,C,7,Enchant Creature,Enchanted creature gets +2/+2 and can't attack.,0.01,0.25,7.17,0.1,0.01,Normal,,,"<em>""Power often costs too high a price.""<br>—Commander Eesha</em>"
+10160,Cagemail,Cagemail,https://tcgplayer-cdn.tcgplayer.com/product/10160_200w.jpg,1,63,https://cpt.tcgcsv.com/d56,2023-09-14T13:10:40.513,1,C,7,Enchant Creature,Enchanted creature gets +2/+2 and can't attack.,0.24,0.43,4.99,0.43,,Foil,,,"<em>""Power often costs too high a price.""<br>—Commander Eesha</em>"
+10161,Commander Eesha,Commander Eesha,https://tcgplayer-cdn.tcgplayer.com/product/10161_200w.jpg,1,63,https://cpt.tcgcsv.com/f56,2023-09-15T20:26:43.81,1,R,9,Creature — Bird Soldier Legend,"Flying, protection from creatures",1.61,2.39,17.81,2.81,,Normal,2,4,"<em>""War glides on the simplest updrafts while peace struggles against hurricane winds. It is the way of the world. It must change.""</em>"
+10161,Commander Eesha,Commander Eesha,https://tcgplayer-cdn.tcgplayer.com/product/10161_200w.jpg,1,63,https://cpt.tcgcsv.com/f56,2023-09-15T20:26:43.81,1,R,9,Creature — Bird Soldier Legend,"Flying, protection from creatures",42.17,45.7,256.93,40.0,42.32,Foil,2,4,"<em>""War glides on the simplest updrafts while peace struggles against hurricane winds. It is the way of the world. It must change.""</em>"
+10162,Funeral Pyre,Funeral Pyre,https://tcgplayer-cdn.tcgplayer.com/product/10162_200w.jpg,1,63,https://cpt.tcgcsv.com/g56,2023-09-15T20:55:33.36,1,C,10,Instant,Remove target card in a graveyard from the game. Its owner puts a 1/1 white Spirit token with flying into play.,0.02,0.25,11.54,0.12,0.07,Normal,,,"<em>""Raze the body. Raise the soul.""<br>—Mystic elder</em>"
+10162,Funeral Pyre,Funeral Pyre,https://tcgplayer-cdn.tcgplayer.com/product/10162_200w.jpg,1,63,https://cpt.tcgcsv.com/g56,2023-09-15T20:55:33.36,1,C,10,Instant,Remove target card in a graveyard from the game. Its owner puts a 1/1 white Spirit token with flying into play.,0.77,2.95,4.92,3.96,,Foil,,,"<em>""Raze the body. Raise the soul.""<br>—Mystic elder</em>"
+10163,Glory,Glory,https://tcgplayer-cdn.tcgplayer.com/product/10163_200w.jpg,1,63,https://cpt.tcgcsv.com/h56,2026-03-26T19:06:32.247,1,R,11,Creature — Incarnation,"Flying
+<br>
+2W: Creatures you control gain protection from the color of your choice until end of turn. Play this ability only if Glory is in your graveyard.",3.35,7.17,28.12,7.43,5.17,Normal,3,3,"<em>""Glory was gone; Glory was everywhere.""</em><br>—Scroll of Beginnings"
+10163,Glory,Glory,https://tcgplayer-cdn.tcgplayer.com/product/10163_200w.jpg,1,63,https://cpt.tcgcsv.com/h56,2026-03-26T19:06:32.247,1,R,11,Creature — Incarnation,"Flying
+<br>
+2W: Creatures you control gain protection from the color of your choice until end of turn. Play this ability only if Glory is in your graveyard.",25.9,49.66,52.48,22.52,,Foil,3,3,"<em>""Glory was gone; Glory was everywhere.""</em><br>—Scroll of Beginnings"
+10164,Golden Wish,Golden Wish,https://tcgplayer-cdn.tcgplayer.com/product/10164_200w.jpg,1,63,https://cpt.tcgcsv.com/j56,2025-05-15T19:25:41.113,1,R,12,Sorcery,"Choose an artifact or enchantment you own from outside the game, reveal that card, and put it into your hand. Remove Golden Wish from the game.",0.23,0.5,39.99,0.36,,Normal,,,"<em>She wished for nobility, but not for a nation to honor it.</em>"
+10164,Golden Wish,Golden Wish,https://tcgplayer-cdn.tcgplayer.com/product/10164_200w.jpg,1,63,https://cpt.tcgcsv.com/j56,2025-05-15T19:25:41.113,1,R,12,Sorcery,"Choose an artifact or enchantment you own from outside the game, reveal that card, and put it into your hand. Remove Golden Wish from the game.",5.68,9.32,730.0,5.68,,Foil,,,"<em>She wished for nobility, but not for a nation to honor it.</em>"
+10165,Guided Strike,Guided Strike,https://tcgplayer-cdn.tcgplayer.com/product/10165_200w.jpg,1,63,https://cpt.tcgcsv.com/k56,2023-09-17T16:02:24.357,1,C,13,Instant,"Target creature gets +1/+0 and gains first strike until end of turn.
+<br>
+Draw a card.",0.03,0.25,3.04,0.21,0.1,Normal,,,"<em>""May the Ancestor strengthen my hand and guide my blade.""<br>—Nomad war prayer</em>"
+10165,Guided Strike,Guided Strike,https://tcgplayer-cdn.tcgplayer.com/product/10165_200w.jpg,1,63,https://cpt.tcgcsv.com/k56,2023-09-17T16:02:24.357,1,C,13,Instant,"Target creature gets +1/+0 and gains first strike until end of turn.
+<br>
+Draw a card.",0.47,0.87,5.0,0.96,,Foil,,,"<em>""May the Ancestor strengthen my hand and guide my blade.""<br>—Nomad war prayer</em>"
+10166,Lead Astray,Lead Astray,https://tcgplayer-cdn.tcgplayer.com/product/10166_200w.jpg,1,63,https://cpt.tcgcsv.com/l56,2023-09-17T16:19:35.22,1,C,14,Instant,Tap up to two target creatures.,0.01,0.25,7.17,0.1,0.01,Normal,,,"<em>""Never underestimate our enemy's strength, brutality, . . . or stupidity.""<br>—Commander Eesha</em>"
+10166,Lead Astray,Lead Astray,https://tcgplayer-cdn.tcgplayer.com/product/10166_200w.jpg,1,63,https://cpt.tcgcsv.com/l56,2023-09-17T16:19:35.22,1,C,14,Instant,Tap up to two target creatures.,0.26,0.5,7.17,0.3,0.43,Foil,,,"<em>""Never underestimate our enemy's strength, brutality, . . . or stupidity.""<br>—Commander Eesha</em>"
+10167,Nomad Mythmaker,Nomad Mythmaker,https://tcgplayer-cdn.tcgplayer.com/product/10167_200w.jpg,1,63,https://cpt.tcgcsv.com/m56,2023-09-17T16:36:04.15,1,R,15,Creature — Cleric,"W, T: Put target enchant creature card from a graveyard into play enchanting a creature you control. <em>(You control that enchantment.)</em>",1.98,2.96,19.9,2.8,,Normal,2,2,<em>Nomads weave tales thicker than tapestries.</em>
+10167,Nomad Mythmaker,Nomad Mythmaker,https://tcgplayer-cdn.tcgplayer.com/product/10167_200w.jpg,1,63,https://cpt.tcgcsv.com/m56,2023-09-17T16:36:04.15,1,R,15,Creature — Cleric,"W, T: Put target enchant creature card from a graveyard into play enchanting a creature you control. <em>(You control that enchantment.)</em>",10.96,22.09,44.44,20.0,,Foil,2,2,<em>Nomads weave tales thicker than tapestries.</em>
+10168,Phantom Flock,Phantom Flock,https://tcgplayer-cdn.tcgplayer.com/product/10168_200w.jpg,1,63,https://cpt.tcgcsv.com/n56,2023-09-17T16:42:12.837,1,U,16,Creature — Bird Soldier Spirit,"Flying
+<br>
+Phantom Flock comes into play with three +1/+1 counters on it.
+<br>
+If damage would be dealt to Phantom Flock, prevent that damage. Remove a +1/+1 counter from Phantom Flock.",0.01,0.25,9.99,0.14,,Normal,0,0,
+10168,Phantom Flock,Phantom Flock,https://tcgplayer-cdn.tcgplayer.com/product/10168_200w.jpg,1,63,https://cpt.tcgcsv.com/n56,2023-09-17T16:42:12.837,1,U,16,Creature — Bird Soldier Spirit,"Flying
+<br>
+Phantom Flock comes into play with three +1/+1 counters on it.
+<br>
+If damage would be dealt to Phantom Flock, prevent that damage. Remove a +1/+1 counter from Phantom Flock.",0.52,2.4,12.23,0.91,,Foil,0,0,
+10169,Phantom Nomad,Phantom Nomad,https://tcgplayer-cdn.tcgplayer.com/product/10169_200w.jpg,1,63,https://cpt.tcgcsv.com/p56,2023-09-17T16:45:10.247,1,C,17,Creature — Nomad Spirit,"Phantom Nomad comes into play with two +1/+1 counters on it.
+<br>
+If damage would be dealt to Phantom Nomad, prevent that damage. Remove a +1/+1 counter from Phantom Nomad.",0.03,0.25,7.17,0.24,0.09,Normal,0,0,
+10169,Phantom Nomad,Phantom Nomad,https://tcgplayer-cdn.tcgplayer.com/product/10169_200w.jpg,1,63,https://cpt.tcgcsv.com/p56,2023-09-17T16:45:10.247,1,C,17,Creature — Nomad Spirit,"Phantom Nomad comes into play with two +1/+1 counters on it.
+<br>
+If damage would be dealt to Phantom Nomad, prevent that damage. Remove a +1/+1 counter from Phantom Nomad.",1.6,2.54,10.95,4.33,,Foil,0,0,
+10170,Prismatic Strands,Prismatic Strands,https://tcgplayer-cdn.tcgplayer.com/product/10170_200w.jpg,1,63,https://cpt.tcgcsv.com/q56,2026-04-01T18:29:08.96,1,C,18,Instant,"Prevent all damage that sources of the color of your choice would deal this turn.
+<br>
+Flashback—Tap an untapped white creature you control. <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",4.52,6.78,96.95,6.52,6.63,Normal,,,
+10170,Prismatic Strands,Prismatic Strands,https://tcgplayer-cdn.tcgplayer.com/product/10170_200w.jpg,1,63,https://cpt.tcgcsv.com/q56,2026-04-01T18:29:08.96,1,C,18,Instant,"Prevent all damage that sources of the color of your choice would deal this turn.
+<br>
+Flashback—Tap an untapped white creature you control. <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",47.99,75.0,149.11,70.0,,Foil,,,
+10171,Ancestor's Chosen,Ancestors Chosen,https://tcgplayer-cdn.tcgplayer.com/product/10171_200w.jpg,1,63,https://cpt.tcgcsv.com/r56,2025-01-14T20:34:19.913,1,U,1,Creature — Cleric,"First Strike
+<br>
+When Ancestor's Chosen comes into play, you gain 1 life for each card in your graveyard.",0.06,0.29,7.17,0.28,0.15,Normal,4,4,<em>Empowered by generations of strength.</em>
+10171,Ancestor's Chosen,Ancestors Chosen,https://tcgplayer-cdn.tcgplayer.com/product/10171_200w.jpg,1,63,https://cpt.tcgcsv.com/r56,2025-01-14T20:34:19.913,1,U,1,Creature — Cleric,"First Strike
+<br>
+When Ancestor's Chosen comes into play, you gain 1 life for each card in your graveyard.",1.8,4.85,13.82,4.99,4.55,Foil,4,4,<em>Empowered by generations of strength.</em>
+10172,Pulsemage Advocate,Pulsemage Advocate,https://tcgplayer-cdn.tcgplayer.com/product/10172_200w.jpg,1,63,https://cpt.tcgcsv.com/s56,2023-09-17T16:51:31.34,1,R,19,Creature — Cleric,T: Return three target cards in an opponent's graveyard to his or her hand. Return target creature card from your graveyard to play.,1.29,2.16,54.0,1.83,,Normal,1,3,"<em>""Our unity revives our hopes.""</em>"
+10172,Pulsemage Advocate,Pulsemage Advocate,https://tcgplayer-cdn.tcgplayer.com/product/10172_200w.jpg,1,63,https://cpt.tcgcsv.com/s56,2023-09-17T16:51:31.34,1,R,19,Creature — Cleric,T: Return three target cards in an opponent's graveyard to his or her hand. Return target creature card from your graveyard to play.,32.26,34.21,39.27,32.26,,Foil,1,3,"<em>""Our unity revives our hopes.""</em>"
+10173,Ray of Revelation,Ray of Revelation,https://tcgplayer-cdn.tcgplayer.com/product/10173_200w.jpg,1,63,https://cpt.tcgcsv.com/t56,2025-05-15T19:25:41.16,1,C,20,Instant,"Destroy target enchantment.
+<br>
+Flashback G <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.15,0.35,3.99,0.33,,Normal,,,<em>Webs of illusion unravel in the light of truth.</em>
+10173,Ray of Revelation,Ray of Revelation,https://tcgplayer-cdn.tcgplayer.com/product/10173_200w.jpg,1,63,https://cpt.tcgcsv.com/t56,2025-05-15T19:25:41.16,1,C,20,Instant,"Destroy target enchantment.
+<br>
+Flashback G <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",17.99,31.96,55.95,47.5,,Foil,,,<em>Webs of illusion unravel in the light of truth.</em>
+10174,Selfless Exorcist,Selfless Exorcist,https://tcgplayer-cdn.tcgplayer.com/product/10174_200w.jpg,1,63,https://cpt.tcgcsv.com/v56,2023-09-17T16:59:27.867,1,R,21,Creature — Cleric,T: Remove target creature card in a graveyard from the game. That creature deals damage equal to its power to Selfless Exorcist. <em>(A * on a card not in play is 0.)</em>,0.04,0.4,9.99,0.21,0.1,Normal,3,4,
+10174,Selfless Exorcist,Selfless Exorcist,https://tcgplayer-cdn.tcgplayer.com/product/10174_200w.jpg,1,63,https://cpt.tcgcsv.com/v56,2023-09-17T16:59:27.867,1,R,21,Creature — Cleric,T: Remove target creature card in a graveyard from the game. That creature deals damage equal to its power to Selfless Exorcist. <em>(A * on a card not in play is 0.)</em>,0.75,1.78,11.2,2.0,2.49,Foil,3,4,
+10175,Shieldmage Advocate,Shieldmage Advocate,https://tcgplayer-cdn.tcgplayer.com/product/10175_200w.jpg,1,63,https://cpt.tcgcsv.com/w56,2026-03-24T04:21:02.207,1,C,22,Creature — Cleric,T: Return target card in an opponent's graveyard to his or her hand. Prevent all damage that would be dealt to target creature or player this turn by a source of your choice.,0.01,0.26,4.69,0.3,,Normal,1,3,"<em>""Our unity conquers all fears.""</em>"
+10175,Shieldmage Advocate,Shieldmage Advocate,https://tcgplayer-cdn.tcgplayer.com/product/10175_200w.jpg,1,63,https://cpt.tcgcsv.com/w56,2026-03-24T04:21:02.207,1,C,22,Creature — Cleric,T: Return target card in an opponent's graveyard to his or her hand. Prevent all damage that would be dealt to target creature or player this turn by a source of your choice.,0.3,0.62,3.95,0.5,,Foil,1,3,"<em>""Our unity conquers all fears.""</em>"
+10176,Silver Seraph,Silver Seraph,https://tcgplayer-cdn.tcgplayer.com/product/10176_200w.jpg,1,63,https://cpt.tcgcsv.com/x56,2023-09-17T17:04:55.567,1,R,23,Creature — Angel,"Flying
+<br>
+Threshold — Other creatures you control get +2/+2. <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",0.4,1.08,9.99,1.08,,Normal,6,6,<em>A symbol of hope for hopeless times.</em>
+10176,Silver Seraph,Silver Seraph,https://tcgplayer-cdn.tcgplayer.com/product/10176_200w.jpg,1,63,https://cpt.tcgcsv.com/x56,2023-09-17T17:04:55.567,1,R,23,Creature — Angel,"Flying
+<br>
+Threshold — Other creatures you control get +2/+2. <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",14.19,24.42,27.94,25.87,,Foil,6,6,<em>A symbol of hope for hopeless times.</em>
+10177,Solitary Confinement,Solitary Confinement,https://tcgplayer-cdn.tcgplayer.com/product/10177_200w.jpg,1,63,https://cpt.tcgcsv.com/z56,2026-01-22T17:04:30.46,1,R,24,Enchantment,"At the beginning of your upkeep, sacrifice Solitary Confinement unless you discard a card from your hand.
+<br>
+Skip your draw step.
+<br>
+You can't be the target of spells or abilities.
+<br>
+Prevent all damage that would be dealt to you.",3.38,7.12,38.59,6.98,6.22,Normal,,,
+10177,Solitary Confinement,Solitary Confinement,https://tcgplayer-cdn.tcgplayer.com/product/10177_200w.jpg,1,63,https://cpt.tcgcsv.com/z56,2026-01-22T17:04:30.46,1,R,24,Enchantment,"At the beginning of your upkeep, sacrifice Solitary Confinement unless you discard a card from your hand.
+<br>
+Skip your draw step.
+<br>
+You can't be the target of spells or abilities.
+<br>
+Prevent all damage that would be dealt to you.",104.19,124.99,199.99,118.5,,Foil,,,
+10178,Soulcatchers' Aerie,Soulcatchers Aerie,https://tcgplayer-cdn.tcgplayer.com/product/10178_200w.jpg,1,63,https://cpt.tcgcsv.com/B56,2026-06-03T04:46:47.25,1,U,25,Enchantment,"Whenever a Bird is put into your graveyard from play, put a feather counter on Soulcatchers' Aerie.
+<br>
+All Birds get +1/+1 for each feather counter on Soulcatchers' Aerie.",2.5,4.82,29.99,5.15,5.24,Normal,,,
+10178,Soulcatchers' Aerie,Soulcatchers Aerie,https://tcgplayer-cdn.tcgplayer.com/product/10178_200w.jpg,1,63,https://cpt.tcgcsv.com/B56,2026-06-03T04:46:47.25,1,U,25,Enchantment,"Whenever a Bird is put into your graveyard from play, put a feather counter on Soulcatchers' Aerie.
+<br>
+All Birds get +1/+1 for each feather counter on Soulcatchers' Aerie.",12.01,23.34,80.57,23.34,,Foil,,,
+10179,Spirit Cairn,Spirit Cairn,https://tcgplayer-cdn.tcgplayer.com/product/10179_200w.jpg,1,63,https://cpt.tcgcsv.com/C56,2023-09-17T17:14:10.9,1,U,26,Enchantment,"Whenever a player discards a card from his or her hand, you may pay W. If you do, put a 1/1 white Spirit creature token with flying into play.",0.05,0.29,7.99,0.22,,Normal,,,<em>It marks the border between here and hereafter.</em>
+10179,Spirit Cairn,Spirit Cairn,https://tcgplayer-cdn.tcgplayer.com/product/10179_200w.jpg,1,63,https://cpt.tcgcsv.com/C56,2023-09-17T17:14:10.9,1,U,26,Enchantment,"Whenever a player discards a card from his or her hand, you may pay W. If you do, put a 1/1 white Spirit creature token with flying into play.",1.17,1.36,4.99,1.3,,Foil,,,<em>It marks the border between here and hereafter.</em>
+10180,Spurnmage Advocate,Spurnmage Advocate,https://tcgplayer-cdn.tcgplayer.com/product/10180_200w.jpg,1,63,https://cpt.tcgcsv.com/D56,2023-09-17T17:15:46.39,1,U,27,Creature — Nomad,T: Return two target cards in an opponent's graveyard to his or her hand. Destroy target attacking creature.,0.14,0.33,9.99,0.33,0.24,Normal,1,1,"<em>""Our unity humbles our foes.""</em>"
+10180,Spurnmage Advocate,Spurnmage Advocate,https://tcgplayer-cdn.tcgplayer.com/product/10180_200w.jpg,1,63,https://cpt.tcgcsv.com/D56,2023-09-17T17:15:46.39,1,U,27,Creature — Nomad,T: Return two target cards in an opponent's graveyard to his or her hand. Destroy target attacking creature.,1.5,2.14,16.99,2.0,,Foil,1,1,"<em>""Our unity humbles our foes.""</em>"
+10181,Suntail Hawk,Suntail Hawk,https://tcgplayer-cdn.tcgplayer.com/product/10181_200w.jpg,1,63,https://cpt.tcgcsv.com/F56,2023-09-17T17:19:06.71,1,C,28,Creature — Bird,Flying,0.01,0.25,1.8,0.17,,Normal,1,1,"<em>""Our forebears once flew like this—carefree, needing nothing but a warm nest and a full belly. Our intellect may be more burden than blessing.""<br>—Commander Eesha</em>"
+10181,Suntail Hawk,Suntail Hawk,https://tcgplayer-cdn.tcgplayer.com/product/10181_200w.jpg,1,63,https://cpt.tcgcsv.com/F56,2023-09-17T17:19:06.71,1,C,28,Creature — Bird,Flying,0.98,1.48,13.11,1.13,,Foil,1,1,"<em>""Our forebears once flew like this—carefree, needing nothing but a warm nest and a full belly. Our intellect may be more burden than blessing.""<br>—Commander Eesha</em>"
+10182,Test of Endurance,Test of Endurance,https://tcgplayer-cdn.tcgplayer.com/product/10182_200w.jpg,1,63,https://cpt.tcgcsv.com/G56,2023-09-17T17:27:05.66,1,R,29,Enchantment,"At the begining of your upkeep, if you have 50 or more life, you win the game.",5.57,7.74,185.49,5.68,,Normal,,,"<em>""If we have learned nothing else, we have learned to survive.""<br>—Mystic elder</em>"
+10182,Test of Endurance,Test of Endurance,https://tcgplayer-cdn.tcgplayer.com/product/10182_200w.jpg,1,63,https://cpt.tcgcsv.com/G56,2023-09-17T17:27:05.66,1,R,29,Enchantment,"At the begining of your upkeep, if you have 50 or more life, you win the game.",37.75,57.74,194.99,34.7,,Foil,,,"<em>""If we have learned nothing else, we have learned to survive.""<br>—Mystic elder</em>"
+10183,Trained Pronghorn,Trained Pronghorn,https://tcgplayer-cdn.tcgplayer.com/product/10183_200w.jpg,1,63,https://cpt.tcgcsv.com/H56,2025-11-13T00:56:16.397,1,C,30,Creature — Antelope,Discard a card from your hand: Prevent all damage that would be dealt to Trained Pronghorn until end of turn.,0.01,0.25,7.17,0.25,0.18,Normal,1,1,"<em>""The desert asked the Ancestor for children, and the antelope were born.""<br>—Nomad myth</em>"
+10183,Trained Pronghorn,Trained Pronghorn,https://tcgplayer-cdn.tcgplayer.com/product/10183_200w.jpg,1,63,https://cpt.tcgcsv.com/H56,2025-11-13T00:56:16.397,1,C,30,Creature — Antelope,Discard a card from your hand: Prevent all damage that would be dealt to Trained Pronghorn until end of turn.,0.15,0.5,9.9,0.5,0.19,Foil,1,1,"<em>""The desert asked the Ancestor for children, and the antelope were born.""<br>—Nomad myth</em>"
+10184,Unquestioned Authority,Unquestioned Authority,https://tcgplayer-cdn.tcgplayer.com/product/10184_200w.jpg,1,63,https://cpt.tcgcsv.com/J56,2023-09-17T17:38:46.523,1,U,31,Enchant Creature,"When Unquestioned Authority comes into play, draw a card.
+<br>
+Enchanted creature has protection from creatures.",0.6,1.36,14.29,1.36,,Normal,,,"<em>""Only the Ancestor should be revered.""<br>—Mystic heretic</em>"
+10184,Unquestioned Authority,Unquestioned Authority,https://tcgplayer-cdn.tcgplayer.com/product/10184_200w.jpg,1,63,https://cpt.tcgcsv.com/J56,2023-09-17T17:38:46.523,1,U,31,Enchant Creature,"When Unquestioned Authority comes into play, draw a card.
+<br>
+Enchanted creature has protection from creatures.",12.0,15.38,109.5,44.12,,Foil,,,"<em>""Only the Ancestor should be revered.""<br>—Mystic heretic</em>"
+10185,Valor,Valor,https://tcgplayer-cdn.tcgplayer.com/product/10185_200w.jpg,1,63,https://cpt.tcgcsv.com/K56,2025-11-13T00:55:05.31,1,U,32,Creature — Incarnation,"First strike
+<br>
+As long as Valor is in your graveyard and you control a plains, creatures you control have first strike.",0.14,0.5,9.99,0.4,,Normal,2,2,"<em>""The cracks widened, the shell crumbled, and Valor spread throughout the land.""</em><br>—Scroll of Beginnings"
+10185,Valor,Valor,https://tcgplayer-cdn.tcgplayer.com/product/10185_200w.jpg,1,63,https://cpt.tcgcsv.com/K56,2025-11-13T00:55:05.31,1,U,32,Creature — Incarnation,"First strike
+<br>
+As long as Valor is in your graveyard and you control a plains, creatures you control have first strike.",6.0,10.68,21.97,11.45,,Foil,2,2,"<em>""The cracks widened, the shell crumbled, and Valor spread throughout the land.""</em><br>—Scroll of Beginnings"
+10186,Vigilant Sentry,Vigilant Sentry,https://tcgplayer-cdn.tcgplayer.com/product/10186_200w.jpg,1,63,https://cpt.tcgcsv.com/L56,2023-09-17T17:43:07.65,1,C,33,Creature — Nomad,"Threshold — Vigilant Sentry gets +1/+1 and gains ""T: Target attacking or blocking creature gets +3/+3 until end of turn."" <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",0.01,0.25,2.99,0.12,,Normal,2,2,
+10186,Vigilant Sentry,Vigilant Sentry,https://tcgplayer-cdn.tcgplayer.com/product/10186_200w.jpg,1,63,https://cpt.tcgcsv.com/L56,2023-09-17T17:43:07.65,1,C,33,Creature — Nomad,"Threshold — Vigilant Sentry gets +1/+1 and gains ""T: Target attacking or blocking creature gets +3/+3 until end of turn."" <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",0.25,0.49,7.17,0.41,0.25,Foil,2,2,
+10187,Anurid Brushhopper,Anurid Brushhopper,https://tcgplayer-cdn.tcgplayer.com/product/10187_200w.jpg,1,63,https://cpt.tcgcsv.com/M56,2023-09-14T12:46:03.87,1,R,137,Creature — Beast,Discard two cards from your hand: Remove Anurid Brushhopper from the game. Return it to play under its owner`s control at end of turn.,3.25,4.43,17.41,4.47,3.54,Normal,3,4,<em>It's so tough it can frighten</em> itself <em>into hiding.</em>
+10187,Anurid Brushhopper,Anurid Brushhopper,https://tcgplayer-cdn.tcgplayer.com/product/10187_200w.jpg,1,63,https://cpt.tcgcsv.com/M56,2023-09-14T12:46:03.87,1,R,137,Creature — Beast,Discard two cards from your hand: Remove Anurid Brushhopper from the game. Return it to play under its owner`s control at end of turn.,49.98,69.99,128.66,49.98,99.96,Foil,3,4,<em>It's so tough it can frighten</em> itself <em>into hiding.</em>
+10188,Hunting Grounds,Hunting Grounds,https://tcgplayer-cdn.tcgplayer.com/product/10188_200w.jpg,1,63,https://cpt.tcgcsv.com/N56,2024-09-22T09:15:27.85,1,R,138,Enchantment,"Threshold — Whenever an opponent plays a spell, you may put a creature card from your hand into play. <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",2.49,6.47,39.94,7.93,3.81,Normal,,,"<em>In the heavy hush of Krosa, drawing on mana is like ringing a dinner bell.</em>"
+10188,Hunting Grounds,Hunting Grounds,https://tcgplayer-cdn.tcgplayer.com/product/10188_200w.jpg,1,63,https://cpt.tcgcsv.com/N56,2024-09-22T09:15:27.85,1,R,138,Enchantment,"Threshold — Whenever an opponent plays a spell, you may put a creature card from your hand into play. <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",105.59,159.99,299.89,82.46,105.59,Foil,,,"<em>In the heavy hush of Krosa, drawing on mana is like ringing a dinner bell.</em>"
+10189,Mirari's Wake,Miraris Wake,https://tcgplayer-cdn.tcgplayer.com/product/10189_200w.jpg,1,63,https://cpt.tcgcsv.com/P56,2026-09-14T15:23:43.077,1,R,139,Enchantment,"Creatures you control get +1/+1.
+<br>
+Whenever you tap a land for mana, add one mana to your mana pool of any type that land produced.",5.9,7.13,29.99,6.81,,Normal,,,<em>The land drank power from the Mirari as though it had thirsted forever.</em>
+10189,Mirari's Wake,Miraris Wake,https://tcgplayer-cdn.tcgplayer.com/product/10189_200w.jpg,1,63,https://cpt.tcgcsv.com/P56,2026-09-14T15:23:43.077,1,R,139,Enchantment,"Creatures you control get +1/+1.
+<br>
+Whenever you tap a land for mana, add one mana to your mana pool of any type that land produced.",109.18,128.59,216.71,113.02,,Foil,,,<em>The land drank power from the Mirari as though it had thirsted forever.</em>
+10190,Phantom Nishoba,Phantom Nishoba,https://tcgplayer-cdn.tcgplayer.com/product/10190_200w.jpg,1,63,https://cpt.tcgcsv.com/Q56,2023-09-17T16:44:05.91,1,R,140,Creature — Beast Spirit,"Trample
+<br>
+Phantom Nishoba comes into play with seven +1/+1 counters on it.
+<br>
+Whenever Phantom Nishoba deals damage, you gain that much life.
+<br>
+If damage would be dealt to Phantom Nishoba, prevent that damage. Remove a +1/+1 counter from Phantom Nishoba.",3.0,9.84,79.99,8.4,,Normal,0,0,
+10190,Phantom Nishoba,Phantom Nishoba,https://tcgplayer-cdn.tcgplayer.com/product/10190_200w.jpg,1,63,https://cpt.tcgcsv.com/Q56,2023-09-17T16:44:05.91,1,R,140,Creature — Beast Spirit,"Trample
+<br>
+Phantom Nishoba comes into play with seven +1/+1 counters on it.
+<br>
+Whenever Phantom Nishoba deals damage, you gain that much life.
+<br>
+If damage would be dealt to Phantom Nishoba, prevent that damage. Remove a +1/+1 counter from Phantom Nishoba.",109.99,122.48,129.95,120.0,,Foil,0,0,
+10191,Krosan Verge,Krosan Verge,https://tcgplayer-cdn.tcgplayer.com/product/10191_200w.jpg,1,63,https://cpt.tcgcsv.com/R56,2023-12-24T10:50:03.517,1,U,141,Land,"Krosan Verge comes into play tapped.
+<br>
+T: Add one colorless to your mana pool.
+<br>
+2, T, Sacrifice Krosan Verge: Search your library for a forest card and a plains card and put them into play tapped. Then shuffle your library.",0.2,0.59,45.0,0.59,0.49,Normal,,,
+10191,Krosan Verge,Krosan Verge,https://tcgplayer-cdn.tcgplayer.com/product/10191_200w.jpg,1,63,https://cpt.tcgcsv.com/R56,2023-12-24T10:50:03.517,1,U,141,Land,"Krosan Verge comes into play tapped.
+<br>
+T: Add one colorless to your mana pool.
+<br>
+2, T, Sacrifice Krosan Verge: Search your library for a forest card and a plains card and put them into play tapped. Then shuffle your library.",28.27,39.73,79.03,37.09,,Foil,,,
+10192,Nantuko Monastery,Nantuko Monastery,https://tcgplayer-cdn.tcgplayer.com/product/10192_200w.jpg,1,63,https://cpt.tcgcsv.com/S56,2023-09-17T16:32:57.18,1,U,142,Land,"T: Add one colorless mana to your mana pool.
+<br>
+Threshold — GW: Nantuko Monastery becomes a 4/4 green and white creature with first strike until end of turn. It's still a land. <em>(Play this ability only if seven or more cards are in your graveyard.)</em>",0.09,0.32,9.99,0.28,,Normal,,,
+10192,Nantuko Monastery,Nantuko Monastery,https://tcgplayer-cdn.tcgplayer.com/product/10192_200w.jpg,1,63,https://cpt.tcgcsv.com/S56,2023-09-17T16:32:57.18,1,U,142,Land,"T: Add one colorless mana to your mana pool.
+<br>
+Threshold — GW: Nantuko Monastery becomes a 4/4 green and white creature with first strike until end of turn. It's still a land. <em>(Play this ability only if seven or more cards are in your graveyard.)</em>",3.2,3.74,22.09,7.92,,Foil,,,
+10193,Riftstone Portal,Riftstone Portal,https://tcgplayer-cdn.tcgplayer.com/product/10193_200w.jpg,1,63,https://cpt.tcgcsv.com/T56,2023-09-17T16:56:05.153,1,U,143,Land,"T: Add one colorless mana to your mana pool.
+<br>
+As long as Riftstone Portal is in your graveyard, lands you control have ""T: Add G or W to your mana pool.""",1.23,2.34,45.0,2.45,4.0,Normal,,,
+10193,Riftstone Portal,Riftstone Portal,https://tcgplayer-cdn.tcgplayer.com/product/10193_200w.jpg,1,63,https://cpt.tcgcsv.com/T56,2023-09-17T16:56:05.153,1,U,143,Land,"T: Add one colorless mana to your mana pool.
+<br>
+As long as Riftstone Portal is in your graveyard, lands you control have ""T: Add G or W to your mana pool.""",30.18,48.69,53.99,42.72,,Foil,,,
+10194,Aven Fogbringer,Aven Fogbringer,https://tcgplayer-cdn.tcgplayer.com/product/10194_200w.jpg,1,63,https://cpt.tcgcsv.com/V56,2026-07-15T13:53:44.51,1,C,34,Creature — Bird Wizard,"Flying
+<br>
+When Aven Fogbringer comes into play, return target land to its owner's hand.",0.05,0.25,1.87,0.22,0.07,Normal,2,1,"<em>""I cover the land with blankets and it sleeps.""</em>"
+10194,Aven Fogbringer,Aven Fogbringer,https://tcgplayer-cdn.tcgplayer.com/product/10194_200w.jpg,1,63,https://cpt.tcgcsv.com/V56,2026-07-15T13:53:44.51,1,C,34,Creature — Bird Wizard,"Flying
+<br>
+When Aven Fogbringer comes into play, return target land to its owner's hand.",1.04,1.58,5.95,1.15,,Foil,2,1,"<em>""I cover the land with blankets and it sleeps.""</em>"
+10195,Cephalid Constable,Cephalid Constable,https://tcgplayer-cdn.tcgplayer.com/product/10195_200w.jpg,1,63,https://cpt.tcgcsv.com/W56,2026-03-17T17:48:32.14,1,R,35,Creature — Cephalid Wizard,"Whenever Cephalid Constable deals combat damage to a player, return up to X target permanents that player controls to their owner`s hand, where X is the damage dealt to that player.",2.0,7.8,17.93,7.9,6.59,Normal,1,1,<em>Cephalids don't police people. They police loyalties.</em>
+10195,Cephalid Constable,Cephalid Constable,https://tcgplayer-cdn.tcgplayer.com/product/10195_200w.jpg,1,63,https://cpt.tcgcsv.com/W56,2026-03-17T17:48:32.14,1,R,35,Creature — Cephalid Wizard,"Whenever Cephalid Constable deals combat damage to a player, return up to X target permanents that player controls to their owner`s hand, where X is the damage dealt to that player.",27.42,27.5,58.5,18.49,,Foil,1,1,<em>Cephalids don't police people. They police loyalties.</em>
+10196,Cephalid Inkshrouder,Cephalid Inkshrouder,https://tcgplayer-cdn.tcgplayer.com/product/10196_200w.jpg,1,63,https://cpt.tcgcsv.com/X56,2026-07-15T20:28:59.523,1,U,36,Creature — Cephalid,Discard a card from your hand: Cephalid Inkshrouder can`t be the target of spells or abilities and is unblockable this turn.,0.17,0.37,2.19,0.33,,Normal,2,1,<em>Cephalids shrink from the harsh glare of scrutiny.</em>
+10196,Cephalid Inkshrouder,Cephalid Inkshrouder,https://tcgplayer-cdn.tcgplayer.com/product/10196_200w.jpg,1,63,https://cpt.tcgcsv.com/X56,2026-07-15T20:28:59.523,1,U,36,Creature — Cephalid,Discard a card from your hand: Cephalid Inkshrouder can`t be the target of spells or abilities and is unblockable this turn.,3.43,9.01,12.99,3.63,,Foil,2,1,<em>Cephalids shrink from the harsh glare of scrutiny.</em>
+10197,Cunning Wish,Cunning Wish,https://tcgplayer-cdn.tcgplayer.com/product/10197_200w.jpg,1,63,https://cpt.tcgcsv.com/Z56,2023-09-15T20:29:43.233,1,R,37,Instant,"Choose an instant you own from outside the game, reveal that card, and put it into your hand. Remove Cunning Wish from the game.",4.49,7.76,299.99,7.64,,Normal,,,"<em>He wished for knowledge, but not for the will to apply it.</em>"
+10197,Cunning Wish,Cunning Wish,https://tcgplayer-cdn.tcgplayer.com/product/10197_200w.jpg,1,63,https://cpt.tcgcsv.com/Z56,2023-09-15T20:29:43.233,1,R,37,Instant,"Choose an instant you own from outside the game, reveal that card, and put it into your hand. Remove Cunning Wish from the game.",69.71,79.78,130.0,59.32,,Foil,,,"<em>He wished for knowledge, but not for the will to apply it.</em>"
+10198,Defy Gravity,Defy Gravity,https://tcgplayer-cdn.tcgplayer.com/product/10198_200w.jpg,1,63,https://cpt.tcgcsv.com/-56,2023-09-15T20:31:09.163,1,C,38,Instant,"Target creature gains flying until end of turn.
+<br>
+Flashback U <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.08,0.25,1.99,0.22,,Normal,,,"<em>Magical or not, it's still a cloud.</em>"
+10198,Defy Gravity,Defy Gravity,https://tcgplayer-cdn.tcgplayer.com/product/10198_200w.jpg,1,63,https://cpt.tcgcsv.com/-56,2023-09-15T20:31:09.163,1,C,38,Instant,"Target creature gains flying until end of turn.
+<br>
+Flashback U <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.57,1.67,16.0,2.0,,Foil,,,"<em>Magical or not, it's still a cloud.</em>"
+10199,Envelop,Envelop,https://tcgplayer-cdn.tcgplayer.com/product/10199_200w.jpg,1,63,https://cpt.tcgcsv.com/_56,2026-05-26T15:14:12.767,1,C,39,Instant,Counter target sorcery spell.,1.43,3.65,18.99,3.72,,Normal,,,"<em>""What you made will be unmade. What you learned will be unlearned. And when you're done, you will be undone.<br>—Ambassador Laquatus</em>"
+10199,Envelop,Envelop,https://tcgplayer-cdn.tcgplayer.com/product/10199_200w.jpg,1,63,https://cpt.tcgcsv.com/_56,2026-05-26T15:14:12.767,1,C,39,Instant,Counter target sorcery spell.,28.96,38.34,65.0,37.4,,Foil,,,"<em>""What you made will be unmade. What you learned will be unlearned. And when you're done, you will be undone.<br>—Ambassador Laquatus</em>"
+10200,Flash of Insight,Flash of Insight,https://tcgplayer-cdn.tcgplayer.com/product/10200_200w.jpg,1,63,https://cpt.tcgcsv.com/066,2025-05-15T19:25:41.41,1,U,40,Instant,"Look at the top X cards of your library. Put one of them into your hand and the rest on the bottom of your library.
+<br>
+Flashback—1U, remove X blue cards in your graveyard from the game. <em>(You can't remove Flash of Insight to pay its own flashback cost.)</em>",0.27,1.79,10.33,1.87,1.89,Normal,,,
+10200,Flash of Insight,Flash of Insight,https://tcgplayer-cdn.tcgplayer.com/product/10200_200w.jpg,1,63,https://cpt.tcgcsv.com/066,2025-05-15T19:25:41.41,1,U,40,Instant,"Look at the top X cards of your library. Put one of them into your hand and the rest on the bottom of your library.
+<br>
+Flashback—1U, remove X blue cards in your graveyard from the game. <em>(You can't remove Flash of Insight to pay its own flashback cost.)</em>",41.94,71.74,149.99,69.74,,Foil,,,
+10201,Grip of Amnesia,Grip of Amnesia,https://tcgplayer-cdn.tcgplayer.com/product/10201_200w.jpg,1,63,https://cpt.tcgcsv.com/266,2023-09-17T16:00:44.64,1,C,41,Instant,"Counter target spell unless its controller removes his or her graveyard from the game.
+<br>
+Draw a card.",0.08,0.27,9.99,0.27,0.22,Normal,,,"<em>""Would you abandon your past to save your future?""<br>—Ambassador Laquatus</em>"
+10201,Grip of Amnesia,Grip of Amnesia,https://tcgplayer-cdn.tcgplayer.com/product/10201_200w.jpg,1,63,https://cpt.tcgcsv.com/266,2023-09-17T16:00:44.64,1,C,41,Instant,"Counter target spell unless its controller removes his or her graveyard from the game.
+<br>
+Draw a card.",3.05,7.26,39.99,5.33,,Foil,,,"<em>""Would you abandon your past to save your future?""<br>—Ambassador Laquatus</em>"
+10202,Hapless Researcher,Hapless Researcher,https://tcgplayer-cdn.tcgplayer.com/product/10202_200w.jpg,1,63,https://cpt.tcgcsv.com/366,2025-05-15T19:25:41.47,1,C,42,Creature — Wizard,"Sacrifice Hapless Researcher: Draw a card, then discard a card from your hand.",0.08,0.25,3.0,0.22,,Normal,1,1,<em>Scholars possess such lofty knowledge that it shouldn't be surprising when they fall.</em>
+10202,Hapless Researcher,Hapless Researcher,https://tcgplayer-cdn.tcgplayer.com/product/10202_200w.jpg,1,63,https://cpt.tcgcsv.com/366,2025-05-15T19:25:41.47,1,C,42,Creature — Wizard,"Sacrifice Hapless Researcher: Draw a card, then discard a card from your hand.",6.0,6.71,7.64,5.69,7.34,Foil,1,1,<em>Scholars possess such lofty knowledge that it shouldn't be surprising when they fall.</em>
+10203,Keep Watch,Keep Watch,https://tcgplayer-cdn.tcgplayer.com/product/10203_200w.jpg,1,63,https://cpt.tcgcsv.com/566,2026-08-14T04:54:22.623,1,C,43,Instant,Draw a card for each attacking creature.,0.46,1.0,7.63,1.52,2.49,Normal,,,
+10203,Keep Watch,Keep Watch,https://tcgplayer-cdn.tcgplayer.com/product/10203_200w.jpg,1,63,https://cpt.tcgcsv.com/566,2026-08-14T04:54:22.623,1,C,43,Instant,Draw a card for each attacking creature.,12.84,19.45,50.0,22.0,,Foil,,,
+10204,Laquatus's Disdain,Laquatuss Disdain,https://tcgplayer-cdn.tcgplayer.com/product/10204_200w.jpg,1,63,https://cpt.tcgcsv.com/666,2026-05-23T04:14:05.637,1,U,44,Instant,"Counter target spell played from a graveyard.
+<br>
+Draw a card.",0.03,0.25,9.99,0.13,,Normal,,,"<em>""The first time was amusing, but now you're getting tiresome.""</em>"
+10204,Laquatus's Disdain,Laquatuss Disdain,https://tcgplayer-cdn.tcgplayer.com/product/10204_200w.jpg,1,63,https://cpt.tcgcsv.com/666,2026-05-23T04:14:05.637,1,U,44,Instant,"Counter target spell played from a graveyard.
+<br>
+Draw a card.",0.3,0.83,19.99,1.49,,Foil,,,"<em>""The first time was amusing, but now you're getting tiresome.""</em>"
+10205,Lost in Thought,Lost in Thought,https://tcgplayer-cdn.tcgplayer.com/product/10205_200w.jpg,1,63,https://cpt.tcgcsv.com/766,2026-05-23T04:14:33.9,1,C,45,Enchant Creature,Enchanted creature can't attack or block and its activated abilities can't be played. Its controller may remove three cards in his or her graveyard from the game to ignore this ability until end of turn.,0.01,0.25,7.17,0.23,0.18,Normal,,,
+10205,Lost in Thought,Lost in Thought,https://tcgplayer-cdn.tcgplayer.com/product/10205_200w.jpg,1,63,https://cpt.tcgcsv.com/766,2026-05-23T04:14:33.9,1,C,45,Enchant Creature,Enchanted creature can't attack or block and its activated abilities can't be played. Its controller may remove three cards in his or her graveyard from the game to ignore this ability until end of turn.,0.25,0.47,9.99,0.33,0.39,Foil,,,
+10206,Mental Note,Mental Note,https://tcgplayer-cdn.tcgplayer.com/product/10206_200w.jpg,1,63,https://cpt.tcgcsv.com/866,2026-03-16T11:04:11.553,1,C,46,Instant,"Put the top two cards of your library into your graveyard.
+<br>
+Draw a card.",4.47,7.07,96.95,6.21,7.23,Normal,,,<em>Some minds are more open than others.</em>
+10206,Mental Note,Mental Note,https://tcgplayer-cdn.tcgplayer.com/product/10206_200w.jpg,1,63,https://cpt.tcgcsv.com/866,2026-03-16T11:04:11.553,1,C,46,Instant,"Put the top two cards of your library into your graveyard.
+<br>
+Draw a card.",81.18,84.99,199.98,81.41,83.24,Foil,,,<em>Some minds are more open than others.</em>
+10207,Mirror Wall,Mirror Wall,https://tcgplayer-cdn.tcgplayer.com/product/10207_200w.jpg,1,63,https://cpt.tcgcsv.com/966,2023-09-17T16:29:34.657,1,C,47,Creature — Wall,"<em>(Walls can't attack.)</em>
+<br>
+W: Mirror Wall may attack this turn as though it weren't a wall.",0.01,0.25,1.68,0.11,,Normal,,,"<em>""Breaking it would be about four hundred years bad luck.""<br>—Nomad sentry</em>"
+10207,Mirror Wall,Mirror Wall,https://tcgplayer-cdn.tcgplayer.com/product/10207_200w.jpg,1,63,https://cpt.tcgcsv.com/966,2023-09-17T16:29:34.657,1,C,47,Creature — Wall,"<em>(Walls can't attack.)</em>
+<br>
+W: Mirror Wall may attack this turn as though it weren't a wall.",0.25,0.43,4.95,0.43,,Foil,,,"<em>""Breaking it would be about four hundred years bad luck.""<br>—Nomad sentry</em>"
+10208,Mist of Stagnation,Mist of Stagnation,https://tcgplayer-cdn.tcgplayer.com/product/10208_200w.jpg,1,63,https://cpt.tcgcsv.com/b66,2023-09-17T16:30:35.903,1,R,48,Enchantment,"Permanents don't untap during their controllers' untap steps.
+<br>
+At the beginning of each player's upkeep, that player untaps a permanent for each card in his or her graveyard.",0.21,0.51,8.65,0.47,0.3,Normal,,,
+10208,Mist of Stagnation,Mist of Stagnation,https://tcgplayer-cdn.tcgplayer.com/product/10208_200w.jpg,1,63,https://cpt.tcgcsv.com/b66,2023-09-17T16:30:35.903,1,R,48,Enchantment,"Permanents don't untap during their controllers' untap steps.
+<br>
+At the beginning of each player's upkeep, that player untaps a permanent for each card in his or her graveyard.",3.99,8.59,109.97,8.75,7.69,Foil,,,
+10209,Quiet Speculation,Quiet Speculation,https://tcgplayer-cdn.tcgplayer.com/product/10209_200w.jpg,1,63,https://cpt.tcgcsv.com/c66,2023-09-17T16:52:42.767,1,U,49,Sorcery,Search target player's library for up to three cards with flashback and put them into that player's graveyard. Then the player shuffles his or her library.,0.63,1.77,10.0,1.75,1.22,Normal,,,"<em>""The best foresight is hindsight.""<br>—Empress Llawan</em>"
+10209,Quiet Speculation,Quiet Speculation,https://tcgplayer-cdn.tcgplayer.com/product/10209_200w.jpg,1,63,https://cpt.tcgcsv.com/c66,2023-09-17T16:52:42.767,1,U,49,Sorcery,Search target player's library for up to three cards with flashback and put them into that player's graveyard. Then the player shuffles his or her library.,35.53,57.26,133.99,68.84,,Foil,,,"<em>""The best foresight is hindsight.""<br>—Empress Llawan</em>"
+10210,Scalpelexis,Scalpelexis,https://tcgplayer-cdn.tcgplayer.com/product/10210_200w.jpg,1,63,https://cpt.tcgcsv.com/d66,2023-09-17T16:56:58.21,1,R,50,Creature — Beast,"Flying
+<br>
+Whenever Scaplelexis deals combat damage to a player, that player removes the top four cards of his or her library from the game. If two or more of those cards have the same name, repeat this process.",0.1,0.47,7.17,0.44,0.25,Normal,1,5,
+10210,Scalpelexis,Scalpelexis,https://tcgplayer-cdn.tcgplayer.com/product/10210_200w.jpg,1,63,https://cpt.tcgcsv.com/d66,2023-09-17T16:56:58.21,1,R,50,Creature — Beast,"Flying
+<br>
+Whenever Scaplelexis deals combat damage to a player, that player removes the top four cards of his or her library from the game. If two or more of those cards have the same name, repeat this process.",3.37,4.55,10.99,4.4,,Foil,1,5,
+10211,Spelljack,Spelljack,https://tcgplayer-cdn.tcgplayer.com/product/10211_200w.jpg,1,63,https://cpt.tcgcsv.com/f66,2023-09-17T17:12:44.923,1,R,51,Instant,"Counter target spell. If it's countered this way, remove it from the game instead of putting it into its owner's graveyard. As long as it remains removed from the game, you may play it as though it were in your hand without paying its mana cost. If it has X in its mana cost, X is 0.",1.05,1.6,39.99,1.58,,Normal,,,
+10211,Spelljack,Spelljack,https://tcgplayer-cdn.tcgplayer.com/product/10211_200w.jpg,1,63,https://cpt.tcgcsv.com/f66,2023-09-17T17:12:44.923,1,R,51,Instant,"Counter target spell. If it's countered this way, remove it from the game instead of putting it into its owner's graveyard. As long as it remains removed from the game, you may play it as though it were in your hand without paying its mana cost. If it has X in its mana cost, X is 0.",9.0,11.33,25.9,12.4,,Foil,,,
+10212,Telekinetic Bonds,Telekinetic Bonds,https://tcgplayer-cdn.tcgplayer.com/product/10212_200w.jpg,1,63,https://cpt.tcgcsv.com/g66,2026-03-11T05:33:17.667,1,R,52,Enchantment,"Whenever a player discards a card from his or her hand, you may pay 1U. If you do, tap or untap target permanent.",0.15,0.4,4.99,0.3,0.25,Normal,,,"<em>""Nature's been fired. The oceans are under new management.""<br>—Ambassador Laquatus</em>"
+10212,Telekinetic Bonds,Telekinetic Bonds,https://tcgplayer-cdn.tcgplayer.com/product/10212_200w.jpg,1,63,https://cpt.tcgcsv.com/g66,2026-03-11T05:33:17.667,1,R,52,Enchantment,"Whenever a player discards a card from his or her hand, you may pay 1U. If you do, tap or untap target permanent.",10.0,18.25,99.0,9.56,,Foil,,,"<em>""Nature's been fired. The oceans are under new management.""<br>—Ambassador Laquatus</em>"
+10213,Web of Inertia,Web of Inertia,https://tcgplayer-cdn.tcgplayer.com/product/10213_200w.jpg,1,63,https://cpt.tcgcsv.com/h66,2023-09-17T17:44:19.247,1,U,53,Enchantment,"At the beginning of each opponent's combat phase, that player may remove a card in his or her graveyard from the game. If the player doesn't, creatures he or she controls can't attack you this turn.",0.27,0.7,12.13,0.68,,Normal,,,<em>Cephalids specialize in lose-lose situations.</em>
+10213,Web of Inertia,Web of Inertia,https://tcgplayer-cdn.tcgplayer.com/product/10213_200w.jpg,1,63,https://cpt.tcgcsv.com/h66,2023-09-17T17:44:19.247,1,U,53,Enchantment,"At the beginning of each opponent's combat phase, that player may remove a card in his or her graveyard from the game. If the player doesn't, creatures he or she controls can't attack you this turn.",10.13,12.0,21.8,14.05,,Foil,,,<em>Cephalids specialize in lose-lose situations.</em>
+10214,Wonder,Wonder,https://tcgplayer-cdn.tcgplayer.com/product/10214_200w.jpg,1,63,https://cpt.tcgcsv.com/j66,2026-03-20T23:57:54.517,1,U,54,Creature — Incarnation,"Flying
+<br>
+As long as Wonder is in your graveyard and you control an island, creatures you control have flying.",2.35,3.44,7.54,3.51,,Normal,2,2,"<em>""The awestruck birds gazed at Wonder. Slowly, timidly, they rose into the air.""</em><br>—Scroll of Beginnings"
+10214,Wonder,Wonder,https://tcgplayer-cdn.tcgplayer.com/product/10214_200w.jpg,1,63,https://cpt.tcgcsv.com/j66,2026-03-20T23:57:54.517,1,U,54,Creature — Incarnation,"Flying
+<br>
+As long as Wonder is in your graveyard and you control an island, creatures you control have flying.",98.66,106.67,114.67,61.75,,Foil,2,2,"<em>""The awestruck birds gazed at Wonder. Slowly, timidly, they rose into the air.""</em><br>—Scroll of Beginnings"
+10215,Wormfang Behemoth,Wormfang Behemoth,https://tcgplayer-cdn.tcgplayer.com/product/10215_200w.jpg,1,63,https://cpt.tcgcsv.com/k66,2023-09-17T17:47:31.183,1,R,55,Creature — Nightmare Beast,"When Wormfang Behemoth comes into play, remove all cards in your hand from the game.
+<br>
+When Wormfang Behemoth leaves play, return the removed cards to their owner's hand.",0.1,0.46,7.3,0.28,0.25,Normal,5,5,
+10215,Wormfang Behemoth,Wormfang Behemoth,https://tcgplayer-cdn.tcgplayer.com/product/10215_200w.jpg,1,63,https://cpt.tcgcsv.com/k66,2023-09-17T17:47:31.183,1,R,55,Creature — Nightmare Beast,"When Wormfang Behemoth comes into play, remove all cards in your hand from the game.
+<br>
+When Wormfang Behemoth leaves play, return the removed cards to their owner's hand.",14.0,48.96,99.0,14.13,81.56,Foil,5,5,
+10216,Wormfang Crab,Wormfang Crab,https://tcgplayer-cdn.tcgplayer.com/product/10216_200w.jpg,1,63,https://cpt.tcgcsv.com/l66,2025-05-15T19:25:41.543,1,U,56,Creature — Nightmare Crab,"Wormfang Crab is unblockable
+<br>
+When Wormfang Crab this comes into play, an opponent chooses a permanent you control and removes it from the game.
+<br>
+When Wormfang Crab leaves play, return the removed card to play under its owner's control.",0.1,0.3,9.99,0.26,,Normal,3,6,
+10216,Wormfang Crab,Wormfang Crab,https://tcgplayer-cdn.tcgplayer.com/product/10216_200w.jpg,1,63,https://cpt.tcgcsv.com/l66,2025-05-15T19:25:41.543,1,U,56,Creature — Nightmare Crab,"Wormfang Crab is unblockable
+<br>
+When Wormfang Crab this comes into play, an opponent chooses a permanent you control and removes it from the game.
+<br>
+When Wormfang Crab leaves play, return the removed card to play under its owner's control.",0.64,1.03,2.5,0.98,,Foil,3,6,
+10217,Wormfang Drake,Wormfang Drake,https://tcgplayer-cdn.tcgplayer.com/product/10217_200w.jpg,1,63,https://cpt.tcgcsv.com/m66,2026-06-01T11:57:12.327,1,C,57,Creature — Nightmare Drake,"Flying
+<br>
+When Wormfang Drake comes into play, sacrifice it unless you remove a creature you control other than Wormfang Drake from the game.
+<br>
+When Wormfang Drake leaves play, return the removed card to play under its owner's control.",0.02,0.25,7.17,0.23,0.03,Normal,3,4,
+10217,Wormfang Drake,Wormfang Drake,https://tcgplayer-cdn.tcgplayer.com/product/10217_200w.jpg,1,63,https://cpt.tcgcsv.com/m66,2026-06-01T11:57:12.327,1,C,57,Creature — Nightmare Drake,"Flying
+<br>
+When Wormfang Drake comes into play, sacrifice it unless you remove a creature you control other than Wormfang Drake from the game.
+<br>
+When Wormfang Drake leaves play, return the removed card to play under its owner's control.",0.44,3.05,30.98,3.52,30.98,Foil,3,4,
+10218,Wormfang Manta,Wormfang Manta,https://tcgplayer-cdn.tcgplayer.com/product/10218_200w.jpg,1,63,https://cpt.tcgcsv.com/n66,2025-11-13T00:57:27.147,1,R,58,Creature — Nightmare Beast,"Flying
+<br>
+When Wormfang Manta comes into play, you skip your next turn.
+<br>
+When Wormfang Manta leaves play, you take an extra turn after this one.",0.25,0.58,7.99,0.47,,Normal,6,1,
+10218,Wormfang Manta,Wormfang Manta,https://tcgplayer-cdn.tcgplayer.com/product/10218_200w.jpg,1,63,https://cpt.tcgcsv.com/n66,2025-11-13T00:57:27.147,1,R,58,Creature — Nightmare Beast,"Flying
+<br>
+When Wormfang Manta comes into play, you skip your next turn.
+<br>
+When Wormfang Manta leaves play, you take an extra turn after this one.",9.8,17.11,45.99,17.33,,Foil,6,1,
+10219,Wormfang Newt,Wormfang Newt,https://tcgplayer-cdn.tcgplayer.com/product/10219_200w.jpg,1,63,https://cpt.tcgcsv.com/p66,2023-09-17T17:52:24.86,1,C,59,Creature — Nightmare Beast,"When Wormfang Newt comes into play, remove a land you control from the game.
+<br>
+When Wormfang Newt leaves play, return the removed card to play under its owner's control.",0.03,0.25,4.69,0.18,,Normal,2,2,<em>Spawned by mages emulating the insane.</em>
+10219,Wormfang Newt,Wormfang Newt,https://tcgplayer-cdn.tcgplayer.com/product/10219_200w.jpg,1,63,https://cpt.tcgcsv.com/p66,2023-09-17T17:52:24.86,1,C,59,Creature — Nightmare Beast,"When Wormfang Newt comes into play, remove a land you control from the game.
+<br>
+When Wormfang Newt leaves play, return the removed card to play under its owner's control.",0.5,1.0,1.5,1.23,,Foil,2,2,<em>Spawned by mages emulating the insane.</em>
+10220,Wormfang Turtle,Wormfang Turtle,https://tcgplayer-cdn.tcgplayer.com/product/10220_200w.jpg,1,63,https://cpt.tcgcsv.com/q66,2023-09-17T17:53:30.753,1,U,60,Creature — Nightmare Beast,"When Wormfang Turtle comes into play, remove a land you control from the game.
+<br>
+When Wormfang Turtle leaves play, return the removed card to play under its owner's control.",0.05,0.27,9.99,0.21,,Normal,2,4,<em>Chainer's admirers keep his dreams alive.</em>
+10220,Wormfang Turtle,Wormfang Turtle,https://tcgplayer-cdn.tcgplayer.com/product/10220_200w.jpg,1,63,https://cpt.tcgcsv.com/q66,2023-09-17T17:53:30.753,1,U,60,Creature — Nightmare Beast,"When Wormfang Turtle comes into play, remove a land you control from the game.
+<br>
+When Wormfang Turtle leaves play, return the removed card to play under its owner's control.",1.47,2.52,5.27,2.52,,Foil,2,4,<em>Chainer's admirers keep his dreams alive.</em>
+10221,Balthor the Defiled,Balthor the Defiled,https://tcgplayer-cdn.tcgplayer.com/product/10221_200w.jpg,1,63,https://cpt.tcgcsv.com/r66,2023-09-14T12:54:34.987,1,R,61,Creature — Zombie Dwarf Legend,"All Minions get +1/+1.
+<br>
+BBB, Remove Balthor the Defiled from the game: Each player returns all black and all red creature cards from his or her graveyard to play.",10.49,12.92,62.13,12.22,,Normal,2,2,<em>He remembers enough of his life to weep for what he has lost.</em>
+10221,Balthor the Defiled,Balthor the Defiled,https://tcgplayer-cdn.tcgplayer.com/product/10221_200w.jpg,1,63,https://cpt.tcgcsv.com/r66,2023-09-14T12:54:34.987,1,R,61,Creature — Zombie Dwarf Legend,"All Minions get +1/+1.
+<br>
+BBB, Remove Balthor the Defiled from the game: Each player returns all black and all red creature cards from his or her graveyard to play.",75.0,114.24,209.3,109.12,,Foil,2,2,<em>He remembers enough of his life to weep for what he has lost.</em>
+10222,Cabal Therapy,Cabal Therapy,https://tcgplayer-cdn.tcgplayer.com/product/10222_200w.jpg,1,63,https://cpt.tcgcsv.com/s66,2023-09-14T13:09:26.613,1,U,62,Sorcery,"Name a nonland card. Target player reveals his or her hand and discards from it all cards with that name.
+<br>
+Flashback—Sacrifice a creature. <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",14.99,20.0,95.62,18.4,19.68,Normal,,,
+10222,Cabal Therapy,Cabal Therapy,https://tcgplayer-cdn.tcgplayer.com/product/10222_200w.jpg,1,63,https://cpt.tcgcsv.com/s66,2023-09-14T13:09:26.613,1,U,62,Sorcery,"Name a nonland card. Target player reveals his or her hand and discards from it all cards with that name.
+<br>
+Flashback—Sacrifice a creature. <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",205.0,234.94,320.0,262.0,249.95,Foil,,,
+10223,Cabal Trainee,Cabal Trainee,https://tcgplayer-cdn.tcgplayer.com/product/10223_200w.jpg,1,63,https://cpt.tcgcsv.com/t66,2026-02-21T01:03:31.64,1,C,63,Creature — Minion,Sacrifice Cabal Trainee: Target creature gets -2/-0 until end of turn.,0.01,0.25,2.2,0.16,,Normal,1,1,"<em>""Ah, a faceshredder. Very rare. Nearly unstoppable. Good luck!""<br>—Cabal instructor</em>"
+10223,Cabal Trainee,Cabal Trainee,https://tcgplayer-cdn.tcgplayer.com/product/10223_200w.jpg,1,63,https://cpt.tcgcsv.com/t66,2026-02-21T01:03:31.64,1,C,63,Creature — Minion,Sacrifice Cabal Trainee: Target creature gets -2/-0 until end of turn.,0.24,0.6,9.83,0.63,9.83,Foil,1,1,"<em>""Ah, a faceshredder. Very rare. Nearly unstoppable. Good luck!""<br>—Cabal instructor</em>"
+10224,Death Wish,Death Wish,https://tcgplayer-cdn.tcgplayer.com/product/10224_200w.jpg,1,63,https://cpt.tcgcsv.com/v66,2023-09-15T20:30:22.363,1,R,64,Sorcery,"Choose a card you own from outside the game and put it into your hand. You lose half your life, rounded up. Remove Death Wish from the game.",0.3,0.66,9.99,0.64,,Normal,,,"<em>He wished for power, but not for the longevity to abuse it.</em>"
+10224,Death Wish,Death Wish,https://tcgplayer-cdn.tcgplayer.com/product/10224_200w.jpg,1,63,https://cpt.tcgcsv.com/v66,2023-09-15T20:30:22.363,1,R,64,Sorcery,"Choose a card you own from outside the game and put it into your hand. You lose half your life, rounded up. Remove Death Wish from the game.",23.36,73.95,198.86,50.0,,Foil,,,"<em>He wished for power, but not for the longevity to abuse it.</em>"
+10225,Earsplitting Rats,Earsplitting Rats,https://tcgplayer-cdn.tcgplayer.com/product/10225_200w.jpg,1,63,https://cpt.tcgcsv.com/w66,2025-05-15T19:25:41.67,1,C,65,Creature — Rat,"When Earsplitting Rats comes into play, each player discards a card from his or her hand.",0.05,0.25,2.2,0.19,,Normal,2,1,<em>Rats come in one amount: too many.</em>
+10225,Earsplitting Rats,Earsplitting Rats,https://tcgplayer-cdn.tcgplayer.com/product/10225_200w.jpg,1,63,https://cpt.tcgcsv.com/w66,2025-05-15T19:25:41.67,1,C,65,Creature — Rat,"When Earsplitting Rats comes into play, each player discards a card from his or her hand.",1.0,2.47,4.95,3.06,,Foil,2,1,<em>Rats come in one amount: too many.</em>
+10226,Filth,Filth,https://tcgplayer-cdn.tcgplayer.com/product/10226_200w.jpg,1,63,https://cpt.tcgcsv.com/x66,2026-03-21T02:28:24.913,1,U,66,Creature — Incarnation,"Swampwalk
+<br>
+As long as Filth is in your graveyard and you control a swamp, creatures you control have swampwalk.",3.19,6.99,96.95,9.18,6.47,Normal,2,2,"<em>""As the portal closed, Filth oozed through. The stench of evil followed it in.""</em><br>—Scroll of Beginnings"
+10226,Filth,Filth,https://tcgplayer-cdn.tcgplayer.com/product/10226_200w.jpg,1,63,https://cpt.tcgcsv.com/x66,2026-03-21T02:28:24.913,1,U,66,Creature — Incarnation,"Swampwalk
+<br>
+As long as Filth is in your graveyard and you control a swamp, creatures you control have swampwalk.",45.0,78.75,331.08,52.09,,Foil,2,2,"<em>""As the portal closed, Filth oozed through. The stench of evil followed it in.""</em><br>—Scroll of Beginnings"
+10227,Grave Consequences,Grave Consequences,https://tcgplayer-cdn.tcgplayer.com/product/10227_200w.jpg,1,63,https://cpt.tcgcsv.com/z66,2023-09-17T15:59:11.307,1,U,67,Instant,"Each player may remove any number of cards in his or her graveyard from the game. Then each player loses 1 life for each card in his or her graveyard.
+<br>
+Draw a card.",0.09,0.28,39.99,0.27,0.25,Normal,,,"<em>""You call</em> that <em>a nightmare?""<br>—Braids, dementia summoner</em>"
+10227,Grave Consequences,Grave Consequences,https://tcgplayer-cdn.tcgplayer.com/product/10227_200w.jpg,1,63,https://cpt.tcgcsv.com/z66,2023-09-17T15:59:11.307,1,U,67,Instant,"Each player may remove any number of cards in his or her graveyard from the game. Then each player loses 1 life for each card in his or her graveyard.
+<br>
+Draw a card.",1.24,2.45,18.0,2.4,2.36,Foil,,,"<em>""You call</em> that <em>a nightmare?""<br>—Braids, dementia summoner</em>"
+10228,Guiltfeeder,Guiltfeeder,https://tcgplayer-cdn.tcgplayer.com/product/10228_200w.jpg,1,63,https://cpt.tcgcsv.com/B66,2023-09-17T16:04:01.827,1,R,68,Creature — Horror,"Guiltfeeder can't be blocked except by artifact creatures and/or black creatures.
+<br>
+Whenever Guiltfeeder attacks and isn't blocked, defending player loses 1 life for each card in his or her graveyard.",1.99,3.0,14.54,2.26,3.57,Normal,0,4,
+10228,Guiltfeeder,Guiltfeeder,https://tcgplayer-cdn.tcgplayer.com/product/10228_200w.jpg,1,63,https://cpt.tcgcsv.com/B66,2023-09-17T16:04:01.827,1,R,68,Creature — Horror,"Guiltfeeder can't be blocked except by artifact creatures and/or black creatures.
+<br>
+Whenever Guiltfeeder attacks and isn't blocked, defending player loses 1 life for each card in his or her graveyard.",20.79,20.85,29.99,20.85,,Foil,0,4,
+10229,Masked Gorgon,Masked Gorgon,https://tcgplayer-cdn.tcgplayer.com/product/10229_200w.jpg,1,63,https://cpt.tcgcsv.com/C66,2023-09-17T16:26:41.477,1,R,69,Creature — Gorgon,"Green creatures and white creatures have protection from Gorgons.
+<br>
+Threshold — Masked Gorgon has protection from green and from white. <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",0.19,0.5,7.3,0.4,0.3,Normal,5,5,
+10229,Masked Gorgon,Masked Gorgon,https://tcgplayer-cdn.tcgplayer.com/product/10229_200w.jpg,1,63,https://cpt.tcgcsv.com/C66,2023-09-17T16:26:41.477,1,R,69,Creature — Gorgon,"Green creatures and white creatures have protection from Gorgons.
+<br>
+Threshold — Masked Gorgon has protection from green and from white. <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",18.19,28.99,143.16,25.49,18.19,Foil,5,5,
+10230,Morality Shift,Morality Shift,https://tcgplayer-cdn.tcgplayer.com/product/10230_200w.jpg,1,63,https://cpt.tcgcsv.com/D66,2023-09-17T16:31:16.46,1,R,70,Sorcery,Exchange your graveyard and library. Then shuffle your library.,3.77,5.27,34.5,5.23,7.0,Normal,,,"<em>The mind sings, though at time it sings a dirge.</em>"
+10230,Morality Shift,Morality Shift,https://tcgplayer-cdn.tcgplayer.com/product/10230_200w.jpg,1,63,https://cpt.tcgcsv.com/D66,2023-09-17T16:31:16.46,1,R,70,Sorcery,Exchange your graveyard and library. Then shuffle your library.,59.99,113.95,200.68,36.08,109.99,Foil,,,"<em>The mind sings, though at time it sings a dirge.</em>"
+10231,Rats' Feast,Rats Feast,https://tcgplayer-cdn.tcgplayer.com/product/10231_200w.jpg,1,63,https://cpt.tcgcsv.com/F66,2023-09-17T16:53:36.607,1,C,71,Sorcery,Remove X target cards in a single graveyard from the game.,0.03,0.25,3.0,0.12,,Normal,,,"<em>""That does it—I quit!""<br>—Cabal grave robber</em>"
+10231,Rats' Feast,Rats Feast,https://tcgplayer-cdn.tcgplayer.com/product/10231_200w.jpg,1,63,https://cpt.tcgcsv.com/F66,2023-09-17T16:53:36.607,1,C,71,Sorcery,Remove X target cards in a single graveyard from the game.,0.48,0.69,4.0,0.6,,Foil,,,"<em>""That does it—I quit!""<br>—Cabal grave robber</em>"
+10232,Stitch Together,Stitch Together,https://tcgplayer-cdn.tcgplayer.com/product/10232_200w.jpg,1,63,https://cpt.tcgcsv.com/G66,2023-09-17T17:16:56.837,1,U,72,Sorcery,"Return target creature card from your graveyard to your hand.
+<br>
+Threshold — Instead return that card from your graveyard to play. <em>(You have threshold if seven or more cards are in your graveyard.)</em>",0.7,2.24,18.99,2.16,,Normal,,,
+10232,Stitch Together,Stitch Together,https://tcgplayer-cdn.tcgplayer.com/product/10232_200w.jpg,1,63,https://cpt.tcgcsv.com/G66,2023-09-17T17:16:56.837,1,U,72,Sorcery,"Return target creature card from your graveyard to your hand.
+<br>
+Threshold — Instead return that card from your graveyard to play. <em>(You have threshold if seven or more cards are in your graveyard.)</em>",40.05,100.31,365.0,36.49,,Foil,,,
+10233,Sutured Ghoul,Sutured Ghoul,https://tcgplayer-cdn.tcgplayer.com/product/10233_200w.jpg,1,63,https://cpt.tcgcsv.com/H66,2023-09-17T17:21:55.28,1,R,73,Creature — Zombie,"Trample
+<br>
+As Sutured Ghoul comes into play, remove any number of creature cards in your graveyard from the game.
+<br>
+Sutured Ghoul's power is equal to the total power of the removed cards and its toughness is equal to their total toughness. <em>(A * on a card not in play is 0.)</em>",0.28,0.75,10.96,0.83,,Normal,*,*,
+10233,Sutured Ghoul,Sutured Ghoul,https://tcgplayer-cdn.tcgplayer.com/product/10233_200w.jpg,1,63,https://cpt.tcgcsv.com/H66,2023-09-17T17:21:55.28,1,R,73,Creature — Zombie,"Trample
+<br>
+As Sutured Ghoul comes into play, remove any number of creature cards in your graveyard from the game.
+<br>
+Sutured Ghoul's power is equal to the total power of the removed cards and its toughness is equal to their total toughness. <em>(A * on a card not in play is 0.)</em>",31.82,35.91,60.0,34.99,,Foil,*,*,
+10234,Toxic Stench,Toxic Stench,https://tcgplayer-cdn.tcgplayer.com/product/10234_200w.jpg,1,63,https://cpt.tcgcsv.com/J66,2023-09-17T17:29:56.223,1,C,74,Instant,"Target nonblack creature gets -1/-1 until end of turn.
+<br>
+Threshold — Instead destroy that creature. It can't be regenerated. <em>(You have threshold if seven or more cards are in your graveyard.)</em>",0.02,0.25,3.0,0.14,,Normal,,,
+10234,Toxic Stench,Toxic Stench,https://tcgplayer-cdn.tcgplayer.com/product/10234_200w.jpg,1,63,https://cpt.tcgcsv.com/J66,2023-09-17T17:29:56.223,1,C,74,Instant,"Target nonblack creature gets -1/-1 until end of turn.
+<br>
+Threshold — Instead destroy that creature. It can't be regenerated. <em>(You have threshold if seven or more cards are in your graveyard.)</em>",0.25,0.49,4.95,0.32,,Foil,,,
+10235,Treacherous Vampire,Treacherous Vampire,https://tcgplayer-cdn.tcgplayer.com/product/10235_200w.jpg,1,63,https://cpt.tcgcsv.com/K66,2026-02-19T20:44:48.72,1,U,75,Creature — Vampire,"Flying
+<br>
+Whenever Treacherous Vampire attacks or blocks, sacrifice it unless you remove a card in your graveyard from the game.
+<br>
+Threshold — Treacherous Vampire gets +2/+2 and has ""When Treacherous Vampire is put into a graveyard from play, you lose 6 life.""",0.04,0.25,9.99,0.18,,Normal,4,4,
+10235,Treacherous Vampire,Treacherous Vampire,https://tcgplayer-cdn.tcgplayer.com/product/10235_200w.jpg,1,63,https://cpt.tcgcsv.com/K66,2026-02-19T20:44:48.72,1,U,75,Creature — Vampire,"Flying
+<br>
+Whenever Treacherous Vampire attacks or blocks, sacrifice it unless you remove a card in your graveyard from the game.
+<br>
+Threshold — Treacherous Vampire gets +2/+2 and has ""When Treacherous Vampire is put into a graveyard from play, you lose 6 life.""",0.49,0.87,4.0,0.71,,Foil,4,4,
+10236,Treacherous Werewolf,Treacherous Werewolf,https://tcgplayer-cdn.tcgplayer.com/product/10236_200w.jpg,1,63,https://cpt.tcgcsv.com/L66,2024-07-29T15:55:56.323,1,C,76,Creature — Minion Wolf,"Threshold — Treacherous Werewolf gets +2/+2 and has ""When Treacherous Werewolf is put into a graveyard from play, you lose 4 life."" <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",0.01,0.25,7.17,0.12,0.04,Normal,2,2,
+10236,Treacherous Werewolf,Treacherous Werewolf,https://tcgplayer-cdn.tcgplayer.com/product/10236_200w.jpg,1,63,https://cpt.tcgcsv.com/L66,2024-07-29T15:55:56.323,1,C,76,Creature — Minion Wolf,"Threshold — Treacherous Werewolf gets +2/+2 and has ""When Treacherous Werewolf is put into a graveyard from play, you lose 4 life."" <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",0.2,0.56,7.17,0.49,0.3,Foil,2,2,
+10237,Anger,Anger,https://tcgplayer-cdn.tcgplayer.com/product/10237_200w.jpg,1,63,https://cpt.tcgcsv.com/M66,2023-10-18T15:32:25.117,1,U,77,Creature — Incarnation,"Haste
+<br>
+As long as Anger is in your graveyard and you control a mountain, creatures you control have haste.",1.0,3.49,39.99,3.49,2.33,Normal,2,2,"<em>""For its time as a mortal, Anger chose a shell of boiling rock.""</em><br>—Scroll of Beginnings"
+10237,Anger,Anger,https://tcgplayer-cdn.tcgplayer.com/product/10237_200w.jpg,1,63,https://cpt.tcgcsv.com/M66,2023-10-18T15:32:25.117,1,U,77,Creature — Incarnation,"Haste
+<br>
+As long as Anger is in your graveyard and you control a mountain, creatures you control have haste.",116.2,139.99,343.06,122.31,,Foil,2,2,"<em>""For its time as a mortal, Anger chose a shell of boiling rock.""</em><br>—Scroll of Beginnings"
+10238,Arcane Teachings,Arcane Teachings,https://tcgplayer-cdn.tcgplayer.com/product/10238_200w.jpg,1,63,https://cpt.tcgcsv.com/N66,2026-03-11T05:35:05.627,1,C,78,Enchant Creature,"Enchanted creature gets +2/+2 and has ""T: This deals one damage to target creature or player.""",0.06,0.25,3.06,0.22,,Normal,,,"<em>Dwarves may teach at the speed of stone, but their results are solid.</em>"
+10238,Arcane Teachings,Arcane Teachings,https://tcgplayer-cdn.tcgplayer.com/product/10238_200w.jpg,1,63,https://cpt.tcgcsv.com/N66,2026-03-11T05:35:05.627,1,C,78,Enchant Creature,"Enchanted creature gets +2/+2 and has ""T: This deals one damage to target creature or player.""",0.39,1.1,2.39,1.71,,Foil,,,"<em>Dwarves may teach at the speed of stone, but their results are solid.</em>"
+10239,Barbarian Bully,Barbarian Bully,https://tcgplayer-cdn.tcgplayer.com/product/10239_200w.jpg,1,63,https://cpt.tcgcsv.com/P66,2023-09-14T12:55:23.783,1,C,79,Creature — Barbarian,Discard a card at random from your hand: Barbarian Bully gets +2/+2 until end of turn unless a player has Barbarian Bully deal 4 damage to him or her. Play this ability only once each turn.,0.01,0.25,7.17,0.21,0.05,Normal,2,2,"<em>""Out of my way!""</em>"
+10239,Barbarian Bully,Barbarian Bully,https://tcgplayer-cdn.tcgplayer.com/product/10239_200w.jpg,1,63,https://cpt.tcgcsv.com/P66,2023-09-14T12:55:23.783,1,C,79,Creature — Barbarian,Discard a card at random from your hand: Barbarian Bully gets +2/+2 until end of turn unless a player has Barbarian Bully deal 4 damage to him or her. Play this ability only once each turn.,0.24,0.51,2.21,0.35,,Foil,2,2,"<em>""Out of my way!""</em>"
+10240,Book Burning,Book Burning,https://tcgplayer-cdn.tcgplayer.com/product/10240_200w.jpg,1,63,https://cpt.tcgcsv.com/Q66,2025-05-15T19:25:41.733,1,C,80,Sorcery,"Unless a player has Book Burning deal 6 damage to him or her, put the top six cards of target player's library into his or her graveyard.",0.03,0.25,3.0,0.15,,Normal,,,<em>The wizard's spellbook was full of burning questions.</em>
+10240,Book Burning,Book Burning,https://tcgplayer-cdn.tcgplayer.com/product/10240_200w.jpg,1,63,https://cpt.tcgcsv.com/Q66,2025-05-15T19:25:41.733,1,C,80,Sorcery,"Unless a player has Book Burning deal 6 damage to him or her, put the top six cards of target player's library into his or her graveyard.",1.0,2.21,8.47,2.4,2.99,Foil,,,<em>The wizard's spellbook was full of burning questions.</em>
+10241,Breaking Point,Breaking Point,https://tcgplayer-cdn.tcgplayer.com/product/10241_200w.jpg,1,63,https://cpt.tcgcsv.com/R66,2023-09-14T13:04:39.8,1,R,81,Sorcery,Destroy all creatures unless a player has Breaking Point deal 6 damage to him or her. Creatures destroyed this way can't be regenerated.,0.25,0.69,48.0,0.53,,Normal,,,"<em>""Enough!""</em>"
+10241,Breaking Point,Breaking Point,https://tcgplayer-cdn.tcgplayer.com/product/10241_200w.jpg,1,63,https://cpt.tcgcsv.com/R66,2023-09-14T13:04:39.8,1,R,81,Sorcery,Destroy all creatures unless a player has Breaking Point deal 6 damage to him or her. Creatures destroyed this way can't be regenerated.,3.25,9.44,121.02,9.99,,Foil,,,"<em>""Enough!""</em>"
+10242,Browbeat,Browbeat,https://tcgplayer-cdn.tcgplayer.com/product/10242_200w.jpg,1,63,https://cpt.tcgcsv.com/S66,2023-09-14T13:05:44.463,1,U,82,Sorcery,"Unless a player has Browbeat deal 5 damage to him or her, target player draws three cards.",0.29,0.5,7.6,0.44,,Normal,,,"<em>""Even the threat of power has power.""<br>—Jeska, warrior adept</em>"
+10242,Browbeat,Browbeat,https://tcgplayer-cdn.tcgplayer.com/product/10242_200w.jpg,1,63,https://cpt.tcgcsv.com/S66,2023-09-14T13:05:44.463,1,U,82,Sorcery,"Unless a player has Browbeat deal 5 damage to him or her, target player draws three cards.",12.22,20.67,69.99,14.0,,Foil,,,"<em>""Even the threat of power has power.""<br>—Jeska, warrior adept</em>"
+10243,Burning Wish,Burning Wish,https://tcgplayer-cdn.tcgplayer.com/product/10243_200w.jpg,1,63,https://cpt.tcgcsv.com/T66,2023-09-14T13:06:22.677,1,R,83,Sorcery,"Choose a sorcery you own from outside the game, reveal that card, and put it into your hand. Remove Burning Wish from the game.",3.97,9.04,45.83,9.34,,Normal,,,"<em>She wished for a weapon, but not for the skill to wield it.</em>"
+10243,Burning Wish,Burning Wish,https://tcgplayer-cdn.tcgplayer.com/product/10243_200w.jpg,1,63,https://cpt.tcgcsv.com/T66,2023-09-14T13:06:22.677,1,R,83,Sorcery,"Choose a sorcery you own from outside the game, reveal that card, and put it into your hand. Remove Burning Wish from the game.",209.99,230.99,699.99,175.0,209.99,Foil,,,"<em>She wished for a weapon, but not for the skill to wield it.</em>"
+10244,Dwarven Bloodboiler,Dwarven Bloodboiler,https://tcgplayer-cdn.tcgplayer.com/product/10244_200w.jpg,1,63,https://cpt.tcgcsv.com/V66,2026-02-19T12:36:25.433,1,R,84,Creature — Dwarf,Tap an untapped Dwarf you control: Target creature gets +2/+0 until end of turn.,4.95,9.14,27.49,10.95,,Normal,2,2,<em>His battle cry unleashes an avalanche of dwarves.</em>
+10244,Dwarven Bloodboiler,Dwarven Bloodboiler,https://tcgplayer-cdn.tcgplayer.com/product/10244_200w.jpg,1,63,https://cpt.tcgcsv.com/V66,2026-02-19T12:36:25.433,1,R,84,Creature — Dwarf,Tap an untapped Dwarf you control: Target creature gets +2/+0 until end of turn.,134.99,155.83,175.97,167.9,,Foil,2,2,<em>His battle cry unleashes an avalanche of dwarves.</em>
+10245,Dwarven Driller,Dwarven Driller,https://tcgplayer-cdn.tcgplayer.com/product/10245_200w.jpg,1,63,https://cpt.tcgcsv.com/W66,2023-09-15T20:33:19.153,1,U,85,Creature — Dwarf,T: Destroy target land unless its controller has Dwarven Driller deal two damage to him or her.,0.26,0.5,7.5,0.5,0.33,Normal,2,2,"<em>""Drill the planet, it's no trouble:<br>Mining granite, making rubble.""<br>—Dwarven drilling song</em>"
+10245,Dwarven Driller,Dwarven Driller,https://tcgplayer-cdn.tcgplayer.com/product/10245_200w.jpg,1,63,https://cpt.tcgcsv.com/W66,2023-09-15T20:33:19.153,1,U,85,Creature — Dwarf,T: Destroy target land unless its controller has Dwarven Driller deal two damage to him or her.,2.16,4.0,10.0,4.86,,Foil,2,2,"<em>""Drill the planet, it's no trouble:<br>Mining granite, making rubble.""<br>—Dwarven drilling song</em>"
+10246,Dwarven Scorcher,Dwarven Scorcher,https://tcgplayer-cdn.tcgplayer.com/product/10246_200w.jpg,1,63,https://cpt.tcgcsv.com/X66,2023-09-15T20:35:23.087,1,C,86,Creature — Dwarf,Sacrifice Dwarven Scorcher: Dwarven Scorcher deals 1 damage to target creature unless that creature`s controller has Dwarven Scorcher deal 2 damage to him or her.,0.14,0.33,8.35,0.29,,Normal,1,1,<em>Barbarians invented the blaze of glory. Dwarves perfected it.</em>
+10246,Dwarven Scorcher,Dwarven Scorcher,https://tcgplayer-cdn.tcgplayer.com/product/10246_200w.jpg,1,63,https://cpt.tcgcsv.com/X66,2023-09-15T20:35:23.087,1,C,86,Creature — Dwarf,Sacrifice Dwarven Scorcher: Dwarven Scorcher deals 1 damage to target creature unless that creature`s controller has Dwarven Scorcher deal 2 damage to him or her.,9.0,11.12,23.12,16.78,10.52,Foil,1,1,<em>Barbarians invented the blaze of glory. Dwarves perfected it.</em>
+10247,Ember Shot,Ember Shot,https://tcgplayer-cdn.tcgplayer.com/product/10247_200w.jpg,1,63,https://cpt.tcgcsv.com/Z66,2026-05-23T04:13:37.96,1,C,87,Instant,"Ember Shot deals 3 damage to target creature or player.
+<br>
+Draw a card.",0.01,0.25,7.17,0.13,0.05,Normal,,,"<em>Dwarves bring poor coal to market, use good coal in their homes, and throw their best coal away.</em>"
+10247,Ember Shot,Ember Shot,https://tcgplayer-cdn.tcgplayer.com/product/10247_200w.jpg,1,63,https://cpt.tcgcsv.com/Z66,2026-05-23T04:13:37.96,1,C,87,Instant,"Ember Shot deals 3 damage to target creature or player.
+<br>
+Draw a card.",0.27,0.51,7.17,0.37,1.19,Foil,,,"<em>Dwarves bring poor coal to market, use good coal in their homes, and throw their best coal away.</em>"
+10248,Firecat Blitz,Firecat Blitz,https://tcgplayer-cdn.tcgplayer.com/product/10248_200w.jpg,1,63,https://cpt.tcgcsv.com/-66,2023-09-15T20:47:08.783,1,U,88,Sorcery,"Put X 1/1 red Cat creature tokens with haste into play. Remove them from the game at end of turn.
+<br>Flashback—RR, Sacrifice X mountains. <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.17,0.35,9.99,0.24,,Normal,,,
+10248,Firecat Blitz,Firecat Blitz,https://tcgplayer-cdn.tcgplayer.com/product/10248_200w.jpg,1,63,https://cpt.tcgcsv.com/-66,2023-09-15T20:47:08.783,1,U,88,Sorcery,"Put X 1/1 red Cat creature tokens with haste into play. Remove them from the game at end of turn.
+<br>Flashback—RR, Sacrifice X mountains. <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",4.5,5.18,14.99,14.81,,Foil,,,
+10249,Flaring Pain,Flaring Pain,https://tcgplayer-cdn.tcgplayer.com/product/10249_200w.jpg,1,63,https://cpt.tcgcsv.com/_66,2026-06-30T14:24:11.427,1,C,89,Instant,"Damage can't be prevented this turn.
+<br>
+Flashback R <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",1.0,2.86,27.91,2.8,2.64,Normal,,,"<em>""I don't rub salt in wounds. I use sulfur.""<br>—Matoc, lavamancer</em>"
+10249,Flaring Pain,Flaring Pain,https://tcgplayer-cdn.tcgplayer.com/product/10249_200w.jpg,1,63,https://cpt.tcgcsv.com/_66,2026-06-30T14:24:11.427,1,C,89,Instant,"Damage can't be prevented this turn.
+<br>
+Flashback R <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",20.51,66.5,99.99,30.59,,Foil,,,"<em>""I don't rub salt in wounds. I use sulfur.""<br>—Matoc, lavamancer</em>"
+10250,Fledgling Dragon,Fledgling Dragon,https://tcgplayer-cdn.tcgplayer.com/product/10250_200w.jpg,1,63,https://cpt.tcgcsv.com/076,2023-09-15T20:51:22.353,1,R,90,Creature — Dragon,"Flying
+<br>
+Threshold — Fledgling Dragon gets +3/+3 and has ""R: Fledgling Dragon gets +1/+0 until end of turn."" <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",0.25,0.64,9.99,0.49,,Normal,2,2,
+10250,Fledgling Dragon,Fledgling Dragon,https://tcgplayer-cdn.tcgplayer.com/product/10250_200w.jpg,1,63,https://cpt.tcgcsv.com/076,2023-09-15T20:51:22.353,1,R,90,Creature — Dragon,"Flying
+<br>
+Threshold — Fledgling Dragon gets +3/+3 and has ""R: Fledgling Dragon gets +1/+0 until end of turn."" <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>",7.45,11.16,40.5,9.0,10.99,Foil,2,2,
+10251,Goretusk Firebeast,Goretusk Firebeast,https://tcgplayer-cdn.tcgplayer.com/product/10251_200w.jpg,1,63,https://cpt.tcgcsv.com/276,2023-09-17T15:58:13.91,1,C,91,Creature — Beast,"When Goretusk Firebeast comes into play, it deals 4 damage to target player.",0.01,0.25,1.7,0.1,,Normal,2,2,"<em>As a youth, Kamahl took one for a pet. His hair has yet to grow back.</em>"
+10251,Goretusk Firebeast,Goretusk Firebeast,https://tcgplayer-cdn.tcgplayer.com/product/10251_200w.jpg,1,63,https://cpt.tcgcsv.com/276,2023-09-17T15:58:13.91,1,C,91,Creature — Beast,"When Goretusk Firebeast comes into play, it deals 4 damage to target player.",0.25,0.45,1.9,0.41,,Foil,2,2,"<em>As a youth, Kamahl took one for a pet. His hair has yet to grow back.</em>"
+10252,Infectious Rage,Infectious Rage,https://tcgplayer-cdn.tcgplayer.com/product/10252_200w.jpg,1,63,https://cpt.tcgcsv.com/376,2025-05-15T19:25:41.803,1,U,92,Enchant Creature,"Enchanted creature gets +2/-1
+<br>
+When enchanted creature is put into a graveyard, choose a creature at random Infectious Rage can enchant. Return Infectious Rage to play enchanting that creature.",0.03,0.25,2.05,0.17,,Normal,,,
+10252,Infectious Rage,Infectious Rage,https://tcgplayer-cdn.tcgplayer.com/product/10252_200w.jpg,1,63,https://cpt.tcgcsv.com/376,2025-05-15T19:25:41.803,1,U,92,Enchant Creature,"Enchanted creature gets +2/-1
+<br>
+When enchanted creature is put into a graveyard, choose a creature at random Infectious Rage can enchant. Return Infectious Rage to play enchanting that creature.",0.26,0.79,4.95,0.35,,Foil,,,
+10253,"Jeska, Warrior Adept",Jeska Warrior Adept,https://tcgplayer-cdn.tcgplayer.com/product/10253_200w.jpg,1,63,https://cpt.tcgcsv.com/576,2023-09-17T16:11:52.4,1,R,93,Creature — Barbarian Legend,"First strike, haste
+<br>
+T: Jeska, Warrior Adept deals 1 damage to target creature or player.",1.53,2.99,19.41,3.59,3.24,Normal,3,1,"<em>""My brother and I both come from Balthor's forge. Kamahl has a temper of fire. I have a temper of steel.""</em>"
+10253,"Jeska, Warrior Adept",Jeska Warrior Adept,https://tcgplayer-cdn.tcgplayer.com/product/10253_200w.jpg,1,63,https://cpt.tcgcsv.com/576,2023-09-17T16:11:52.4,1,R,93,Creature — Barbarian Legend,"First strike, haste
+<br>
+T: Jeska, Warrior Adept deals 1 damage to target creature or player.",28.6,44.98,98.48,48.99,,Foil,3,1,"<em>""My brother and I both come from Balthor's forge. Kamahl has a temper of fire. I have a temper of steel.""</em>"
+10254,Lava Dart,Lava Dart,https://tcgplayer-cdn.tcgplayer.com/product/10254_200w.jpg,1,63,https://cpt.tcgcsv.com/676,2025-12-10T15:53:58.787,1,C,94,Instant,"Lava Dart deals 1 damage to target creature or player.
+<br>
+Flashback—Sacrifice a mountain. <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.69,2.97,96.95,3.59,2.73,Normal,,,
+10254,Lava Dart,Lava Dart,https://tcgplayer-cdn.tcgplayer.com/product/10254_200w.jpg,1,63,https://cpt.tcgcsv.com/676,2025-12-10T15:53:58.787,1,C,94,Instant,"Lava Dart deals 1 damage to target creature or player.
+<br>
+Flashback—Sacrifice a mountain. <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",38.49,75.59,126.24,49.31,,Foil,,,
+10255,Liberated Dwarf,Liberated Dwarf,https://tcgplayer-cdn.tcgplayer.com/product/10255_200w.jpg,1,63,https://cpt.tcgcsv.com/776,2023-09-17T16:21:10.307,1,C,95,Creature — Dwarf,"R, Sacrifice Librated Dwarf: Target green creature gets +1/+0 and gains first strike until end of turn.",0.09,0.35,3.11,0.34,,Normal,1,1,"<em>Freed from their chains, these dwarves are bound only by honor.</em>"
+10255,Liberated Dwarf,Liberated Dwarf,https://tcgplayer-cdn.tcgplayer.com/product/10255_200w.jpg,1,63,https://cpt.tcgcsv.com/776,2023-09-17T16:21:10.307,1,C,95,Creature — Dwarf,"R, Sacrifice Librated Dwarf: Target green creature gets +1/+0 and gains first strike until end of turn.",6.39,11.47,150.42,12.67,,Foil,1,1,"<em>Freed from their chains, these dwarves are bound only by honor.</em>"
+10256,Lightning Surge,Lightning Surge,https://tcgplayer-cdn.tcgplayer.com/product/10256_200w.jpg,1,63,https://cpt.tcgcsv.com/876,2023-09-17T16:23:14.047,1,R,96,Sorcery,"Lightning Surge deals 4 damage to target creature of player.
+<br>
+Threshold — Instead Lightning Surge deals 6 damage to that creature or player and the damage can't be prevented.
+<br>
+Flashback 5RR <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.14,0.5,9.99,0.49,0.25,Normal,,,
+10256,Lightning Surge,Lightning Surge,https://tcgplayer-cdn.tcgplayer.com/product/10256_200w.jpg,1,63,https://cpt.tcgcsv.com/876,2023-09-17T16:23:14.047,1,R,96,Sorcery,"Lightning Surge deals 4 damage to target creature of player.
+<br>
+Threshold — Instead Lightning Surge deals 6 damage to that creature or player and the damage can't be prevented.
+<br>
+Flashback 5RR <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",3.08,5.06,14.95,4.89,,Foil,,,
+10257,Planar Chaos,Planar Chaos,https://tcgplayer-cdn.tcgplayer.com/product/10257_200w.jpg,1,63,https://cpt.tcgcsv.com/976,2023-09-17T16:48:34.847,1,U,97,Enchantment,"At the beginning of your upkeep, flip a coin. If you lose the flip, sacrifice Planar Chaos.
+<br>
+Whenever a player plays a spell, that player flips a coin. If he or she loses the flip, counter that spell.",0.99,2.14,19.46,2.17,,Normal,,,
+10257,Planar Chaos,Planar Chaos,https://tcgplayer-cdn.tcgplayer.com/product/10257_200w.jpg,1,63,https://cpt.tcgcsv.com/976,2023-09-17T16:48:34.847,1,U,97,Enchantment,"At the beginning of your upkeep, flip a coin. If you lose the flip, sacrifice Planar Chaos.
+<br>
+Whenever a player plays a spell, that player flips a coin. If he or she loses the flip, counter that spell.",11.13,15.71,29.96,14.81,,Foil,,,
+10258,Shaman's Trance,Shamans Trance,https://tcgplayer-cdn.tcgplayer.com/product/10258_200w.jpg,1,63,https://cpt.tcgcsv.com/b76,2024-02-07T20:39:48.467,1,R,98,Instant,"Until end of turn, other players can't play cards from their graveyards and you may play cards in other players' graveyards as though they were in your graveyard.",0.25,0.69,68.0,0.67,,Normal,,,
+10258,Shaman's Trance,Shamans Trance,https://tcgplayer-cdn.tcgplayer.com/product/10258_200w.jpg,1,63,https://cpt.tcgcsv.com/b76,2024-02-07T20:39:48.467,1,R,98,Instant,"Until end of turn, other players can't play cards from their graveyards and you may play cards in other players' graveyards as though they were in your graveyard.",18.0,19.98,41.34,19.37,,Foil,,,
+10259,Soulgorger Orgg,Soulgorger Orgg,https://tcgplayer-cdn.tcgplayer.com/product/10259_200w.jpg,1,63,https://cpt.tcgcsv.com/c76,2025-05-15T19:25:41.877,1,U,99,Creature — Nightmare Orgg,"Trample
+<br>
+When Soulgorger Orgg comes into play, you lose all but 1 life.
+<br>
+When Soulgorger Orgg leaves play, you gain life equal to the life you lost when it came into play.",0.17,0.41,2.66,0.37,,Normal,6,6,
+10259,Soulgorger Orgg,Soulgorger Orgg,https://tcgplayer-cdn.tcgplayer.com/product/10259_200w.jpg,1,63,https://cpt.tcgcsv.com/c76,2025-05-15T19:25:41.877,1,U,99,Creature — Nightmare Orgg,"Trample
+<br>
+When Soulgorger Orgg comes into play, you lose all but 1 life.
+<br>
+When Soulgorger Orgg leaves play, you gain life equal to the life you lost when it came into play.",3.03,3.83,69.99,4.04,,Foil,6,6,
+10260,Spellgorger Barbarian,Spellgorger Barbarian,https://tcgplayer-cdn.tcgplayer.com/product/10260_200w.jpg,1,63,https://cpt.tcgcsv.com/d76,2026-05-23T04:15:46.3,1,C,100,Creature — Nightmare Barbarian,"When Spellgorger Barbarian comes into play, discard a card at random from your hand.
+<br>
+When Spellgorger Barbarian leaves play, draw a card.",0.01,0.25,4.88,0.09,,Normal,3,1,<em>The epidemic insanity had a lasting effect on certain barbarians—but no one noticed.</em>
+10260,Spellgorger Barbarian,Spellgorger Barbarian,https://tcgplayer-cdn.tcgplayer.com/product/10260_200w.jpg,1,63,https://cpt.tcgcsv.com/d76,2026-05-23T04:15:46.3,1,C,100,Creature — Nightmare Barbarian,"When Spellgorger Barbarian comes into play, discard a card at random from your hand.
+<br>
+When Spellgorger Barbarian leaves play, draw a card.",0.28,0.53,7.17,0.35,0.39,Foil,3,1,<em>The epidemic insanity had a lasting effect on certain barbarians—but no one noticed.</em>
+10261,Swelter,Swelter,https://tcgplayer-cdn.tcgplayer.com/product/10261_200w.jpg,1,63,https://cpt.tcgcsv.com/f76,2023-09-17T17:23:02.257,1,U,101,Sorcery,Swelter deals 2 damage to each of two target creatures.,0.04,0.27,3.02,0.14,,Normal,,,"<em>No circle has a beginning, but many have foreseeable ends.</em>"
+10261,Swelter,Swelter,https://tcgplayer-cdn.tcgplayer.com/product/10261_200w.jpg,1,63,https://cpt.tcgcsv.com/f76,2023-09-17T17:23:02.257,1,U,101,Sorcery,Swelter deals 2 damage to each of two target creatures.,0.2,0.48,2.26,0.41,,Foil,,,"<em>No circle has a beginning, but many have foreseeable ends.</em>"
+10262,Swirling Sandstorm,Swirling Sandstorm,https://tcgplayer-cdn.tcgplayer.com/product/10262_200w.jpg,1,63,https://cpt.tcgcsv.com/g76,2025-05-15T19:25:41.957,1,C,102,Sorcery,Threshold — Swirling Sandstorm deals 5 damage to each creature without flying. <em>(You have threshold if seven or more cards are in your graveyard.)</em>,0.05,0.25,7.3,0.21,,Normal,,,"<em>As dust swept out, vultures swept in.</em>"
+10262,Swirling Sandstorm,Swirling Sandstorm,https://tcgplayer-cdn.tcgplayer.com/product/10262_200w.jpg,1,63,https://cpt.tcgcsv.com/g76,2025-05-15T19:25:41.957,1,C,102,Sorcery,Threshold — Swirling Sandstorm deals 5 damage to each creature without flying. <em>(You have threshold if seven or more cards are in your graveyard.)</em>,1.51,3.16,5.6,3.17,,Foil,,,"<em>As dust swept out, vultures swept in.</em>"
+10263,Worldgorger Dragon,Worldgorger Dragon,https://tcgplayer-cdn.tcgplayer.com/product/10263_200w.jpg,1,63,https://cpt.tcgcsv.com/h76,2024-10-21T16:54:47.39,1,R,103,Creature — Nightmare Dragon,"Flying, trample
+<br>
+When Worldgorger Dragon comes into play, remove all other permanents you control from the game.
+<br>
+When Worldgorger Dragon leaves play, return the removed cards to play under their owner's control.",0.99,1.84,19.99,1.81,,Normal,7,7,
+10263,Worldgorger Dragon,Worldgorger Dragon,https://tcgplayer-cdn.tcgplayer.com/product/10263_200w.jpg,1,63,https://cpt.tcgcsv.com/h76,2024-10-21T16:54:47.39,1,R,103,Creature — Nightmare Dragon,"Flying, trample
+<br>
+When Worldgorger Dragon comes into play, remove all other permanents you control from the game.
+<br>
+When Worldgorger Dragon leaves play, return the removed cards to play under their owner's control.",73.0,77.37,180.5,83.75,,Foil,7,7,
+10264,Anurid Barkripper,Anurid Barkripper,https://tcgplayer-cdn.tcgplayer.com/product/10264_200w.jpg,1,63,https://cpt.tcgcsv.com/j76,2023-09-14T12:45:24.917,1,C,104,Creature — Beast,Threshold — Anurid Barkripper gets +2/+2. <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>,0.02,0.25,99.99,0.11,,Normal,2,2,"<em>When it croaks, so do you.</em>"
+10264,Anurid Barkripper,Anurid Barkripper,https://tcgplayer-cdn.tcgplayer.com/product/10264_200w.jpg,1,63,https://cpt.tcgcsv.com/j76,2023-09-14T12:45:24.917,1,C,104,Creature — Beast,Threshold — Anurid Barkripper gets +2/+2. <em>(You have threshold as long as seven or more cards are in your graveyard.)</em>,0.47,0.58,4.95,0.58,,Foil,2,2,"<em>When it croaks, so do you.</em>"
+10265,Anurid Swarmsnapper,Anurid Swarmsnapper,https://tcgplayer-cdn.tcgplayer.com/product/10265_200w.jpg,1,63,https://cpt.tcgcsv.com/k76,2023-09-14T12:49:08.923,1,U,105,Creature — Beast,"Anurid Swarmsnapper may block as though it had flying.
+<br>
+1G: Anurid Swarmsnapper may block an additional creature this turn.",0.08,0.27,3.0,0.25,,Normal,1,4,<em>Anurids have the problem of airborne invaders licked.</em>
+10265,Anurid Swarmsnapper,Anurid Swarmsnapper,https://tcgplayer-cdn.tcgplayer.com/product/10265_200w.jpg,1,63,https://cpt.tcgcsv.com/k76,2023-09-14T12:49:08.923,1,U,105,Creature — Beast,"Anurid Swarmsnapper may block as though it had flying.
+<br>
+1G: Anurid Swarmsnapper may block an additional creature this turn.",0.6,1.25,4.95,0.68,,Foil,1,4,<em>Anurids have the problem of airborne invaders licked.</em>
+10266,Battlefield Scrounger,Battlefield Scrounger,https://tcgplayer-cdn.tcgplayer.com/product/10266_200w.jpg,1,63,https://cpt.tcgcsv.com/l76,2023-09-14T12:57:42.643,1,C,106,Creature — Centaur,Threshold — Put three cards from your graveyard on the bottom of your library: Battlefield Scrounger gets gets +3/+3 until end of turn. Play this ability only once each turn. <em>(Play this ability only if seven or more cards are in your graveyard.)</em>,0.03,0.25,20.0,0.21,,Normal,3,3,
+10266,Battlefield Scrounger,Battlefield Scrounger,https://tcgplayer-cdn.tcgplayer.com/product/10266_200w.jpg,1,63,https://cpt.tcgcsv.com/l76,2023-09-14T12:57:42.643,1,C,106,Creature — Centaur,Threshold — Put three cards from your graveyard on the bottom of your library: Battlefield Scrounger gets gets +3/+3 until end of turn. Play this ability only once each turn. <em>(Play this ability only if seven or more cards are in your graveyard.)</em>,2.29,2.69,8.97,3.29,,Foil,3,3,
+10267,Brawn,Brawn,https://tcgplayer-cdn.tcgplayer.com/product/10267_200w.jpg,1,63,https://cpt.tcgcsv.com/m76,2026-05-06T18:28:44.51,1,U,107,Creature — Incarnation,"Trample
+<br>
+As long as Brawn is in your graveyard and you control a forest, creatures you control have trample.",0.3,0.9,12.58,0.77,1.17,Normal,3,3,"<em>""'I have arrived,' bellowed Brawn, and the plane shuddered.""</em><br>—Scroll of Beginnings"
+10267,Brawn,Brawn,https://tcgplayer-cdn.tcgplayer.com/product/10267_200w.jpg,1,63,https://cpt.tcgcsv.com/m76,2026-05-06T18:28:44.51,1,U,107,Creature — Incarnation,"Trample
+<br>
+As long as Brawn is in your graveyard and you control a forest, creatures you control have trample.",29.33,40.0,78.52,40.9,,Foil,3,3,"<em>""'I have arrived,' bellowed Brawn, and the plane shuddered.""</em><br>—Scroll of Beginnings"
+10268,Canopy Claws,Canopy Claws,https://tcgplayer-cdn.tcgplayer.com/product/10268_200w.jpg,1,63,https://cpt.tcgcsv.com/n76,2023-09-14T13:21:09.867,1,C,108,Instant,"Target creature loses flying until end of turn.
+<br>
+Flashback G <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.01,0.28,7.17,0.28,0.17,Normal,,,
+10268,Canopy Claws,Canopy Claws,https://tcgplayer-cdn.tcgplayer.com/product/10268_200w.jpg,1,63,https://cpt.tcgcsv.com/n76,2023-09-14T13:21:09.867,1,C,108,Instant,"Target creature loses flying until end of turn.
+<br>
+Flashback G <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.25,0.63,1.29,0.72,,Foil,,,
+10269,Centaur Rootcaster,Centaur Rootcaster,https://tcgplayer-cdn.tcgplayer.com/product/10269_200w.jpg,1,63,https://cpt.tcgcsv.com/p76,2023-09-15T20:19:00.973,1,C,109,Creature — Centaur Druid,"Whenever Centaur Rootcaster deals combat damage to a player, you may search your library for a basic land card and put that card into play tapped. If you do, shuffle your library.",0.05,0.25,3.0,0.15,,Normal,2,2,
+10269,Centaur Rootcaster,Centaur Rootcaster,https://tcgplayer-cdn.tcgplayer.com/product/10269_200w.jpg,1,63,https://cpt.tcgcsv.com/p76,2023-09-15T20:19:00.973,1,C,109,Creature — Centaur Druid,"Whenever Centaur Rootcaster deals combat damage to a player, you may search your library for a basic land card and put that card into play tapped. If you do, shuffle your library.",0.51,1.7,19.99,1.75,,Foil,2,2,
+10270,Crush of Wurms,Crush of Wurms,https://tcgplayer-cdn.tcgplayer.com/product/10270_200w.jpg,1,63,https://cpt.tcgcsv.com/q76,2023-09-15T20:27:57.437,1,R,110,Sorcery,"Put 3 6/6 green Wurm tokens into play.
+<br>
+Flashback 9GGG <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.99,1.71,9.99,1.69,,Normal,,,
+10270,Crush of Wurms,Crush of Wurms,https://tcgplayer-cdn.tcgplayer.com/product/10270_200w.jpg,1,63,https://cpt.tcgcsv.com/q76,2023-09-15T20:27:57.437,1,R,110,Sorcery,"Put 3 6/6 green Wurm tokens into play.
+<br>
+Flashback 9GGG <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",10.06,18.99,59.99,24.01,,Foil,,,
+10271,Elephant Guide,Elephant Guide,https://tcgplayer-cdn.tcgplayer.com/product/10271_200w.jpg,1,63,https://cpt.tcgcsv.com/r76,2023-09-15T20:36:22.437,1,U,111,Enchant Creature,"Enchanted creature gets +3/+3.
+<br>
+When enchanted creature is put into a graveyard, put a 3/3 green Elephant creature token into play.",0.1,0.33,20.0,0.3,0.11,Normal,,,<em>Nature's strength outlives the strong.</em>
+10271,Elephant Guide,Elephant Guide,https://tcgplayer-cdn.tcgplayer.com/product/10271_200w.jpg,1,63,https://cpt.tcgcsv.com/r76,2023-09-15T20:36:22.437,1,U,111,Enchant Creature,"Enchanted creature gets +3/+3.
+<br>
+When enchanted creature is put into a graveyard, put a 3/3 green Elephant creature token into play.",3.11,4.0,11.24,3.16,,Foil,,,<em>Nature's strength outlives the strong.</em>
+10272,Epic Struggle,Epic Struggle,https://tcgplayer-cdn.tcgplayer.com/product/10272_200w.jpg,1,63,https://cpt.tcgcsv.com/s76,2023-09-15T20:41:16.803,1,R,112,Enchantment,"At the beginning of your upkeep, if you control 20 or more creatures, you win the game.",6.32,9.49,29.99,10.05,,Normal,,,"<em>""If our foes will not listen to words, perhaps hooves and claws will make them take notice.""<br>—Seton, centaur druid</em>"
+10272,Epic Struggle,Epic Struggle,https://tcgplayer-cdn.tcgplayer.com/product/10272_200w.jpg,1,63,https://cpt.tcgcsv.com/s76,2023-09-15T20:41:16.803,1,R,112,Enchantment,"At the beginning of your upkeep, if you control 20 or more creatures, you win the game.",21.99,29.05,48.0,33.0,,Foil,,,"<em>""If our foes will not listen to words, perhaps hooves and claws will make them take notice.""<br>—Seton, centaur druid</em>"
+10273,Erhnam Djinn,Erhnam Djinn,https://tcgplayer-cdn.tcgplayer.com/product/10273_200w.jpg,1,63,https://cpt.tcgcsv.com/t76,2026-04-03T14:23:48.197,1,R,113,Creature — Djinn,"At the beginning of your upkeep, target non-Wall creature an opponent controls gains forestwalk until your next upkeep.",0.12,0.49,7.3,0.39,0.25,Normal,4,5,<em>He provides a safe path to nowhere.</em>
+10273,Erhnam Djinn,Erhnam Djinn,https://tcgplayer-cdn.tcgplayer.com/product/10273_200w.jpg,1,63,https://cpt.tcgcsv.com/t76,2026-04-03T14:23:48.197,1,R,113,Creature — Djinn,"At the beginning of your upkeep, target non-Wall creature an opponent controls gains forestwalk until your next upkeep.",13.7,29.99,174.18,19.99,29.99,Foil,4,5,<em>He provides a safe path to nowhere.</em>
+10274,Exoskeletal Armor,Exoskeletal Armor,https://tcgplayer-cdn.tcgplayer.com/product/10274_200w.jpg,1,63,https://cpt.tcgcsv.com/v76,2023-09-15T20:42:30.84,1,U,114,Enchant Creature,"Enchanted creature gets +X/+X, where X is the number of creatures in all graveyards.",0.1,0.3,9.99,0.27,,Normal,,,"<em>""We use only what we need—but in times of strife, our need becomes great.""<br>—Centaur warrior</em>"
+10274,Exoskeletal Armor,Exoskeletal Armor,https://tcgplayer-cdn.tcgplayer.com/product/10274_200w.jpg,1,63,https://cpt.tcgcsv.com/v76,2023-09-15T20:42:30.84,1,U,114,Enchant Creature,"Enchanted creature gets +X/+X, where X is the number of creatures in all graveyards.",3.67,5.63,11.18,5.83,5.25,Foil,,,"<em>""We use only what we need—but in times of strife, our need becomes great.""<br>—Centaur warrior</em>"
+10275,Folk Medicine,Folk Medicine,https://tcgplayer-cdn.tcgplayer.com/product/10275_200w.jpg,1,63,https://cpt.tcgcsv.com/w76,2026-07-23T19:09:29.467,1,C,115,Instant,"You gain 1 life for each creature you control.
+<br>
+Flashback 1W <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.01,0.25,1.79,0.08,,Normal,,,<em>Sometimes the healers need healing.</em>
+10275,Folk Medicine,Folk Medicine,https://tcgplayer-cdn.tcgplayer.com/product/10275_200w.jpg,1,63,https://cpt.tcgcsv.com/w76,2026-07-23T19:09:29.467,1,C,115,Instant,"You gain 1 life for each creature you control.
+<br>
+Flashback 1W <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.23,0.61,7.3,0.58,,Foil,,,<em>Sometimes the healers need healing.</em>
+10276,Forcemage Advocate,Forcemage Advocate,https://tcgplayer-cdn.tcgplayer.com/product/10276_200w.jpg,1,63,https://cpt.tcgcsv.com/x76,2026-03-11T05:43:34.333,1,U,116,Creature — Centaur,T: Return target card in an opponent`s graveyard to his or her hand. Put a +1/+1 counter on target creature.,0.05,0.27,9.99,0.2,0.05,Normal,2,1,"<em>""Our unity renews our strength.""</em>"
+10276,Forcemage Advocate,Forcemage Advocate,https://tcgplayer-cdn.tcgplayer.com/product/10276_200w.jpg,1,63,https://cpt.tcgcsv.com/x76,2026-03-11T05:43:34.333,1,U,116,Creature — Centaur,T: Return target card in an opponent`s graveyard to his or her hand. Put a +1/+1 counter on target creature.,1.0,1.37,4.99,1.59,1.59,Foil,2,1,"<em>""Our unity renews our strength.""</em>"
+10277,Genesis,Genesis,https://tcgplayer-cdn.tcgplayer.com/product/10277_200w.jpg,1,63,https://cpt.tcgcsv.com/z76,2026-04-03T01:51:08.447,1,R,117,Creature — Incarnation,"At the beginning of your upkeep, if Genesis is in your graveyard, you may pay 2G. If you do, return target creature card from your graveyard to your hand.",7.0,8.74,44.93,9.78,7.78,Normal,4,4,"<em>""First through the Riftstone was Genesis—and the world was lifeless no more.""</em><br>—Scroll of Beginnings"
+10277,Genesis,Genesis,https://tcgplayer-cdn.tcgplayer.com/product/10277_200w.jpg,1,63,https://cpt.tcgcsv.com/z76,2026-04-03T01:51:08.447,1,R,117,Creature — Incarnation,"At the beginning of your upkeep, if Genesis is in your graveyard, you may pay 2G. If you do, return target creature card from your graveyard to your hand.",83.45,95.0,152.01,97.9,,Foil,4,4,"<em>""First through the Riftstone was Genesis—and the world was lifeless no more.""</em><br>—Scroll of Beginnings"
+10278,Giant Warthog,Giant Warthog,https://tcgplayer-cdn.tcgplayer.com/product/10278_200w.jpg,1,63,https://cpt.tcgcsv.com/B76,2025-05-15T19:25:42.09,1,C,118,Creature — Beast,Trample,0.01,0.25,3.0,0.12,,Normal,5,5,"<em>""When the Ancestor saw the cruelty her human children were capable of, Her fury shook the world. From this outburst sprang the warthogs.""<br>—Nomad myth</em>"
+10278,Giant Warthog,Giant Warthog,https://tcgplayer-cdn.tcgplayer.com/product/10278_200w.jpg,1,63,https://cpt.tcgcsv.com/B76,2025-05-15T19:25:42.09,1,C,118,Creature — Beast,Trample,0.18,0.48,2.95,0.28,,Foil,5,5,"<em>""When the Ancestor saw the cruelty her human children were capable of, Her fury shook the world. From this outburst sprang the warthogs.""<br>—Nomad myth</em>"
+10279,Grizzly Fate,Grizzly Fate,https://tcgplayer-cdn.tcgplayer.com/product/10279_200w.jpg,1,63,https://cpt.tcgcsv.com/C76,2026-03-11T05:44:38.403,1,U,119,Sorcery,"Put two 2/2 green Bear creature tokens into play.
+<br>
+Threshold — Instead, put four 2/2 green Bear creature tokens into play.
+<br>
+Flashback 5GG <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.38,0.59,9.99,0.43,,Normal,,,
+10279,Grizzly Fate,Grizzly Fate,https://tcgplayer-cdn.tcgplayer.com/product/10279_200w.jpg,1,63,https://cpt.tcgcsv.com/C76,2026-03-11T05:44:38.403,1,U,119,Sorcery,"Put two 2/2 green Bear creature tokens into play.
+<br>
+Threshold — Instead, put four 2/2 green Bear creature tokens into play.
+<br>
+Flashback 5GG <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",7.45,16.46,19.36,16.15,,Foil,,,
+10280,Harvester Druid,Harvester Druid,https://tcgplayer-cdn.tcgplayer.com/product/10280_200w.jpg,1,63,https://cpt.tcgcsv.com/D76,2023-09-17T16:05:59.373,1,C,120,Creature — Druid,T: Add to your mana pool one mana of any color that a land you control could produce.,0.01,0.25,25.0,0.23,0.24,Normal,1,1,"<em>""In the end, the same soil lies atop the field, within the mountain, and under the sea.""</em>"
+10280,Harvester Druid,Harvester Druid,https://tcgplayer-cdn.tcgplayer.com/product/10280_200w.jpg,1,63,https://cpt.tcgcsv.com/D76,2023-09-17T16:05:59.373,1,C,120,Creature — Druid,T: Add to your mana pool one mana of any color that a land you control could produce.,0.67,2.39,9.85,2.28,0.68,Foil,1,1,"<em>""In the end, the same soil lies atop the field, within the mountain, and under the sea.""</em>"
+10281,Ironshell Beetle,Ironshell Beetle,https://tcgplayer-cdn.tcgplayer.com/product/10281_200w.jpg,1,63,https://cpt.tcgcsv.com/F76,2023-09-17T16:10:24,1,C,121,Creature — Insect,"When Ironshell Beetle comes into play, put a +1/+1 counter on target creature.",0.01,0.25,3.0,0.09,,Normal,1,1,"<em>""Why waste time creating weapons? Nature provides us with all we need.""</em>"
+10281,Ironshell Beetle,Ironshell Beetle,https://tcgplayer-cdn.tcgplayer.com/product/10281_200w.jpg,1,63,https://cpt.tcgcsv.com/F76,2023-09-17T16:10:24,1,C,121,Creature — Insect,"When Ironshell Beetle comes into play, put a +1/+1 counter on target creature.",0.35,0.5,9.9,0.49,0.69,Foil,1,1,"<em>""Why waste time creating weapons? Nature provides us with all we need.""</em>"
+10282,Krosan Reclamation,Krosan Reclamation,https://tcgplayer-cdn.tcgplayer.com/product/10282_200w.jpg,1,63,https://cpt.tcgcsv.com/G76,2023-09-17T16:14:27.977,1,U,122,Instant,"Target player shuffles up to two target cards from his or her graveyard into his or her library.
+<br>
+Flashback 1G <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",0.2,0.54,2.99,0.46,,Normal,,,
+10282,Krosan Reclamation,Krosan Reclamation,https://tcgplayer-cdn.tcgplayer.com/product/10282_200w.jpg,1,63,https://cpt.tcgcsv.com/G76,2023-09-17T16:14:27.977,1,U,122,Instant,"Target player shuffles up to two target cards from his or her graveyard into his or her library.
+<br>
+Flashback 1G <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",14.0,20.51,100.1,15.1,,Foil,,,
+10283,Krosan Wayfarer,Krosan Wayfarer,https://tcgplayer-cdn.tcgplayer.com/product/10283_200w.jpg,1,63,https://cpt.tcgcsv.com/H76,2025-11-13T01:28:53.673,1,C,123,Creature — Druid,Sacrifice Krosan Wayfarer: Put a land card from your hand into play.,0.09,0.5,7.17,0.58,0.4,Normal,1,1,"<em>""The Krosan Forest lives, and druids are its seeds.""<br>—Seton, centaur druid</em>"
+10283,Krosan Wayfarer,Krosan Wayfarer,https://tcgplayer-cdn.tcgplayer.com/product/10283_200w.jpg,1,63,https://cpt.tcgcsv.com/H76,2025-11-13T01:28:53.673,1,C,123,Creature — Druid,Sacrifice Krosan Wayfarer: Put a land card from your hand into play.,49.93,70.01,151.45,70.81,,Foil,1,1,"<em>""The Krosan Forest lives, and druids are its seeds.""<br>—Seton, centaur druid</em>"
+10284,Living Wish,Living Wish,https://tcgplayer-cdn.tcgplayer.com/product/10284_200w.jpg,1,63,https://cpt.tcgcsv.com/J76,2023-09-17T16:24:27.513,1,R,124,Sorcery,"Choose a creature or land card you own from outside the game, reveal that card, and put it into your hand. Remove Living Wish from the game.",3.93,7.0,46.49,5.97,4.63,Normal,,,"<em>He wished for growth, but not for a way to control it.</em>"
+10284,Living Wish,Living Wish,https://tcgplayer-cdn.tcgplayer.com/product/10284_200w.jpg,1,63,https://cpt.tcgcsv.com/J76,2023-09-17T16:24:27.513,1,R,124,Sorcery,"Choose a creature or land card you own from outside the game, reveal that card, and put it into your hand. Remove Living Wish from the game.",42.91,61.2,263.0,43.97,,Foil,,,"<em>He wished for growth, but not for a way to control it.</em>"
+10285,Nantuko Tracer,Nantuko Tracer,https://tcgplayer-cdn.tcgplayer.com/product/10285_200w.jpg,1,63,https://cpt.tcgcsv.com/K76,2023-09-17T16:34:19.703,1,C,125,Creature — Insect Druid,"When Nantuko Tracer comes into play, you may put target card from a graveyard on the bottom of its owner's library.",0.01,0.25,7.3,0.13,,Normal,2,1,<em>Your past is a map to where you will go.<br>—Nantuko teaching</em>
+10285,Nantuko Tracer,Nantuko Tracer,https://tcgplayer-cdn.tcgplayer.com/product/10285_200w.jpg,1,63,https://cpt.tcgcsv.com/K76,2023-09-17T16:34:19.703,1,C,125,Creature — Insect Druid,"When Nantuko Tracer comes into play, you may put target card from a graveyard on the bottom of its owner's library.",0.12,0.5,4.43,0.15,,Foil,2,1,<em>Your past is a map to where you will go.<br>—Nantuko teaching</em>
+10286,Nullmage Advocate,Nullmage Advocate,https://tcgplayer-cdn.tcgplayer.com/product/10286_200w.jpg,1,63,https://cpt.tcgcsv.com/L76,2023-09-17T16:37:23.647,1,C,126,Creature — Insect Druid,T: Return two target cards in an opponent's graveyard to his or her hand. Destroy target artifact or enchantment.,0.08,0.25,4.69,0.21,,Normal,2,3,"<em>""Our unity unmasks your deceit.""</em>"
+10286,Nullmage Advocate,Nullmage Advocate,https://tcgplayer-cdn.tcgplayer.com/product/10286_200w.jpg,1,63,https://cpt.tcgcsv.com/L76,2023-09-17T16:37:23.647,1,C,126,Creature — Insect Druid,T: Return two target cards in an opponent's graveyard to his or her hand. Destroy target artifact or enchantment.,1.13,6.24,20.0,6.6,,Foil,2,3,"<em>""Our unity unmasks your deceit.""</em>"
+10287,Phantom Centaur,Phantom Centaur,https://tcgplayer-cdn.tcgplayer.com/product/10287_200w.jpg,1,63,https://cpt.tcgcsv.com/M76,2023-09-17T15:55:41.333,1,U,127,Creature — Centaur Spirit,"Protection from black
+<br>
+Phantom Centaur comes into play with three +1/+1 counters on it.
+<br>
+If damage would be dealt to Phantom Centaur, prevent that damage. Remove a +1/+1 counter from Phantom Centaur.",0.05,0.33,9.99,0.26,0.21,Normal,2,0,
+10287,Phantom Centaur,Phantom Centaur,https://tcgplayer-cdn.tcgplayer.com/product/10287_200w.jpg,1,63,https://cpt.tcgcsv.com/M76,2023-09-17T15:55:41.333,1,U,127,Creature — Centaur Spirit,"Protection from black
+<br>
+Phantom Centaur comes into play with three +1/+1 counters on it.
+<br>
+If damage would be dealt to Phantom Centaur, prevent that damage. Remove a +1/+1 counter from Phantom Centaur.",1.78,5.34,19.77,5.99,,Foil,2,0,
+10288,Phantom Nantuko,Phantom Nantuko,https://tcgplayer-cdn.tcgplayer.com/product/10288_200w.jpg,1,63,https://cpt.tcgcsv.com/N76,2023-09-17T16:43:10.737,1,R,128,Creature — Insect Spirit,"Trample
+<br>
+Phantom Nantuko comes into play with two +1/+1 counters on it.
+<br>
+If damage would be dealt to Phantom Nantuko, prevent that damage. Remove a +1/+1 counter from Phantom Nantuko.
+<br>
+T: Put a +1/+1 counter on Phantom Nantuko.",0.19,0.5,9.99,0.47,,Normal,0,0,
+10288,Phantom Nantuko,Phantom Nantuko,https://tcgplayer-cdn.tcgplayer.com/product/10288_200w.jpg,1,63,https://cpt.tcgcsv.com/N76,2023-09-17T16:43:10.737,1,R,128,Creature — Insect Spirit,"Trample
+<br>
+Phantom Nantuko comes into play with two +1/+1 counters on it.
+<br>
+If damage would be dealt to Phantom Nantuko, prevent that damage. Remove a +1/+1 counter from Phantom Nantuko.
+<br>
+T: Put a +1/+1 counter on Phantom Nantuko.",4.28,6.89,29.99,4.76,,Foil,0,0,
+10289,Phantom Tiger,Phantom Tiger,https://tcgplayer-cdn.tcgplayer.com/product/10289_200w.jpg,1,63,https://cpt.tcgcsv.com/P76,2026-05-23T04:15:03.97,1,C,129,Creature — Spirit Cat,"Phantom Tiger comes into play with two +1/+1 counters on it.
+<br>
+If damage would be dealt to Phantom Tiger, prevent that damage. Remove a +1/+1 counter from Phantom Tiger.",0.05,0.25,99.99,0.22,,Normal,1,0,
+10289,Phantom Tiger,Phantom Tiger,https://tcgplayer-cdn.tcgplayer.com/product/10289_200w.jpg,1,63,https://cpt.tcgcsv.com/P76,2026-05-23T04:15:03.97,1,C,129,Creature — Spirit Cat,"Phantom Tiger comes into play with two +1/+1 counters on it.
+<br>
+If damage would be dealt to Phantom Tiger, prevent that damage. Remove a +1/+1 counter from Phantom Tiger.",0.93,1.39,11.92,1.07,0.93,Foil,1,0,
+10290,Seedtime,Seedtime,https://tcgplayer-cdn.tcgplayer.com/product/10290_200w.jpg,1,63,https://cpt.tcgcsv.com/Q76,2026-09-10T13:04:32.433,1,R,130,Instant,"Play Seedtime only during your turn.
+<br>
+Take an extra turn after this one if an opponent played a blue spell this turn.",9.51,12.44,74.99,13.05,11.25,Normal,,,<em>The hippo grows wings to fight the condor.<br>—Nantuko teaching</em>
+10290,Seedtime,Seedtime,https://tcgplayer-cdn.tcgplayer.com/product/10290_200w.jpg,1,63,https://cpt.tcgcsv.com/Q76,2026-09-10T13:04:32.433,1,R,130,Instant,"Play Seedtime only during your turn.
+<br>
+Take an extra turn after this one if an opponent played a blue spell this turn.",105.0,123.68,1101.0,97.89,,Foil,,,<em>The hippo grows wings to fight the condor.<br>—Nantuko teaching</em>
+10291,Serene Sunset,Serene Sunset,https://tcgplayer-cdn.tcgplayer.com/product/10291_200w.jpg,1,63,https://cpt.tcgcsv.com/R76,2023-09-17T16:59:59.057,1,U,131,Instant,Prevent all combat damage X target creatures would deal this turn.,0.05,0.29,9.99,0.19,,Normal,,,"<em>The armies paused, silent, as the warriors reflected on the sunsets of their youth.</em>"
+10291,Serene Sunset,Serene Sunset,https://tcgplayer-cdn.tcgplayer.com/product/10291_200w.jpg,1,63,https://cpt.tcgcsv.com/R76,2023-09-17T16:59:59.057,1,U,131,Instant,Prevent all combat damage X target creatures would deal this turn.,1.57,4.99,9.2,7.0,,Foil,,,"<em>The armies paused, silent, as the warriors reflected on the sunsets of their youth.</em>"
+10292,Sudden Strength,Sudden Strength,https://tcgplayer-cdn.tcgplayer.com/product/10292_200w.jpg,1,63,https://cpt.tcgcsv.com/S76,2026-05-23T04:16:23.197,1,C,132,Instant,"Target creature gets +3/+3 until end of turn.
+<br>
+Draw a card.",0.01,0.25,7.3,0.11,,Normal,,,<em>The Mirari's magic transformer the Krosan Forest—and its inhabitants.</em>
+10292,Sudden Strength,Sudden Strength,https://tcgplayer-cdn.tcgplayer.com/product/10292_200w.jpg,1,63,https://cpt.tcgcsv.com/S76,2026-05-23T04:16:23.197,1,C,132,Instant,"Target creature gets +3/+3 until end of turn.
+<br>
+Draw a card.",0.33,0.75,435.0,1.44,0.33,Foil,,,<em>The Mirari's magic transformer the Krosan Forest—and its inhabitants.</em>
+10293,Sylvan Safekeeper,Sylvan Safekeeper,https://tcgplayer-cdn.tcgplayer.com/product/10293_200w.jpg,1,63,https://cpt.tcgcsv.com/T76,2023-09-17T17:25:50.317,1,R,133,Creature — Wizard,Sacrifice a land: Target creature you control can't be the target of spells or abilities this turn.,9.66,14.61,176.99,14.62,15.97,Normal,1,1,"<em>""How could someone so small cause so much trouble?""<br>—Nomad sentry</em>"
+10293,Sylvan Safekeeper,Sylvan Safekeeper,https://tcgplayer-cdn.tcgplayer.com/product/10293_200w.jpg,1,63,https://cpt.tcgcsv.com/T76,2023-09-17T17:25:50.317,1,R,133,Creature — Wizard,Sacrifice a land: Target creature you control can't be the target of spells or abilities this turn.,358.56,417.48,1887.08,358.56,,Foil,1,1,"<em>""How could someone so small cause so much trouble?""<br>—Nomad sentry</em>"
+10294,"Thriss, Nantuko Primus",Thriss Nantuko Primus,https://tcgplayer-cdn.tcgplayer.com/product/10294_200w.jpg,1,63,https://cpt.tcgcsv.com/V76,2023-09-17T17:28:15.57,1,R,134,Creature — Insect Druid Legend,"G, T: Target creature gets +5/+5 until end of turn.",0.2,0.5,9.99,0.5,,Normal,5,5,"<em>""When you live for others, you live for yourself.""</em>"
+10294,"Thriss, Nantuko Primus",Thriss Nantuko Primus,https://tcgplayer-cdn.tcgplayer.com/product/10294_200w.jpg,1,63,https://cpt.tcgcsv.com/V76,2023-09-17T17:28:15.57,1,R,134,Creature — Insect Druid Legend,"G, T: Target creature gets +5/+5 until end of turn.",6.54,8.96,35.54,9.0,6.54,Foil,5,5,"<em>""When you live for others, you live for yourself.""</em>"
+10295,Tunneler Wurm,Tunneler Wurm,https://tcgplayer-cdn.tcgplayer.com/product/10295_200w.jpg,1,63,https://cpt.tcgcsv.com/W76,2023-09-17T17:37:27.087,1,U,135,Creature — Wurm,Discard a card from your hand: Regenerate Tunneler Wurm.,0.03,0.26,3.01,0.23,,Normal,6,6,"<em>If an anurid's lucky, it'll find a warm tunnel for bedtime. If a wurm's lucky, it'll find a warm anurid for breakfast.</em>"
+10295,Tunneler Wurm,Tunneler Wurm,https://tcgplayer-cdn.tcgplayer.com/product/10295_200w.jpg,1,63,https://cpt.tcgcsv.com/W76,2023-09-17T17:37:27.087,1,U,135,Creature — Wurm,Discard a card from your hand: Regenerate Tunneler Wurm.,0.4,2.19,3.9,2.5,,Foil,6,6,"<em>If an anurid's lucky, it'll find a warm tunnel for bedtime. If a wurm's lucky, it'll find a warm anurid for breakfast.</em>"
+10296,Venomous Vines,Venomous Vines,https://tcgplayer-cdn.tcgplayer.com/product/10296_200w.jpg,1,63,https://cpt.tcgcsv.com/X76,2023-09-17T17:41:23.983,1,C,136,Sorcery,Destroy target enchanted permenant.,0.01,0.25,3.0,0.09,,Normal,,,"<em>""True strength comes from within. The false promise of unnatural power only incurs Krosa's wrath.""<br>—Seton, centaur druid</em>"
+10296,Venomous Vines,Venomous Vines,https://tcgplayer-cdn.tcgplayer.com/product/10296_200w.jpg,1,63,https://cpt.tcgcsv.com/X76,2023-09-17T17:41:23.983,1,C,136,Sorcery,Destroy target enchanted permenant.,0.25,0.93,7.17,1.2,0.39,Foil,,,"<em>""True strength comes from within. The false promise of unnatural power only incurs Krosa's wrath.""<br>—Seton, centaur druid</em>"
+10312,Chastise,Chastise,https://tcgplayer-cdn.tcgplayer.com/product/10312_200w.jpg,1,63,https://cpt.tcgcsv.com/g86,2023-09-15T20:26:00.12,1,U,8,Instant,Destroy target attacking creature. You gain life equal to its power.,0.08,0.27,100.0,0.26,,Normal,,,"<em>""Why do we pray to the Ancestor? Because She listens.""<br>—Mystic elder</em>"
+10312,Chastise,Chastise,https://tcgplayer-cdn.tcgplayer.com/product/10312_200w.jpg,1,63,https://cpt.tcgcsv.com/g86,2023-09-15T20:26:00.12,1,U,8,Instant,Destroy target attacking creature. You gain life equal to its power.,0.86,0.98,4.88,0.91,,Foil,,,"<em>""Why do we pray to the Ancestor? Because She listens.""<br>—Mystic elder</em>"
+27285,Judgment - Booster Box,Judgment Booster Box,https://tcgplayer-cdn.tcgplayer.com/product/27285_200w.jpg,1,63,https://cpt.tcgcsv.com/KWd,2013-05-09T12:13:41.653,1,,,,,2800.0,2800.0,2800.0,999.69,,Normal,,,
+27347,Judgment - Booster Pack,Judgment Booster Pack,https://tcgplayer-cdn.tcgplayer.com/product/27347_200w.jpg,1,63,https://cpt.tcgcsv.com/ZXd,2014-07-19T18:14:56.11,1,,,,,39.51,47.99,59.99,42.03,,Normal,,,
+78315,Judgment - Fat Pack,Judgment Fat Pack,https://tcgplayer-cdn.tcgplayer.com/product/78315_200w.jpg,1,63,https://cpt.tcgcsv.com/klF,2014-01-07T15:32:58.36,0,,,,,,,,,,,,,
+175067,Judgment Theme Deck - Painflow,Judgment Theme Deck Painflow,https://tcgplayer-cdn.tcgplayer.com/product/175067_200w.jpg,1,63,https://cpt.tcgcsv.com/m2q2,2018-08-31T17:02:55.947,1,,,,"Do you hate losing your creatures in combat? Does the thought of a single direct damage spell sweeping away the troops you spent so long building up keep you awake at night? Then the Judgment set has the creatures for you! Meet the Phantoms, a new race of creatures with built-in damage prevention abilities. Their ghostly powers will have your opponents fleeing in fear.",,,,,,,,,
+175068,Judgment Theme Deck - Air Razers,Judgment Theme Deck Air Razers,https://tcgplayer-cdn.tcgplayer.com/product/175068_200w.jpg,1,63,https://cpt.tcgcsv.com/n2q2,2019-11-20T16:37:04.627,1,,,,"The ""Air Razers"" deck has a simple philosophy: Whatever it can't fly over, it burns out of the way. The deck comes equipped with fliers, fliers, and more fliers, plus a healthy amount of red direct damage. This deck wins quickly and viciously.",,,,,,,,,
+175069,Judgment Theme Deck - Spectral Slam,Judgment Theme Deck Spectral Slam,https://tcgplayer-cdn.tcgplayer.com/product/175069_200w.jpg,1,63,https://cpt.tcgcsv.com/p2q2,2019-11-20T16:37:28.64,1,,,,"Do you hate losing your creatures in combat? Does the thought of a single direct damage spell sweeping away the troops you spent so long building up keep you awake at night? Then the Judgment set has the creatures for you! Meet the Phantoms, a new race of creatures with built-in damage prevention abilities. Their ghostly powers will have your opponents fleeing in fear.",180.0,180.0,180.0,,,Normal,,,
+175070,Judgment Theme Deck - Inundation,Judgment Theme Deck Inundation,https://tcgplayer-cdn.tcgplayer.com/product/175070_200w.jpg,1,63,https://cpt.tcgcsv.com/q2q2,2018-08-31T17:09:10.727,1,,,,"Cheap white creatures and more cheap white creatures have always been a winning combination, and the ""Inundation"" deck is no exception to the rule. You should play your creatures as quickly as possible and attack early and often. With this deck, you have to play aggressively. Attack when you can, defend when you must. You may lose a creature or two when you attack, but keep up the assault as long as you can deal damage to your opponent. The first to deal 20 damage wins, and this deck does that faster than most.",104.95,104.95,104.95,99.99,,Normal,,,

@@ -1,0 +1,101 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extOracleText,extFlavorText,extP,extT
+181711,Forest (2019),Forest 2019,https://tcgplayer-cdn.tcgplayer.com/product/181711_200w.jpg,1,2376,https://cpt.tcgcsv.com/fJs2,2026-10-26T19:55:14.523,1,P,6,Basic Land — Forest,0.32,0.58,5.77,0.55,0.51,Foil,,,,
+181712,Island (2019),Island 2019,https://tcgplayer-cdn.tcgplayer.com/product/181712_200w.jpg,1,2376,https://cpt.tcgcsv.com/gJs2,2026-10-26T19:45:49.377,1,P,3,Basic Land — Island,0.2,0.65,4.75,0.59,,Foil,,,,
+181713,Mountain (2019),Mountain 2019,https://tcgplayer-cdn.tcgplayer.com/product/181713_200w.jpg,1,2376,https://cpt.tcgcsv.com/hJs2,2026-10-26T19:52:25.2,1,P,5,Basic Land — Mountain,0.25,0.57,7.3,0.49,,Foil,,,,
+181714,Plains (2019),Plains 2019,https://tcgplayer-cdn.tcgplayer.com/product/181714_200w.jpg,1,2376,https://cpt.tcgcsv.com/jJs2,2026-10-26T19:39:05.2,1,P,2,Basic Land — Plains,0.49,0.83,7.3,0.62,,Foil,,,,
+181715,Swamp (2019),Swamp 2019,https://tcgplayer-cdn.tcgplayer.com/product/181715_200w.jpg,1,2376,https://cpt.tcgcsv.com/kJs2,2026-10-26T19:50:50.093,1,P,4,Basic Land — Swamp,0.32,0.68,7.17,0.52,0.46,Foil,,,,
+181716,Lightning Bolt,Lightning Bolt,https://tcgplayer-cdn.tcgplayer.com/product/181716_200w.jpg,1,2376,https://cpt.tcgcsv.com/lJs2,2026-10-26T19:25:56.37,1,P,1,Instant,3.0,5.0,23.07,4.63,,Normal,,,,
+181716,Lightning Bolt,Lightning Bolt,https://tcgplayer-cdn.tcgplayer.com/product/181716_200w.jpg,1,2376,https://cpt.tcgcsv.com/lJs2,2026-10-26T19:25:56.37,1,P,1,Instant,6.75,8.47,43.44,8.36,9.31,Foil,,,,
+194575,Sol Ring,Sol Ring,https://tcgplayer-cdn.tcgplayer.com/product/194575_200w.jpg,1,2376,https://cpt.tcgcsv.com/wRz2,2026-11-13T05:10:23.533,1,P,1,Artifact,3.69,7.24,56.98,6.52,6.78,Foil,T: Add CC.,"<em>An arcane device with the power to rouse armies, raze enemies, and reward emperors.</em>",,
+194575,Sol Ring,Sol Ring,https://tcgplayer-cdn.tcgplayer.com/product/194575_200w.jpg,1,2376,https://cpt.tcgcsv.com/wRz2,2026-11-13T05:10:23.533,1,P,1,Artifact,3.0,4.72,26.98,4.44,5.55,Normal,T: Add CC.,"<em>An arcane device with the power to rouse armies, raze enemies, and reward emperors.</em>",,
+207332,Forest (2020),Forest 2020,https://tcgplayer-cdn.tcgplayer.com/product/207332_200w.jpg,1,2376,https://cpt.tcgcsv.com/GXG2,2026-10-26T19:56:01.193,1,P,6,Basic Land — Forest,0.48,0.99,7.76,0.64,0.7,Foil,,,,
+207333,Mountain (2020),Mountain 2020,https://tcgplayer-cdn.tcgplayer.com/product/207333_200w.jpg,1,2376,https://cpt.tcgcsv.com/HXG2,2026-10-26T19:54:08.963,1,P,5,Basic Land — Mountain,0.34,0.74,7.17,0.52,0.56,Foil,,,,
+207334,Plains (2020),Plains 2020,https://tcgplayer-cdn.tcgplayer.com/product/207334_200w.jpg,1,2376,https://cpt.tcgcsv.com/JXG2,2026-10-26T19:54:58.413,1,P,2,Basic Land — Plains,0.35,0.69,7.3,0.44,0.54,Foil,,,,
+207335,Island (2020),Island 2020,https://tcgplayer-cdn.tcgplayer.com/product/207335_200w.jpg,1,2376,https://cpt.tcgcsv.com/KXG2,2026-10-26T19:47:04.433,1,P,3,Basic Land — Island,0.38,0.57,10.59,0.4,,Foil,,,,
+207336,Swamp (2020),Swamp 2020,https://tcgplayer-cdn.tcgplayer.com/product/207336_200w.jpg,1,2376,https://cpt.tcgcsv.com/LXG2,2026-10-26T19:54:24.723,1,P,4,Basic Land — Swamp,0.32,0.81,7.3,0.51,0.55,Foil,,,,
+207337,Path to Exile,Path to Exile,https://tcgplayer-cdn.tcgplayer.com/product/207337_200w.jpg,1,2376,https://cpt.tcgcsv.com/MXG2,2026-10-26T19:29:14.51,1,P,1,Instant,12.0,15.15,73.94,13.76,14.98,Foil,,,,
+207337,Path to Exile,Path to Exile,https://tcgplayer-cdn.tcgplayer.com/product/207337_200w.jpg,1,2376,https://cpt.tcgcsv.com/MXG2,2026-10-26T19:29:14.51,1,P,1,Instant,5.0,9.4,44.37,9.38,10.06,Normal,,,,
+257493,Path of Ancestry,Path of Ancestry,https://tcgplayer-cdn.tcgplayer.com/product/257493_200w.jpg,1,2376,https://cpt.tcgcsv.com/T_33,2026-10-26T19:28:43.183,1,P,1,Land,4.56,7.99,41.28,7.4,5.57,Foil,"Path of Ancestry enters the battlefield tapped.
+<br>T: Add one mana of any color in your commander's color identity. When that mana is spent to cast a creature spell that shares a creature type with your commander, scry 1.",,,
+257493,Path of Ancestry,Path of Ancestry,https://tcgplayer-cdn.tcgplayer.com/product/257493_200w.jpg,1,2376,https://cpt.tcgcsv.com/T_33,2026-10-26T19:28:43.183,1,P,1,Land,3.5,4.72,21.18,4.33,4.23,Normal,"Path of Ancestry enters the battlefield tapped.
+<br>T: Add one mana of any color in your commander's color identity. When that mana is spent to cast a creature spell that shares a creature type with your commander, scry 1.",,,
+282292,Arcane Signet (Foil Etched),Arcane Signet Foil Etched,https://tcgplayer-cdn.tcgplayer.com/product/282292_200w.jpg,1,2376,https://cpt.tcgcsv.com/SWg3,2026-10-26T19:21:03.627,1,P,1,Artifact,24.81,33.76,152.31,29.43,32.89,Foil,T: Add one mana of any color in your commander’s color identity.,,,
+482666,Arcane Signet,Arcane Signet,https://tcgplayer-cdn.tcgplayer.com/product/482666_200w.jpg,1,2376,https://cpt.tcgcsv.com/l5T5,2026-10-26T19:19:48.1,1,P,1,Artifact,8.0,10.93,25.99,9.72,,Foil,T: Add one mana of any color in your commander’s color identity.,,,
+482666,Arcane Signet,Arcane Signet,https://tcgplayer-cdn.tcgplayer.com/product/482666_200w.jpg,1,2376,https://cpt.tcgcsv.com/l5T5,2026-10-26T19:19:48.1,1,P,1,Artifact,6.92,9.48,96.95,8.61,8.58,Normal,T: Add one mana of any color in your commander’s color identity.,,,
+500856,Arcane Signet (Retro Frame),Arcane Signet Retro Frame,https://tcgplayer-cdn.tcgplayer.com/product/500856_200w.jpg,1,2376,https://cpt.tcgcsv.com/8m06,2026-10-26T19:21:21.287,1,P,1,Artifact,5.26,8.3,25.99,6.94,25.73,Foil,T: Add one mana of any color in your commander’s color identity.,,,
+524118,Reliquary Tower (Full Art),Reliquary Tower Full Art,https://tcgplayer-cdn.tcgplayer.com/product/524118_200w.jpg,1,2376,https://cpt.tcgcsv.com/nGc6,2026-10-26T19:29:46.4,1,P,1,Land,25.0,29.22,57.85,27.15,,Foil,,,,
+524118,Reliquary Tower (Full Art),Reliquary Tower Full Art,https://tcgplayer-cdn.tcgplayer.com/product/524118_200w.jpg,1,2376,https://cpt.tcgcsv.com/nGc6,2026-10-26T19:29:46.4,1,P,1,Land,7.5,10.27,50.74,8.23,7.99,Normal,,,,
+540987,Counterspell,Counterspell,https://tcgplayer-cdn.tcgplayer.com/product/540987_200w.jpg,1,2376,https://cpt.tcgcsv.com/Mpl6,2026-07-21T14:44:29.473,1,P,1,Instant,12.1,14.67,73.59,13.35,13.95,Foil,,,,
+540987,Counterspell,Counterspell,https://tcgplayer-cdn.tcgplayer.com/product/540987_200w.jpg,1,2376,https://cpt.tcgcsv.com/Mpl6,2026-07-21T14:44:29.473,1,P,1,Instant,7.5,9.43,50.97,8.95,10.25,Normal,,,,
+616938,Ponder (Future Sight),Ponder Future Sight,https://tcgplayer-cdn.tcgplayer.com/product/616938_200w.jpg,1,2376,https://cpt.tcgcsv.com/NNX6,2026-03-24T23:05:41.333,1,P,2,Sorcery,5.99,8.92,41.77,6.91,7.73,Foil,"Look at the top three cards of your library, then put them back in any order. You may shuffle.
+<br>
+Draw a card.",,,
+616939,The First Sliver (Future Sight),The First Sliver Future Sight,https://tcgplayer-cdn.tcgplayer.com/product/616939_200w.jpg,1,2376,https://cpt.tcgcsv.com/PNX6,2026-06-15T13:35:18.313,1,P,3,Legendary Creature — Sliver,26.0,31.97,100.0,29.04,34.02,Foil,"Cascade
+<br>
+Sliver spells you cast have cascade.",,7,7
+616941,Serra the Benevolent (Retro Frame),Serra the Benevolent Retro Frame,https://tcgplayer-cdn.tcgplayer.com/product/616941_200w.jpg,1,2376,https://cpt.tcgcsv.com/RNX6,2026-10-26T19:30:47.4,1,P,1,Legendary Planeswalker — Serra,2.0,3.98,35.0,3.66,4.71,Foil,"+2: Creatures you control with flying get +1/+1 until end of turn.
+<br>
+-3: Create a 4/4 white Angel creature token with flying and vigilance.
+<br>
+-6: You get an emblem with ""If you control a creature, damage that would reduce your life total to less than 1 reduces it to 1 instead.""",,,
+619687,Avacyn's Pilgrim,Avacyns Pilgrim,https://tcgplayer-cdn.tcgplayer.com/product/619687_200w.jpg,1,2376,https://cpt.tcgcsv.com/MTZ6,2026-10-22T12:38:37.767,1,P,1,Creature — Human Monk,3.5,5.0,49.99,4.23,,Normal,,,1,1
+619687,Avacyn's Pilgrim,Avacyns Pilgrim,https://tcgplayer-cdn.tcgplayer.com/product/619687_200w.jpg,1,2376,https://cpt.tcgcsv.com/MTZ6,2026-10-22T12:38:37.767,1,P,1,Creature — Human Monk,4.25,7.8,22.03,5.48,,Foil,,,1,1
+633051,"Ugin, the Spirit Dragon (Retro Frame)",Ugin the Spirit Dragon Retro Frame,https://tcgplayer-cdn.tcgplayer.com/product/633051_200w.jpg,1,2376,https://cpt.tcgcsv.com/2f57,2026-10-26T19:34:48.55,1,P,1,Legendary Planeswalker — Ugin,8.37,11.91,70.96,9.92,,Foil,"+2: Ugin deals 3 damage to any target.
+<br>
+-X: Exile each permanent with mana value X or less that's one or more colors. 
+<br>
+-10: You gain 7 life, draw seven cards, then put up to seven permanent cards from your hand onto the battlefield.",,,
+633052,Sliver Hive (Retro Frame),Sliver Hive Retro Frame,https://tcgplayer-cdn.tcgplayer.com/product/633052_200w.jpg,1,2376,https://cpt.tcgcsv.com/3f57,2026-10-26T19:43:08.387,1,P,2,Land,7.5,10.99,50.0,8.52,9.37,Foil,"T: Add C.
+<br>T: Add one mana of any color. Spend this mana only to cast a Sliver spell.<br>5, T: Create a 1/1 colorless Sliver creature token. Activate only if you control a Sliver.",,,
+638804,"Torgal, Clive's Companion - Yoshimaru, Ever Faithful (MagicCon: Las Vegas 2025)",Torgal Clives Companion Yoshimaru Ever Faithful MagicCon Las Vegas 2025,https://tcgplayer-cdn.tcgplayer.com/product/638804_200w.jpg,1,2376,https://cpt.tcgcsv.com/6x77,2026-10-26T19:33:41.11,1,P,1,Legendary Creature — Dog,63.0,76.67,669.69,71.82,,Foil,"Whenever another legendary permanent you control enters, put a +1/+1 counter on Torgal. 
+<br>Partner",,1,1
+638804,"Torgal, Clive's Companion - Yoshimaru, Ever Faithful (MagicCon: Las Vegas 2025)",Torgal Clives Companion Yoshimaru Ever Faithful MagicCon Las Vegas 2025,https://tcgplayer-cdn.tcgplayer.com/product/638804_200w.jpg,1,2376,https://cpt.tcgcsv.com/6x77,2026-10-26T19:33:41.11,1,P,1,Legendary Creature — Dog,34.31,36.97,70.22,35.61,,Normal,"Whenever another legendary permanent you control enters, put a +1/+1 counter on Torgal. 
+<br>Partner",,1,1
+638816,Tifa Lockhart (Borderless),Tifa Lockhart Borderless,https://tcgplayer-cdn.tcgplayer.com/product/638816_200w.jpg,1,2376,https://cpt.tcgcsv.com/lx77,2026-10-26T19:44:27.7,1,P,2,Legendary Creature — Human Monk,5999.99,5999.99,5999.99,5500.0,,Foil,"Trample
+<br><em>Landfall</em> — Whenever a land you control enters, double Tifa Lockhart’s power until end of turn.","<em>""Four guys between us . . . Okay. Let's not keep Cloud waiting.""</em>",1,2
+638816,Tifa Lockhart (Borderless),Tifa Lockhart Borderless,https://tcgplayer-cdn.tcgplayer.com/product/638816_200w.jpg,1,2376,https://cpt.tcgcsv.com/lx77,2026-10-26T19:44:27.7,1,P,2,Legendary Creature — Human Monk,2999.99,3000.98,4000.0,1777.02,,Normal,"Trample
+<br><em>Landfall</em> — Whenever a land you control enters, double Tifa Lockhart’s power until end of turn.","<em>""Four guys between us . . . Okay. Let's not keep Cloud waiting.""</em>",1,2
+638817,Swords to Plowshares (Borderless),Swords to Plowshares Borderless,https://tcgplayer-cdn.tcgplayer.com/product/638817_200w.jpg,1,2376,https://cpt.tcgcsv.com/mx77,2025-09-15T11:09:31.423,1,P,1,Instant,448.0,500.0,800.0,430.68,,Foil,Exile target creature. Its controller gains life equal to its power.,,,
+643119,"Joshua Rosfield - Rograkh, Son of Rohgahh (Borderless)",Joshua Rosfield Rograkh Son of Rohgahh Borderless,https://tcgplayer-cdn.tcgplayer.com/product/643119_200w.jpg,1,2376,https://cpt.tcgcsv.com/pg97,2026-10-26T19:38:45.183,1,P,2,Legendary Creature — Kobold Warrior,340.0,370.08,449.99,345.7,,Normal,"First strike, menace, trample
+<br>Partner",,0,1
+643119,"Joshua Rosfield - Rograkh, Son of Rohgahh (Borderless)",Joshua Rosfield Rograkh Son of Rohgahh Borderless,https://tcgplayer-cdn.tcgplayer.com/product/643119_200w.jpg,1,2376,https://cpt.tcgcsv.com/pg97,2026-10-26T19:38:45.183,1,P,2,Legendary Creature — Kobold Warrior,1100.0,1205.76,2500.0,1046.02,,Foil,"First strike, menace, trample
+<br>Partner",,0,1
+648212,Arcane Signet (CommandFest 2025),Arcane Signet CommandFest 2025,https://tcgplayer-cdn.tcgplayer.com/product/648212_200w.jpg,1,2376,https://cpt.tcgcsv.com/gjc7,2026-08-07T23:58:43.41,1,P,1,Artifact,18.94,25.72,224.99,24.34,18.94,Foil,T: Add one mana of any color in your commander’s color identity.,,,
+648212,Arcane Signet (CommandFest 2025),Arcane Signet CommandFest 2025,https://tcgplayer-cdn.tcgplayer.com/product/648212_200w.jpg,1,2376,https://cpt.tcgcsv.com/gjc7,2026-08-07T23:58:43.41,1,P,1,Artifact,3.6,5.4,69.69,4.48,3.6,Normal,T: Add one mana of any color in your commander’s color identity.,,,
+649649,Lightning Bolt (Future Sight),Lightning Bolt Future Sight,https://tcgplayer-cdn.tcgplayer.com/product/649649_200w.jpg,1,2376,https://cpt.tcgcsv.com/_Sc7,2026-10-26T19:27:40.117,1,P,1,Instant,4.01,5.94,9999.0,5.08,5.0,Foil,Lightning Bolt deals 3 damage to any target.,,,
+649652,Scourge of Valkas (Retro Frame),Scourge of Valkas Retro Frame,https://tcgplayer-cdn.tcgplayer.com/product/649652_200w.jpg,1,2376,https://cpt.tcgcsv.com/3Tc7,2026-10-26T19:41:56.283,1,P,2,Creature — Dragon,3.95,5.43,50.0,4.78,,Foil,"Flying
+<br>Whenever this creature or another Dragon you control enters, it deals X damage to any target, where X is the number of Dragons you control.
+<br>R: This creature gets +1/+0 until end of turn.",,4,4
+649653,The Ur-Dragon (Future Sight),The Ur Dragon Future Sight,https://tcgplayer-cdn.tcgplayer.com/product/649653_200w.jpg,1,2376,https://cpt.tcgcsv.com/5Tc7,2026-10-26T19:48:25.263,1,P,3,Legendary Creature — Dragon Avatar,29.3,36.49,427.03,33.4,36.48,Foil,"<em>Eminence</em> — As long as The Ur-Dragon is in the command zone or on the battlefield, other Dragon spells you cast cost 1 less to cast.
+<br>Flying
+<br>Whenever one or more Dragons you control attack, draw that many cards, then you may put a permanent card from your hand onto the battlefield.",,10,10
+688472,Fyndhorn Elves (CommandFest 2026),Fyndhorn Elves CommandFest 2026,https://tcgplayer-cdn.tcgplayer.com/product/688472_200w.jpg,1,2376,https://cpt.tcgcsv.com/spw7,2026-05-22T16:26:08.69,1,P,1,Creature — Elf Druid,23.5,27.93,59.01,25.19,,Normal,,,1,1
+688472,Fyndhorn Elves (CommandFest 2026),Fyndhorn Elves CommandFest 2026,https://tcgplayer-cdn.tcgplayer.com/product/688472_200w.jpg,1,2376,https://cpt.tcgcsv.com/spw7,2026-05-22T16:26:08.69,1,P,1,Creature — Elf Druid,66.18,74.09,144.69,68.12,,Foil,,,1,1
+689924,Consecrated Sphinx (Retro Frame),Consecrated Sphinx Retro Frame,https://tcgplayer-cdn.tcgplayer.com/product/689924_200w.jpg,1,2376,https://cpt.tcgcsv.com/v-w7,2026-10-26T19:22:52.22,1,P,1,Creature — Sphinx,23.0,29.55,200.0,23.67,,Foil,"Flying
+<br>
+Whenever an opponent draws a card, you may draw two cards.",<em>A curse is just another name for an unwanted blessing.</em>,4,6
+689925,Counterspell (Retro Frame),Counterspell Retro Frame,https://tcgplayer-cdn.tcgplayer.com/product/689925_200w.jpg,1,2376,https://cpt.tcgcsv.com/w-w7,2026-10-26T19:35:35.02,1,P,2,Instant,2.86,4.74,100.0,3.93,5.17,Foil,Counter target spell.,"<em>""It was probably a lousy spell in the first place.""
+<br>—Ertai, wizard adept</em>",,
+692402,Wayfarer's Bauble,Wayfarers Bauble,https://tcgplayer-cdn.tcgplayer.com/product/692402_200w.jpg,1,2376,https://cpt.tcgcsv.com/3-x7,2026-05-01T19:42:01.67,1,P,1,Artifact,2.28,4.47,19.99,2.52,,Normal,,,,
+692402,Wayfarer's Bauble,Wayfarers Bauble,https://tcgplayer-cdn.tcgplayer.com/product/692402_200w.jpg,1,2376,https://cpt.tcgcsv.com/3-x7,2026-05-01T19:42:01.67,1,P,1,Artifact,3.49,5.1,25.49,4.36,,Foil,,,,
+704002,Llanowar Elves,Llanowar Elves,https://tcgplayer-cdn.tcgplayer.com/product/704002_200w.jpg,1,2376,https://cpt.tcgcsv.com/3DF7,2026-11-12T18:08:39.45,1,P,1,Creature — Elf Druid,1.36,3.17,100.0,1.59,1.37,Foil,T: Add G.,"<em>As patient and generous as life, as harsh and merciless as nature.</em>",1,1
+704003,Utopia Sprawl,Utopia Sprawl,https://tcgplayer-cdn.tcgplayer.com/product/704003_200w.jpg,1,2376,https://cpt.tcgcsv.com/5DF7,2026-07-17T04:10:35.813,1,P,2,Enchantment — Aura,3.17,5.59,9999.0,4.02,4.4,Foil,,,,
+704004,"Atraxa, Praetors' Voice",Atraxa Praetors Voice,https://tcgplayer-cdn.tcgplayer.com/product/704004_200w.jpg,1,2376,https://cpt.tcgcsv.com/6DF7,2026-07-17T04:10:35.813,1,P,3,Legendary Creature — Phyrexian Angel Horror,24.77,30.99,200.0,25.67,,Foil,"Flying, vigilance, deathtouch, lifelink
+<br>
+At the beginning of your end step, proliferate.",<em>Beware! Her words will CORRUPT your mind!</em>,4,4
+708830,Prismatic Ending,Prismatic Ending,https://tcgplayer-cdn.tcgplayer.com/product/708830_200w.jpg,1,2376,https://cpt.tcgcsv.com/DxH7,2026-10-15T13:30:40.76,1,P,1,Sorcery,13.42,16.33,27.5,15.33,,Normal,,,,
+708830,Prismatic Ending,Prismatic Ending,https://tcgplayer-cdn.tcgplayer.com/product/708830_200w.jpg,1,2376,https://cpt.tcgcsv.com/DxH7,2026-10-15T13:30:40.76,1,P,1,Sorcery,56.05,61.71,84.56,61.42,,Foil,,,,
+722945,Dance of the Dead,Dance of the Dead,https://tcgplayer-cdn.tcgplayer.com/product/722945_200w.jpg,1,2376,https://cpt.tcgcsv.com/WbP7,2026-10-23T04:10:20.11,1,P,1,Enchantment — Aura,12.66,15.3,100.0,13.7,,Foil,,,,
+722946,"Tana, the Bloodsower",Tana the Bloodsower,https://tcgplayer-cdn.tcgplayer.com/product/722946_200w.jpg,1,2376,https://cpt.tcgcsv.com/XbP7,2026-10-23T04:10:20.11,1,P,2,Legendary Creature — Elf Druid,3.6,5.9,100.0,4.53,,Foil,,,2,2
+722947,Tymna the Weaver,Tymna the Weaver,https://tcgplayer-cdn.tcgplayer.com/product/722947_200w.jpg,1,2376,https://cpt.tcgcsv.com/ZbP7,2026-10-23T04:10:20.11,1,P,3,Legendary Creature — Human Cleric,37.0,49.18,100.0,39.91,,Foil,,,2,2
+730411,Encounter the Unknown (Extended Art),Encounter the Unknown Extended Art,https://tcgplayer-cdn.tcgplayer.com/product/730411_200w.jpg,1,2376,https://cpt.tcgcsv.com/fbS7,2026-11-13T13:42:35.677,1,P,5,Instant,18.86,20.79,29.99,20.11,,Normal,"Choose one —<br>
+• <em>Come in Peace</em> — Exile the top two cards of your library. Until the end of your next turn, you may play those cards.<br>
+• <em>Shoot to Kill</em> — Encounter the Unknown deals 2 damage to each creature and each player.",,,
+730434,"Nyota Uhura, Communications (Extended Art)",Nyota Uhura Communications Extended Art,https://tcgplayer-cdn.tcgplayer.com/product/730434_200w.jpg,1,2376,https://cpt.tcgcsv.com/JbS7,2026-12-04T14:09:33.043,1,P,3,Legendary Creature — Human Officer,,,,,,,"<em>Hailing Frequencies</em> — As Nyota Uhura enters, choose a number between 0 and 10.<br>
+<em>Open a Channel</em> — Whenever an opponent casts a spell with mana value equal to the chosen number, you draw a card.",,2,4
+733563,Preordain,Preordain,https://tcgplayer-cdn.tcgplayer.com/product/733563_200w.jpg,1,2376,https://cpt.tcgcsv.com/hrT7,2026-11-17T13:42:54.327,1,P,2,Sorcery,11.74,13.46,150.69,11.81,,Normal,,,,
+733563,Preordain,Preordain,https://tcgplayer-cdn.tcgplayer.com/product/733563_200w.jpg,1,2376,https://cpt.tcgcsv.com/hrT7,2026-11-17T13:42:54.327,1,P,2,Sorcery,58.0,65.5,99.0,58.62,,Foil,,,,
+735422,Explore (Extended Art),Explore Extended Art,https://tcgplayer-cdn.tcgplayer.com/product/735422_200w.jpg,1,2376,https://cpt.tcgcsv.com/sbV7,2026-11-24T21:04:03.337,1,P,8,Sorcery,8.08,10.31,18.99,10.31,,Foil,"You may play an additional land this turn.
+<br>Draw a card.","<em>“Starfleet could have sent a probe out here to make maps and take pictures, but they didn’t. They sent us, so that we could explore with our own senses.”
+<br>—Captain Jonathan Archer</em>",,
+735423,Fact or Fiction (Extended Art),Fact or Fiction Extended Art,https://tcgplayer-cdn.tcgplayer.com/product/735423_200w.jpg,1,2376,https://cpt.tcgcsv.com/tbV7,2026-11-24T21:05:21.067,1,P,2,Instant,6.5,8.16,25.0,7.72,,Foil,Reveal the top five cards of your library. An opponent separates those cards into two piles. Put one pile into your hand and the other into your graveyard.,<em>“Double their peril. Double your winnings!”</em>,,

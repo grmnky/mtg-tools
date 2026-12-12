@@ -1,0 +1,99 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extP,extT,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName
+129537,Aven Mindcensor,Aven Mindcensor,https://tcgplayer-cdn.tcgplayer.com/product/129537_200w.jpg,1,1909,https://cpt.tcgcsv.com/MQ22,2021-10-08T12:28:19.54,1,M,2,Creature — Bird Wizard,2,1,"Flash 
+<br>Flying 
+<br>If an opponent would search a library, that player searches the top four cards of that library instead.",46.99,54.97,585.7,47.9,,Foil
+129538,Chain Lightning,Chain Lightning,https://tcgplayer-cdn.tcgplayer.com/product/129538_200w.jpg,1,1909,https://cpt.tcgcsv.com/NQ22,2022-03-16T17:47:07.177,1,M,26,Sorcery,,,"Chain Lightning deals 3 damage to target creature or player. Then that player or that creature's controller may pay RR. If the player does, he or she may copy this spell and may choose a new target for that copy.",28.84,43.99,337.49,29.07,,Foil
+129539,Consecrated Sphinx,Consecrated Sphinx,https://tcgplayer-cdn.tcgplayer.com/product/129539_200w.jpg,1,1909,https://cpt.tcgcsv.com/PQ22,2020-12-15T16:45:37.827,1,M,8,Creature — Sphinx,4,6,"Flying
+<BR>Whenever an opponent draws a card, you may draw two cards.",150.0,177.5,1339.49,162.41,,Foil
+129540,Counterbalance,Counterbalance,https://tcgplayer-cdn.tcgplayer.com/product/129540_200w.jpg,1,1909,https://cpt.tcgcsv.com/QQ22,2022-11-25T20:43:39.59,1,M,9,Enchantment,,,"Whenever an opponent plays a spell, you may reveal the top card of your library. If you do, counter that spell if it has the same converted mana cost as the revealed card.",53.0,63.18,343.73,58.63,62.95,Foil
+129541,Counterspell,Counterspell,https://tcgplayer-cdn.tcgplayer.com/product/129541_200w.jpg,1,1909,https://cpt.tcgcsv.com/RQ22,2019-03-20T14:05:18.86,1,M,10,Instant,,,Counter target spell.,139.89,161.17,1344.12,153.07,,Foil
+129542,Cryptic Command,Cryptic Command,https://tcgplayer-cdn.tcgplayer.com/product/129542_200w.jpg,1,1909,https://cpt.tcgcsv.com/SQ22,2023-12-29T15:34:20.553,1,M,11,Instant,,,"Choose two: 
+<br>
+<br>- Counter target spell. 
+<br>
+<br>- Return target permanent to its owner's hand. 
+<br>
+<br>- Tap all creatures your opponents control. 
+<br>
+<br>- Draw a card.",34.99,44.91,571.74,35.32,,Foil
+129543,Dark Ritual,Dark Ritual,https://tcgplayer-cdn.tcgplayer.com/product/129543_200w.jpg,1,1909,https://cpt.tcgcsv.com/TQ22,2021-10-08T12:29:16.667,1,M,21,Instant,,,Add BBB to your mana pool.,129.95,151.77,876.88,133.53,149.99,Foil
+129544,Daze,Daze,https://tcgplayer-cdn.tcgplayer.com/product/129544_200w.jpg,1,1909,https://cpt.tcgcsv.com/VQ22,2026-03-26T16:01:53.127,1,M,12,Instant,,,You may return an Island you control to its owner's hand rather than pay Daze's mana cost.<br>Counter target spell unless its controller pays 1.,209.98,249.49,1025.66,236.78,248.97,Foil
+129545,Force of Will,Force of Will,https://tcgplayer-cdn.tcgplayer.com/product/129545_200w.jpg,1,1909,https://cpt.tcgcsv.com/WQ22,2020-12-16T19:39:14.777,1,M,14,Instant,,,"You may pay 1 life and exile a blue card from your hand rather than pay Force of Will's mana cost.
+<br>Counter target spell.",339.99,369.0,2785.06,365.22,,Foil
+129546,Loyal Retainers,Loyal Retainers,https://tcgplayer-cdn.tcgplayer.com/product/129546_200w.jpg,1,1909,https://cpt.tcgcsv.com/XQ22,2019-12-02T15:09:51.14,1,M,4,Creature — Human Advisor,1,1,"Sacrifice Loyal Retainers: Return target legendary creature card from your graveyard to the battlefield. Activate this ability only during your turn, before attackers are declared.",24.0,33.86,334.31,28.6,30.17,Foil
+129547,Maelstrom Pulse,Maelstrom Pulse,https://tcgplayer-cdn.tcgplayer.com/product/129547_200w.jpg,1,1909,https://cpt.tcgcsv.com/ZQ22,2024-06-07T13:36:13.637,1,M,29,Sorcery,,,Destroy target nonland permanent and all other permanents with the same name as that permanent.,24.2,33.0,294.18,27.38,27.88,Foil
+129548,Mind Twist,Mind Twist,https://tcgplayer-cdn.tcgplayer.com/product/129548_200w.jpg,1,1909,https://cpt.tcgcsv.com/-Q22,2017-04-28T03:27:17.32,1,M,24,Sorcery,,,Target player discards X cards at random.,37.99,46.5,575.65,42.25,,Foil
+129549,Pact of Negation,Pact of Negation,https://tcgplayer-cdn.tcgplayer.com/product/129549_200w.jpg,1,1909,https://cpt.tcgcsv.com/_Q22,2023-02-21T05:44:09.81,1,M,16,Instant,,,"Counter target spell.
+<br>At the beginning of your next upkeep, pay 3UU. If you don't, you lose the game.",199.99,225.24,1210.4,207.49,,Foil
+129550,Vindicate,Vindicate,https://tcgplayer-cdn.tcgplayer.com/product/129550_200w.jpg,1,1909,https://cpt.tcgcsv.com/0R22,2026-03-12T11:17:53.793,1,M,30,Sorcery,,,Destroy target permanent.,30.45,40.3,402.01,35.93,49.99,Foil
+129551,Worship,Worship,https://tcgplayer-cdn.tcgplayer.com/product/129551_200w.jpg,1,1909,https://cpt.tcgcsv.com/2R22,2021-06-26T12:16:10.403,1,M,6,Enchantment,,,"If you control a creature, damage that would reduce your life total to less than 1 reduces it to 1 instead.",19.09,25.0,118.03,23.36,20.0,Foil
+129552,Wrath of God,Wrath of God,https://tcgplayer-cdn.tcgplayer.com/product/129552_200w.jpg,1,1909,https://cpt.tcgcsv.com/3R22,2025-12-10T03:16:22.157,1,M,7,Sorcery,,,Destroy all creatures. They can't be regenerated.,52.0,64.99,627.35,60.09,,Foil
+129558,Aggravated Assault,Aggravated Assault,https://tcgplayer-cdn.tcgplayer.com/product/129558_200w.jpg,1,1909,https://cpt.tcgcsv.com/bR22,2017-08-10T14:40:20.223,1,M,25,Enchantment,,,"3RR: Untap all creatures you control. After this main phase, there is an additional combat phase followed by an additional main phase. Activate this ability only any time you could cast a sorcery.",59.5,102.4,712.87,66.26,299.95,Foil
+129559,Attrition,Attrition,https://tcgplayer-cdn.tcgplayer.com/product/129559_200w.jpg,1,1909,https://cpt.tcgcsv.com/cR22,2021-10-10T12:20:27.453,1,M,19,Enchantment,,,"B, Sacrifice a creature: Destroy target nonblack creature.",48.7,67.99,655.35,63.61,69.96,Foil
+129560,Austere Command,Austere Command,https://tcgplayer-cdn.tcgplayer.com/product/129560_200w.jpg,1,1909,https://cpt.tcgcsv.com/dR22,2019-11-29T16:39:38.027,1,M,1,Sorcery,,,"Choose two — 
+<br><b>-</b> Destroy all artifacts.
+<br><b>-</b> Destroy all enchantments. 
+<br><b>-</b> Destroy all creatures with converted mana cost 3 or less.
+<br><b>-</b> Destroy all creatures with converted mana cost 4 or greater.",43.92,55.4,648.51,51.28,,Foil
+129561,Containment Priest,Containment Priest,https://tcgplayer-cdn.tcgplayer.com/product/129561_200w.jpg,1,1909,https://cpt.tcgcsv.com/fR22,2026-09-17T14:57:19.067,1,M,3,Creature — Human Cleric,2,2,"Flash
+<br>If a nontoken creature would enter the battlefield and it wasn't cast, exile it instead.",42.99,65.37,667.07,48.37,79.0,Foil
+129562,Diabolic Intent,Diabolic Intent,https://tcgplayer-cdn.tcgplayer.com/product/129562_200w.jpg,1,1909,https://cpt.tcgcsv.com/gR22,2026-11-23T21:20:39.107,1,M,22,Sorcery,,,"As an additional cost to cast Diabolic Intent, sacrifice a creature.
+<br>Search your library for a card and put that card into your hand. Then shuffle your library.",90.0,115.34,631.8,109.55,114.99,Foil
+129563,Divert,Divert,https://tcgplayer-cdn.tcgplayer.com/product/129563_200w.jpg,1,1909,https://cpt.tcgcsv.com/hR22,2018-10-04T15:13:54.203,1,M,13,Instant,,,Change the target of target spell with a single target unless that spell's controller pays 2.,28.12,36.6,480.87,33.68,,Foil
+129564,Entomb,Entomb,https://tcgplayer-cdn.tcgplayer.com/product/129564_200w.jpg,1,1909,https://cpt.tcgcsv.com/jR22,2021-05-18T11:42:11.697,1,M,23,Instant,,,Search your library for a card and put that card into your graveyard. Then shuffle your library.,103.87,140.97,929.6,120.29,140.97,Foil
+129565,Spell Pierce,Spell Pierce,https://tcgplayer-cdn.tcgplayer.com/product/129565_200w.jpg,1,1909,https://cpt.tcgcsv.com/kR22,2021-10-08T12:31:26.123,1,M,17,Instant,,,Counter target noncreature spell unless its controller pays 2.,66.99,88.84,420.69,76.38,89.98,Foil
+129566,Stifle,Stifle,https://tcgplayer-cdn.tcgplayer.com/product/129566_200w.jpg,1,1909,https://cpt.tcgcsv.com/lR22,2026-05-01T15:52:52.067,1,M,18,Instant,,,Counter target activated or triggered ability.,55.15,80.0,645.54,61.1,130.26,Foil
+129729,Hazoret the Fervent,Hazoret the Fervent,https://tcgplayer-cdn.tcgplayer.com/product/129729_200w.jpg,1,1909,https://cpt.tcgcsv.com/CV22,2022-01-28T06:48:30.067,1,M,27,Legendary Creature — God,5,4,"Indestructible, haste
+<br>Hazoret the Fervent can't attack or block unless you have one or fewer cards in hand.
+<br>2R, Discard a card: Hazoret deals 2 damage to each opponent.",43.71,56.3,609.84,50.34,57.99,Foil
+129893,Kefnet the Mindful,Kefnet the Mindful,https://tcgplayer-cdn.tcgplayer.com/product/129893_200w.jpg,1,1909,https://cpt.tcgcsv.com/TZ22,2017-08-16T19:50:21.743,1,M,15,Legendary Creature — God,5,5,"Flying, indestructible
+<br>Kefnet the Mindful can't attack or block unless you have seven or more cards in hand.
+<br>3U: Draw a card, then you may return a land you control to its owner's hand.",37.61,46.09,407.77,41.91,44.34,Foil
+130052,Oketra the True,Oketra the True,https://tcgplayer-cdn.tcgplayer.com/product/130052_200w.jpg,1,1909,https://cpt.tcgcsv.com/3232,2021-08-17T13:08:57.347,1,M,5,Legendary Creature — God,3,6,"Double strike, indestructible
+<br>Oketra the True can't attack or block unless you control at least three other creatures.
+<br>3W: Create a 1/1 white Warrior creature token with vigilance.",40.96,64.33,675.69,61.0,63.81,Foil
+130058,Rhonas the Indomitable,Rhonas the Indomitable,https://tcgplayer-cdn.tcgplayer.com/product/130058_200w.jpg,1,1909,https://cpt.tcgcsv.com/b232,2020-12-15T16:52:47.037,1,M,28,Legendary Creature — God,5,5,"Deathtouch, indestructible
+<br>Rhonas the Indomitable can't attack or block unless you control another creature with power 4 or greater.
+<br>2G: Another target creature gets +2/+0 and gains trample until end of turn.",52.83,65.3,673.14,52.83,62.23,Foil
+130066,Bontu the Glorified,Bontu the Glorified,https://tcgplayer-cdn.tcgplayer.com/product/130066_200w.jpg,1,1909,https://cpt.tcgcsv.com/l232,2021-11-08T15:27:45.863,1,M,20,Legendary Creature — God,4,6,"Menace, indestructible
+<br>Bontu the Glorified can't attack or block unless a creature died under your control this turn.
+<br>1B, Sacrifice another creature: Scry 1. Each opponent loses 1 life and you gain 1 life.",33.0,59.14,578.58,42.25,,Foil
+134897,Armageddon,Armageddon,https://tcgplayer-cdn.tcgplayer.com/product/134897_200w.jpg,1,1909,https://cpt.tcgcsv.com/ZZ52,2021-10-08T12:27:45.067,1,M,31,Sorcery,,,Destroy all lands.,52.89,69.99,632.5,61.78,,Foil
+134898,Avatar of Woe,Avatar of Woe,https://tcgplayer-cdn.tcgplayer.com/product/134898_200w.jpg,1,1909,https://cpt.tcgcsv.com/-Z52,2017-07-13T23:19:29.35,1,M,38,Creature — Avatar,6,5,"If there are ten or more creature cards in all graveyards, Avatar of Woe costs 6 less to cast.
+<br>Fear <em>
+<br>T: Destroy target creature. It can't be regenerated.",35.0,54.25,522.62,47.4,39.83,Foil
+134899,Blood Moon,Blood Moon,https://tcgplayer-cdn.tcgplayer.com/product/134899_200w.jpg,1,1909,https://cpt.tcgcsv.com/_Z52,2020-12-15T16:43:56.937,1,M,46,Enchantment,,,Nonbasic lands are Mountains.,89.15,95.0,824.88,95.43,,Foil
+134900,Boil,Boil,https://tcgplayer-cdn.tcgplayer.com/product/134900_200w.jpg,1,1909,https://cpt.tcgcsv.com/0-52,2017-07-13T23:22:07.54,1,M,47,Instant,,,Destroy all Islands.,25.0,30.24,350.26,27.27,29.99,Foil
+134901,Capsize,Capsize,https://tcgplayer-cdn.tcgplayer.com/product/134901_200w.jpg,1,1909,https://cpt.tcgcsv.com/2-52,2022-09-26T16:18:54.697,1,M,32,Instant,,,"Buyback 3 
+<br>Return target permanent to owner’s hand.",36.55,51.15,501.39,46.15,79.99,Foil
+134902,Choke,Choke,https://tcgplayer-cdn.tcgplayer.com/product/134902_200w.jpg,1,1909,https://cpt.tcgcsv.com/3-52,2017-12-25T14:35:29.34,1,M,50,Enchantment,,,Islands don’t untap during their controllers’ untap steps.,25.59,30.79,397.54,30.5,,Foil
+134903,Damnation,Damnation,https://tcgplayer-cdn.tcgplayer.com/product/134903_200w.jpg,1,1909,https://cpt.tcgcsv.com/5-52,2022-07-07T19:39:45.557,1,M,39,Sorcery,,,Destroy all creatures. They can't be regenerated.,118.15,158.58,1017.5,142.96,,Foil
+134904,Desolation Angel,Desolation Angel,https://tcgplayer-cdn.tcgplayer.com/product/134904_200w.jpg,1,1909,https://cpt.tcgcsv.com/6-52,2019-04-01T19:46:27.667,1,M,40,Creature — Angel,5,4,"Kicker WW 
+<br>Flying
+<br>When Desolation Angel comes into play, destroy all lands you control. If you paid the kicker cost, destroy all lands instead.",23.63,30.35,331.24,28.85,,Foil
+134905,Diabolic Edict,Diabolic Edict,https://tcgplayer-cdn.tcgplayer.com/product/134905_200w.jpg,1,1909,https://cpt.tcgcsv.com/7-52,2021-02-17T20:56:32.743,1,M,41,Instant,,,Target player sacrifices a creature.,20.34,27.15,134.34,23.96,,Foil
+134906,Doomsday,Doomsday,https://tcgplayer-cdn.tcgplayer.com/product/134906_200w.jpg,1,1909,https://cpt.tcgcsv.com/8-52,2026-03-12T11:17:03.14,1,M,42,Sorcery,,,"Search your library and graveyard for five cards and exile the rest. Put the chosen cards on top of your library in any order. You lose half your life, rounded up.",100.0,142.19,702.62,138.77,110.95,Foil
+134907,Forbid,Forbid,https://tcgplayer-cdn.tcgplayer.com/product/134907_200w.jpg,1,1909,https://cpt.tcgcsv.com/9-52,2026-03-17T16:26:14.297,1,M,33,Instant,,,Buyback—Discard two cards. Counter target spell.,34.99,43.95,475.43,39.74,42.21,Foil
+134908,Lord of Extinction,Lord of Extinction,https://tcgplayer-cdn.tcgplayer.com/product/134908_200w.jpg,1,1909,https://cpt.tcgcsv.com/b-52,2017-08-16T18:57:18.023,1,M,52,Creature — Elemental,*,*,Lord of Extinction's power and toughness are each equal to the number of cards in all graveyards.,31.42,41.32,489.67,41.58,39.82,Foil
+134909,No Mercy,No Mercy,https://tcgplayer-cdn.tcgplayer.com/product/134909_200w.jpg,1,1909,https://cpt.tcgcsv.com/c-52,2026-06-11T15:11:23.507,1,M,43,Enchantment,,,"Whenever a creature successfully deals damage to you, destroy it.",82.83,97.49,764.9,88.39,99.99,Foil
+134910,Omniscience,Omniscience,https://tcgplayer-cdn.tcgplayer.com/product/134910_200w.jpg,1,1909,https://cpt.tcgcsv.com/d-52,2023-04-08T13:29:47.283,1,M,34,Enchantment,,,You may cast Spells from your hand without paying their mana costs.,151.5,250.98,1054.75,176.12,249.99,Foil
+134911,Opposition,Opposition,https://tcgplayer-cdn.tcgplayer.com/product/134911_200w.jpg,1,1909,https://cpt.tcgcsv.com/f-52,2017-07-14T03:58:24.037,1,M,35,Enchantment,,,"Tap an untapped creature you control: Tap target artifact, creature, or land.",36.0,41.49,412.66,40.72,43.57,Foil
+134912,Shatterstorm,Shatterstorm,https://tcgplayer-cdn.tcgplayer.com/product/134912_200w.jpg,1,1909,https://cpt.tcgcsv.com/g-52,2021-02-17T20:57:13.827,1,M,48,Sorcery,,,Destroy all artifacts. They can't be regenerated.,18.99,22.99,663.6,19.36,,Foil
+134913,Slaughter Pact,Slaughter Pact,https://tcgplayer-cdn.tcgplayer.com/product/134913_200w.jpg,1,1909,https://cpt.tcgcsv.com/h-52,2019-11-19T13:05:02.323,1,M,44,Instant,,,"Destroy target nonblack creature.
+At the beginning of your next upkeep, pay 2B. If you don't, you lose the game.",45.0,55.64,655.63,49.66,,Foil
+134914,Sunder,Sunder,https://tcgplayer-cdn.tcgplayer.com/product/134914_200w.jpg,1,1909,https://cpt.tcgcsv.com/j-52,2019-02-08T19:05:35.467,1,M,36,Instant,,,Return all lands to owners’ hands.,24.99,31.02,417.08,28.55,,Foil
+134915,The Scorpion God,The Scorpion God,https://tcgplayer-cdn.tcgplayer.com/product/134915_200w.jpg,1,1909,https://cpt.tcgcsv.com/k-52,2026-03-11T03:36:50.907,1,M,54,Legendary Creature — God,6,5,"Whenever a creature with a -1/-1 counter on it dies, draw a card.
+<br>1BR: Put a -1/-1 counter on another target creature.
+<br>When The Scorpion God dies, return it to its owner's hand at the beginning of the next end step.",74.0,102.0,896.82,90.31,90.4,Foil
+134916,Thoughtseize,Thoughtseize,https://tcgplayer-cdn.tcgplayer.com/product/134916_200w.jpg,1,1909,https://cpt.tcgcsv.com/l-52,2023-09-04T02:42:55.36,1,M,45,Sorcery,,,Target player reveals his or her hand. You choose a nonland card from it. That player discards that card. You lose 2 life.,129.99,249.99,823.52,142.25,249.99,Foil
+134917,Threads of Disloyalty,Threads of Disloyalty,https://tcgplayer-cdn.tcgplayer.com/product/134917_200w.jpg,1,1909,https://cpt.tcgcsv.com/m-52,2023-06-11T15:03:43.87,1,M,37,Enchantment — Aura,,,"Enchant creature with converted mana cost 2 or less
+<br>You control enchanted creature.",16.25,25.36,129.73,23.29,33.55,Foil
+134918,Through the Breach,Through the Breach,https://tcgplayer-cdn.tcgplayer.com/product/134918_200w.jpg,1,1909,https://cpt.tcgcsv.com/n-52,2020-12-20T19:46:15.657,1,M,49,Instant — Arcane,,,"You may put a creature card from your hand onto the battlefield. That creature gains haste. Sacrifice that creature at the beginning of the next end step.
+<br>Splice onto Arcane 2RR",20.37,26.63,225.0,20.37,,Foil
+134932,The Locust God,The Locust God,https://tcgplayer-cdn.tcgplayer.com/product/134932_200w.jpg,1,1909,https://cpt.tcgcsv.com/G-52,2026-06-11T13:00:48.593,1,M,51,Legendary Creature — God,4,4,"Flying
+<br>Whenever you draw a card, create a 1/1 blue and red Insect creature token with flying and haste.
+<br>2UR: Draw a card, then discard a card.
+<br>When The Locust God dies, return it to its owner's hand at the beginning of the next end step.",161.99,189.99,1690.72,160.73,345.15,Foil
+137121,The Scarab God,The Scarab God,https://tcgplayer-cdn.tcgplayer.com/product/137121_200w.jpg,1,1909,https://cpt.tcgcsv.com/rS62,2024-10-31T15:11:40.567,1,M,53,Legendary Creature — God,5,5,"At the beginning of your upkeep, each opponent loses X life and you scry X, where X is the number of Zombies you control.
+<br>2UB: Exile target creature card from a graveyard. Create a token that's a copy of it, except it's a 4/4 black Zombie.
+<br>When The Scarab God dies, return it to its owner's hand at the beginning of the next end step.",261.06,330.75,1895.97,275.71,299.99,Foil

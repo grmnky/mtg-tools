@@ -1,0 +1,652 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extSubType,extP,extT,extOracleText,extFlavorText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extUPC
+202640,Loopy Lobster,Loopy Lobster,https://tcgplayer-cdn.tcgplayer.com/product/202640_200w.jpg,1,2570,https://cpt.tcgcsv.com/Q3F2,2020-02-24T21:05:15.783,1,S,Creature — Lobster,?,?,"Four-faced <em>(Whenever this becomes tapped, move it to the next stage, or to stage 1 if it’s at stage 4.)</em>
+<br>Stage 1—(1/4)
+<br>Stage 2—(4/1) Evolve
+<br>Stage 3—(2/4) {U}: Loopy Lobster gets +1/-1 until end of turn.
+<br>Stage 4—(4/4) Vigilance. T: Draw two cards",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.3,0.92,12.93,0.81,0.73,Normal,
+202641,"Louvaq, the Aberrant",Louvaq the Aberrant,https://tcgplayer-cdn.tcgplayer.com/product/202641_200w.jpg,1,2570,https://cpt.tcgcsv.com/R3F2,2019-11-12T16:02:08.207,1,S,Legendary Creature — Mutant,3,4,"Protection from modified creatures<em> (Modified creatures have a power, toughness, or ability different than their printed versions.)</em>
+<br>At the beginning of each player’s end step, you may put a +1/+1 counter on target creature that player controls.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.74,1.0,39.99,0.75,,Normal,
+202642,Mana Abundance,Mana Abundance,https://tcgplayer-cdn.tcgplayer.com/product/202642_200w.jpg,1,2570,https://cpt.tcgcsv.com/S3F2,2019-11-12T16:05:38.23,1,S,World Enchantment,,,"If a player would add mana, instead all players add that mana.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.47,0.56,7.72,0.49,,Normal,
+202643,Maro's Gone Nuts,Maros Gone Nuts,https://tcgplayer-cdn.tcgplayer.com/product/202643_200w.jpg,1,2570,https://cpt.tcgcsv.com/T3F2,2020-02-24T21:05:38.967,1,S,Enchantment,,,Double any effect that doubles.<em> (It quadruples.)</em>,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.28,0.62,10.88,0.56,,Normal,
+202644,Mystery Booster - Booster Pack [Convention Edition] (2019),Mystery Booster Booster Pack Convention Edition 2019,https://tcgplayer-cdn.tcgplayer.com/product/202644_200w.jpg,1,2570,https://cpt.tcgcsv.com/V3F2,2023-12-14T14:08:26.03,1,,,,,"<strong><em>Please note that this is the original 2019 Edition available at MagicFests and conventions through 2019 - 2020, beginning at MagicFest Richmond November 2019. The 2019 Edition is identifiable because it has a NOT FOR RESALE label on the back of the back, and does not have a 2021 copyright date.</em></strong>
+<br>Each convention-exclusive Mystery Booster pack will contain fifteen cards: fourteen from the gigantically awesome main set (containing 1,694 reprinted cards with a unique Planeswalker symbol in the lower left of the card), and one Research and Development Playtest card. Please keep in mind that all Playtest cards will have the following warning on them: <strong><em>TEST CARD - Not for Constructed Play</em></strong>.",,23.42,32.0,39.93,23.42,,Normal,
+202645,Memory Bank,Memory Bank,https://tcgplayer-cdn.tcgplayer.com/product/202645_200w.jpg,1,2570,https://cpt.tcgcsv.com/W3F2,2019-11-12T16:05:27.843,1,S,Sorcery,,,"Draw a card.
+<br>Bank <em>(If you cast Memory Bank from your hand, exile it until the end of the match. You may cast it from exile during another game this match. It still counts towards your deck minimum.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.25,0.47,31.53,0.34,,Normal,
+202646,Metagamer,Metagamer,https://tcgplayer-cdn.tcgplayer.com/product/202646_200w.jpg,1,2570,https://cpt.tcgcsv.com/X3F2,2019-11-12T16:08:38.19,1,S,Creature — Human Advisor,2,2,Cards in the winning deck(s) of the latest Mythic Championship cost 1 more to cast.,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.46,30.0,0.24,0.15,Normal,
+202648,Mirrored Lotus,Mirrored Lotus,https://tcgplayer-cdn.tcgplayer.com/product/202648_200w.jpg,1,2570,https://cpt.tcgcsv.com/-3F2,2020-08-12T18:59:07.257,1,S,Artifact,,,"Reflect 0 <em>(As this enters the battlefield, each opponent may pay 0. If they do, they create a token copy of this except it lacks this ability.)</em>
+<br>T, Exile Mirrored Lotus: Add three mana of any one color.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,4.99,13.39,36.9,6.13,,Normal,
+202649,Noxious Bayou,Noxious Bayou,https://tcgplayer-cdn.tcgplayer.com/product/202649_200w.jpg,1,2570,https://cpt.tcgcsv.com/_3F2,2020-02-24T21:06:03.82,1,S,Land,,,T: Add B or G. You get a poison counter.,<strong><em>TEST CARD - Not for constructed play.</em></strong>,1.0,2.29,90.0,2.21,2.1,Normal,
+202650,One With Death,One With Death,https://tcgplayer-cdn.tcgplayer.com/product/202650_200w.jpg,1,2570,https://cpt.tcgcsv.com/05F2,2020-02-24T21:06:27.087,1,S,Instant,,,You lose the game.,<strong><em>TEST CARD - Not for constructed play.</em></strong>,3.61,4.79,27.91,4.23,4.96,Normal,
+202651,Patient Turtle,Patient Turtle,https://tcgplayer-cdn.tcgplayer.com/product/202651_200w.jpg,1,2570,https://cpt.tcgcsv.com/25F2,2019-11-12T16:16:42.253,1,S,Creature — Turtle,3,3,CARDNAME enters the battlefield with two +1/+1 counters on it if you didn’t go first this game.,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.75,1.0,6.5,0.84,,Normal,
+202652,Personal Decoy,Personal Decoy,https://tcgplayer-cdn.tcgplayer.com/product/202652_200w.jpg,1,2570,https://cpt.tcgcsv.com/35F2,2024-02-15T09:54:00.06,1,S,Creature — Duck,,,"CARDNAME enters the battlefield with a number of loyalty counters on it equal to your life total. If it would leave the battlefield, exile it instead of putting it anywhere else. You can’t be attacked.
+<br>+1: You gain 1 life.
+<br>-4: Draw a card.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,2.5,3.69,48.0,3.15,,Normal,
+202653,Pick Your Poison,Pick Your Poison,https://tcgplayer-cdn.tcgplayer.com/product/202653_200w.jpg,1,2570,https://cpt.tcgcsv.com/55F2,2019-11-13T15:03:28.87,1,S,Sorcery,,,"Choose any number of modes that total exactly 4. You may choose the same mode more than once.
+<br>[1] Put a +1/+1 counter on target creature.
+<br>[2] Create a 1/1 black Snake creature token with deathtouch.
+<br>[4] All creatures get -2/-2 until end of turn.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.3,0.7,7.17,0.7,0.7,Normal,
+202654,Pithing Spyglass,Pithing Spyglass,https://tcgplayer-cdn.tcgplayer.com/product/202654_200w.jpg,1,2570,https://cpt.tcgcsv.com/65F2,2019-11-12T16:22:16.25,1,S,Artifact,,,"As CARDNAME enters the battlefield, name a keyword ability or ability word.
+<br>All cards in all zones lose that keyword ability or ability word and all text tied to that ability.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.41,0.73,7.17,0.56,0.41,Normal,
+202655,Plane-Merge Elf,Plane Merge Elf,https://tcgplayer-cdn.tcgplayer.com/product/202655_200w.jpg,1,2570,https://cpt.tcgcsv.com/75F2,2019-11-12T16:25:25.137,1,S,Creature — Elf Warrior,3,3,"<em>Landship</em> — At the beginning of your upkeep, you may look at the top card of your library. If it’s a land, you may reveal it. If you do, create a 1/1 green Elf Warrior creature token.
+<br><em>Kinfall</em> — Whenever a creature enters the battlefield under your control, if it shares a creature type with CARDNAME, creatures you control get +1/+1 until end of turn.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.76,1.13,9.4,1.02,,Normal,
+202656,Planequake,Planequake,https://tcgplayer-cdn.tcgplayer.com/product/202656_200w.jpg,1,2570,https://cpt.tcgcsv.com/85F2,2019-11-12T16:27:31.357,1,S,Sorcery,,,"CARDNAME deals X damage to each creature without flying and to each planeswalker. If X is 10 or more, open the “Uncovered Cavern” plot booster.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,24.99,29.98,99.99,17.39,27.69,Normal,
+202657,Puresteel Angel,Puresteel Angel,https://tcgplayer-cdn.tcgplayer.com/product/202657_200w.jpg,1,2570,https://cpt.tcgcsv.com/95F2,2019-11-12T16:31:50.19,1,S,Artifact Creature — Angel,4,4,"Flying, indestructible
+<br>When CARDNAME enters the battlefield, exile all artifacts that aren’t colorless.
+<br>Whenever CARDNAME deals combat damage to a player, you get an emblem with “If you would lose the game, instead your life total becomes 20, shuffle your graveyard into your library, you lose all poison counters, and you lose this emblem.”",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.24,0.51,49.0,0.51,0.39,Normal,
+202658,Queue of Beetles,Queue of Beetles,https://tcgplayer-cdn.tcgplayer.com/product/202658_200w.jpg,1,2570,https://cpt.tcgcsv.com/b5F2,2024-07-10T18:03:16.017,1,S,Creature — Insect,3,3,"Haste
+<br>The stack is now first in, first out instead of last in, first out. <em>(The first spell or ability on the stack is the first one to resolve.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.42,0.57,4.19,0.45,,Normal,
+202659,"Abian, Luvion Usurper",Abian Luvion Usurper,https://tcgplayer-cdn.tcgplayer.com/product/202659_200w.jpg,1,2570,https://cpt.tcgcsv.com/c5F2,2026-03-31T18:36:22.127,1,S,Legendary Planeswalker — Abian,,,"CARDNAME enters the battlefield, you become Abian. <em>(Your life total becomes equal to their loyalty. You can activate the loyalty abilities by spending or gaining life.)</em>
+<br>
++3: Discard your hand, then draw cards equal to the greatest power among creatures you control.
+<br>
++1: Create a 3/2 red and green Spirit creature token.
+<br>
+-X: You deal X damage to any target.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.75,1.13,100.0,0.9,1.89,Normal,
+202660,Ral's Vanguard,Rals Vanguard,https://tcgplayer-cdn.tcgplayer.com/product/202660_200w.jpg,1,2570,https://cpt.tcgcsv.com/d5F2,2019-11-13T15:06:26.457,1,S,Vanguard,,,"Requirement — Your starting deck contains only instant, sorcery, and land cards.
+<br>Starting hand size +1     Starting life total -5
+<br>If an instant or sorcery spell you cast would cause you to draw one or more cards, draw an additional card. If an instant or sorcery spell you cast would deal damage to a permanent or player, it deals 1 additional damage to that permanent or player.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.31,0.81,12.9,0.57,0.55,Normal,
+202661,Aggressive Crag,Aggressive Crag,https://tcgplayer-cdn.tcgplayer.com/product/202661_200w.jpg,1,2570,https://cpt.tcgcsv.com/f5F2,2019-11-12T16:38:13.577,1,S,Land,,,"At the beginning of your combat step, tap CARDNAME.
+<br>
+T: Add R or W.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.48,0.89,7.17,0.71,0.89,Normal,
+202662,Recycla-bird,Recycla bird,https://tcgplayer-cdn.tcgplayer.com/product/202662_200w.jpg,1,2570,https://cpt.tcgcsv.com/g5F2,2024-08-12T20:15:21.38,1,S,Creature — Bird,1,1,"Flying
+<br>When CARDNAME dies, put a flying counter on target creature you control.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.5,0.96,11.88,0.87,0.99,Normal,
+202663,A Good Thing,A Good Thing,https://tcgplayer-cdn.tcgplayer.com/product/202663_200w.jpg,1,2570,https://cpt.tcgcsv.com/h5F2,2026-01-14T05:10:53.11,1,S,Enchantment,,,"Spells and abilities you control can’t destroy, exile, target, or cause you to sacrifice CARDNAME.
+<br>
+At the beginning of your upkeep, double your life total. Then, if you have 1,000 or more life, you lose the game.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.56,1.13,7.17,1.03,0.96,Normal,
+202664,Animate Spell,Animate Spell,https://tcgplayer-cdn.tcgplayer.com/product/202664_200w.jpg,1,2570,https://cpt.tcgcsv.com/j5F2,2019-11-12T17:04:52.04,1,S,Enchantment — Aura,,,"Flash
+<br>
+Enchant instant or sorcery spell on the stack
+<br>
+When CARDNAME becomes attached to an instant or sorcery, put that card onto the battlefield under its owner’s control. It’s a creature in addition to its other types with power and toughness each equal to its converted mana cost.
+<br>
+When CARDNAME leaves the battlefield, enchanted card’s owner sacrifices it unless they cast it.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.66,1.03,18.6,1.03,,Normal,
+202665,Red Herring,Red Herring,https://tcgplayer-cdn.tcgplayer.com/product/202665_200w.jpg,1,2570,https://cpt.tcgcsv.com/k5F2,2022-08-29T22:23:31.287,1,S,Creature — Fish,2,2,"1U: Exchange CARDNAME from your hand with a permanent you control on the battlefield or a spell you control on the stack. If that permanent or spell was the target of a spell or ability, change that target to Red Herring.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.4,1.06,12.5,0.55,,Normal,
+202666,Rift,Rift,https://tcgplayer-cdn.tcgplayer.com/product/202666_200w.jpg,1,2570,https://cpt.tcgcsv.com/l5F2,2023-04-21T18:44:14.953,1,S,Legendary Land,,,"Before drawing your hand, you may start the game with CARDNAME in your opening hand. If you do, draw one fewer card. <em>(Mulligans continue as normal.)</em>
+<br>Rift enters the battlefield tapped.
+<br>T: Add C.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,1.14,1.71,16.43,1.48,1.55,Normal,
+202667,Banding Sliver,Banding Sliver,https://tcgplayer-cdn.tcgplayer.com/product/202667_200w.jpg,1,2570,https://cpt.tcgcsv.com/m5F2,2023-06-18T13:36:27.27,1,S,Creature — Sliver,3,3,"All Slivers have banding. <em>(Any creatures with banding, and up to one without, can attack in a band. Bands are blocked as a group. If any creatures with banding you control are blocking or being blocked by a creature, you divide that creature’s combat damage, not its controller, among any of the creatures it’s being blocked by or is blocking.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,10.0,14.87,70.0,13.4,14.77,Normal,
+202668,"Ruff, Underdog Champ",Ruff Underdog Champ,https://tcgplayer-cdn.tcgplayer.com/product/202668_200w.jpg,1,2570,https://cpt.tcgcsv.com/n5F2,2022-08-29T22:23:54.777,1,S,Legendary Creature — Dog Soldier,3,2,"All Hounds are Dogs. <em>(We’ll errata this to be true.)</em>
+<br>First strike, lifelink
+<br>Underdog — If you’ve lost a game this match, CARDNAME and other Dogs you control get +1/+1.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.32,0.75,49.9,0.34,,Normal,
+202669,Baneslayer Aspirant,Baneslayer Aspirant,https://tcgplayer-cdn.tcgplayer.com/product/202669_200w.jpg,1,2570,https://cpt.tcgcsv.com/p5F2,2019-11-12T16:48:31.983,1,S,Creature — Human Soldier,2,2,"CARDNAME gets +3/+3 and has flying, first strike, and lifelink as long as you have one or more emblems.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.25,0.57,20.0,0.25,0.25,Normal,
+202670,Barry's Land,Barrys Land,https://tcgplayer-cdn.tcgplayer.com/product/202670_200w.jpg,1,2570,https://cpt.tcgcsv.com/q5F2,2020-02-05T17:25:46.13,1,S,Basic Land — Cloud,,,T: Add C,<em><strong>TEST CARD</strong> - Not for constructed play</em>,1.5,4.99,7.91,2.79,,Normal,
+202671,Sarah's Wings,Sarahs Wings,https://tcgplayer-cdn.tcgplayer.com/product/202671_200w.jpg,1,2570,https://cpt.tcgcsv.com/r5F2,2022-08-29T22:23:59.027,1,S,Tribal Instant — Angel,,,Target creature or player gains flying until end of turn. <em>(Players with flying can’t be dealt damage by creatures without flying.)</em>,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.6,1.12,2.49,1.14,,Normal,
+202672,Bear with Set's Mechanic,Bear with Sets Mechanic,https://tcgplayer-cdn.tcgplayer.com/product/202672_200w.jpg,1,2570,https://cpt.tcgcsv.com/s5F2,2019-11-12T16:54:04.813,1,S,Creature — Bear,2,2,"Vigilance
+<br>
+Aggressive <em>(During your turn, there is an additional combat phase after the first, and only creatures with aggressive may attack during it.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.4,1.67,96.95,0.65,0.65,Normal,
+202673,Scaled Destruction,Scaled Destruction,https://tcgplayer-cdn.tcgplayer.com/product/202673_200w.jpg,1,2570,https://cpt.tcgcsv.com/t5F2,2022-08-29T21:14:55.3,1,S,Sorcery,,,"Choose one or more—
+<br>• Destroy all small creatures.
+<br>• Destroy all medium creatures.
+<br>• Destroy all large creatures.
+<br><em>(A small creature has total power and toughness 4 or less, medium is 5-8, and large is 9 or more.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.58,13.99,0.55,,Normal,
+202674,Seasoned Weaponsmith,Seasoned Weaponsmith,https://tcgplayer-cdn.tcgplayer.com/product/202674_200w.jpg,1,2570,https://cpt.tcgcsv.com/v5F2,2022-08-29T22:24:03.373,1,S,Creature — Bird Warrior,5,2,"Tasty <em>(This creature can be attacked directly. If it is attacked, it can’t block creatures that didn’t attack it.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.25,0.58,3.99,0.54,,Normal,
+202675,Bind // Liberate,Bind Liberate,https://tcgplayer-cdn.tcgplayer.com/product/202675_200w.jpg,1,2570,https://cpt.tcgcsv.com/w5F2,2019-11-12T17:01:09.94,1,S,Instant,,,"Counter target activated ability. <em>(Mana abilities can’t be targeted.)</em>
+<br>
+Draw a card.
+<br><br><strong>Liberate</strong> 1W
+Instant
+<br>
+Exile target creature you control. Return that card to the battlefield under its owner’s control at the beginning of the next end step.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.6,0.91,2.79,0.66,,Normal,
+202676,Seek Bolas's Counsel,Seek Bolass Counsel,https://tcgplayer-cdn.tcgplayer.com/product/202676_200w.jpg,1,2570,https://cpt.tcgcsv.com/x5F2,2019-11-13T15:20:09.67,1,S,Sorcery,,,"Choose one at random—
+<br>• You get an emblem with “At the beginning of your upkeep, pay {U}{B}{R}. If you don’t, you lose the game.”
+<br>• Each player discards their hand.
+<br>• Planeswalk to Pools of Becoming.<em> (Once there you can roll the planar die only if you’re playing Planechase.)</em>
+<br>• For each opponent, exile cards from the top of their library until you exile a nonland card. You may cast those cards without paying their mana costs.
+<br>• Destroy all creatures and non-Bolas planeswalkers.
+<br>• You get an emblem with “You can cast nonland cards from your sideboard.”",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.89,1.5,25.76,0.98,,Normal,
+202677,Biting Remark,Biting Remark,https://tcgplayer-cdn.tcgplayer.com/product/202677_200w.jpg,1,2570,https://cpt.tcgcsv.com/z5F2,2020-02-24T20:58:42.69,1,S,Creature — Elemental,3,3,"Scrycast (0) <em>(If you see this card while scrying, you may reveal it and cast it by paying (0).)</em>
+<br>
+Flying",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.25,0.5,2.0,0.36,,Normal,
+202678,Blood Poet,Blood Poet,https://tcgplayer-cdn.tcgplayer.com/product/202678_200w.jpg,1,2570,https://cpt.tcgcsv.com/B5F2,2019-11-12T17:04:58.477,1,S,Creature — Vampire Cleric,3,2,"Spark <em>(Activate spark abilities by spending or giving yourself spark counters. Activate only one spark ability per turn, and only as a sorcery.)</em>
+<br>
++1: CARDNAME gains lifelink until end of turn.
+<br>
+-3: Target opponent discards a card. You gain life equal to its converted mana cost.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.39,0.74,7.99,0.57,0.55,Normal,
+202679,Siege Elemental,Siege Elemental,https://tcgplayer-cdn.tcgplayer.com/product/202679_200w.jpg,1,2570,https://cpt.tcgcsv.com/C5F2,2019-11-12T17:03:58.57,1,S,Creature — Elemental,6,6,"Trample
+<br>Untapped creatures can’t block.
+<br>Tapped creatures can block.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.88,1.02,6.24,0.97,1.0,Normal,
+202680,Bombardment,Bombardment,https://tcgplayer-cdn.tcgplayer.com/product/202680_200w.jpg,1,2570,https://cpt.tcgcsv.com/D5F2,2019-11-12T17:06:52.603,1,S,Sorcery,,,"Until end of turn, cards you own that aren’t on the battlefield lose all card types, costs, names, and abilities and become red sorceries named Missile that cost R with “Missile deals 2 damage to any target.”",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.38,0.97,15.77,0.96,0.38,Normal,
+202681,Slivdrazi Monstrosity,Slivdrazi Monstrosity,https://tcgplayer-cdn.tcgplayer.com/product/202681_200w.jpg,1,2570,https://cpt.tcgcsv.com/F5F2,2026-06-16T03:57:56.987,1,S,Legendary Creature — Sliver Eldrazi,8,8,"Eldrazi you control are Slivers in addition to their other types.
+<br>Slivers you control have devoid and annihilator 1.
+<br>3: Create a 1/1 colorless Eldrazi Sliver creature token. It has “Sacrifice this creature: Add C.”",<strong><em>TEST CARD - Not for constructed play.</em></strong>,38.0,54.84,840.0,54.89,38.93,Normal,
+202682,Bone Rattler,Bone Rattler,https://tcgplayer-cdn.tcgplayer.com/product/202682_200w.jpg,1,2570,https://cpt.tcgcsv.com/G5F2,2019-11-12T17:26:58.96,1,S,Creature — Skeleton,4,4,"When CARDNAME is put into your graveyard from anywhere, exile it. When you do, create four Reassembling Skeleton token cards and put them into your graveyard.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.48,0.85,16.4,0.58,0.99,Normal,
+202683,"Sliv-Mizzet, Hivemind",Sliv Mizzet Hivemind,https://tcgplayer-cdn.tcgplayer.com/product/202683_200w.jpg,1,2570,https://cpt.tcgcsv.com/H5F2,2024-08-17T14:53:16.653,1,S,Legendary Creature — Dragon Sliver,4,4,"Slivers you control have flying and “Whenever you draw a card, this creature deals 1 damage to and target” and “T: Draw a card.”
+
+<br><br>(^17S)180° = (Z->)90°",<strong><em>TEST CARD - Not for constructed play.</em></strong>,17.86,19.0,499.0,18.79,,Normal,
+202684,Bucket List,Bucket List,https://tcgplayer-cdn.tcgplayer.com/product/202684_200w.jpg,1,2570,https://cpt.tcgcsv.com/J5F2,2019-11-12T17:32:26.96,1,S,Enchantment,,,"Whenever you cast a spell of a type showing on CARDNAME, put a counter over that type and draw a card. If all five types on CARDNAME have counters over them, sacrifice it and draw one more card.
+<br>
+[] artifact [] creature [] enchantment [] instant [] sorcery",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.25,0.61,11.94,0.5,0.48,Normal,
+202685,Smelt // Herd // Saw,Smelt Herd Saw,https://tcgplayer-cdn.tcgplayer.com/product/202685_200w.jpg,1,2570,https://cpt.tcgcsv.com/K5F2,2020-02-24T21:06:50.167,1,S,Instant,,,"<strong>Smelt</strong> R
+<br>Destroy target artifact.
+<br>
+<br><strong>Herd</strong> 5G
+<br>Create three 2/2 green Elk creature tokens.
+<br><br>
+<strong>Saw</strong> 1B
+<br>Destroy target creature. Its controller creates two 1/2 red Half creature tokens.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.25,0.5,34.5,0.3,,Normal,
+202686,Buried Ogre,Buried Ogre,https://tcgplayer-cdn.tcgplayer.com/product/202686_200w.jpg,1,2570,https://cpt.tcgcsv.com/L5F2,2019-11-12T18:23:11.483,1,S,Creature — Zombie Ogre,6,4,"You may begin the game with CARDNAME in your graveyard. If you do, you lose 1 life.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.43,0.99,7.17,0.82,0.89,Normal,
+202687,Soulmates,Soulmates,https://tcgplayer-cdn.tcgplayer.com/product/202687_200w.jpg,1,2570,https://cpt.tcgcsv.com/M5F2,2026-03-16T22:33:13.017,1,S,Enchantment — Aura,,,"Enchant two creatures
+<br>Enchanted creatures each get +1/+1 and have hexproof.
+<br>When one of the enchanted creatures dies, destroy the other.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,15.1,35.99,1800.0,17.89,,Normal,
+202688,Spellmorph Raise Dead,Spellmorph Raise Dead,https://tcgplayer-cdn.tcgplayer.com/product/202688_200w.jpg,1,2570,https://cpt.tcgcsv.com/N5F2,2022-11-08T06:04:47.14,1,S,Instant,,,"Return target creature card from your graveyard to your hand.
+<br>Spellmorph B <em>(You may cast this card face down as a 2/2 creature for {3}. Cast it any time for its spellmorph cost.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.27,0.97,3.99,0.37,,Normal,
+202689,Celestine Cave Witch,Celestine Cave Witch,https://tcgplayer-cdn.tcgplayer.com/product/202689_200w.jpg,1,2570,https://cpt.tcgcsv.com/P5F2,2020-02-24T20:59:04.79,1,S,Creature — Human Warlock,2,3,"When CARDNAME enters the battlefield, create two 1/1 black Insect creature tokens.
+<br>
+Whenever CARDNAME attacks, you may sacrifice an Insect. When you do, curse defending player. <em>(Create a black Aura Curse enchantment token that’s attached to that player. It has enchant player and “At the beginning of your upkeep, you lose 1 life.”)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.47,0.8,7.8,0.78,,Normal,
+202690,Squidnapper,Squidnapper,https://tcgplayer-cdn.tcgplayer.com/product/202690_200w.jpg,1,2570,https://cpt.tcgcsv.com/Q5F2,2019-11-13T15:27:50.29,1,S,Creature — Squid Pirate,3,5,"When CARDNAME enters the battlefield, gain control of target creature an opponent controls until CARDNAME leaves the battlefield or that player pays the ransom.
+<br>Ransom—6 and 2 life",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.28,0.62,6.9,0.5,,Normal,
+202691,Stack of Paperwork,Stack of Paperwork,https://tcgplayer-cdn.tcgplayer.com/product/202691_200w.jpg,1,2570,https://cpt.tcgcsv.com/R5F2,2024-02-17T16:16:32.973,1,S,Enchantment,,,"When CARDNAME enters the battlefield, draw a card.
+<br>Combat damage uses the stack. <em>(Combat damage assignment can be responded to before damage is dealt. You know, like it used to.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.38,0.5,2.99,0.42,,Normal,
+202692,Chimney Goyf,Chimney Goyf,https://tcgplayer-cdn.tcgplayer.com/product/202692_200w.jpg,1,2570,https://cpt.tcgcsv.com/S5F2,2024-06-06T16:24:36.317,1,S,Creature — Lhurgoyf Imp,*,*+1,"Flying
+<br>
+CARDNAME’s power is equal to the number of card types among cards in all graveyards and its toughness is equal to that number plus 1.
+<br>
+When CARDNAME dies, target opponent puts a card from their hand on top of their library.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.49,0.9,38.47,0.82,,Normal,
+202693,Start // Fire,Start Fire,https://tcgplayer-cdn.tcgplayer.com/product/202693_200w.jpg,1,2570,https://cpt.tcgcsv.com/T5F2,2020-02-24T21:07:08.757,1,S,Instant,,,"<strong>Start</strong> 2W
+<br>Create two 1/1 white Warrior creature tokens with vigilance.
+<br>
+<br><strong>Fire<strong> 1R
+<br>Fire deals 2 damage divided as you choose among one or two targets.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.21,0.99,5.45,0.38,,Normal,
+202694,Sunimret,Sunimret,https://tcgplayer-cdn.tcgplayer.com/product/202694_200w.jpg,1,2570,https://cpt.tcgcsv.com/V5F2,2020-02-24T21:07:34.803,1,S,Sorcery,,,"Reverse miracle B<em> (If this card is on the bottom of your library as you begin searching it, you may cast it by paying its reverse miracle cost.)</em>
+<br>Exile all creatures.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.49,0.61,4.19,0.55,,Normal,
+202695,Chronobot,Chronobot,https://tcgplayer-cdn.tcgplayer.com/product/202695_200w.jpg,1,2570,https://cpt.tcgcsv.com/W5F2,2019-11-12T17:26:37.57,1,S,Artifact Creature — Construct,2,2,"When CARDNAME enters the battlefield, switch upkeep steps with target opponent for as long as it remains on the battlefield. <em>(You take your upkeep on their turn, and they take their upkeep on your turn.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.2,0.49,34.0,0.35,,Normal,
+202696,Command the Chaff,Command the Chaff,https://tcgplayer-cdn.tcgplayer.com/product/202696_200w.jpg,1,2570,https://cpt.tcgcsv.com/X5F2,2026-06-17T20:32:11.797,1,S,Instant,,,"Look at target opponent’s sideboard. You may cast a card from that sideboard without paying its mana cost.
+<br>
+Exile CARDNAME.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.25,1.22,26.0,1.18,1.13,Normal,
+202697,Swarm of Locus,Swarm of Locus,https://tcgplayer-cdn.tcgplayer.com/product/202697_200w.jpg,1,2570,https://cpt.tcgcsv.com/Z5F2,2022-11-30T16:04:30.827,1,S,Creature — Insect Locus,1,1,"Flying
+<br>Whenever CARDNAME attacks, it gets +1/+0 until end of turn for each Locus you control.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.3,0.71,5.2,0.69,,Normal,
+202698,Taiga Stadium,Taiga Stadium,https://tcgplayer-cdn.tcgplayer.com/product/202698_200w.jpg,1,2570,https://cpt.tcgcsv.com/-5F2,2026-03-25T23:52:10.053,1,S,Land,,,"CARDNAME enters the battlefield tapped unless you control a white, blue, or black permanent.
+<br>T: Add R or G.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,1.1,2.49,37.0,2.02,,Normal,
+202699,Control Win Condition,Control Win Condition,https://tcgplayer-cdn.tcgplayer.com/product/202699_200w.jpg,1,2570,https://cpt.tcgcsv.com/_5F2,2019-11-12T17:29:54.1,1,S,Creature — Whale,*,*,"This spell can’t be countered.
+<br>
+Shroud
+<br>
+CARDNAME’s power and toughness are each equal to the number of turns you’ve taken this game. <em>(If this is in your deck, please keep track of your turns. This means you, Mark.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.5,0.83,1.87,0.62,,Normal,
+202700,The Grand Tour,The Grand Tour,https://tcgplayer-cdn.tcgplayer.com/product/202700_200w.jpg,1,2570,https://cpt.tcgcsv.com/06F2,2026-02-17T14:33:48.533,1,S,Instant,,,"Exile target permanent, then put it into its owner’s hand. That player discards that card, then puts it on top of their library. Then they put it onto the battlefield.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,1.24,1.55,3.99,1.49,,Normal,
+202701,Corrupted Key,Corrupted Key,https://tcgplayer-cdn.tcgplayer.com/product/202701_200w.jpg,1,2570,https://cpt.tcgcsv.com/26F2,2020-02-05T17:25:18.807,1,S,Artifact — Key,,,"As long as CARDNAME is tapped, creatures you control have menace and deathtouch.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.25,0.92,19.46,0.71,0.99,Normal,
+202702,Throat Wolf,Throat Wolf,https://tcgplayer-cdn.tcgplayer.com/product/202702_200w.jpg,1,2570,https://cpt.tcgcsv.com/36F2,2023-11-28T04:36:34.273,1,S,Summon Wolf,3,1,"You may cast CARDNAME during an opponent’s combat phase.
+<br>Firstest strike <em>(This creature deals combat damage to creatures before creatures with first strike.)</em>
+<br>After each opponent’s first combat phase of each turn, there is an additional combat phase. Only CARDNAME can attack during that combat phase.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,1.22,2.23,29.0,1.79,1.23,Normal,
+202703,Tibalt the Chaotic,Tibalt the Chaotic,https://tcgplayer-cdn.tcgplayer.com/product/202703_200w.jpg,1,2570,https://cpt.tcgcsv.com/56F2,2019-11-13T15:27:54.17,1,S,Legendary Planeswalker — Tibalt,,,"+1: Cast a copy of one of the following cards chosen at random—Ignorant Bliss, Crack the Earth, Blazing Volley.
+<br>-3: Cast a copy of one of the following cards chosen at random—Seething Song, Dance with Devils, Flamebreak.
+<br>-6: Cast a copy of one of the following cards chosen at random—Hellion Eruption, Insurrection, Warp World.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,2.79,3.97,220.0,3.11,,Normal,
+202704,Cyclopean Titan,Cyclopean Titan,https://tcgplayer-cdn.tcgplayer.com/product/202704_200w.jpg,1,2570,https://cpt.tcgcsv.com/66F2,2019-11-12T17:36:52.39,1,S,Creature — Zombie Giant,8,4,"When CARDNAME dies, two target lands become Swamps. Exile CARDNAME.
+<br>
+3, T: Tap target creature, then return CARDNAME to its owner’s hand.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.24,0.5,29.99,0.25,,Normal,
+202705,Time Sidewalk,Time Sidewalk,https://tcgplayer-cdn.tcgplayer.com/product/202705_200w.jpg,1,2570,https://cpt.tcgcsv.com/76F2,2024-05-15T13:29:38.317,1,S,Sorcery,,,"Take an extra turn after this one.
+<br>If this card is in your opening hand, you may exile it. If you do, create four Time Walk token cards and shuffle them into your deck.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.5,1.45,109.99,0.88,,Normal,
+202706,Transcantation,Transcantation,https://tcgplayer-cdn.tcgplayer.com/product/202706_200w.jpg,1,2570,https://cpt.tcgcsv.com/86F2,2026-01-28T07:04:25.267,1,S,Instant,,,Target instant or sorcery spell becomes a copy of Lightning Bolt. Its controller may choose new targets for it.,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.51,1.02,8.0,0.87,,Normal,
+202707,Domesticated Mammoth,Domesticated Mammoth,https://tcgplayer-cdn.tcgplayer.com/product/202707_200w.jpg,1,2570,https://cpt.tcgcsv.com/96F2,2020-02-05T17:25:02.143,1,S,Snow Creature — Mammoth,5,4,CARDNAME enters the battlefield with a token copy of Pacifism attached to it.,<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.13,1.31,49.9,0.6,0.75,Normal,
+202708,Trial and Error,Trial and Error,https://tcgplayer-cdn.tcgplayer.com/product/202708_200w.jpg,1,2570,https://cpt.tcgcsv.com/b6F2,2020-12-22T15:17:12.64,1,S,Elemental Instant — Fire,,,"CARDNAME is countered or fizzles, you may copy it and choose new targets for the copy.
+<br>CARDNAME deals 3 damage to any target.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.21,0.61,22.01,0.25,,Normal,
+202709,Domesticated Watercourse,Domesticated Watercourse,https://tcgplayer-cdn.tcgplayer.com/product/202709_200w.jpg,1,2570,https://cpt.tcgcsv.com/c6F2,2026-01-14T05:11:41.107,1,S,Land,,,"CARDNAME enters the battlefield tapped.
+<br>
+T: Add U or B.
+<br>
+U B: Until end of turn, CARDNAME becomes an Equipment artifact with equip 2.
+<br>
+Whenever equipped creature deals combat damage to a player, draw a card.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.81,1.2,15.97,0.98,0.89,Normal,
+202710,Truth or Dare,Truth or Dare,https://tcgplayer-cdn.tcgplayer.com/product/202710_200w.jpg,1,2570,https://cpt.tcgcsv.com/d6F2,2019-11-12T17:43:14.69,1,S,Sorcery,,,"Target opponent chooses one —
+<br>• Truth — That player plays with their hand revealed for the rest of the game.
+<br>• Dare — Mill all but the bottom ten cards of that player’s library. <em>(To mill, put the top card of that library into its owner’s graveyard.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.23,1.44,20.5,1.26,1.02,Normal,
+202711,Do-Over,Do Over,https://tcgplayer-cdn.tcgplayer.com/product/202711_200w.jpg,1,2570,https://cpt.tcgcsv.com/f6F2,2019-11-12T17:44:18.267,1,S,Instant,,,"Restart the turn, except with CARDNAME in exile. <em>(First, return all cards to where they were as the turn began. For information from hidden zones like the hand, reconstruct as best you can, and do the rest at random.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.25,0.78,9.62,0.4,0.4,Normal,
+202712,Underdark Beholder,Underdark Beholder,https://tcgplayer-cdn.tcgplayer.com/product/202712_200w.jpg,1,2570,https://cpt.tcgcsv.com/g6F2,2025-01-22T20:10:31.577,1,S,Creature — Beholder,6,6,"CARDNAME enters the battlefield with ten eyestalk counters on it.
+<br>if CARDNAME would be dealt damage, remove that many eyestalk counters from it instead. If you can’t, sacrifice it.
+<br>Whenever CARDNAME attacks, reveal cards from the top of your library until you reveal an instant, sorcery, or enchantment card with converted mana cost less than the number of eyestalk counters on CARDNAME. You may cast it without paying its mana cost. Shuffle your library.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,1.53,3.27,49.99,1.7,,Normal,
+202713,Enchanted Prairie,Enchanted Prairie,https://tcgplayer-cdn.tcgplayer.com/product/202713_200w.jpg,1,2570,https://cpt.tcgcsv.com/h6F2,2019-11-12T17:52:47.143,1,S,Enchantment Land,,,"CARDNAME enters the battlefield tapped.
+<br>
+T: Add W or U.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.3,0.73,49.99,0.56,,Normal,
+202714,Enchantmentize,Enchantmentize,https://tcgplayer-cdn.tcgplayer.com/product/202714_200w.jpg,1,2570,https://cpt.tcgcsv.com/j6F2,2019-11-12T17:52:43.257,1,S,Enchantment — Aura,,,"Enchant creature or enchantment
+<br>
+Enchanted permanent is an enchantment and loses all other card types. <em>(It still has its abilities, but it’s no longer a creature.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.25,0.72,4.69,0.5,,Normal,
+202715,Unicycle,Unicycle,https://tcgplayer-cdn.tcgplayer.com/product/202715_200w.jpg,1,2570,https://cpt.tcgcsv.com/k6F2,2019-11-13T15:27:57.467,1,S,Artifact — Equipment Vehichle,3,1,"First strike, haste
+<br>Equipped creature has first strike and haste.
+<br>Equip 1
+<br>Crew 1",<strong><em>TEST CARD - Not for constructed play.</em></strong>,1.49,2.88,6.0,2.88,,Normal,
+202716,Enroll in the Coalition,Enroll in the Coalition,https://tcgplayer-cdn.tcgplayer.com/product/202716_200w.jpg,1,2570,https://cpt.tcgcsv.com/l6F2,2020-02-24T21:00:28.033,1,S,Enchantment,,,"You are a Flagbearer.
+<br>
+While choosing targets as part of casting a spell or activating an ability, your opponents must choose at least one Flagbearer if able.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.44,0.55,11.93,0.45,0.47,Normal,
+202717,"Vazal, the Compleat",Vazal the Compleat,https://tcgplayer-cdn.tcgplayer.com/product/202717_200w.jpg,1,2570,https://cpt.tcgcsv.com/m6F2,2021-06-28T16:06:51.473,1,S,Legendary Artifact Creature — Phyrexian,7,7,"Megalegendary<em> (Your deck can have only one copy of this card.)</em>
+<br>Vigilance, trample
+<br>CARDNAME has the activated abilities of all other permanents on the battlefield.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.84,1.58,75.0,1.58,1.64,Normal,
+202718,Everlasting Lich,Everlasting Lich,https://tcgplayer-cdn.tcgplayer.com/product/202718_200w.jpg,1,2570,https://cpt.tcgcsv.com/n6F2,2019-11-12T17:52:36.34,1,S,Creature — Zombie,4,0,"CARDNAME can’t block.
+<br>
+CARDNAME can’t die. <em>(This creature has indestructible, can’t be sacrificed, and doesn’t go to the graveyard for having 0 toughness.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.98,1.59,34.99,1.28,1.49,Normal,
+202719,Visitor from Planet Q,Visitor from Planet Q,https://tcgplayer-cdn.tcgplayer.com/product/202719_200w.jpg,1,2570,https://cpt.tcgcsv.com/p6F2,2020-02-05T17:24:03.17,1,S,Instant Creature — Alien,0,4,"All creature cards you own with flash are instants in addition to their other types.
+<br>Whenever you cast another spell with two or more card types, you may draw a card, then discard a card.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.25,0.69,15.0,0.33,0.25,Normal,
+202720,Evil Boros Charm,Evil Boros Charm,https://tcgplayer-cdn.tcgplayer.com/product/202720_200w.jpg,1,2570,https://cpt.tcgcsv.com/q6F2,2023-02-13T05:07:57.06,1,S,Instant,,,"Choose one—
+<br>
+• CARDNAME deals 2 damage to any target and you gain 2 life.
+<br>
+• Unblocked attacking creatures get +1/+0 until end of turn.
+<br>
+• Create a 1/1 colorless Spirit creature token with lifelink and haste.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.51,0.85,4.99,0.6,,Normal,
+202721,Experiment Five,Experiment Five,https://tcgplayer-cdn.tcgplayer.com/product/202721_200w.jpg,1,2570,https://cpt.tcgcsv.com/r6F2,2022-10-20T20:57:36.607,1,S,Creature — Bear Snake Mutant,1,1,1 Z: Put a +1/+2 counter on CARDNAME. <em>((Z) is paid with one mana from any source that could produce two or more colors of mana.)</em>,<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.48,0.75,38.0,0.5,0.49,Normal,
+202722,Weaponized Scrap,Weaponized Scrap,https://tcgplayer-cdn.tcgplayer.com/product/202722_200w.jpg,1,2570,https://cpt.tcgcsv.com/s6F2,2019-11-12T18:02:39.29,1,S,Artifact Creature — Construct,7=6,6,"Upgrade<em> (This creature enters the battlefield covering another artifact you control. If it can’t, exile it. Ignore the artifact it’s covering. Anywhere this card goes, cards underneath it also go. It has haste.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.23,0.37,3.79,0.25,,Normal,
+202723,Five Kids in a Trenchcoat,Five Kids in a Trenchcoat,https://tcgplayer-cdn.tcgplayer.com/product/202723_200w.jpg,1,2570,https://cpt.tcgcsv.com/t6F2,2020-02-26T20:13:14.703,1,S,Creature — Human Citizen,1,5,CARDNAME counts as five creatures for spells and effects that count the number of creatures you control.,<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.45,1.07,10.9,0.78,0.85,Normal,
+202724,Waste Land,Waste Land,https://tcgplayer-cdn.tcgplayer.com/product/202724_200w.jpg,1,2570,https://cpt.tcgcsv.com/v6F2,2019-11-13T15:27:59.817,1,S,Land,,,"T: Add C.
+<br>T, Sacrifice CARDNAME: Destroy target nonbasic land. That land’s controller creates a Wastes land token.<em> (It has T: Add C.)",<strong><em>TEST CARD - Not for constructed play.</em></strong>,1.5,2.97,30.0,2.18,,Normal,
+202725,Form of the Mulldrifter,Form of the Mulldrifter,https://tcgplayer-cdn.tcgplayer.com/product/202725_200w.jpg,1,2570,https://cpt.tcgcsv.com/w6F2,2019-11-12T18:04:04.977,1,S,Tribal Enchantment — Elemental,,,"When CARDNAME enters the battlefield, draw two cards.
+<br>
+You may cast creature cards from your hand as though they were the card Mulldrifter. <em>(You can still evoke this way. They’re Mulldrifters.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.9,1.6,35.0,1.2,1.99,Normal,
+202726,Whammy Burn,Whammy Burn,https://tcgplayer-cdn.tcgplayer.com/product/202726_200w.jpg,1,2570,https://cpt.tcgcsv.com/x6F2,2019-11-13T15:28:00.747,1,S,Instant,,,"Shuffle your whammy deck, then reveal cards from the top of your whammy deck until you reveal an Island or choose to stop. Then, if no Islands were revealed this way, CARDNAME deals X damage to any target, where X is the number of cards revealed. <em>(A whammy deck consists of a Plains, Island, Swamp, Mountain, and Forest.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.25,0.4,3.99,0.27,,Normal,
+202727,Frenemy of the Guildpact,Frenemy of the Guildpact,https://tcgplayer-cdn.tcgplayer.com/product/202727_200w.jpg,1,2570,https://cpt.tcgcsv.com/z6F2,2019-11-12T18:06:24.107,1,S,Creature — Spirit,3,2,"Protection from enemy-colored multicolored <em>(This creature can’t be blocked, targeted, dealt damage, enchanted, or equipped by anything that’s two enemy colors, such as blue and green.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.14,0.39,30.5,0.25,,Normal,
+202728,Frogkin Kidnapper,Frogkin Kidnapper,https://tcgplayer-cdn.tcgplayer.com/product/202728_200w.jpg,1,2570,https://cpt.tcgcsv.com/B6F2,2026-01-12T12:33:40.843,1,S,Creature — Frog Rogue,2,1,"When CARDNAME enters the battlefield, target opponent reveals their hand. Choose a nonland card from it. Ransom that card. <em>(Exile it. Its owner may pay (3) at any time to return it to their hand.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,2.0,3.52,15.81,2.19,3.69,Normal,
+202729,Wizened Arbiter,Wizened Arbiter,https://tcgplayer-cdn.tcgplayer.com/product/202729_200w.jpg,1,2570,https://cpt.tcgcsv.com/C6F2,2019-11-12T18:08:47.237,1,S,Creature — Human Soldier Wizard,2,1,"When CARDNAME enters the battlefield, you may reveal a white card you own from outside the game. If you do, exchange that card with a card in your hand.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.59,0.99,8.35,0.68,0.67,Normal,
+202730,Frontier Explorer,Frontier Explorer,https://tcgplayer-cdn.tcgplayer.com/product/202730_200w.jpg,1,2570,https://cpt.tcgcsv.com/D6F2,2019-11-13T14:59:37.17,1,S,Creature — Cat Scout,2,1,"3, T: Until end of turn, you may play one basic Plains card from outside the game.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,1.12,1.54,12.72,1.31,,Normal,
+202731,Wrath of Sod,Wrath of Sod,https://tcgplayer-cdn.tcgplayer.com/product/202731_200w.jpg,1,2570,https://cpt.tcgcsv.com/F6F2,2019-11-12T18:11:20.713,1,S,Sorcery,,,Put a manabond counter on all creatures. <em>(They lose all other abilities and become lands with “T: Add one mana of this card’s color.”)</em>,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.37,0.75,38.0,0.42,0.74,Normal,
+202732,Generated Horizons,Generated Horizons,https://tcgplayer-cdn.tcgplayer.com/product/202732_200w.jpg,1,2570,https://cpt.tcgcsv.com/G6F2,2019-11-12T18:24:57.023,1,S,Enchantment,,,"At the beginning of your upkeep, create a Forest land token.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,1.63,2.34,49.9,1.82,1.69,Normal,
+202733,Xyru Specter,Xyru Specter,https://tcgplayer-cdn.tcgplayer.com/product/202733_200w.jpg,1,2570,https://cpt.tcgcsv.com/H6F2,2019-11-13T15:28:24.537,1,S,Summon Specter,2,2,"Flying
+<br>Whenever CARDNAME deals damage to an opponent, that player discards a card unless they challenge you. If challenged, and you show them two black cards in your hand, they must discard two cards.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.39,0.51,9.99,0.45,,Normal,
+202734,Yawgmoth's Testament,Yawgmoths Testament,https://tcgplayer-cdn.tcgplayer.com/product/202734_200w.jpg,1,2570,https://cpt.tcgcsv.com/J6F2,2019-11-13T15:28:32.333,1,S,Sorcery,,,"Until end of turn, you may play face-up cards you own from exile.
+<br>If a card would be put into your graveyard or exile from anywhere this turn, put it on the bottom of your library instead.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.71,1.43,69.99,0.71,,Normal,
+202735,Geometric Weird,Geometric Weird,https://tcgplayer-cdn.tcgplayer.com/product/202735_200w.jpg,1,2570,https://cpt.tcgcsv.com/K6F2,2020-01-06T21:03:24.47,1,S,Creature — Weird,1,1,"At the beginning of each end step, you may have CARDNAME’s base power and toughness each become equal to the greatest number of spells and abilities from different sources that were on the stack simultaneously that turn.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.49,1.94,10.33,1.89,2.09,Normal,
+202736,Gold Mine,Gold Mine,https://tcgplayer-cdn.tcgplayer.com/product/202736_200w.jpg,1,2570,https://cpt.tcgcsv.com/L6F2,2019-11-12T18:29:03.323,1,S,Land,,,"T: Add C.
+<br>
+Legacy — T, Mark one of CARDNAME’s unmarked nodes: Add one mana of any color.
+<br>
+[], [], [], [], []",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.86,1.0,96.94,0.93,1.0,Normal,
+202737,You're In Command,Youre In Command,https://tcgplayer-cdn.tcgplayer.com/product/202737_200w.jpg,1,2570,https://cpt.tcgcsv.com/M6F2,2023-11-13T11:10:51.31,1,S,Sorcery,,,Choose target creature you own and control. That creature becomes your commander. Any other commanders you have are no longer your commander.<em> (That creature starts with a commander tax of 0.)</em>,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.67,0.9,4.91,0.83,,Normal,
+202738,"Zyym, Mesmeric Lord",Zyym Mesmeric Lord,https://tcgplayer-cdn.tcgplayer.com/product/202738_200w.jpg,1,2570,https://cpt.tcgcsv.com/N6F2,2019-11-12T18:18:09.737,1,S,Legendary Creature — Vampire Wizard,3,4,"Flying, deathtouch
+<br>When CARDNAME enters the battlefield, target opponent chooses an order for the cards in their hand, then reveals them one by one until you say stop. That player then discards the most recently revealed card.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.94,1.12,7.69,1.02,0.94,Normal,
+202739,Golgari Death Swarm,Golgari Death Swarm,https://tcgplayer-cdn.tcgplayer.com/product/202739_200w.jpg,1,2570,https://cpt.tcgcsv.com/P6F2,2023-01-08T15:52:54.41,1,S,Creature — Bat Fungus Horror,4,4,"Flying, vigilance",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.49,0.63,9.99,0.56,0.73,Normal,
+202740,Gorilla Tactics,Gorilla Tactics,https://tcgplayer-cdn.tcgplayer.com/product/202740_200w.jpg,1,2570,https://cpt.tcgcsv.com/Q6F2,2019-11-13T14:59:37.98,1,S,Instant,,,"Create a 2/2 green Gorilla creature token.
+<br>
+When a spell or ability an opponent controls causes you to discard CARDNAME, create two 2/2 green Gorilla creature tokens.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.3,0.65,3.59,0.59,,Normal,
+202741,Graveyard Dig,Graveyard Dig,https://tcgplayer-cdn.tcgplayer.com/product/202741_200w.jpg,1,2570,https://cpt.tcgcsv.com/R6F2,2019-11-13T14:59:38.913,1,S,Sorcery,,,"Return up to two target [black or green] creature cards from your graveyard to your hand.
+<br>
+You may cast this spell for 2 (B/G)(B/G). If you do, ignore the bracketed text.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.29,0.5,8.83,0.37,0.29,Normal,
+202742,Growth Charm,Growth Charm,https://tcgplayer-cdn.tcgplayer.com/product/202742_200w.jpg,1,2570,https://cpt.tcgcsv.com/S6F2,2022-11-25T13:17:44.77,1,S,Instant,,,"Choose one—
+<br>
+• Rampant Growth
+<br>
+• Giant Growth
+<br>
+• Regrowth",<em><strong>TEST CARD</strong> - Not for constructed play</em>,1.36,1.94,9.62,1.88,1.36,Normal,
+202743,Gunk Slug,Gunk Slug,https://tcgplayer-cdn.tcgplayer.com/product/202743_200w.jpg,1,2570,https://cpt.tcgcsv.com/T6F2,2020-02-24T21:03:02.41,1,S,Creature — Slug,2,3,"When CARDNAME enters the battlefield, create three Gunk token cards and shuffle them into target opponent’s library. <em>(Gunk is a colorless sorcery card with no mana cost that has cycling (4).)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.38,0.6,38.9,0.41,,Normal,
+202744,High Troller,High Troller,https://tcgplayer-cdn.tcgplayer.com/product/202744_200w.jpg,1,2570,https://cpt.tcgcsv.com/V6F2,2019-11-13T14:59:40.667,1,S,Creature — Troll Shaman,4,1,All targeted spells and abilities cost (2) less and have their targets chosen randomly.,<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.15,0.63,5.19,0.41,,Normal,
+202745,"Khod, Etlan Shiis Envoy",Khod Etlan Shiis Envoy,https://tcgplayer-cdn.tcgplayer.com/product/202745_200w.jpg,1,2570,https://cpt.tcgcsv.com/W6F2,2021-10-19T12:40:18.28,1,S,Legendary Creature — Homarid Warrior,2,3,"All lands are Islands in addition to their other types.
+<br>Other Homarids, Camarids, Cephalids, Nautilids, and Merfolk you control get +1/+1.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.39,0.69,24.98,0.45,0.46,Normal,
+202746,How to Keep an Izzet Mage Busy,How to Keep an Izzet Mage Busy,https://tcgplayer-cdn.tcgplayer.com/product/202746_200w.jpg,1,2570,https://cpt.tcgcsv.com/X6F2,2019-11-13T14:59:41.53,1,S,Sorcery,,,Return CARDNAME to its owner’s hand.,<em><strong>TEST CARD</strong> - Not for constructed play</em>,1.25,1.84,19.99,,1.5,Normal,
+202747,"Kaya, Ghost Haunter",Kaya Ghost Haunter,https://tcgplayer-cdn.tcgplayer.com/product/202747_200w.jpg,1,2570,https://cpt.tcgcsv.com/Z6F2,2019-11-13T14:59:44.137,1,S,Legendary Planeswalker — Kaya,,,"0: Exile CARDNAME haunting target creature for as long as that creature remains on the battlefield.
+<br>-1: You get an emblem with, “At the beginning of your upkeep, this emblem deals 3 damage to the owner of target haunted creature.”
+<br>-2: You get an emblem with, “At the beginning of your upkeep, gain control of target haunted creature for as long as it remains haunted.”",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.23,0.49,18.99,0.42,0.4,Normal,
+202748,Imaginary Friends,Imaginary Friends,https://tcgplayer-cdn.tcgplayer.com/product/202748_200w.jpg,1,2570,https://cpt.tcgcsv.com/-6F2,2020-02-24T21:03:22.78,1,S,Sorcery — Arcane,,,Create three 0/0 white Spirit creature tokens with flying.,<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.4,0.78,17.91,0.73,0.4,Normal,
+202749,Lantern of Undersight,Lantern of Undersight,https://tcgplayer-cdn.tcgplayer.com/product/202749_200w.jpg,1,2570,https://cpt.tcgcsv.com/_6F2,2020-02-24T21:04:35.84,1,S,Artifact,,,You draw cards from the bottom of your library instead of the top of your library.,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.35,0.6,6.46,0.51,,Normal,
+202750,Krosan Adaptation,Krosan Adaptation,https://tcgplayer-cdn.tcgplayer.com/product/202750_200w.jpg,1,2570,https://cpt.tcgcsv.com/07F2,2026-06-02T20:03:26.46,1,S,Enchantment — Aura,,,"Storm <em>(When you cast this spell, copy it for each spell cast before it this turn. You may choose new targets for the copies. The copies enter the battlefield as tokens.)</em>
+<br>Enchanted creature gets +1/+0 and has vigilance.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.3,2.26,7.33,,1.31,Normal,
+202751,Impatient Iguana,Impatient Iguana,https://tcgplayer-cdn.tcgplayer.com/product/202751_200w.jpg,1,2570,https://cpt.tcgcsv.com/27F2,2019-11-13T14:59:43.193,1,S,Creature — Lizard Wizard,2,1,"If CARDNAME is in your opening hand and you’re not the starting player, you may reveal it. If you do, you become the starting player.
+<br>
+Haste",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.75,1.66,19.87,1.3,,Normal,
+202752,Lazier Goblin,Lazier Goblin,https://tcgplayer-cdn.tcgplayer.com/product/202752_200w.jpg,1,2570,https://cpt.tcgcsv.com/37F2,2019-11-12T18:38:25.897,1,S,Creature — Goblin,2,1,"Motivate 3R<em> (This creature can’t attack or block unless you have paid its motivate cost once. Motivate only as a sorcery.)</em>
+<br>When CARDNAME enters the battlefield, it deals 2 damage to any target.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.7,1.03,10.49,0.82,3.79,Normal,
+202753,Largepox,Largepox,https://tcgplayer-cdn.tcgplayer.com/product/202753_200w.jpg,1,2570,https://cpt.tcgcsv.com/57F2,2020-02-24T21:04:54.273,1,S,Sorcery,,,"Each player discards a card, then loses 1 life, then sacrifices an artifact, a creature, an enchantment, a land, a planeswalker, and a tribal permanent, then exiles a card from their graveyard, then puts the top card of their library into their graveyard, then removes a counter from a permanent they control, then gets a poison counter.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.44,0.92,44.5,0.47,0.71,Normal,
+202754,Innocuous Insect,Innocuous Insect,https://tcgplayer-cdn.tcgplayer.com/product/202754_200w.jpg,1,2570,https://cpt.tcgcsv.com/67F2,2024-10-11T07:50:07.063,1,S,Creature — Eldrazi Insect,2,1,"Buyback 1U <em>(You may pay an additional 1U as you cast this spell. If you do, put this card into your hand as it resolves.)</em>
+<br>
+Flash
+<br>
+Flying
+<br>
+When you cast this spell, draw a card.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.5,0.63,26.98,0.6,,Normal,
+202755,Learned Learner,Learned Learner,https://tcgplayer-cdn.tcgplayer.com/product/202755_200w.jpg,1,2570,https://cpt.tcgcsv.com/77F2,2019-11-13T14:59:54.427,1,S,Creature — Cephalid Wizard,0,3,"As long as you have a maximum hand size other than 7, Learned Learner has “T: Draw a card.”",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.16,0.68,20.0,0.26,0.75,Normal,
+202756,Lightning Colt,Lightning Colt,https://tcgplayer-cdn.tcgplayer.com/product/202756_200w.jpg,1,2570,https://cpt.tcgcsv.com/87F2,2019-11-13T14:59:52.787,1,S,Instant Creature — Horse,3,3,"When CARDNAME enters the battlefield, it deals 3 damage to any target.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.26,0.72,32.95,0.64,0.64,Normal,
+202757,Inspirational Antelope,Inspirational Antelope,https://tcgplayer-cdn.tcgplayer.com/product/202757_200w.jpg,1,2570,https://cpt.tcgcsv.com/97F2,2019-11-12T18:41:17.25,1,S,Creature — Antelope,1,3,"<em>Legacy</em> — Before the game starts, choose a keyword or ability word and write it below.
+<br>
+Spells with ________ you cast cost (1) less to cast.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.25,0.5,2.99,0.36,,Normal,
+202758,Interplanar Brushwagg,Interplanar Brushwagg,https://tcgplayer-cdn.tcgplayer.com/product/202758_200w.jpg,1,2570,https://cpt.tcgcsv.com/b7F2,2021-09-27T10:19:14.133,1,S,Creature — Brushwagg,6,4,"Interplanar <em>(This creature enters onto the interplanar beattlefield. Players can’t control creatures on the interplanar battlefield.)</em>
+<br>
+Vigilance, haste
+<br>
+Whenever a player attacks with a creature with power 4 or greater, CARDNAME also attacks the player or planeswalker that creature is attacking.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.31,0.68,11.95,0.56,0.75,Normal,
+202759,Jasconian Isle,Jasconian Isle,https://tcgplayer-cdn.tcgplayer.com/product/202759_200w.jpg,1,2570,https://cpt.tcgcsv.com/c7F2,2019-11-12T18:46:29.87,1,S,Land Creature — Island Fish,3,4,"<em>(CARDNAME isn’t a spell, it’s affected by summoning sickness, it’s blue, and it has “T: Add U.”)</em>
+<br>
+CARDNAME enters the battlefield tapped.
+<br>
+CARDNAME doesn’t untap during your untap step.
+<br>
+At the beginning of your upkeep, you may pay UU. If you do, untap CARDNAME.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.55,0.9,15.2,0.57,,Normal,
+202760,Priority Avenger,Priority Avenger,https://tcgplayer-cdn.tcgplayer.com/product/202760_200w.jpg,1,2570,https://cpt.tcgcsv.com/d7F2,2019-11-13T15:05:39.183,1,S,Creature — Bird Wizard,3,4,"Flying
+<br>
+Players can’t cast instant spells unless a spell or ability is on the stack.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.39,0.58,7.17,0.55,0.39,Normal,
+202761,Problematic Volcano,Problematic Volcano,https://tcgplayer-cdn.tcgplayer.com/product/202761_200w.jpg,1,2570,https://cpt.tcgcsv.com/f7F2,2019-11-13T15:05:40.19,1,S,World Enchantment,,,"When CARDNAME enters the battlefield, it deals 4 damage to any target. Then, starting with you, each player assigns their creatures to the left or right of the volcano. Creatures enter the battlefield to the left or right of the volcano.
+<br>
+Creatures can’t block creatures on the other side of the volcano.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,1.04,1.39,3.99,1.34,,Normal,
+202762,Witty Demon,Witty Demon,https://tcgplayer-cdn.tcgplayer.com/product/202762_200w.jpg,1,2570,https://cpt.tcgcsv.com/g7F2,2026-11-12T17:06:27.19,1,S,Creature — Demon,4,3,"Flying
+<br>When CARDNAME enters the battlefield, if your starting library had at least 13 cards over the minimum, search your library for a card and put that card into your hand, then shuffle your library. Otherwise, Witty Demon deals 4 damage to you.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.5,1.21,19.73,1.06,1.04,Normal,
+217533,Mystery Booster - Booster Box [Convention Edition] (2019),Mystery Booster Booster Box Convention Edition 2019,https://tcgplayer-cdn.tcgplayer.com/product/217533_200w.jpg,1,2570,https://cpt.tcgcsv.com/H0M2,2026-09-14T19:17:25.423,1,,,,,"<strong><em>Please note that this is the original 2019 Edition available at MagicFests and conventions through 2019 - 2020, beginning at MagicFest Richmond November 2019. The 2019 Edition is identifiable because it has both a 2019 copyright date and a NOT FOR RESALE label on the underside of the box.</em></strong>
+<br>Each booster box contains 24 packs. Each convention-exclusive Mystery Booster pack will contain fifteen cards: fourteen from the gigantically awesome main set (containing 1,694 reprinted cards with a unique Planeswalker symbol in the lower left of the card), and one Research and Development Playtest card. Please keep in mind that all Playtest cards will have the following warning on them: <strong><em>TEST CARD - Not for Constructed Play</em></strong>.",,390.0,399.5,469.69,356.05,,Normal,
+246935,Mystery Booster - Booster Box [Convention Edition] (2021),Mystery Booster Booster Box Convention Edition 2021,https://tcgplayer-cdn.tcgplayer.com/product/246935_200w.jpg,1,2570,https://cpt.tcgcsv.com/KN-2,2026-09-14T19:17:12.69,1,,,,,"<strong><em>Please note that this is the 2021 Reprint Edition given to WPN stores in August, 2021. The 2021 Edition is identifiable by a printed label on the underside of the box.</em></strong>
+<br>Each booster box contains 24 Mystery Booster Convention Edition 2021 Booster Packs. Each convention-exclusive Mystery Booster pack will contain fifteen cards: fourteen from the gigantically awesome main set, and one Research and Development Playtest card. Please keep in mind that all Playtest cards will have the following warning on them: <strong><em>TEST CARD - Not for Constructed Play</em></strong>.",,305.0,358.8,500.0,346.27,,Normal,0630509896752
+246936,Mystery Booster - Booster Pack [Convention Edition] (2021),Mystery Booster Booster Pack Convention Edition 2021,https://tcgplayer-cdn.tcgplayer.com/product/246936_200w.jpg,1,2570,https://cpt.tcgcsv.com/LN-2,2021-08-20T19:51:45.54,1,,,,,"<strong><em>Please note that this is the 2021 Reprint Edition given to WPN stores in August, 2021. The 2021 Edition is identifiable by a printed label on the backside of the pack.</em></strong>
+<br>Each convention-exclusive Mystery Booster pack will contain fifteen cards: fourteen from the gigantically awesome main set, and one Research and Development Playtest card. Please keep in mind that all Playtest cards will have the following warning on them: <strong><em>TEST CARD - Not for Constructed Play</em></strong>.",,12.76,17.7,50.0,17.16,,Normal,195166140124
+246937,Recycla-bird (No PW Symbol),Recycla bird No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246937_200w.jpg,1,2570,https://cpt.tcgcsv.com/MN-2,2022-08-29T22:24:08.347,1,S,Creature — Bird,1,1,"Flying
+<br>When CARDNAME dies, put a flying counter on target creature you control.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.4,7.17,0.28,0.25,Normal,
+246938,Red Herring (No PW Symbol),Red Herring No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246938_200w.jpg,1,2570,https://cpt.tcgcsv.com/NN-2,2022-08-29T22:24:12.707,1,S,Creature — Fish,2,2,"1U: Exchange CARDNAME from your hand with a permanent you control on the battlefield or a spell you control on the stack. If that permanent or spell was the target of a spell or ability, change that target to Red Herring.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.4,7.3,0.23,,Normal,
+246939,Rift (No PW Symbol),Rift No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246939_200w.jpg,1,2570,https://cpt.tcgcsv.com/PN-2,2022-08-29T22:24:18.167,1,S,Legendary Land,,,"Before drawing your hand, you may start the game with CARDNAME in your opening hand. If you do, draw one fewer card. <em>(Mulligans continue as normal.)</em>
+<br>Rift enters the battlefield tapped.
+<br>T: Add C.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.2,0.45,9999.0,0.31,0.2,Normal,
+246940,"Ruff, Underdog Champ (No PW Symbol)",Ruff Underdog Champ No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246940_200w.jpg,1,2570,https://cpt.tcgcsv.com/QN-2,2024-08-12T20:15:21.443,1,S,Legendary Creature — Dog Soldier,3,2,"All Hounds are Dogs. <em>(We’ll errata this to be true.)</em>
+<br>First strike, lifelink
+<br>Underdog — If you’ve lost a game this match, CARDNAME and other Dogs you control get +1/+1.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.09,0.43,5.0,0.2,,Normal,
+246941,A Good Thing (No PW Symbol),A Good Thing No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246941_200w.jpg,1,2570,https://cpt.tcgcsv.com/RN-2,2021-08-27T12:58:24.81,1,S,Enchantment,,,"Spells and abilities you control can’t destroy, exile, target, or cause you to sacrifice CARDNAME.
+<br>
+At the beginning of your upkeep, double your life total. Then, if you have 1,000 or more life, you lose the game.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.16,0.43,7.17,0.36,0.4,Normal,
+246942,"Abian, Luvion Usurper (No PW Symbol)",Abian Luvion Usurper No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246942_200w.jpg,1,2570,https://cpt.tcgcsv.com/SN-2,2021-08-27T12:58:25.777,1,S,Legendary Planeswalker — Abian,,,"CARDNAME enters the battlefield, you become Abian. <em>(Your life total becomes equal to their loyalty. You can activate the loyalty abilities by spending or gaining life.)</em>
+<br>
++3: Discard your hand, then draw cards equal to the greatest power among creatures you control.
+<br>
++1: Create a 3/2 red and green Spirit creature token.
+<br>
+-X: You deal X damage to any target.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.19,0.49,27.82,0.33,0.35,Normal,
+246943,Sarah's Wings (No PW Symbol),Sarahs Wings No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246943_200w.jpg,1,2570,https://cpt.tcgcsv.com/TN-2,2022-08-29T22:24:23.25,1,S,Tribal Instant — Angel,,,Target creature or player gains flying until end of turn. <em>(Players with flying can’t be dealt damage by creatures without flying.)</em>,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.4,9999.0,0.3,0.29,Normal,
+246944,Aggressive Crag (No PW Symbol),Aggressive Crag No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246944_200w.jpg,1,2570,https://cpt.tcgcsv.com/VN-2,2021-08-27T12:58:26.603,1,S,Land,,,"At the beginning of your combat step, tap CARDNAME.
+<br>
+T: Add R or W.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.25,0.42,7.17,0.37,0.36,Normal,
+246945,Scaled Destruction (No PW Symbol),Scaled Destruction No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246945_200w.jpg,1,2570,https://cpt.tcgcsv.com/WN-2,2022-08-29T22:24:37.727,1,S,Sorcery,,,"Choose one or more—
+<br>• Destroy all small creatures.
+<br>• Destroy all medium creatures.
+<br>• Destroy all large creatures.
+<br><em>(A small creature has total power and toughness 4 or less, medium is 5-8, and large is 9 or more.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.23,0.49,7.17,0.31,0.32,Normal,
+246946,Animate Spell (No PW Symbol),Animate Spell No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246946_200w.jpg,1,2570,https://cpt.tcgcsv.com/XN-2,2021-08-27T12:58:27.62,1,S,Enchantment — Aura,,,"Flash
+<br>
+Enchant instant or sorcery spell on the stack
+<br>
+When CARDNAME becomes attached to an instant or sorcery, put that card onto the battlefield under its owner’s control. It’s a creature in addition to its other types with power and toughness each equal to its converted mana cost.
+<br>
+When CARDNAME leaves the battlefield, enchanted card’s owner sacrifices it unless they cast it.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.14,0.38,7.17,0.32,0.27,Normal,
+246947,Banding Sliver (No PW Symbol),Banding Sliver No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246947_200w.jpg,1,2570,https://cpt.tcgcsv.com/ZN-2,2024-12-16T18:14:14.473,1,S,Creature — Sliver,3,3,"All Slivers have banding. <em>(Any creatures with banding, and up to one without, can attack in a band. Bands are blocked as a group. If any creatures with banding you control are blocking or being blocked by a creature, you divide that creature’s combat damage, not its controller, among any of the creatures it’s being blocked by or is blocking.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.83,2.07,16.4,2.07,2.03,Normal,
+246948,Baneslayer Aspirant (No PW Symbol),Baneslayer Aspirant No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246948_200w.jpg,1,2570,https://cpt.tcgcsv.com/-N-2,2021-08-27T12:58:31.343,1,S,Creature — Human Soldier,2,2,"CARDNAME gets +3/+3 and has flying, first strike, and lifelink as long as you have one or more emblems.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.01,0.39,7.17,0.22,0.21,Normal,
+246949,Seasoned Weaponsmith (No PW Symbol),Seasoned Weaponsmith No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246949_200w.jpg,1,2570,https://cpt.tcgcsv.com/_N-2,2024-08-12T20:15:21.473,1,S,Creature — Bird Warrior,5,2,"Tasty <em>(This creature can be attacked directly. If it is attacked, it can’t block creatures that didn’t attack it.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.12,0.39,9999.0,0.22,0.15,Normal,
+246950,Seek Bolas's Counsel (No PW Symbol),Seek Bolass Counsel No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246950_200w.jpg,1,2570,https://cpt.tcgcsv.com/0P-2,2022-11-30T12:06:36.177,1,S,Sorcery,,,"Choose one at random—
+<br>• You get an emblem with “At the beginning of your upkeep, pay {U}{B}{R}. If you don’t, you lose the game.”
+<br>• Each player discards their hand.
+<br>• Planeswalk to Pools of Becoming.<em> (Once there you can roll the planar die only if you’re playing Planechase.)</em>
+<br>• For each opponent, exile cards from the top of their library until you exile a nonland card. You may cast those cards without paying their mana costs.
+<br>• Destroy all creatures and non-Bolas planeswalkers.
+<br>• You get an emblem with “You can cast nonland cards from your sideboard.”",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.19,0.48,7.17,0.41,0.4,Normal,
+246951,Siege Elemental (No PW Symbol),Siege Elemental No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246951_200w.jpg,1,2570,https://cpt.tcgcsv.com/2P-2,2021-08-27T16:11:33.38,1,S,Creature — Elemental,6,6,"Trample
+<br>Untapped creatures can’t block.
+<br>Tapped creatures can block.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.46,9999.0,0.34,0.31,Normal,
+246952,"Sliv-Mizzet, Hivemind (No PW Symbol)",Sliv Mizzet Hivemind No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246952_200w.jpg,1,2570,https://cpt.tcgcsv.com/3P-2,2026-06-01T19:00:18.003,1,S,Legendary Creature — Dragon Sliver,4,4,"Slivers you control have flying and “Whenever you draw a card, this creature deals 1 damage to and target” and “T: Draw a card.”
+
+<br><br>(^17S)180° = (Z->)90°",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.89,2.39,169.99,2.34,2.36,Normal,
+246953,Slivdrazi Monstrosity (No PW Symbol),Slivdrazi Monstrosity No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246953_200w.jpg,1,2570,https://cpt.tcgcsv.com/5P-2,2023-12-10T11:15:23.06,1,S,Legendary Creature — Sliver Eldrazi,8,8,"Eldrazi you control are Slivers in addition to their other types.
+<br>Slivers you control have devoid and annihilator 1.
+<br>3: Create a 1/1 colorless Eldrazi Sliver creature token. It has “Sacrifice this creature: Add C.”",<strong><em>TEST CARD - Not for constructed play.</em></strong>,9.26,13.25,193.4,12.78,12.9,Normal,
+246954,Gorilla Tactics (No PW Symbol),Gorilla Tactics No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246954_200w.jpg,1,2570,https://cpt.tcgcsv.com/6P-2,2024-08-12T20:15:21.52,1,S,Instant,,,"Create a 2/2 green Gorilla creature token.
+<br>
+When a spell or ability an opponent controls causes you to discard CARDNAME, create two 2/2 green Gorilla creature tokens.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.06,0.43,7.17,0.39,0.25,Normal,
+246955,Barry's Land (No PW Symbol),Barrys Land No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246955_200w.jpg,1,2570,https://cpt.tcgcsv.com/7P-2,2021-08-27T12:58:33.097,1,S,Basic Land — Cloud,,,T: Add C,<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.38,0.84,5.0,0.82,,Normal,
+246956,Graveyard Dig (No PW Symbol),Graveyard Dig No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246956_200w.jpg,1,2570,https://cpt.tcgcsv.com/8P-2,2024-08-12T20:15:21.563,1,S,Sorcery,,,"Return up to two target [black or green] creature cards from your graveyard to your hand.
+<br>
+You may cast this spell for 2 (B/G)(B/G). If you do, ignore the bracketed text.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.4,7.3,0.37,0.22,Normal,
+246957,Smelt // Herd // Saw (No PW Symbol),Smelt Herd Saw No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246957_200w.jpg,1,2570,https://cpt.tcgcsv.com/9P-2,2026-04-08T13:36:54.907,1,S,Instant,,,"<strong>Smelt</strong> R
+<br>Destroy target artifact.
+<br>
+<br><strong>Herd</strong> 5G
+<br>Create three 2/2 green Elk creature tokens.
+<br><br>
+<strong>Saw</strong> 1B
+<br>Destroy target creature. Its controller creates two 1/2 red Half creature tokens.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.12,0.45,3.98,0.42,,Normal,
+246958,Bear with Set's Mechanic (No PW Symbol),Bear with Sets Mechanic No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246958_200w.jpg,1,2570,https://cpt.tcgcsv.com/bP-2,2022-05-29T11:44:32.467,1,S,Creature — Bear,2,2,"Vigilance
+<br>
+Aggressive <em>(During your turn, there is an additional combat phase after the first, and only creatures with aggressive may attack during it.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.31,0.59,9999.0,0.48,0.38,Normal,
+246959,Soulmates (No PW Symbol),Soulmates No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246959_200w.jpg,1,2570,https://cpt.tcgcsv.com/cP-2,2021-09-11T13:44:41.667,1,S,Enchantment — Aura,,,"Enchant two creatures
+<br>Enchanted creatures each get +1/+1 and have hexproof.
+<br>When one of the enchanted creatures dies, destroy the other.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.25,0.94,10.0,0.83,0.91,Normal,
+246960,Growth Charm (No PW Symbol),Growth Charm No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246960_200w.jpg,1,2570,https://cpt.tcgcsv.com/dP-2,2026-01-12T12:35:13.747,1,S,Instant,,,"Choose one—
+<br>
+• Rampant Growth
+<br>
+• Giant Growth
+<br>
+• Regrowth",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.47,7.17,0.37,0.37,Normal,
+246961,Gunk Slug (No PW Symbol),Gunk Slug No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246961_200w.jpg,1,2570,https://cpt.tcgcsv.com/fP-2,2021-08-27T15:50:39.75,1,S,Creature — Slug,2,3,"When CARDNAME enters the battlefield, create three Gunk token cards and shuffle them into target opponent’s library. <em>(Gunk is a colorless sorcery card with no mana cost that has cycling (4).)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.4,5.0,0.21,,Normal,
+246962,Spellmorph Raise Dead (No PW Symbol),Spellmorph Raise Dead No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246962_200w.jpg,1,2570,https://cpt.tcgcsv.com/gP-2,2021-08-27T16:11:37.667,1,S,Instant,,,"Return target creature card from your graveyard to your hand.
+<br>Spellmorph B <em>(You may cast this card face down as a 2/2 creature for {3}. Cast it any time for its spellmorph cost.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.4,9999.0,0.28,0.15,Normal,
+246963,Bind // Liberate (No PW Symbol),Bind Liberate No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246963_200w.jpg,1,2570,https://cpt.tcgcsv.com/hP-2,2022-05-23T09:33:53.973,1,S,Instant,,,"Counter target activated ability. <em>(Mana abilities can’t be targeted.)</em>
+<br>
+Draw a card.
+<br><br><strong>Liberate</strong> 1W
+Instant
+<br>
+Exile target creature you control. Return that card to the battlefield under its owner’s control at the beginning of the next end step.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.2,0.49,9.62,0.35,0.42,Normal,
+246964,High Troller (No PW Symbol),High Troller No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246964_200w.jpg,1,2570,https://cpt.tcgcsv.com/jP-2,2025-10-28T05:08:53.707,1,S,Creature — Troll Shaman,4,1,All targeted spells and abilities cost (2) less and have their targets chosen randomly.,<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.08,0.4,9999.0,0.28,0.15,Normal,
+246965,Biting Remark (No PW Symbol),Biting Remark No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246965_200w.jpg,1,2570,https://cpt.tcgcsv.com/kP-2,2024-08-12T20:15:21.673,1,S,Creature — Elemental,3,3,"Scrycast (0) <em>(If you see this card while scrying, you may reveal it and cast it by paying (0).)</em>
+<br>
+Flying",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.4,7.17,0.33,0.25,Normal,
+246966,How to Keep an Izzet Mage Busy (No PW Symbol),How to Keep an Izzet Mage Busy No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246966_200w.jpg,1,2570,https://cpt.tcgcsv.com/lP-2,2021-08-27T15:50:42.08,1,S,Sorcery,,,Return CARDNAME to its owner’s hand.,<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.25,0.47,8.88,0.45,0.44,Normal,
+246967,Imaginary Friends (No PW Symbol),Imaginary Friends No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246967_200w.jpg,1,2570,https://cpt.tcgcsv.com/mP-2,2024-08-12T20:15:21.72,1,S,Sorcery — Arcane,,,Create three 0/0 white Spirit creature tokens with flying.,<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.15,0.47,7.17,0.44,0.24,Normal,
+246968,Squidnapper (No PW Symbol),Squidnapper No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246968_200w.jpg,1,2570,https://cpt.tcgcsv.com/nP-2,2024-08-12T20:15:21.907,1,S,Creature — Squid Pirate,3,5,"When CARDNAME enters the battlefield, gain control of target creature an opponent controls until CARDNAME leaves the battlefield or that player pays the ransom.
+<br>Ransom—6 and 2 life",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.2,0.4,7.17,0.3,0.25,Normal,
+246969,Impatient Iguana (No PW Symbol),Impatient Iguana No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246969_200w.jpg,1,2570,https://cpt.tcgcsv.com/pP-2,2021-08-27T15:50:44.29,1,S,Creature — Lizard Wizard,2,1,"If CARDNAME is in your opening hand and you’re not the starting player, you may reveal it. If you do, you become the starting player.
+<br>
+Haste",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.29,0.5,7.3,0.44,,Normal,
+246970,Stack of Paperwork (No PW Symbol),Stack of Paperwork No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246970_200w.jpg,1,2570,https://cpt.tcgcsv.com/qP-2,2026-03-25T04:16:08.727,1,S,Enchantment,,,"When CARDNAME enters the battlefield, draw a card.
+<br>Combat damage uses the stack. <em>(Combat damage assignment can be responded to before damage is dealt. You know, like it used to.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.11,0.44,9999.0,0.24,0.24,Normal,
+246971,Innocuous Insect (No PW Symbol),Innocuous Insect No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246971_200w.jpg,1,2570,https://cpt.tcgcsv.com/rP-2,2021-08-27T15:50:45.32,1,S,Creature — Eldrazi Insect,2,1,"Buyback 1U <em>(You may pay an additional 1U as you cast this spell. If you do, put this card into your hand as it resolves.)</em>
+<br>
+Flash
+<br>
+Flying
+<br>
+When you cast this spell, draw a card.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.09,0.45,7.17,0.23,0.09,Normal,
+246972,Blood Poet (No PW Symbol),Blood Poet No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246972_200w.jpg,1,2570,https://cpt.tcgcsv.com/sP-2,2021-11-15T06:36:02.18,1,S,Creature — Vampire Cleric,3,2,"Spark <em>(Activate spark abilities by spending or giving yourself spark counters. Activate only one spark ability per turn, and only as a sorcery.)</em>
+<br>
++1: CARDNAME gains lifelink until end of turn.
+<br>
+-3: Target opponent discards a card. You gain life equal to its converted mana cost.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.09,0.4,7.32,0.31,0.16,Normal,
+246973,Inspirational Antelope (No PW Symbol),Inspirational Antelope No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246973_200w.jpg,1,2570,https://cpt.tcgcsv.com/tP-2,2021-08-27T15:50:46.427,1,S,Creature — Antelope,1,3,"<em>Legacy</em> — Before the game starts, choose a keyword or ability word and write it below.
+<br>
+Spells with ________ you cast cost (1) less to cast.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.47,9.28,0.21,0.24,Normal,
+246974,Start // Fire (No PW Symbol),Start Fire No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246974_200w.jpg,1,2570,https://cpt.tcgcsv.com/vP-2,2024-08-12T20:15:21.99,1,S,Instant,,,"<strong>Start</strong> 2W
+<br>Create two 1/1 white Warrior creature tokens with vigilance.
+<br>
+<br><strong>Fire<strong> 1R
+<br>Fire deals 2 damage divided as you choose among one or two targets.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.12,0.45,9999.0,0.45,0.24,Normal,
+246975,Interplanar Brushwagg (No PW Symbol),Interplanar Brushwagg No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246975_200w.jpg,1,2570,https://cpt.tcgcsv.com/wP-2,2021-08-27T15:50:47.593,1,S,Creature — Brushwagg,6,4,"Interplanar <em>(This creature enters onto the interplanar beattlefield. Players can’t control creatures on the interplanar battlefield.)</em>
+<br>
+Vigilance, haste
+<br>
+Whenever a player attacks with a creature with power 4 or greater, CARDNAME also attacks the player or planeswalker that creature is attacking.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.45,7.17,0.39,0.2,Normal,
+246976,Bombardment (No PW Symbol),Bombardment No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246976_200w.jpg,1,2570,https://cpt.tcgcsv.com/xP-2,2024-08-12T20:15:22.223,1,S,Sorcery,,,"Until end of turn, cards you own that aren’t on the battlefield lose all card types, costs, names, and abilities and become red sorceries named Missile that cost R with “Missile deals 2 damage to any target.”",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.15,0.75,3.7,0.94,0.19,Normal,
+246977,Sunimret (No PW Symbol),Sunimret No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246977_200w.jpg,1,2570,https://cpt.tcgcsv.com/zP-2,2021-12-21T16:07:50.707,1,S,Sorcery,,,"Reverse miracle B<em> (If this card is on the bottom of your library as you begin searching it, you may cast it by paying its reverse miracle cost.)</em>
+<br>Exile all creatures.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.4,9999.0,0.26,0.15,Normal,
+246978,Bone Rattler (No PW Symbol),Bone Rattler No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246978_200w.jpg,1,2570,https://cpt.tcgcsv.com/BP-2,2021-08-27T13:00:02.227,1,S,Creature — Skeleton,4,4,"When CARDNAME is put into your graveyard from anywhere, exile it. When you do, create four Reassembling Skeleton token cards and put them into your graveyard.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.15,0.43,7.17,0.35,0.3,Normal,
+246979,Jasconian Isle (No PW Symbol),Jasconian Isle No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246979_200w.jpg,1,2570,https://cpt.tcgcsv.com/CP-2,2026-01-12T12:36:06.67,1,S,Land Creature — Island Fish,3,4,"<em>(CARDNAME isn’t a spell, it’s affected by summoning sickness, it’s blue, and it has “T: Add U.”)</em>
+<br>
+CARDNAME enters the battlefield tapped.
+<br>
+CARDNAME doesn’t untap during your untap step.
+<br>
+At the beginning of your upkeep, you may pay UU. If you do, untap CARDNAME.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.4,7.64,0.36,0.3,Normal,
+246980,Swarm of Locus (No PW Symbol),Swarm of Locus No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246980_200w.jpg,1,2570,https://cpt.tcgcsv.com/DP-2,2022-06-20T05:16:14.283,1,S,Creature — Insect Locus,1,1,"Flying
+<br>Whenever CARDNAME attacks, it gets +1/+0 until end of turn for each Locus you control.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.39,7.17,0.19,0.1,Normal,
+246981,"Kaya, Ghost Haunter (No PW Symbol)",Kaya Ghost Haunter No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246981_200w.jpg,1,2570,https://cpt.tcgcsv.com/FP-2,2026-01-07T23:55:17.41,1,S,Legendary Planeswalker — Kaya,,,"0: Exile CARDNAME haunting target creature for as long as that creature remains on the battlefield.
+<br>-1: You get an emblem with, “At the beginning of your upkeep, this emblem deals 3 damage to the owner of target haunted creature.”
+<br>-2: You get an emblem with, “At the beginning of your upkeep, gain control of target haunted creature for as long as it remains haunted.”",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.01,0.48,7.98,0.39,0.01,Normal,
+246982,Bucket List (No PW Symbol),Bucket List No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246982_200w.jpg,1,2570,https://cpt.tcgcsv.com/GP-2,2021-12-09T19:29:48.763,1,S,Enchantment,,,"Whenever you cast a spell of a type showing on CARDNAME, put a counter over that type and draw a card. If all five types on CARDNAME have counters over them, sacrifice it and draw one more card.
+<br>
+[] artifact [] creature [] enchantment [] instant [] sorcery",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.18,0.4,9999.0,0.3,0.22,Normal,
+246983,"Khod, Etlan Shiis Envoy (No PW Symbol)",Khod Etlan Shiis Envoy No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246983_200w.jpg,1,2570,https://cpt.tcgcsv.com/HP-2,2024-04-29T05:56:01.583,1,S,Legendary Creature — Homarid Warrior,2,3,"All lands are Islands in addition to their other types.
+<br>Other Homarids, Camarids, Cephalids, Nautilids, and Merfolk you control get +1/+1.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.5,7.17,0.43,0.4,Normal,
+246984,Taiga Stadium (No PW Symbol),Taiga Stadium No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246984_200w.jpg,1,2570,https://cpt.tcgcsv.com/JP-2,2022-06-29T15:38:14.267,1,S,Land,,,"CARDNAME enters the battlefield tapped unless you control a white, blue, or black permanent.
+<br>T: Add R or G.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.4,7.17,0.32,0.24,Normal,
+246985,Krosan Adaptation (No PW Symbol),Krosan Adaptation No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246985_200w.jpg,1,2570,https://cpt.tcgcsv.com/KP-2,2026-01-12T12:36:57.053,1,S,Enchantment — Aura,,,"Storm <em>(When you cast this spell, copy it for each spell cast before it this turn. You may choose new targets for the copies. The copies enter the battlefield as tokens.)</em>
+<br>Enchanted creature gets +1/+0 and has vigilance.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.48,7.17,0.42,0.25,Normal,
+246986,Buried Ogre (No PW Symbol),Buried Ogre No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246986_200w.jpg,1,2570,https://cpt.tcgcsv.com/LP-2,2021-08-27T13:00:04.293,1,S,Creature — Zombie Ogre,6,4,"You may begin the game with CARDNAME in your graveyard. If you do, you lose 1 life.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.42,11.97,0.33,0.18,Normal,
+246987,Lantern of Undersight (No PW Symbol),Lantern of Undersight No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246987_200w.jpg,1,2570,https://cpt.tcgcsv.com/MP-2,2021-08-27T16:00:28.817,1,S,Artifact,,,You draw cards from the bottom of your library instead of the top of your library.,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.37,25.28,0.26,0.11,Normal,
+246988,The Grand Tour (No PW Symbol),The Grand Tour No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246988_200w.jpg,1,2570,https://cpt.tcgcsv.com/NP-2,2026-01-28T22:33:21.387,1,S,Instant,,,"Exile target permanent, then put it into its owner’s hand. That player discards that card, then puts it on top of their library. Then they put it onto the battlefield.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.5,9999.0,0.36,0.29,Normal,
+246989,Largepox (No PW Symbol),Largepox No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246989_200w.jpg,1,2570,https://cpt.tcgcsv.com/PP-2,2021-08-27T16:10:51.89,1,S,Sorcery,,,"Each player discards a card, then loses 1 life, then sacrifices an artifact, a creature, an enchantment, a land, a planeswalker, and a tribal permanent, then exiles a card from their graveyard, then puts the top card of their library into their graveyard, then removes a counter from a permanent they control, then gets a poison counter.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.38,7.17,0.32,0.27,Normal,
+246990,Celestine Cave Witch (No PW Symbol),Celestine Cave Witch No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246990_200w.jpg,1,2570,https://cpt.tcgcsv.com/QP-2,2024-08-12T20:15:22.35,1,S,Creature — Human Warlock,2,3,"When CARDNAME enters the battlefield, create two 1/1 black Insect creature tokens.
+<br>
+Whenever CARDNAME attacks, you may sacrifice an Insect. When you do, curse defending player. <em>(Create a black Aura Curse enchantment token that’s attached to that player. It has enchant player and “At the beginning of your upkeep, you lose 1 life.”)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.46,9999.0,0.39,,Normal,
+246991,Throat Wolf (No PW Symbol),Throat Wolf No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246991_200w.jpg,1,2570,https://cpt.tcgcsv.com/RP-2,2024-08-12T20:15:22.423,1,S,Summon Wolf,3,1,"You may cast CARDNAME during an opponent’s combat phase.
+<br>Firstest strike <em>(This creature deals combat damage to creatures before creatures with first strike.)</em>
+<br>After each opponent’s first combat phase of each turn, there is an additional combat phase. Only CARDNAME can attack during that combat phase.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.2,0.42,9999.0,0.35,0.25,Normal,
+246992,Lazier Goblin (No PW Symbol),Lazier Goblin No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246992_200w.jpg,1,2570,https://cpt.tcgcsv.com/SP-2,2026-01-12T12:37:39.37,1,S,Creature — Goblin,2,1,"Motivate 3R<em> (This creature can’t attack or block unless you have paid its motivate cost once. Motivate only as a sorcery.)</em>
+<br>When CARDNAME enters the battlefield, it deals 2 damage to any target.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.43,7.17,0.39,0.14,Normal,
+246993,Learned Learner (No PW Symbol),Learned Learner No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246993_200w.jpg,1,2570,https://cpt.tcgcsv.com/TP-2,2021-08-27T16:10:54.217,1,S,Creature — Cephalid Wizard,0,3,"As long as you have a maximum hand size other than 7, Learned Learner has “T: Draw a card.”",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.07,0.35,9999.0,0.19,0.1,Normal,
+246994,Chimney Goyf (No PW Symbol),Chimney Goyf No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246994_200w.jpg,1,2570,https://cpt.tcgcsv.com/VP-2,2021-08-27T13:00:06.427,1,S,Creature — Lhurgoyf Imp,*,*+1,"Flying
+<br>
+CARDNAME’s power is equal to the number of card types among cards in all graveyards and its toughness is equal to that number plus 1.
+<br>
+When CARDNAME dies, target opponent puts a card from their hand on top of their library.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.05,0.42,9999.0,0.32,0.25,Normal,
+246995,Tibalt the Chaotic (No PW Symbol),Tibalt the Chaotic No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246995_200w.jpg,1,2570,https://cpt.tcgcsv.com/WP-2,2022-12-31T16:57:18.927,1,S,Legendary Planeswalker — Tibalt,,,"+1: Cast a copy of one of the following cards chosen at random—Ignorant Bliss, Crack the Earth, Blazing Volley.
+<br>-3: Cast a copy of one of the following cards chosen at random—Seething Song, Dance with Devils, Flamebreak.
+<br>-6: Cast a copy of one of the following cards chosen at random—Hellion Eruption, Insurrection, Warp World.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.5,9999.0,0.38,0.25,Normal,
+246996,Chronobot (No PW Symbol),Chronobot No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246996_200w.jpg,1,2570,https://cpt.tcgcsv.com/XP-2,2021-08-27T13:00:07.513,1,S,Artifact Creature — Construct,2,2,"When CARDNAME enters the battlefield, switch upkeep steps with target opponent for as long as it remains on the battlefield. <em>(You take your upkeep on their turn, and they take their upkeep on your turn.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.08,0.4,9999.0,0.17,0.08,Normal,
+246997,Lightning Colt (No PW Symbol),Lightning Colt No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246997_200w.jpg,1,2570,https://cpt.tcgcsv.com/ZP-2,2022-07-20T16:53:33.627,1,S,Instant Creature — Horse,3,3,"When CARDNAME enters the battlefield, it deals 3 damage to any target.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.46,25.45,0.46,0.25,Normal,
+246998,Time Sidewalk (No PW Symbol),Time Sidewalk No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246998_200w.jpg,1,2570,https://cpt.tcgcsv.com/-P-2,2021-08-27T16:11:44.773,1,S,Sorcery,,,"Take an extra turn after this one.
+<br>If this card is in your opening hand, you may exile it. If you do, create four Time Walk token cards and shuffle them into your deck.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.24,0.61,13.15,0.56,0.33,Normal,
+246999,Command the Chaff (No PW Symbol),Command the Chaff No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/246999_200w.jpg,1,2570,https://cpt.tcgcsv.com/_P-2,2021-08-27T13:01:19.247,1,S,Instant,,,"Look at target opponent’s sideboard. You may cast a card from that sideboard without paying its mana cost.
+<br>
+Exile CARDNAME.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.15,0.4,7.17,0.36,0.23,Normal,
+247000,Loopy Lobster (No PW Symbol),Loopy Lobster No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247000_200w.jpg,1,2570,https://cpt.tcgcsv.com/0Q-2,2022-01-17T12:06:23.943,1,S,Creature — Lobster,?,?,"Four-faced <em>(Whenever this becomes tapped, move it to the next stage, or to stage 1 if it’s at stage 4.)</em>
+<br>Stage 1—(1/4)
+<br>Stage 2—(4/1) Evolve
+<br>Stage 3—(2/4) {U}: Loopy Lobster gets +1/-1 until end of turn.
+<br>Stage 4—(4/4) Vigilance. T: Draw two cards",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.2,0.45,9999.0,0.33,0.3,Normal,
+247001,Transcantation (No PW Symbol),Transcantation No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247001_200w.jpg,1,2570,https://cpt.tcgcsv.com/2Q-2,2021-08-27T16:11:45.39,1,S,Instant,,,Target instant or sorcery spell becomes a copy of Lightning Bolt. Its controller may choose new targets for it.,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.24,0.48,15.97,0.37,0.32,Normal,
+247002,"Louvaq, the Aberrant (No PW Symbol)",Louvaq the Aberrant No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247002_200w.jpg,1,2570,https://cpt.tcgcsv.com/3Q-2,2022-05-01T04:45:51.887,1,S,Legendary Creature — Mutant,3,4,"Protection from modified creatures<em> (Modified creatures have a power, toughness, or ability different than their printed versions.)</em>
+<br>At the beginning of each player’s end step, you may put a +1/+1 counter on target creature that player controls.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.4,12.99,0.32,0.15,Normal,
+247003,Control Win Condition (No PW Symbol),Control Win Condition No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247003_200w.jpg,1,2570,https://cpt.tcgcsv.com/5Q-2,2021-08-27T13:01:09.09,1,S,Creature — Whale,*,*,"This spell can’t be countered.
+<br>
+Shroud
+<br>
+CARDNAME’s power and toughness are each equal to the number of turns you’ve taken this game. <em>(If this is in your deck, please keep track of your turns. This means you, Mark.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.4,3.88,0.29,0.19,Normal,
+247004,Trial and Error (No PW Symbol),Trial and Error No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247004_200w.jpg,1,2570,https://cpt.tcgcsv.com/6Q-2,2021-08-27T16:11:47.777,1,S,Elemental Instant — Fire,,,"CARDNAME is countered or fizzles, you may copy it and choose new targets for the copy.
+<br>CARDNAME deals 3 damage to any target.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.35,25.23,0.15,0.15,Normal,
+247005,Mana Abundance (No PW Symbol),Mana Abundance No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247005_200w.jpg,1,2570,https://cpt.tcgcsv.com/7Q-2,2021-08-27T16:10:56.273,1,S,World Enchantment,,,"If a player would add mana, instead all players add that mana.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.19,0.4,7.17,0.28,0.2,Normal,
+247006,Corrupted Key (No PW Symbol),Corrupted Key No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247006_200w.jpg,1,2570,https://cpt.tcgcsv.com/8Q-2,2021-08-27T13:01:08.15,1,S,Artifact — Key,,,"As long as CARDNAME is tapped, creatures you control have menace and deathtouch.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.4,7.17,0.35,0.24,Normal,
+247007,Truth or Dare (No PW Symbol),Truth or Dare No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247007_200w.jpg,1,2570,https://cpt.tcgcsv.com/9Q-2,2025-12-03T02:15:50.26,1,S,Sorcery,,,"Target opponent chooses one —
+<br>• Truth — That player plays with their hand revealed for the rest of the game.
+<br>• Dare — Mill all but the bottom ten cards of that player’s library. <em>(To mill, put the top card of that library into its owner’s graveyard.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.44,25.36,0.35,0.21,Normal,
+247008,Maro's Gone Nuts (No PW Symbol),Maros Gone Nuts No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247008_200w.jpg,1,2570,https://cpt.tcgcsv.com/bQ-2,2021-08-27T16:10:56.857,1,S,Enchantment,,,Double any effect that doubles.<em> (It quadruples.)</em>,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.09,0.49,9999.0,0.31,0.45,Normal,
+247009,Underdark Beholder (No PW Symbol),Underdark Beholder No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247009_200w.jpg,1,2570,https://cpt.tcgcsv.com/cQ-2,2021-08-27T16:11:49.07,1,S,Creature — Beholder,6,6,"CARDNAME enters the battlefield with ten eyestalk counters on it.
+<br>if CARDNAME would be dealt damage, remove that many eyestalk counters from it instead. If you can’t, sacrifice it.
+<br>Whenever CARDNAME attacks, reveal cards from the top of your library until you reveal an instant, sorcery, or enchantment card with converted mana cost less than the number of eyestalk counters on CARDNAME. You may cast it without paying its mana cost. Shuffle your library.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.5,9999.0,0.46,0.25,Normal,
+247010,Memory Bank (No PW Symbol),Memory Bank No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247010_200w.jpg,1,2570,https://cpt.tcgcsv.com/dQ-2,2021-08-27T16:10:58.02,1,S,Sorcery,,,"Draw a card.
+<br>Bank <em>(If you cast Memory Bank from your hand, exile it until the end of the match. You may cast it from exile during another game this match. It still counts towards your deck minimum.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.02,0.38,9999.0,0.17,0.21,Normal,
+247011,Cyclopean Titan (No PW Symbol),Cyclopean Titan No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247011_200w.jpg,1,2570,https://cpt.tcgcsv.com/fQ-2,2021-08-27T13:06:19.417,1,S,Creature — Zombie Giant,8,4,"When CARDNAME dies, two target lands become Swamps. Exile CARDNAME.
+<br>
+3, T: Tap target creature, then return CARDNAME to its owner’s hand.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.05,0.4,9.47,0.23,0.05,Normal,
+247012,Unicycle (No PW Symbol),Unicycle No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247012_200w.jpg,1,2570,https://cpt.tcgcsv.com/gQ-2,2021-08-27T16:11:49.743,1,S,Artifact — Equipment Vehichle,3,1,"First strike, haste
+<br>Equipped creature has first strike and haste.
+<br>Equip 1
+<br>Crew 1",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.12,0.5,9.62,0.26,0.25,Normal,
+247013,Metagamer (No PW Symbol),Metagamer No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247013_200w.jpg,1,2570,https://cpt.tcgcsv.com/hQ-2,2022-01-20T11:24:36.687,1,S,Creature — Human Advisor,2,2,Cards in the winning deck(s) of the latest Mythic Championship cost 1 more to cast.,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.01,0.35,9999.0,0.2,0.14,Normal,
+247014,Do-Over (No PW Symbol),Do Over No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247014_200w.jpg,1,2570,https://cpt.tcgcsv.com/jQ-2,2021-08-27T13:06:26.097,1,S,Instant,,,"Restart the turn, except with CARDNAME in exile. <em>(First, return all cards to where they were as the turn began. For information from hidden zones like the hand, reconstruct as best you can, and do the rest at random.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.16,0.4,9.62,0.28,0.28,Normal,
+247015,Mirrored Lotus (No PW Symbol),Mirrored Lotus No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247015_200w.jpg,1,2570,https://cpt.tcgcsv.com/kQ-2,2023-05-13T16:52:12.807,1,S,Artifact,,,"Reflect 0 <em>(As this enters the battlefield, each opponent may pay 0. If they do, they create a token copy of this except it lacks this ability.)</em>
+<br>T, Exile Mirrored Lotus: Add three mana of any one color.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.5,1.78,9999.0,1.51,1.25,Normal,
+247016,Domesticated Mammoth (No PW Symbol),Domesticated Mammoth No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247016_200w.jpg,1,2570,https://cpt.tcgcsv.com/lQ-2,2021-08-27T13:06:30.823,1,S,Snow Creature — Mammoth,5,4,CARDNAME enters the battlefield with a token copy of Pacifism attached to it.,<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.08,0.37,7.17,0.24,0.24,Normal,
+247017,Noxious Bayou (No PW Symbol),Noxious Bayou No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247017_200w.jpg,1,2570,https://cpt.tcgcsv.com/mQ-2,2021-09-21T14:28:34.89,1,S,Land,,,T: Add B or G. You get a poison counter.,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.11,0.49,35.81,0.4,0.29,Normal,
+247018,"Vazal, the Compleat (No PW Symbol)",Vazal the Compleat No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247018_200w.jpg,1,2570,https://cpt.tcgcsv.com/nQ-2,2021-08-27T16:11:49.9,1,S,Legendary Artifact Creature — Phyrexian,7,7,"Megalegendary<em> (Your deck can have only one copy of this card.)</em>
+<br>Vigilance, trample
+<br>CARDNAME has the activated abilities of all other permanents on the battlefield.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.4,7.17,0.27,0.25,Normal,
+247019,One With Death (No PW Symbol),One With Death No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247019_200w.jpg,1,2570,https://cpt.tcgcsv.com/pQ-2,2023-05-20T08:33:34.167,1,S,Instant,,,You lose the game.,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.97,1.46,20.11,1.36,1.57,Normal,
+247020,Domesticated Watercourse (No PW Symbol),Domesticated Watercourse No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247020_200w.jpg,1,2570,https://cpt.tcgcsv.com/qQ-2,2026-08-10T23:55:43.053,1,S,Land,,,"CARDNAME enters the battlefield tapped.
+<br>
+T: Add U or B.
+<br>
+U B: Until end of turn, CARDNAME becomes an Equipment artifact with equip 2.
+<br>
+Whenever equipped creature deals combat damage to a player, draw a card.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.15,0.49,7.17,0.32,0.24,Normal,
+247021,Patient Turtle (No PW Symbol),Patient Turtle No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247021_200w.jpg,1,2570,https://cpt.tcgcsv.com/rQ-2,2024-08-12T20:15:22.503,1,S,Creature — Turtle,3,3,CARDNAME enters the battlefield with two +1/+1 counters on it if you didn’t go first this game.,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.45,9.62,0.31,0.25,Normal,
+247022,Visitor from Planet Q (No PW Symbol),Visitor from Planet Q No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247022_200w.jpg,1,2570,https://cpt.tcgcsv.com/sQ-2,2021-08-27T16:11:50.137,1,S,Instant Creature — Alien,0,4,"All creature cards you own with flash are instants in addition to their other types.
+<br>Whenever you cast another spell with two or more card types, you may draw a card, then discard a card.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.49,7.17,0.41,0.2,Normal,
+247023,Enchanted Prairie (No PW Symbol),Enchanted Prairie No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247023_200w.jpg,1,2570,https://cpt.tcgcsv.com/tQ-2,2022-09-26T19:58:59.563,1,S,Enchantment Land,,,"CARDNAME enters the battlefield tapped.
+<br>
+T: Add W or U.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.22,0.39,9999.0,0.29,0.25,Normal,
+247024,Personal Decoy (No PW Symbol),Personal Decoy No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247024_200w.jpg,1,2570,https://cpt.tcgcsv.com/vQ-2,2021-10-27T19:04:53.043,1,S,Creature — Duck,,,"CARDNAME enters the battlefield with a number of loyalty counters on it equal to your life total. If it would leave the battlefield, exile it instead of putting it anywhere else. You can’t be attacked.
+<br>+1: You gain 1 life.
+<br>-4: Draw a card.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.25,0.64,39.39,0.49,0.49,Normal,
+247025,Waste Land (No PW Symbol),Waste Land No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247025_200w.jpg,1,2570,https://cpt.tcgcsv.com/wQ-2,2025-11-29T14:18:46.273,1,S,Land,,,"T: Add C.
+<br>T, Sacrifice CARDNAME: Destroy target nonbasic land. That land’s controller creates a Wastes land token.<em> (It has T: Add C.)",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.3,0.59,4.0,0.58,,Normal,
+247026,Pick Your Poison (No PW Symbol),Pick Your Poison No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247026_200w.jpg,1,2570,https://cpt.tcgcsv.com/xQ-2,2021-08-27T16:11:02.503,1,S,Sorcery,,,"Choose any number of modes that total exactly 4. You may choose the same mode more than once.
+<br>[1] Put a +1/+1 counter on target creature.
+<br>[2] Create a 1/1 black Snake creature token with deathtouch.
+<br>[4] All creatures get -2/-2 until end of turn.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.17,0.39,9999.0,0.29,0.2,Normal,
+247027,Enchantmentize (No PW Symbol),Enchantmentize No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247027_200w.jpg,1,2570,https://cpt.tcgcsv.com/zQ-2,2024-04-05T21:52:56.767,1,S,Enchantment — Aura,,,"Enchant creature or enchantment
+<br>
+Enchanted permanent is an enchantment and loses all other card types. <em>(It still has its abilities, but it’s no longer a creature.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.11,0.39,7.17,0.35,0.16,Normal,
+247028,Pithing Spyglass (No PW Symbol),Pithing Spyglass No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247028_200w.jpg,1,2570,https://cpt.tcgcsv.com/BQ-2,2021-08-27T16:11:03.303,1,S,Artifact,,,"As CARDNAME enters the battlefield, name a keyword ability or ability word.
+<br>All cards in all zones lose that keyword ability or ability word and all text tied to that ability.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.4,25.36,0.35,0.25,Normal,
+247029,Plane-Merge Elf (No PW Symbol),Plane Merge Elf No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247029_200w.jpg,1,2570,https://cpt.tcgcsv.com/CQ-2,2021-08-27T16:11:18.95,1,S,Creature — Elf Warrior,3,3,"<em>Landship</em> — At the beginning of your upkeep, you may look at the top card of your library. If it’s a land, you may reveal it. If you do, create a 1/1 green Elf Warrior creature token.
+<br><em>Kinfall</em> — Whenever a creature enters the battlefield under your control, if it shares a creature type with CARDNAME, creatures you control get +1/+1 until end of turn.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.17,0.4,7.17,0.31,0.24,Normal,
+247030,Enroll in the Coalition (No PW Symbol),Enroll in the Coalition No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247030_200w.jpg,1,2570,https://cpt.tcgcsv.com/DQ-2,2026-06-18T12:12:00.92,1,S,Enchantment,,,"You are a Flagbearer.
+<br>
+While choosing targets as part of casting a spell or activating an ability, your opponents must choose at least one Flagbearer if able.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.4,7.17,0.28,0.24,Normal,
+247031,Planequake (No PW Symbol),Planequake No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247031_200w.jpg,1,2570,https://cpt.tcgcsv.com/FQ-2,2026-03-17T17:11:58.393,1,S,Sorcery,,,"CARDNAME deals X damage to each creature without flying and to each planeswalker. If X is 10 or more, open the “Uncovered Cavern” plot booster.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,1.51,5.0,96.95,5.18,1.83,Normal,
+247032,Everlasting Lich (No PW Symbol),Everlasting Lich No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247032_200w.jpg,1,2570,https://cpt.tcgcsv.com/GQ-2,2023-12-29T15:33:38.807,1,S,Creature — Zombie,4,0,"CARDNAME can’t block.
+<br>
+CARDNAME can’t die. <em>(This creature has indestructible, can’t be sacrificed, and doesn’t go to the graveyard for having 0 toughness.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.4,7.17,0.37,0.14,Normal,
+247033,Priority Avenger (No PW Symbol),Priority Avenger No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247033_200w.jpg,1,2570,https://cpt.tcgcsv.com/HQ-2,2023-06-06T19:09:44.943,1,S,Creature — Bird Wizard,3,4,"Flying
+<br>
+Players can’t cast instant spells unless a spell or ability is on the stack.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.13,0.35,5.0,0.23,,Normal,
+247034,Evil Boros Charm (No PW Symbol),Evil Boros Charm No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247034_200w.jpg,1,2570,https://cpt.tcgcsv.com/JQ-2,2026-05-26T20:33:24.143,1,S,Instant,,,"Choose one—
+<br>
+• CARDNAME deals 2 damage to any target and you gain 2 life.
+<br>
+• Unblocked attacking creatures get +1/+0 until end of turn.
+<br>
+• Create a 1/1 colorless Spirit creature token with lifelink and haste.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.15,0.4,7.17,0.4,0.25,Normal,
+247035,Problematic Volcano (No PW Symbol),Problematic Volcano No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247035_200w.jpg,1,2570,https://cpt.tcgcsv.com/KQ-2,2022-05-01T04:49:38.04,1,S,World Enchantment,,,"When CARDNAME enters the battlefield, it deals 4 damage to any target. Then, starting with you, each player assigns their creatures to the left or right of the volcano. Creatures enter the battlefield to the left or right of the volcano.
+<br>
+Creatures can’t block creatures on the other side of the volcano.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.15,0.4,5.0,0.2,,Normal,
+247036,Experiment Five (No PW Symbol),Experiment Five No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247036_200w.jpg,1,2570,https://cpt.tcgcsv.com/LQ-2,2021-08-27T15:50:25.833,1,S,Creature — Bear Snake Mutant,1,1,1 Z: Put a +1/+2 counter on CARDNAME. <em>((Z) is paid with one mana from any source that could produce two or more colors of mana.)</em>,<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.38,7.17,0.25,0.25,Normal,
+247037,Puresteel Angel (No PW Symbol),Puresteel Angel No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247037_200w.jpg,1,2570,https://cpt.tcgcsv.com/MQ-2,2021-12-12T15:12:46.447,1,S,Artifact Creature — Angel,4,4,"Flying, indestructible
+<br>When CARDNAME enters the battlefield, exile all artifacts that aren’t colorless.
+<br>Whenever CARDNAME deals combat damage to a player, you get an emblem with “If you would lose the game, instead your life total becomes 20, shuffle your graveyard into your library, you lose all poison counters, and you lose this emblem.”",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.08,0.46,14.36,0.32,0.25,Normal,
+247038,Five Kids in a Trenchcoat (No PW Symbol),Five Kids in a Trenchcoat No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247038_200w.jpg,1,2570,https://cpt.tcgcsv.com/NQ-2,2021-08-27T15:50:27.173,1,S,Creature — Human Citizen,1,5,CARDNAME counts as five creatures for spells and effects that count the number of creatures you control.,<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.4,7.17,0.28,0.25,Normal,
+247039,Queue of Beetles (No PW Symbol),Queue of Beetles No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247039_200w.jpg,1,2570,https://cpt.tcgcsv.com/PQ-2,2021-08-27T16:11:26.753,1,S,Creature — Insect,3,3,"Haste
+<br>The stack is now first in, first out instead of last in, first out. <em>(The first spell or ability on the stack is the first one to resolve.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.18,0.4,9999.0,0.29,0.25,Normal,
+247040,Form of the Mulldrifter (No PW Symbol),Form of the Mulldrifter No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247040_200w.jpg,1,2570,https://cpt.tcgcsv.com/QQ-2,2022-07-04T14:37:25.237,1,S,Tribal Enchantment — Elemental,,,"When CARDNAME enters the battlefield, draw two cards.
+<br>
+You may cast creature cards from your hand as though they were the card Mulldrifter. <em>(You can still evoke this way. They’re Mulldrifters.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.47,7.17,0.42,0.3,Normal,
+247041,Ral's Vanguard (No PW Symbol),Rals Vanguard No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247041_200w.jpg,1,2570,https://cpt.tcgcsv.com/RQ-2,2021-08-27T16:11:27.47,1,S,Vanguard,,,"Requirement — Your starting deck contains only instant, sorcery, and land cards.
+<br>Starting hand size +1     Starting life total -5
+<br>If an instant or sorcery spell you cast would cause you to draw one or more cards, draw an additional card. If an instant or sorcery spell you cast would deal damage to a permanent or player, it deals 1 additional damage to that permanent or player.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.05,0.4,9999.0,0.27,0.16,Normal,
+247042,Frenemy of the Guildpact (No PW Symbol),Frenemy of the Guildpact No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247042_200w.jpg,1,2570,https://cpt.tcgcsv.com/SQ-2,2021-08-27T15:50:29.183,1,S,Creature — Spirit,3,2,"Protection from enemy-colored multicolored <em>(This creature can’t be blocked, targeted, dealt damage, enchanted, or equipped by anything that’s two enemy colors, such as blue and green.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.4,7.17,0.22,0.22,Normal,
+247043,"Zyym, Mesmeric Lord (No PW Symbol)",Zyym Mesmeric Lord No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247043_200w.jpg,1,2570,https://cpt.tcgcsv.com/TQ-2,2021-08-27T16:11:57.937,1,S,Legendary Creature — Vampire Wizard,3,4,"Flying, deathtouch
+<br>When CARDNAME enters the battlefield, target opponent chooses an order for the cards in their hand, then reveals them one by one until you say stop. That player then discards the most recently revealed card.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.15,0.4,7.17,0.33,0.2,Normal,
+247044,You're In Command (No PW Symbol),Youre In Command No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247044_200w.jpg,1,2570,https://cpt.tcgcsv.com/VQ-2,2021-08-27T16:11:56.727,1,S,Sorcery,,,Choose target creature you own and control. That creature becomes your commander. Any other commanders you have are no longer your commander.<em> (That creature starts with a commander tax of 0.)</em>,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.18,0.5,9999.0,0.36,0.29,Normal,
+247045,Frogkin Kidnapper (No PW Symbol),Frogkin Kidnapper No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247045_200w.jpg,1,2570,https://cpt.tcgcsv.com/WQ-2,2024-03-28T15:12:04.077,1,S,Creature — Frog Rogue,2,1,"When CARDNAME enters the battlefield, target opponent reveals their hand. Choose a nonland card from it. Ransom that card. <em>(Exile it. Its owner may pay (3) at any time to return it to their hand.)</em>",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.25,0.52,14.49,0.52,0.52,Normal,
+247046,Yawgmoth's Testament (No PW Symbol),Yawgmoths Testament No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247046_200w.jpg,1,2570,https://cpt.tcgcsv.com/XQ-2,2021-08-27T16:11:56.057,1,S,Sorcery,,,"Until end of turn, you may play face-up cards you own from exile.
+<br>If a card would be put into your graveyard or exile from anywhere this turn, put it on the bottom of your library instead.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.07,0.4,14.54,0.32,0.25,Normal,
+247047,Frontier Explorer (No PW Symbol),Frontier Explorer No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247047_200w.jpg,1,2570,https://cpt.tcgcsv.com/ZQ-2,2021-08-27T15:50:31.66,1,S,Creature — Cat Scout,2,1,"3, T: Until end of turn, you may play one basic Plains card from outside the game.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.22,0.4,7.17,0.33,0.33,Normal,
+247048,Xyru Specter (No PW Symbol),Xyru Specter No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247048_200w.jpg,1,2570,https://cpt.tcgcsv.com/-Q-2,2024-08-12T20:15:22.56,1,S,Summon Specter,2,2,"Flying
+<br>Whenever CARDNAME deals damage to an opponent, that player discards a card unless they challenge you. If challenged, and you show them two black cards in your hand, they must discard two cards.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.12,0.4,5.0,0.34,,Normal,
+247049,Generated Horizons (No PW Symbol),Generated Horizons No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247049_200w.jpg,1,2570,https://cpt.tcgcsv.com/_Q-2,2026-08-21T21:29:09.313,1,S,Enchantment,,,"At the beginning of your upkeep, create a Forest land token.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.15,0.45,7.17,0.35,0.25,Normal,
+247050,Wrath of Sod (No PW Symbol),Wrath of Sod No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247050_200w.jpg,1,2570,https://cpt.tcgcsv.com/0R-2,2021-08-27T16:11:54.803,1,S,Sorcery,,,Put a manabond counter on all creatures. <em>(They lose all other abilities and become lands with “T: Add one mana of this card’s color.”)</em>,<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.4,7.17,0.28,0.19,Normal,
+247051,Geometric Weird (No PW Symbol),Geometric Weird No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247051_200w.jpg,1,2570,https://cpt.tcgcsv.com/2R-2,2023-03-20T09:07:22.613,1,S,Creature — Weird,1,1,"At the beginning of each end step, you may have CARDNAME’s base power and toughness each become equal to the greatest number of spells and abilities from different sources that were on the stack simultaneously that turn.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.09,0.4,7.26,0.3,,Normal,
+247052,Wizened Arbiter (No PW Symbol),Wizened Arbiter No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247052_200w.jpg,1,2570,https://cpt.tcgcsv.com/3R-2,2024-02-06T17:09:01.003,1,S,Creature — Human Soldier Wizard,2,1,"When CARDNAME enters the battlefield, you may reveal a white card you own from outside the game. If you do, exchange that card with a card in your hand.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.4,9.59,0.16,0.15,Normal,
+247053,Witty Demon (No PW Symbol),Witty Demon No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247053_200w.jpg,1,2570,https://cpt.tcgcsv.com/5R-2,2021-08-27T16:11:53.52,1,S,Creature — Demon,4,3,"Flying
+<br>When CARDNAME enters the battlefield, if your starting library had at least 13 cards over the minimum, search your library for a card and put that card into your hand, then shuffle your library. Otherwise, Witty Demon deals 4 damage to you.",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.1,0.4,7.17,0.37,0.2,Normal,
+247054,Whammy Burn (No PW Symbol),Whammy Burn No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247054_200w.jpg,1,2570,https://cpt.tcgcsv.com/6R-2,2026-03-17T17:14:13.817,1,S,Instant,,,"Shuffle your whammy deck, then reveal cards from the top of your whammy deck until you reveal an Island or choose to stop. Then, if no Islands were revealed this way, CARDNAME deals X damage to any target, where X is the number of cards revealed. <em>(A whammy deck consists of a Plains, Island, Swamp, Mountain, and Forest.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.09,0.39,9999.0,0.21,0.09,Normal,
+247055,Gold Mine (No PW Symbol),Gold Mine No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247055_200w.jpg,1,2570,https://cpt.tcgcsv.com/7R-2,2021-10-28T14:57:32.913,1,S,Land,,,"T: Add C.
+<br>
+Legacy — T, Mark one of CARDNAME’s unmarked nodes: Add one mana of any color.
+<br>
+[], [], [], [], []",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.27,0.48,9999.0,0.4,0.35,Normal,
+247056,Weaponized Scrap (No PW Symbol),Weaponized Scrap No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247056_200w.jpg,1,2570,https://cpt.tcgcsv.com/8R-2,2021-08-27T16:11:51.523,1,S,Artifact Creature — Construct,7=6,6,"Upgrade<em> (This creature enters the battlefield covering another artifact you control. If it can’t, exile it. Ignore the artifact it’s covering. Anywhere this card goes, cards underneath it also go. It has haste.)</em>",<strong><em>TEST CARD - Not for constructed play.</em></strong>,0.09,0.4,7.17,0.22,0.09,Normal,
+247057,Golgari Death Swarm (No PW Symbol),Golgari Death Swarm No PW Symbol,https://tcgplayer-cdn.tcgplayer.com/product/247057_200w.jpg,1,2570,https://cpt.tcgcsv.com/9R-2,2021-08-27T15:50:35.413,1,S,Creature — Bat Fungus Horror,4,4,"Flying, vigilance",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.1,0.41,7.17,0.36,0.32,Normal,
+552043,Mystery Booster - Booster Box Case [Convention Edition] (2021),Mystery Booster Booster Box Case Convention Edition 2021,https://tcgplayer-cdn.tcgplayer.com/product/552043_200w.jpg,1,2570,https://cpt.tcgcsv.com/TQq6,2024-05-17T12:44:42.137,0,,,,,"Each Mystery Booster Convention Edition Case contains 6 displays.
+<br>
+<strong><em>Please note that this is the 2021 Reprint Edition given to WPN stores in August, 2021. The 2021 Edition is identifiable by a printed label on the underside of the box.</em></strong>
+<br>Each booster box contains 24 Mystery Booster Convention Edition 2021 Booster Packs. Each convention-exclusive Mystery Booster pack will contain fifteen cards: fourteen from the gigantically awesome main set, and one Research and Development Playtest card. Please keep in mind that all Playtest cards will have the following warning on them: <strong><em>TEST CARD - Not for Constructed Play</em></strong>.",,2099.99,2099.99,2099.99,,,Normal,
+564116,Convention Maro,Convention Maro,https://tcgplayer-cdn.tcgplayer.com/product/564116_200w.jpg,1,2570,https://cpt.tcgcsv.com/lGw6,2025-08-15T19:18:46.08,1,S,Legendary Creature — Elemental Gamer,3,3,"Whenever you cast a spell that [CHOICE A], create a green Elemental creature token named Maro with “This creature’s power and toughness are each equal to the number of [CHOICE B].”
+<br>— As you create your deck, choose an [A] and a [B] —
+<br>• [A1] “is an Elemental” | [A2] “has a watermark or landscape orientation” | [A3] “targets a creature you control”
+<br>• [B1] “cards in your hand” | [B2] “card types among cards in your graveyard” | [B3] “artists among nonland, nontoken permanents you control”",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.01,0.3,39.99,0.19,,Normal,
+649655,Spaghetti Junction,Spaghetti Junction,https://tcgplayer-cdn.tcgplayer.com/product/649655_200w.jpg,1,2570,https://cpt.tcgcsv.com/7Tc7,2025-12-04T15:41:25.343,1,C,Land,,,"T: Add C.
+<br>4, T: Create a 3/2 colorless Vehicle artifact token with crew 1.
+<br>Whenever a Vehicle you control attacks, put a traffic counter on this land.
+<br>When this land has eight traffic counters on it, sacrifice it. If you do, create Atlantakul, a legendary 20/20 colorless Eldrazi creature token with annihilator 2.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.01,0.35,50.0,0.2,,Normal,
+689926,In Residence,In Residence,https://tcgplayer-cdn.tcgplayer.com/product/689926_200w.jpg,1,2570,https://cpt.tcgcsv.com/x-w7,2026-05-01T04:10:10.49,1,S,Enchantment,,,"When this enchantment enters, search your library for a legendary creature card with mana value X or less, exile it, then shuffle. 
+<br>At the beginning of your first main phase, you may introduce the exiled card using an introduction you haven't used this game. If you do, put that card onto the battlefield. It gains haste. Exile that creature at the beginning of the next end step.",<em><strong>TEST CARD</strong> - Not for constructed play</em>,0.01,0.26,100.0,0.15,,Normal,
+704005,Bicycle Elemental,Bicycle Elemental,https://tcgplayer-cdn.tcgplayer.com/product/704005_200w.jpg,1,2570,https://cpt.tcgcsv.com/7DF7,2026-07-17T04:10:35.813,1,S,Artifact Creature — Elemental,2,2,"As this creature enters, choose a word.
+<br>Each card in your hand with the chosen word in its name, type line, and/or rules text has cycling 2. <em>(2, Discard that card: Draw a card.)
+<br>Whenever you cycle a card, put a +1/+1 counter on this creature.",,0.03,0.38,9999.0,0.34,,Normal,
+722948,Auspicious Aquarium,Auspicious Aquarium,https://tcgplayer-cdn.tcgplayer.com/product/722948_200w.jpg,1,2570,https://cpt.tcgcsv.com/-bP7,2026-10-23T04:10:20.11,1,S,Artifact,,,"Each creature you control that’s a Clamfolk, Crab, Crocodile, Fish, Homarid, Jellyfish, Kraken, Leviathan, Lobster, Merfolk, Nautilus, Octopus, Otter, Oyster, Seal, Serpent, Shark, Shrimp, Sponge, Squid, Starfish, Trilobite, Turtle, Walrus, or Whale gets +2/+2.
+<br>At the beginning of your upkeep, if you control twelve different creatures from the above list and don’t control a Brushwagg, you win the game.",,0.09,0.39,100.0,0.27,,Normal,

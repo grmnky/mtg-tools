@@ -1,0 +1,479 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extP,extT,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extFlavorText
+38182,Liliana's Specter,Lilianas Specter,https://tcgplayer-cdn.tcgplayer.com/product/38182_200w.jpg,1,52,https://cpt.tcgcsv.com/Ghk,2023-01-26T13:25:22.817,1,P,52,Creature — Specter,2,1,"Flying
+<br>When Liliana's Specter enters the battlefield, each opponent discards a card.",2.55,3.52,7.02,3.63,,Normal,
+38183,Mitotic Slime,Mitotic Slime,https://tcgplayer-cdn.tcgplayer.com/product/38183_200w.jpg,1,52,https://cpt.tcgcsv.com/Hhk,2026-03-10T19:25:10.973,1,P,53,Creature — Ooze,4,4,"When Mitotic Slime is put into a graveyard from the battlefield, put two 2/2 green Ooze creature tokens onto the battlefield. They have ""When this creature is put into a graveyard, put two 1/1 green Ooze creature tokens onto the battlefield.""",9.0,15.06,41.67,12.5,,Foil,
+38184,Mycoid Shepherd,Mycoid Shepherd,https://tcgplayer-cdn.tcgplayer.com/product/38184_200w.jpg,1,52,https://cpt.tcgcsv.com/Jhk,2026-07-10T01:44:28.23,1,P,28,Creature — Fungus,5,4,"Whenever Mycoid Shepherd or another creature you control with power 5 or greater is put into a graveyard from play, you may gain 5 life.",4.07,5.63,22.92,4.96,5.63,Foil,
+38185,Naya Sojourners,Naya Sojourners,https://tcgplayer-cdn.tcgplayer.com/product/38185_200w.jpg,1,52,https://cpt.tcgcsv.com/Khk,2026-03-10T19:29:11.463,1,P,29,Creature — Elf Shaman,5,3,"When you cycle Naya Sojourners or it's put into a graveyard from play, you may put a +1/+1 counter on target creature.  
+<br>
+Cycling 2G <em>(2G, Discard this card: Draw a card.)</em>",0.27,0.58,4.5,0.53,,Foil,<em>The elves had entered a land like an open grave—an act of fortitude or folly?</em>
+38186,Reya Dawnbringer,Reya Dawnbringer,https://tcgplayer-cdn.tcgplayer.com/product/38186_200w.jpg,1,52,https://cpt.tcgcsv.com/Lhk,2026-05-21T17:41:55.013,1,P,35,Legendary Creature — Angel,4,6,"Flying
+<br>
+At the beginning of your upkeep, you may return target creature card from your graveyard to play.",3.5,4.99,39.96,6.07,7.26,Foil,
+38428,Deathless Angel,Deathless Angel,https://tcgplayer-cdn.tcgplayer.com/product/38428_200w.jpg,1,52,https://cpt.tcgcsv.com/Bnk,2025-05-20T03:38:44.21,1,P,49,Creature — Angel,5,7,"Flying
+<br>WW: Target creature is indestructible this turn.",19.3,59.99,110.86,17.64,59.97,Foil,
+38429,Emeria Angel,Emeria Angel,https://tcgplayer-cdn.tcgplayer.com/product/38429_200w.jpg,1,52,https://cpt.tcgcsv.com/Cnk,2026-03-16T13:13:08.663,1,P,35,Creature — Angel,3,3,"Flying
+<br>
+<em>Landfall</em> — Whenever a land enters the battlefield under your control, you may put a 1/1 white Bird creature token with flying onto the battlefield.",119.6,130.36,357.35,87.42,127.84,Foil,
+38430,Hada Freeblade,Hada Freeblade,https://tcgplayer-cdn.tcgplayer.com/product/38430_200w.jpg,1,52,https://cpt.tcgcsv.com/Dnk,2026-03-10T19:05:12.62,1,P,38,Creature — Human Soldier Ally,0,1,"Whenever Hada Freeblade or another Ally enters the battlefield under your control, you may put a +1/+1 counter on Hada Freeblade.",2.88,4.46,19.99,4.3,,Normal,
+38432,Kalastria Highborn,Kalastria Highborn,https://tcgplayer-cdn.tcgplayer.com/product/38432_200w.jpg,1,52,https://cpt.tcgcsv.com/Gnk,2026-03-10T19:13:23.34,1,P,39,Creature — Vampire Shaman,2,2,"Whenever Kalastria Highborn or another Vampire you control is put into a graveyard from the battlefield, you may pay B. If you do, target player loses 2 life and you gain 2 life.",41.05,52.0,99.99,53.22,,Foil,
+38435,Nissa's Chosen,Nissas Chosen,https://tcgplayer-cdn.tcgplayer.com/product/38435_200w.jpg,1,52,https://cpt.tcgcsv.com/Knk,2026-04-07T22:01:06.43,1,P,34,Creature — Elf Warrior,2,3,"If Nissa's Chosen would be put into a graveyard from the battlefield, put it on the bottom of its owner's library instead.",1.15,3.03,96.92,3.96,8.18,Normal,
+38439,Staggershock,Staggershock,https://tcgplayer-cdn.tcgplayer.com/product/38439_200w.jpg,1,52,https://cpt.tcgcsv.com/Pnk,2026-03-10T20:15:27.723,1,P,48,Instant,,,"Staggershock deals 2 damage to target creature or player. 
+<br>
+Rebound <em>(If you cast this spell from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast this card from exile without paying its mana cost.)</em>",0.5,1.03,7.3,1.17,,Normal,
+48126,Memnite,Memnite,https://tcgplayer-cdn.tcgplayer.com/product/48126_200w.jpg,1,52,https://cpt.tcgcsv.com/xgp,2026-04-06T20:29:04.537,1,P,61,Artifact Creature — Construct,1,1,,7.74,11.71,57.88,11.71,9.26,Normal,"<em>Reminders of Memnarch's reign still skirr across Mirrodin, reminiscent of his form if not his power.</em>"
+48127,Tempered Steel,Tempered Steel,https://tcgplayer-cdn.tcgplayer.com/product/48127_200w.jpg,1,52,https://cpt.tcgcsv.com/zgp,2025-01-28T19:57:27.597,1,P,62,Enchantment,,,Artifact creatures you control get +2/+2.,4.75,6.84,48.85,9.82,19.06,Foil,
+48128,Treasure Mage,Treasure Mage,https://tcgplayer-cdn.tcgplayer.com/product/48128_200w.jpg,1,52,https://cpt.tcgcsv.com/Bgp,2026-03-10T20:36:31.783,1,P,67,Creature — Human Wizard,2,2,"When Treasure Mage enters the battlefield, you may search your library for an artifact card with converted mana cost 6 or greater, reveal that card, and put it into your hand. If you do, shuffle your library.",1.45,2.78,10.99,2.78,3.29,Normal,
+48129,Black Sun's Zenith,Black Suns Zenith,https://tcgplayer-cdn.tcgplayer.com/product/48129_200w.jpg,1,52,https://cpt.tcgcsv.com/Cgp,2026-03-10T16:45:13.27,1,P,68,Sorcery,,,Put X -1/-1 counters on each creature. Shuffle Black Sun's Zenith into its owner's library.,10.96,21.41,197.72,28.01,16.46,Foil,
+48130,Myr Superion,Myr Superion,https://tcgplayer-cdn.tcgplayer.com/product/48130_200w.jpg,1,52,https://cpt.tcgcsv.com/Dgp,2026-07-24T16:24:36.077,1,P,75,Artifact Creature — Myr,5,6,Spend only mana produced by creatures to cast Myr Superion.,4.5,9.91,80.55,9.86,8.99,Foil,
+48131,Priest of Urabrask,Priest of Urabrask,https://tcgplayer-cdn.tcgplayer.com/product/48131_200w.jpg,1,52,https://cpt.tcgcsv.com/Fgp,2026-05-11T18:26:25.443,1,P,74,Creature — Human Cleric,2,1,"When Priest of Urabrask enters the battlefield, add RRR to your mana pool.",2.02,3.92,97.29,4.5,3.99,Normal,
+48132,Stormblood Berserker,Stormblood Berserker,https://tcgplayer-cdn.tcgplayer.com/product/48132_200w.jpg,1,52,https://cpt.tcgcsv.com/Ggp,2026-03-23T17:14:12.077,1,P,156,Creature — Human Berserker,1,1,"Bloodthirst 2 <em>(If an opponent was dealt damage this turn, this creature enters the battlefield with two +1/+1 counters on it.)</em>
+<br>
+Stormblood Berserker can't be blocked except by two or more creatures.",0.14,0.49,9999.0,0.32,0.14,Normal,
+48133,Dungrove Elder,Dungrove Elder,https://tcgplayer-cdn.tcgplayer.com/product/48133_200w.jpg,1,52,https://cpt.tcgcsv.com/Hgp,2026-03-16T13:12:24.12,1,P,80,Creature — Treefolk,*,*,"Hexproof <em>(This creature can't be the target of spells or abilities your opponents control.)</em>
+<br>
+Dungrove Elder's power and toughness are each equal to the number of Forests you control.",4.8,7.99,175.08,14.82,166.74,Foil,
+57643,Elite Inquisitor,Elite Inquisitor,https://tcgplayer-cdn.tcgplayer.com/product/57643_200w.jpg,1,52,https://cpt.tcgcsv.com/T3t,2026-03-10T18:47:54.073,1,P,13,Creature — Human Soldier,2,2,"First strike, vigilance
+<br>
+Protection from Vampires, from Werewolves, and from Zombies",0.75,1.77,74.0,1.75,,Foil,
+57644,Diregraf Ghoul,Diregraf Ghoul,https://tcgplayer-cdn.tcgplayer.com/product/57644_200w.jpg,1,52,https://cpt.tcgcsv.com/V3t,2026-03-10T18:36:35.497,1,P,97,Creature — Zombie,2,2,Diregraf Ghoul enters the battlefield tapped.,0.94,1.89,4.99,2.2,,Normal,
+57660,Strangleroot Geist,Strangleroot Geist,https://tcgplayer-cdn.tcgplayer.com/product/57660_200w.jpg,1,52,https://cpt.tcgcsv.com/d5t,2026-03-10T20:23:39.593,1,P,127,Creature — Spirit,2,1,"Haste
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield with a +1/+1 counter on it.)</em>",0.9,3.0,18.72,3.23,5.29,Normal,
+57661,Zombie Apocalypse,Zombie Apocalypse,https://tcgplayer-cdn.tcgplayer.com/product/57661_200w.jpg,1,52,https://cpt.tcgcsv.com/f5t,2026-03-10T20:52:37.417,1,P,80,Sorcery,,,"Return all Zombie creature cards from your graveyard to the battlefield tapped, then destroy all Humans.",11.69,14.39,30.0,13.1,,Foil,
+58191,Latch Seeker,Latch Seeker,https://tcgplayer-cdn.tcgplayer.com/product/58191_200w.jpg,1,52,https://cpt.tcgcsv.com/Rht,2026-03-10T19:17:11.41,1,P,63,Creature — Spirit,3,1,Latch Seeker is unblockable.,0.25,0.48,1.97,0.45,,Normal,
+58193,Killing Wave,Killing Wave,https://tcgplayer-cdn.tcgplayer.com/product/58193_200w.jpg,1,52,https://cpt.tcgcsv.com/Tht,2026-03-10T19:14:52.017,1,P,111,Sorcery,,,"For each creature, its controller sacrifices it unless he or she pays X life.",8.74,10.0,60.58,10.0,,Foil,
+59822,Mwonvuli Beast Tracker,Mwonvuli Beast Tracker,https://tcgplayer-cdn.tcgplayer.com/product/59822_200w.jpg,1,52,https://cpt.tcgcsv.com/sXt,2026-03-10T19:26:40.923,1,P,177,Creature — Human Scout,2,1,"When Mwonvuli Beast Tracker enters the battlefield, search your library for a creature card with deathtouch, hexproof, reach, or trample and reveal it. Shuffle your library, then put that card on top of it.",0.38,1.36,7.26,1.52,1.52,Normal,
+59824,Magmaquake,Magmaquake,https://tcgplayer-cdn.tcgplayer.com/product/59824_200w.jpg,1,52,https://cpt.tcgcsv.com/vXt,2026-03-10T19:20:21.18,1,P,140,Instant,,,Magmaquake deals X damage to each creature without flying and each planeswalker.,1.87,3.77,25.55,3.85,3.1,Foil,
+67370,Zameck Guildmage,Zameck Guildmage,https://tcgplayer-cdn.tcgplayer.com/product/67370_200w.jpg,1,52,https://cpt.tcgcsv.com/qZx,2026-03-10T20:52:24.277,1,P,209,Creature — Elf Wizard,2,2,"GU: This turn, each creature you control enters the battlefield with an additional +1/+1 counter on it.
+<br>
+GU, Remove a +1/+1 counter from a creature you control: Draw a card.",0.63,1.39,44.0,1.39,,Normal,
+67371,Firemane Avenger,Firemane Avenger,https://tcgplayer-cdn.tcgplayer.com/product/67371_200w.jpg,1,52,https://cpt.tcgcsv.com/rZx,2026-07-10T01:42:47.747,1,P,163,Creature — Angel,3,3,"Flying
+<br>
+<em>Battalion</em> — Whenever Firemane Avenger and at least two other creatures attack, Firemane Avenger deals 3 damage to target creature or player and you gain 3 life.",4.0,7.38,38.93,8.23,4.45,Foil,
+68026,Trostani's Summoner,Trostanis Summoner,https://tcgplayer-cdn.tcgplayer.com/product/68026_200w.jpg,1,52,https://cpt.tcgcsv.com/xdz,2026-03-10T20:37:20.313,1,P,110,Creature — Elf Shaman,1,1,"When Trostani's Summoner enters the battlefield, put a 2/2 white Knight creature token with vigilance, a 3/3 green Centaur creature token, and a 4/4 green Rhino creature token with trample onto the battlefield.",0.15,0.49,3.0,0.43,,Normal,
+68027,"Melek, Izzet Paragon",Melek Izzet Paragon,https://tcgplayer-cdn.tcgplayer.com/product/68027_200w.jpg,1,52,https://cpt.tcgcsv.com/zdz,2026-03-10T19:23:00.113,1,P,84,Legendary Creature — Weird Wizard,2,4,"Play with the top card of your library revealed.
+<br>
+You may cast the top card of your library if it's an instant or sorcery card.
+<br>
+Whenever you cast an instant or sorcery spell from your library, copy it. You may choose new targets for this copy.",1.75,3.84,999.95,3.62,3.24,Foil,
+71293,Cryptborn Horror,Cryptborn Horror,https://tcgplayer-cdn.tcgplayer.com/product/71293_200w.jpg,1,52,https://cpt.tcgcsv.com/TwB,2026-03-10T18:30:10.543,1,P,212,Creature — Horror,0,0,"Trample
+<br>
+Cryptborn Horror enters the battlefield with X +1/+1 counters on it, where X is the total life lost by your opponents this turn.",0.89,1.15,3.34,1.14,,Foil,
+71294,Dryad Militant,Dryad Militant,https://tcgplayer-cdn.tcgplayer.com/product/71294_200w.jpg,1,52,https://cpt.tcgcsv.com/VwB,2026-03-23T15:40:35.67,1,P,214,Creature — Dryad Soldier,2,1,"If an instant or sorcery card would be put into a graveyard from anywhere, exile it instead.",0.25,0.59,4.69,0.6,0.4,Normal,
+77299,Hive Stirrings,Hive Stirrings,https://tcgplayer-cdn.tcgplayer.com/product/77299_200w.jpg,1,52,https://cpt.tcgcsv.com/_WD,2026-03-10T19:09:55.437,1,P,21,Sorcery,,,Put two 1/1 colorless Sliver creature tokens onto the battlefield.,0.28,0.59,44.0,0.46,,Normal,
+77300,Goblin Diplomats,Goblin Diplomats,https://tcgplayer-cdn.tcgplayer.com/product/77300_200w.jpg,1,52,https://cpt.tcgcsv.com/0XD,2026-03-10T19:01:32.22,1,P,141,Creature — Goblin,2,1,T: Each creature attacks this turn if able.,1.5,2.68,44.0,2.63,2.1,Foil,
+77449,Nighthowler,Nighthowler,https://tcgplayer-cdn.tcgplayer.com/product/77449_200w.jpg,1,52,https://cpt.tcgcsv.com/_-D,2026-03-12T11:10:04.427,1,P,98,Enchantment Creature — Horror,0,0,"Bestow 2BB
+<br>
+NIghthowler and enchanted creature each get +X/+X, where X is the number of creature cards in all graveyards.",4.99,7.28,22.55,7.43,,Foil,
+77450,Phalanx Leader,Phalanx Leader,https://tcgplayer-cdn.tcgplayer.com/product/77450_200w.jpg,1,52,https://cpt.tcgcsv.com/0_D,2026-03-10T19:31:34.943,1,P,26,Creature — Human Soldier,1,1,"<em>Heroic</em> — Whenever you cast a spell that targets Phalanx Leader, put a +1/+1 counter on each creature you control.",0.2,0.51,44.0,0.4,,Normal,
+79218,Kiora's Follower,Kioras Follower,https://tcgplayer-cdn.tcgplayer.com/product/79218_200w.jpg,1,52,https://cpt.tcgcsv.com/nJF,2026-03-10T19:15:34.303,1,P,150,Creature — Merfolk,2,2,T: Untap another target permanent.,2.5,3.48,66.16,3.45,3.38,Normal,
+79219,Pain Seer,Pain Seer,https://tcgplayer-cdn.tcgplayer.com/product/79219_200w.jpg,1,52,https://cpt.tcgcsv.com/pJF,2026-03-10T19:30:52.523,1,P,80,Creature — Human Wizard,2,2,"<em>Inspired</em> — Whenever Pain Seer becomes untapped, reveal the top card of your library and put that card into your hand. You lose life equal to that card's converted mana cost.",0.4,1.22,5.0,1.22,,Foil,
+82211,Squelching Leeches,Squelching Leeches,https://tcgplayer-cdn.tcgplayer.com/product/82211_200w.jpg,1,52,https://cpt.tcgcsv.com/fVG,2026-03-10T20:14:59.863,1,P,84,Creature — Leech,*,*,Squelching Leeches's power and toughness are each equal to the number of Swamps you control.,0.19,0.39,7.17,0.29,0.25,Normal,
+82212,Dictate of Kruphix,Dictate of Kruphix,https://tcgplayer-cdn.tcgplayer.com/product/82212_200w.jpg,1,52,https://cpt.tcgcsv.com/gVG,2026-03-16T13:14:42.243,1,P,37,Enchantment,,,"Flash<br>
+At the beginning of each player's draw step, that player draws an additional card.",5.25,8.4,84.02,7.98,,Foil,
+91624,Reclamation Sage,Reclamation Sage,https://tcgplayer-cdn.tcgplayer.com/product/91624_200w.jpg,1,52,https://cpt.tcgcsv.com/vGL,2026-03-10T19:52:24.45,1,P,194,Creature — Elf Shaman,2,1,"When Reclamation Sage enters the battlefield, you may destroy target artifact or enchantment.",0.73,1.35,6.99,1.15,,Normal,
+91625,Chief Engineer,Chief Engineer,https://tcgplayer-cdn.tcgplayer.com/product/91625_200w.jpg,1,52,https://cpt.tcgcsv.com/wGL,2026-03-10T16:48:43.637,1,P,47,Creature — Vedalken Artificer,1,3,Artifact spells you cast have convoke. <em>(Your creatures can help cast those spells. Each creature you tap while casting an artifact spell pays for 1 or one mana of that creature's color.)</em>,4.39,6.23,21.5,5.48,,Foil,
+92418,Hall of Triumph,Hall of Triumph,https://tcgplayer-cdn.tcgplayer.com/product/92418_200w.jpg,1,52,https://cpt.tcgcsv.com/n-L,2026-03-10T19:06:20.603,1,P,162,Legendary Artifact,,,"As Hall of Triumph enters the battlefield, choose a color.
+<br>
+Creatures you control of the chosen color get +1/+1.",0.25,0.6,15.0,0.52,,Foil,"<em>Heroes act without thought of glory or reward. Accolades are a consequence, not a goal.</em>"
+93517,Heir of the Wilds,Heir of the Wilds,https://tcgplayer-cdn.tcgplayer.com/product/93517_200w.jpg,1,52,https://cpt.tcgcsv.com/mqM,2026-03-10T19:07:28.457,1,P,134,Creature — Human Warrior,2,2,"Deathtouch
+<br>
+<em>Ferocious</em> — Whenever Heir of the Wilds attacks, if you control a creature with power 4 or greater, Heir of the Wilds gets +1/+1 until end of turn.",0.05,0.4,9999.0,0.29,,Normal,
+93518,Utter End,Utter End,https://tcgplayer-cdn.tcgplayer.com/product/93518_200w.jpg,1,52,https://cpt.tcgcsv.com/nqM,2026-07-24T16:15:34.573,1,P,210,Instant,,,Exile target nonland permanent.,1.15,1.88,13.99,1.78,,Foil,
+96134,Mardu Shadowspear,Mardu Shadowspear,https://tcgplayer-cdn.tcgplayer.com/product/96134_200w.jpg,1,52,https://cpt.tcgcsv.com/JsN,2026-03-10T19:22:12.99,1,P,74,Creature — Warrior,1,1,"Whenever Mardu Shadowspear attacks, each opponent loses 1 life. 
+<br>
+Dash 1B <em>(You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)</em>",0.16,0.47,7.93,0.45,,Normal,
+96135,Supplant Form,Supplant Form,https://tcgplayer-cdn.tcgplayer.com/product/96135_200w.jpg,1,52,https://cpt.tcgcsv.com/KsN,2026-04-14T22:56:57.863,1,P,54,Instant,,,Return target creature to its owner's hand. You put a token onto the battlefield that's a copy of that creature.,5.67,8.04,999.95,10.24,11.79,Foil,
+96441,Scaleguard Sentinels,Scaleguard Sentinels,https://tcgplayer-cdn.tcgplayer.com/product/96441_200w.jpg,1,52,https://cpt.tcgcsv.com/RBN,2026-03-10T19:57:44.767,1,P,201,Creature — Human Soldier,2,3,"As an addition cost to cast Scaleguard Sentinels, you may reveal a Dragon card from your hand.
+<br>
+Scaleguard Sentinels enters the battlefield with a +1/+1 counter on it if you revealed a Dragon card or controlled a Dragon as you cast Scaleguard Sentinels.",0.1,0.4,7.17,0.33,0.14,Normal,
+96442,Thunderbreak Regent,Thunderbreak Regent,https://tcgplayer-cdn.tcgplayer.com/product/96442_200w.jpg,1,52,https://cpt.tcgcsv.com/SBN,2026-03-10T20:35:38.107,1,P,162,Creature — Dragon,4,4,"Flying
+<br>
+Whenever a Dragon you control becomes the target of a spell or ability an opponent controls, Thunderbreak Regent deals 3 damage to that player.",2.09,5.08,31.33,5.08,8.88,Foil,
+100105,Conclave Naturalists,Conclave Naturalists,https://tcgplayer-cdn.tcgplayer.com/product/100105_200w.jpg,1,52,https://cpt.tcgcsv.com/73Q,2026-03-10T18:25:14.997,1,P,171,Creature — Dryad,4,4,"When Conclave Naturalists enters the battlefield, you may destroy target artifact or enchantment.",0.1,0.35,3.5,0.29,,Normal,
+100106,Languish,Languish,https://tcgplayer-cdn.tcgplayer.com/product/100106_200w.jpg,1,52,https://cpt.tcgcsv.com/83Q,2026-03-10T19:16:46.177,1,P,105,Sorcery,,,All creatures get -4/-4 until end of turn.,0.99,2.0,24.45,1.59,1.89,Foil,
+104828,Stasis Snare,Stasis Snare,https://tcgplayer-cdn.tcgplayer.com/product/104828_200w.jpg,1,52,https://cpt.tcgcsv.com/BXR,2026-03-10T20:15:47.75,1,P,50,Enchantment,,,"Flash
+<br>
+When Stasis Snare enters the battlefield, exile target creature an opponent controls until Stasis Snare leaves the battlefield.",0.1,0.36,2.59,0.28,,Normal,
+104829,Radiant Flames,Radiant Flames,https://tcgplayer-cdn.tcgplayer.com/product/104829_200w.jpg,1,52,https://cpt.tcgcsv.com/CXR,2026-03-10T19:33:35.677,1,P,151,Sorcery,,,"<em>Converge</em> — Radiant Flames deals X damage to each creature, where X is the number of colors of mana spent to cast Radiant Flames.",0.15,0.5,44.0,0.41,0.3,Foil,
+110834,Immolating Glare,Immolating Glare,https://tcgplayer-cdn.tcgplayer.com/product/110834_200w.jpg,1,52,https://cpt.tcgcsv.com/JlV,2026-03-10T19:11:07.467,1,P,20,Instant,,,Destroy target attacking creature.,0.1,0.4,4.95,0.31,0.28,Normal,
+110835,"Jori En, Ruin Diver",Jori En Ruin Diver,https://tcgplayer-cdn.tcgplayer.com/product/110835_200w.jpg,1,52,https://cpt.tcgcsv.com/KlV,2026-03-10T19:12:40.763,1,P,155,Legendary Creature — Merfolk Wizard,2,3,"Whenever you cast your second spell each turn, draw a card.",2.69,4.93,999.95,4.87,,Foil,
+115400,Incorrigible Youths,Incorrigible Youths,https://tcgplayer-cdn.tcgplayer.com/product/115400_200w.jpg,1,52,https://cpt.tcgcsv.com/0bX,2026-03-10T19:11:54.667,1,U,166,Creature — Vampire,4,3,"Haste
+<br>
+Madness 2R <em>(If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)</em>",0.14,0.38,20.0,0.21,,Normal,
+115401,Anguished Unmaking,Anguished Unmaking,https://tcgplayer-cdn.tcgplayer.com/product/115401_200w.jpg,1,52,https://cpt.tcgcsv.com/2bX,2026-03-11T00:58:17.7,1,P,242,Instant,,,Exile target nonland permanent. You lose 3 life.,12.5,30.88,142.49,32.6,19.29,Foil,
+120451,Unsubstantiate,Unsubstantiate,https://tcgplayer-cdn.tcgplayer.com/product/120451_200w.jpg,1,52,https://cpt.tcgcsv.com/2c-,2026-03-10T20:44:22.96,1,P,79,Instant,,,Return target spell or creature to its owner's hand.,0.33,0.65,12.0,0.55,,Normal,
+120452,Heron's Grace Champion,Herons Grace Champion,https://tcgplayer-cdn.tcgplayer.com/product/120452_200w.jpg,1,52,https://cpt.tcgcsv.com/3c-,2026-03-10T19:09:12.547,1,P,185,Creature — Human Knight,3,3,"Flash
+<br>
+Lifelink
+<br>
+When Heron's Grace Champion enters the battlefield, other Humans you control get +1/+1 and gain lifelink until end of turn.",0.19,0.55,99.99,0.39,,Foil,
+123430,Essence Extraction,Essence Extraction,https://tcgplayer-cdn.tcgplayer.com/product/123430_200w.jpg,1,52,https://cpt.tcgcsv.com/Dn_,2026-03-10T18:53:15.14,1,P,80,Instant,,,Essence Extraction deals 3 damage to target creature and you gain 3 life.,0.09,0.38,20.0,0.28,0.11,Normal,
+123431,Cultivator of Blades,Cultivator of Blades,https://tcgplayer-cdn.tcgplayer.com/product/123431_200w.jpg,1,52,https://cpt.tcgcsv.com/Fn_,2026-03-10T18:31:12.957,1,P,151,Creature — Elf Artificer,1,1,"Fabricate 2
+<br>
+Whenever Cultivator of Blades attacks, you may have other attacking creatures get +X/+X until end of turn, where X is Cultivator of Blades's power.",0.47,0.75,20.0,0.57,,Foil,
+125843,Trophy Mage,Trophy Mage,https://tcgplayer-cdn.tcgplayer.com/product/125843_200w.jpg,1,52,https://cpt.tcgcsv.com/Tl02,2026-03-10T20:36:56.893,1,P,48,Creature — Human Wizard,2,2,"When Trophy Mage enters the battlefield, you may search your library for an artifact card with converted mana cost 3, reveal it, put it into your hand, then shuffle your library.",0.7,1.5,11.0,1.62,1.45,Normal,
+125844,Yahenni's Expertise,Yahennis Expertise,https://tcgplayer-cdn.tcgplayer.com/product/125844_200w.jpg,1,52,https://cpt.tcgcsv.com/Vl02,2026-04-23T04:15:14.343,1,P,75,Sorcery,,,"All creatures get -3/-3 until end of turn.
+<br>You may cast a card with converted mana cost 3 or less from your hand without paying its mana cost.",2.26,3.34,20.5,3.3,,Foil,
+129567,Trueheart Duelist,Trueheart Duelist,https://tcgplayer-cdn.tcgplayer.com/product/129567_200w.jpg,1,52,https://cpt.tcgcsv.com/mR22,2026-03-10T20:44:04.023,1,P,35,Creature — Human Warrior,2,2,"Trueheart Duelist can block an additional creature each combat.
+<br>Embalm 2W",0.09,0.35,20.0,0.26,0.12,Normal,
+129568,Glorybringer,Glorybringer,https://tcgplayer-cdn.tcgplayer.com/product/129568_200w.jpg,1,52,https://cpt.tcgcsv.com/nR22,2026-04-26T12:40:27.4,1,P,134,Creature — Dragon,4,4,"Flying, haste
+<br>
+You may exert Glorybringer as it attacks. When you do, it deals 4 damage to target non-Dragon creature an opponent controls.",1.5,3.59,21.15,4.13,3.98,Foil,
+139777,Adorned Pouncer,Adorned Pouncer,https://tcgplayer-cdn.tcgplayer.com/product/139777_200w.jpg,1,52,https://cpt.tcgcsv.com/zW72,2026-04-22T17:07:09.317,1,P,2,Creature — Cat,1,1,"Double strike
+<br>
+Eternalize 3WW",5.85,13.4,67.87,13.58,25.88,Foil,
+139778,Abrade,Abrade,https://tcgplayer-cdn.tcgplayer.com/product/139778_200w.jpg,1,52,https://cpt.tcgcsv.com/BW72,2026-09-23T06:50:59.817,1,P,83,Instant,,,"Choose one —
+<br>
+• Abrade deals 3 damage to target creature.
+<br>
+• Destroy target artifact.",0.16,0.65,7.17,0.58,0.45,Normal,
+155562,"Ghalta, Primal Hunger",Ghalta Primal Hunger,https://tcgplayer-cdn.tcgplayer.com/product/155562_200w.jpg,1,52,https://cpt.tcgcsv.com/gfg2,2026-05-01T04:55:14.13,1,P,130,Legendary Creature — Elder Dinosaur,12,12,"Ghalta, Primal Hunger costs X less to cast, where X is the total power of creatures you control.
+<br>Trample",3.75,7.18,29.98,8.01,14.02,Foil,
+162904,Steel Leaf Champion,Steel Leaf Champion,https://tcgplayer-cdn.tcgplayer.com/product/162904_200w.jpg,1,52,https://cpt.tcgcsv.com/6bk2,2026-03-10T20:17:00.36,1,P,182,Creature — Elf Knight,5,4,Steel Leaf Champion can't be blocked by creatures with power 2 or less.,0.5,1.11,7.48,1.1,2.41,Foil,
+170096,Demon of Catastrophes,Demon of Catastrophes,https://tcgplayer-cdn.tcgplayer.com/product/170096_200w.jpg,1,52,https://cpt.tcgcsv.com/X2n2,2026-05-05T17:25:42.247,1,P,91,Creature — Demon,6,6,"As an additional cost to cast this spell, sacrifice a creature. 
+<br>
+Flying, trample",0.22,0.68,15.0,0.48,0.24,Foil,
+175215,"Emmara, Soul of the Accord",Emmara Soul of the Accord,https://tcgplayer-cdn.tcgplayer.com/product/175215_200w.jpg,1,52,https://cpt.tcgcsv.com/k6q2,2026-03-10T18:52:18.603,1,P,168,Legendary Creature — Elf Cleric,2,2,"Whenever Emmara, Soul of the Accord becomes tapped, create a 1/1 white Soldier creature token with lifelink.",0.5,1.11,12.99,1.09,,Foil,
+182130,"Lavinia, Azorius Renegade",Lavinia Azorius Renegade,https://tcgplayer-cdn.tcgplayer.com/product/182130_200w.jpg,1,52,https://cpt.tcgcsv.com/DSs2,2026-08-26T01:56:15.557,1,P,189,Legendary Creature — Human Soldier,2,2,"Each opponent can't cast noncreature spells with converted mana cost greater than the number of lands that player controls.
+<br>
+Whenever an opponent casts a spell, if no mana was spent to cast it, counter that spell.",0.95,2.15,20.0,2.11,,Foil,
+257319,Arbor Elf,Arbor Elf,https://tcgplayer-cdn.tcgplayer.com/product/257319_200w.jpg,1,52,https://cpt.tcgcsv.com/pX33,2026-03-23T23:00:51.197,1,P,1,Creature — Elf Druid,1,1,T: Untap target Forest.,0.25,0.55,5.0,0.35,,Normal,
+257323,Wurmcoil Engine (Winner),Wurmcoil Engine Winner,https://tcgplayer-cdn.tcgplayer.com/product/257323_200w.jpg,1,52,https://cpt.tcgcsv.com/tX33,2026-03-10T20:51:53.457,1,P,3,Artifact Creature — Phyrexian Wurm,6,6,"<strong>Please Note:</strong> This printing of Wurmcoil Engine features a metallic Winner stamp commemorating winning a Store Championship and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong>. For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+
+<br><br>Deathtouch, lifelink
+<br>
+When Wurmcoil Engine dies, create a 3/3 colorless Wurm artifact creature token with deathtouch and a 3/3 colorless Wurm artifact creature token with lifelink.",,,,,,,
+257324,Collected Company (Top 8),Collected Company Top 8,https://tcgplayer-cdn.tcgplayer.com/product/257324_200w.jpg,1,52,https://cpt.tcgcsv.com/vX33,2022-02-04T14:35:48.987,1,P,2,Instant,,,"<strong>Please Note:</strong> This printing of Collected Company features a metallic Top 8 stamp commemorating a Store Championship Top 8 win, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+
+<br><br>Look at the top six cards of your library. Put up to two creature cards with mana value 3 or less from among them onto the battlefield. Put the rest on the bottom of your library in any order.",15.0,18.79,27.24,14.79,,Foil,
+257372,Collected Company,Collected Company,https://tcgplayer-cdn.tcgplayer.com/product/257372_200w.jpg,1,52,https://cpt.tcgcsv.com/sZ33,2026-03-20T03:22:20.627,1,P,2,Instant,,,Look at the top six cards of your library. Put up to two creature cards with mana value 3 or less from among them onto the battlefield. Put the rest on the bottom of your library in any order.,2.51,3.34,19.99,3.12,3.0,Foil,
+257373,Wurmcoil Engine,Wurmcoil Engine,https://tcgplayer-cdn.tcgplayer.com/product/257373_200w.jpg,1,52,https://cpt.tcgcsv.com/tZ33,2026-03-10T20:51:27.177,1,P,3,Artifact Creature — Phyrexian Wurm,6,6,"Deathtouch, lifelink
+<br>
+When Wurmcoil Engine dies, create a 3/3 colorless Wurm artifact creature token with deathtouch and a 3/3 colorless Wurm artifact creature token with lifelink.",16.65,25.9,163.52,21.51,45.89,Foil,
+265422,Consider,Consider,https://tcgplayer-cdn.tcgplayer.com/product/265422_200w.jpg,1,52,https://cpt.tcgcsv.com/sb83,2026-03-23T18:33:59.587,1,P,1,Instant,,,"Look at the top card of your library. You may put that card into your graveyard.
+<br>
+Draw a card.",0.4,0.87,8.04,0.73,0.76,Normal,
+267014,"Atsushi, the Blazing Sky",Atsushi the Blazing Sky,https://tcgplayer-cdn.tcgplayer.com/product/267014_200w.jpg,1,52,https://cpt.tcgcsv.com/jQ83,2026-03-10T16:43:16.033,1,P,3,Legendary Creature — Dragon Spirit,4,4,"Flying, trample
+<br>When Atsushi, the Blazing Sky dies, choose one —
+<br>• Exile the top two cards of your library. Until the end of your next turn, you may play those cards.
+<br>• Create three Treasure tokens.",6.53,9.82,25.0,8.84,,Foil,
+267015,Fateful Absence,Fateful Absence,https://tcgplayer-cdn.tcgplayer.com/product/267015_200w.jpg,1,52,https://cpt.tcgcsv.com/kQ83,2026-03-10T18:56:11.997,1,P,2,Instant,,,Destroy target creature or planeswalker. Its controller investigates.,0.5,1.09,7.3,1.06,1.49,Foil,
+272565,Power Word Kill,Power Word Kill,https://tcgplayer-cdn.tcgplayer.com/product/272565_200w.jpg,1,52,https://cpt.tcgcsv.com/k2c3,2024-09-04T20:33:59.35,1,P,1,Instant,,,"Destroy target non-Angel, non-Demon, non-Devil, non-Dragon creature.",0.19,0.5,9.62,0.43,0.44,Normal,
+272569,Skyclave Apparition,Skyclave Apparition,https://tcgplayer-cdn.tcgplayer.com/product/272569_200w.jpg,1,52,https://cpt.tcgcsv.com/p2c3,2026-09-17T22:03:13.547,1,P,2,Creature — Kor Spirit,2,2,"When Skyclave Apparition enters the battlefield, exile up to one target nonland, nontoken permanent you don’t control with mana value 4 or less.
+<br>
+When Skyclave Apparition leaves the battlefield, the exiled card’s owner creates an X/X blue Illusion creature token, where X is the mana value of the exiled card.",7.0,8.83,47.93,8.46,10.36,Foil,
+272572,All-Seeing Arbiter,All Seeing Arbiter,https://tcgplayer-cdn.tcgplayer.com/product/272572_200w.jpg,1,52,https://cpt.tcgcsv.com/s2c3,2024-09-04T20:54:49.34,1,P,3,Creature — Avatar,5,4,"Flying
+<br>Whenever All-Seeing Arbiter enters the battlefield or attacks, draw two cards, then discard a card.
+<br>Whenever you discard a card, target creature an opponent controls gets -X/-0 until your next turn, where X is the number of different mana values among cards in your graveyard.",3.15,4.93,25.97,3.91,,Foil,
+279087,Archmage's Charm (Top 8),Archmages Charm Top 8,https://tcgplayer-cdn.tcgplayer.com/product/279087_200w.jpg,1,52,https://cpt.tcgcsv.com/MFf3,2025-02-27T21:51:00.917,1,P,2,Instant,,,"<strong>Please Note:</strong> This printing of Archmage's Charm features a metallic Top 8 stamp commemorating a Store Championship Top 8 win, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+<br><br>
+Choose one —
+<br>
+• Counter target spell.
+<br>
+• Target player draws two cards.
+<br>
+• Gain control of target nonland permanent with mana value 1 or less.",7.89,10.71,12.6,9.6,,Foil,
+279088,Dark Confidant (Winner),Dark Confidant Winner,https://tcgplayer-cdn.tcgplayer.com/product/279088_200w.jpg,1,52,https://cpt.tcgcsv.com/NFf3,2025-02-27T20:15:00.847,1,P,3,,2,1,"<strong>Please Note:</strong> This printing of Dark Confidant features a metallic Winner stamp commemorating winning a Store Championship and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong>. For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>",125.0,149.98,158.79,,,Foil,
+279089,Dark Confidant,Dark Confidant,https://tcgplayer-cdn.tcgplayer.com/product/279089_200w.jpg,1,52,https://cpt.tcgcsv.com/PFf3,2026-03-10T18:31:34.173,1,P,3,,2,1,,63.83,73.57,139.75,65.6,66.99,Foil,
+279090,Archmage's Charm,Archmages Charm,https://tcgplayer-cdn.tcgplayer.com/product/279090_200w.jpg,1,52,https://cpt.tcgcsv.com/QFf3,2026-02-20T19:09:01.34,1,P,2,Instant,,,"Choose one —
+<br>
+• Counter target spell.
+<br>
+• Target player draws two cards.
+<br>
+• Gain control of target nonland permanent with mana value 1 or less.",2.92,4.48,49.95,3.65,4.08,Foil,
+279091,Flame Slash,Flame Slash,https://tcgplayer-cdn.tcgplayer.com/product/279091_200w.jpg,1,52,https://cpt.tcgcsv.com/RFf3,2026-03-10T18:57:37.637,1,P,1,Sorcery,,,Flame Slash deals 4 damage to target creature.,0.2,0.5,25.41,0.42,,Normal,
+282473,Spell Pierce,Spell Pierce,https://tcgplayer-cdn.tcgplayer.com/product/282473_200w.jpg,1,52,https://cpt.tcgcsv.com/t_g3,2026-03-17T19:15:00.183,1,P,4,Instant,,,Counter target noncreature spell unless its controller pays 2.,0.3,1.36,96.95,0.99,1.15,Normal,
+282474,Gilded Goose,Gilded Goose,https://tcgplayer-cdn.tcgplayer.com/product/282474_200w.jpg,1,52,https://cpt.tcgcsv.com/v_g3,2026-06-08T12:30:30.267,1,P,5,Creature — Bird,0,2,"Flying
+<br>
+When Gilded Goose enters the battlefield, create a Food token.
+<br>
+1G, T: Create a Food token.
+<br>
+T, Sacrifice a Food: Add one mana of any color.",2.25,4.79,10.0,4.24,4.04,Foil,
+282474,Gilded Goose,Gilded Goose,https://tcgplayer-cdn.tcgplayer.com/product/282474_200w.jpg,1,52,https://cpt.tcgcsv.com/v_g3,2026-06-08T12:30:30.267,1,P,5,Creature — Bird,0,2,"Flying
+<br>
+When Gilded Goose enters the battlefield, create a Food token.
+<br>
+1G, T: Create a Food token.
+<br>
+T, Sacrifice a Food: Add one mana of any color.",1.64,3.0,9999.0,2.69,,Normal,
+282475,"Omnath, Locus of Creation",Omnath Locus of Creation,https://tcgplayer-cdn.tcgplayer.com/product/282475_200w.jpg,1,52,https://cpt.tcgcsv.com/w_g3,2025-02-28T14:18:30.39,1,P,6,Legendary Creature — Elemental,4,4,,110.43,119.99,166.7,115.19,,Foil,
+448921,Shivan Devastator,Shivan Devastator,https://tcgplayer-cdn.tcgplayer.com/product/448921_200w.jpg,1,52,https://cpt.tcgcsv.com/rBC5,2023-02-03T20:49:36.197,1,P,6,Creature — Dragon Hydra,0,0,"Flying, haste
+<br>Shivan Devastator enters the battlefield with X +1/+1 counters on it.",28.15,36.99,58.08,28.15,,Foil,
+450973,Touch the Spirit Realm,Touch the Spirit Realm,https://tcgplayer-cdn.tcgplayer.com/product/450973_200w.jpg,1,52,https://cpt.tcgcsv.com/tpD5,2026-03-16T15:38:34.26,1,P,4,Enchantment,,,"When Touch the Spirit Realm enters the battlefield, exile up to one target artifact or creature until Touch the Spirit Realm leaves the battlefield.
+<br><em>Channel</em> — 1W, Discard Touch the Spirit Realm: Exile target artifact or creature. Return it to the battlefield under its owner's control at the beginning of the next end step.",1.75,2.78,9.99,2.66,2.78,Normal,
+451100,Workshop Warchief,Workshop Warchief,https://tcgplayer-cdn.tcgplayer.com/product/451100_200w.jpg,1,52,https://cpt.tcgcsv.com/0sD5,2026-03-10T20:48:49.03,1,P,5,Creature — Rhino Warrior,5,3,"Trample
+<br>
+When Workshop Warchief enters the battlefield, you gain 3 life.
+<br>
+When Workshop Warchief dies, create a 4/4 green Rhino Warrior creature token.
+<br>
+Blitz 4GG",0.18,0.5,7.3,0.42,0.24,Foil,
+453108,Surge Engine,Surge Engine,https://tcgplayer-cdn.tcgplayer.com/product/453108_200w.jpg,1,52,https://cpt.tcgcsv.com/bgF5,2024-09-04T20:37:29.603,1,P,9,Artifact Creature — Construct,3,2,"Defender
+<br>
+U: Surge Engine loses defender and gains ""This creature can't be blocked""
+<br>
+2U: Surge Engine becomes blue and has base power and toughness 5/4. Activate only if Surge Engine doesn't have defender.
+<br>
+4UU: Draw three cards. Activate only if Surge Engine is blue and only once.",3.89,5.99,24.21,4.88,,Foil,
+475660,Recruitment Officer,Recruitment Officer,https://tcgplayer-cdn.tcgplayer.com/product/475660_200w.jpg,1,52,https://cpt.tcgcsv.com/dhQ5,2023-12-14T13:25:05.023,1,P,7,Creature — Human Soldier,2,1,3W: Look at the top four cards of your library. You may reveal a creature card with mana value 3 or less from among them and put it into your hand. Put the rest on the bottom of your library in a random order.,0.15,0.44,9999.0,0.39,0.32,Normal,
+476146,"Braids, Arisen Nightmare",Braids Arisen Nightmare,https://tcgplayer-cdn.tcgplayer.com/product/476146_200w.jpg,1,52,https://cpt.tcgcsv.com/XsQ5,2026-05-26T14:00:15.923,1,P,8,Legendary Creature — Nightmare,3,3,"At the beginning of your end step, you may sacrifice an artifact, creature, enchantment, land, or planeswalker. If you do, each opponent may sacrifice a permanent that shares a card type with it. For each opponent who doesn't, that player loses 2 life and you draw a card.",27.75,30.81,181.56,29.54,28.45,Foil,
+484403,Memory Deluge,Memory Deluge,https://tcgplayer-cdn.tcgplayer.com/product/484403_200w.jpg,1,52,https://cpt.tcgcsv.com/5NT5,2026-06-17T20:42:01.053,1,P,8,Instant,,,"Look at the top X cards of your library, where X is the amount of mana spent to cast this spell. Put two of them into your hand and the rest on the bottom of your library in a random order.
+<br>
+Flashback 5UU",0.7,1.4,30.0,1.19,1.19,Foil,
+484404,"Koth, Fire of Resistance",Koth Fire of Resistance,https://tcgplayer-cdn.tcgplayer.com/product/484404_200w.jpg,1,52,https://cpt.tcgcsv.com/6NT5,2025-02-28T14:23:18,1,P,9,Legendary Planeswalker — Koth,,,"[+2]: Search your library for a basic Mountain card, reveal it, put it into your hand, then shuffle.
+<br>
+[-3]: Koth, Fire of Resistance deals damage to target creature equal to the number of Mountains you control.
+<br>
+[-7]: You get an emblem with ""Whenever a Mountain enters the battlefield under your control, this emblem deals 4 damage to any target.""",4.5,6.25,80.0,4.99,,Foil,
+484405,Annex Sentry,Annex Sentry,https://tcgplayer-cdn.tcgplayer.com/product/484405_200w.jpg,1,52,https://cpt.tcgcsv.com/7NT5,2025-02-28T14:24:24.7,1,P,7,Artifact Creature — Phyrexian Cleric,1,4,"Toxic 1 
+<br>When Annex Sentry enters the battlefield, exile target artifact or creature an opponent controls with mana value 3 or less until Annex Sentry leaves the battlefield.",0.13,0.4,7.3,0.34,,Normal,
+492055,Strangle,Strangle,https://tcgplayer-cdn.tcgplayer.com/product/492055_200w.jpg,1,52,https://cpt.tcgcsv.com/7RX5,2025-02-27T21:23:19.82,1,P,10,Sorcery,,,Strangle deals 3 damage to target creature or planeswalker.,0.09,0.4,1.91,0.37,,Normal,
+492057,Aether Channeler,Aether Channeler,https://tcgplayer-cdn.tcgplayer.com/product/492057_200w.jpg,1,52,https://cpt.tcgcsv.com/9RX5,2026-10-14T13:43:04.533,1,P,11,Creature — Human Wizard,2,1,"When Aether Channeler enters the battlefield, choose one —
+<br>• Create a 1/1 white Bird creature token with flying.
+<br>• Return another target nonland permanent to its owner's hand.
+<br>• Draw a card.",3.1,5.16,12.0,5.12,5.14,Foil,
+492058,Aether Channeler (Top 8),Aether Channeler Top 8,https://tcgplayer-cdn.tcgplayer.com/product/492058_200w.jpg,1,52,https://cpt.tcgcsv.com/bRX5,2025-12-01T13:45:54.183,1,P,11,Creature — Human Wizard,2,1,"<strong>Please Note:</strong> This printing of Aether Channeler features a metallic Top 8 stamp commemorating a Store Championship Top 8 win, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+<br>
+<br>When Aether Channeler enters the battlefield, choose one —
+<br>• Create a 1/1 white Bird creature token with flying.
+<br>• Return another target nonland permanent to its owner's hand.
+<br>• Draw a card.",,,,,,,
+492060,Thalia and The Gitrog Monster,Thalia and The Gitrog Monster,https://tcgplayer-cdn.tcgplayer.com/product/492060_200w.jpg,1,52,https://cpt.tcgcsv.com/dRX5,2025-02-27T21:27:40.193,1,P,12,Legendary Creature — Human Frog Horror,4,4,,140.0,297.5,595.62,100.72,,Foil,
+492061,Thalia and The Gitrog Monster (Winner),Thalia and The Gitrog Monster Winner,https://tcgplayer-cdn.tcgplayer.com/product/492061_200w.jpg,1,52,https://cpt.tcgcsv.com/fRX5,2023-11-16T20:19:53.16,1,P,12,Legendary Creature — Human Frog Horror,4,4,"<strong>Please Note:</strong> This printing of Thalia and The Gitrog Monster features a metallic Winner stamp commemorating winning a Store Championship and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong>. For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>",199.99,209.5,219.0,73.99,,Normal,
+498566,Saruman of Many Colors,Saruman of Many Colors,https://tcgplayer-cdn.tcgplayer.com/product/498566_200w.jpg,1,52,https://cpt.tcgcsv.com/lr_5,2026-02-12T16:35:04.36,1,P,300,Legendary Creature — Avatar Wizard,5,4,"Ward—Discard an enchantment, instant, or sorcery card.
+<br>
+Whenever you cast your second spell each turn, each opponent mills two cards. When one or more cards are milled this way, exile target enchantment, instant, or sorcery card with equal or lesser mana value than that spell from an opponent's graveyard. Copy the exiled card. You may cast the copy without paying its mana cost.",73.5,96.97,499.75,83.32,499.75,Foil,
+502985,"Koth, Fire of Resistance (Winner)",Koth Fire of Resistance Winner,https://tcgplayer-cdn.tcgplayer.com/product/502985_200w.jpg,1,52,https://cpt.tcgcsv.com/Kc26,2023-11-16T20:20:28.783,0,P,9,Legendary Planeswalker — Koth,,,"<strong>Please Note:</strong> This printing of Koth, Fire of Resistance features a metallic Winner stamp commemorating a Store Championship win, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+
+<br>[+2]: Search your library for a basic Mountain card, reveal it, put it into your hand, then shuffle.
+
+<br>[-3]: Koth, Fire of Resistance deals damage to target creature equal to the number of Mountains you control.
+
+<br>[-7]: You get an emblem with ""Whenever a Mountain enters the battlefield under your control, this emblem deals 4 damage to any target.""",,,,,,,
+502986,Memory Deluge (Top 8),Memory Deluge Top 8,https://tcgplayer-cdn.tcgplayer.com/product/502986_200w.jpg,1,52,https://cpt.tcgcsv.com/Lc26,2023-11-16T20:19:20.977,0,P,8,Instant,,,"This printing of Memory Deluge features a metallic Top 8 stamp commemorating a Store Championship Top 8 win, and a Store Name. The Store Name on the card you will receive will be RANDOM For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.
+
+<br>Look at the top X chards of your library, where X is the amount of mana spent to cast this spell. Put two of them into your hand and the rest on the bottom of your library in a random order.
+<br>Flashback 5UU",14.0,19.5,25.0,12.97,,Normal,
+509568,Moonshaker Cavalry,Moonshaker Cavalry,https://tcgplayer-cdn.tcgplayer.com/product/509568_200w.jpg,1,52,https://cpt.tcgcsv.com/nR56,2025-12-09T04:08:33.507,1,P,17,,6,6,,190.0,242.39,9999.0,161.01,239.99,Foil,
+510903,Eidolon of the Great Revel,Eidolon of the Great Revel,https://tcgplayer-cdn.tcgplayer.com/product/510903_200w.jpg,1,52,https://cpt.tcgcsv.com/5n66,2026-03-10T18:40:45.983,1,P,14,Enchantment Creature — Spirit,2,2,"Whenever a player casts a spell with mana value 3 or less, Eidolon of the Great Revel deals 2 damage to that player.",3.0,3.75,28.89,3.66,3.73,Foil,
+510904,Eidolon of the Great Revel (Top 8),Eidolon of the Great Revel Top 8,https://tcgplayer-cdn.tcgplayer.com/product/510904_200w.jpg,1,52,https://cpt.tcgcsv.com/6n66,2026-03-10T18:47:25.373,0,P,14,Enchantment Creature — Spirit,2,2,"<strong>Please Note:</strong> This printing of Eidolon of the Great Revel features a metallic Top 8 stamp commemorating a Store Championship Top 8 win, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+<br>
+<br>Whenever a player casts a spell with mana value 3 or less, Eidolon of the Great Revel deals 2 damage to that player.",11.29,13.95,33.29,6.32,,Normal,
+512034,Gifted Aetherborn,Gifted Aetherborn,https://tcgplayer-cdn.tcgplayer.com/product/512034_200w.jpg,1,52,https://cpt.tcgcsv.com/JQ66,2025-11-26T13:04:42.913,1,P,13,Creature — Aetherborn Vampire,2,3,"Deathtouch, lifelink",0.25,0.66,9999.0,0.54,,Normal,
+515341,Tail Swipe,Tail Swipe,https://tcgplayer-cdn.tcgplayer.com/product/515341_200w.jpg,1,52,https://cpt.tcgcsv.com/R886,2024-01-24T14:04:21.883,1,P,15,Instant,,,"Choose target creature you control and target creature you don't control. If you cast this spell during your main phase, the creature you control gets +1/+1 until end of turn. Then those creatures fight each other.",0.2,0.49,8.77,0.32,,Normal,
+515342,Transcendent Message,Transcendent Message,https://tcgplayer-cdn.tcgplayer.com/product/515342_200w.jpg,1,52,https://cpt.tcgcsv.com/S886,2025-11-20T05:28:41.923,1,P,16,Instant,,,"Convoke
+<br>
+Draw X cards.",4.31,5.9,985.99,5.65,5.58,Foil,
+527249,Saruman of Many Colors (Winner),Saruman of Many Colors Winner,https://tcgplayer-cdn.tcgplayer.com/product/527249_200w.jpg,1,52,https://cpt.tcgcsv.com/_Vd6,2023-11-16T20:22:09.053,0,P,300,Legendary Creature — Avatar Wizard,5,4,"Ward—Discard an enchantment, instant, or sorcery card.
+<br>
+Whenever you cast your second spell each turn, each opponent mills two cards. When one or more cards are milled this way, exile target enchantment, instant, or sorcery card with equal or lesser mana value than that spell from an opponent's graveyard. Copy the exiled card. You may cast the copy without paying its mana cost.",,,,,,,
+528032,Cauldron Familiar,Cauldron Familiar,https://tcgplayer-cdn.tcgplayer.com/product/528032_200w.jpg,1,52,https://cpt.tcgcsv.com/Gdf6,2026-05-05T00:25:34.767,1,P,18,Creature — Cat,1,1,"When Cauldron Familiar enters the battlefield, each opponent loses 1 life and you gain 1 life.
+<br>
+Sacrifice a Food: Return Cauldron Familiar from your graveyard to the battlefield.",1.8,3.75,22.47,3.68,2.85,Normal,
+528033,"Lier, Disciple of the Drowned",Lier Disciple of the Drowned,https://tcgplayer-cdn.tcgplayer.com/product/528033_200w.jpg,1,52,https://cpt.tcgcsv.com/Hdf6,2026-03-10T19:19:20.197,1,P,20,,3,4,,39.02,47.3,88.0,40.11,,Foil,
+528034,Dark Petition,Dark Petition,https://tcgplayer-cdn.tcgplayer.com/product/528034_200w.jpg,1,52,https://cpt.tcgcsv.com/Jdf6,2026-06-11T22:16:15.133,1,P,19,Sorcery,,,"Search your library for a card, put that card into your hand, then shuffle.
+<br>
+<em>Spell mastery</em> — If there are two or more instant and/or sorcery cards in your graveyard, add BBB.",4.0,5.59,96.95,5.04,5.93,Foil,
+531576,Dark Petition (Top 8),Dark Petition Top 8,https://tcgplayer-cdn.tcgplayer.com/product/531576_200w.jpg,1,52,https://cpt.tcgcsv.com/xFg6,2023-12-22T15:32:17.823,0,P,19,Sorcery,,,"Search your library for a card, put that card into your hand, then shuffle.
+<br>
+<em>Spell mastery</em> — If there are two or more instant and/or sorcery cards in your graveyard, add BBB.",13.6,15.0,45.98,12.7,,Normal,
+531577,"Lier, Disciple of the Drowned (Winner)",Lier Disciple of the Drowned Winner,https://tcgplayer-cdn.tcgplayer.com/product/531577_200w.jpg,1,52,https://cpt.tcgcsv.com/zFg6,2023-12-22T15:33:20.427,0,P,20,,3,4,,29.99,49.88,78.31,35.54,,Normal,
+534002,"Omnath, Locus of Creation (Winner)",Omnath Locus of Creation Winner,https://tcgplayer-cdn.tcgplayer.com/product/534002_200w.jpg,1,52,https://cpt.tcgcsv.com/3Dh6,2024-01-19T21:30:55.15,0,P,6,Legendary Creature — Elemental,4,4,,350.0,425.0,498.68,,,Normal,
+542183,Mortify,Mortify,https://tcgplayer-cdn.tcgplayer.com/product/542183_200w.jpg,1,52,https://cpt.tcgcsv.com/HTl6,2026-11-24T14:36:19.467,1,P,21,Instant,,,Destroy target creature or enchantment.,0.2,0.45,7.3,0.35,,Normal,
+542184,Angel of Despair,Angel of Despair,https://tcgplayer-cdn.tcgplayer.com/product/542184_200w.jpg,1,52,https://cpt.tcgcsv.com/JTl6,2024-05-20T13:13:44.52,1,P,22,Creature — Angel,5,5,"Flying
+<br>
+When Angel of Despair enters the battlefield, destroy target permanent.",1.8,2.4,13.39,2.18,,Foil,
+542185,Dauthi Voidwalker,Dauthi Voidwalker,https://tcgplayer-cdn.tcgplayer.com/product/542185_200w.jpg,1,52,https://cpt.tcgcsv.com/KTl6,2024-03-21T12:13:01.473,1,P,23,Creature — Dauthi Rogue,3,2,,159.99,162.99,177.61,146.46,,Foil,
+542187,Dauthi Voidwalker (Winner),Dauthi Voidwalker Winner,https://tcgplayer-cdn.tcgplayer.com/product/542187_200w.jpg,1,52,https://cpt.tcgcsv.com/MTl6,2024-03-04T13:51:31.953,0,P,23,Creature — Dauthi Rogue,3,2,,,,,,,,
+542188,Angel of Despair (Top 8),Angel of Despair Top 8,https://tcgplayer-cdn.tcgplayer.com/product/542188_200w.jpg,1,52,https://cpt.tcgcsv.com/NTl6,2024-07-01T16:55:12.893,0,P,22,Creature — Angel,5,5,"Flying
+<br>
+When Angel of Despair enters the battlefield, destroy target permanent.",3.8,6.21,10.2,3.8,5.12,Normal,
+549566,Blazing Rootwalla,Blazing Rootwalla,https://tcgplayer-cdn.tcgplayer.com/product/549566_200w.jpg,1,52,https://cpt.tcgcsv.com/lRp6,2024-05-06T14:54:22.53,1,P,24,Creature — Lizard,1,1,"R: Blazing Rootwalla gets +2/+0 until end of turn. Activate only once each turn.
+<br>
+Madness 0",0.18,0.4,9.99,0.35,,Normal,
+549567,Hollow One,Hollow One,https://tcgplayer-cdn.tcgplayer.com/product/549567_200w.jpg,1,52,https://cpt.tcgcsv.com/mRp6,2026-04-24T22:33:38.83,1,P,25,Artifact Creature — Golem,4,4,"This spell costs 2 less to cast for each card you've cycled or discarded this turn.
+<br>
+Cycling 2",0.69,2.08,49.87,2.1,1.99,Foil,
+549568,Hollow One (Top 8),Hollow One Top 8,https://tcgplayer-cdn.tcgplayer.com/product/549568_200w.jpg,1,52,https://cpt.tcgcsv.com/nRp6,2024-05-06T14:55:54.053,1,P,25,Artifact Creature — Golem,4,4,"Hollow One costs 2 less to cast for each card you've cycled or discarded this turn.
+<br>
+Cycling 2",10.27,19.99,25.99,,,Normal,
+549569,Vengevine,Vengevine,https://tcgplayer-cdn.tcgplayer.com/product/549569_200w.jpg,1,52,https://cpt.tcgcsv.com/pRp6,2024-05-06T14:58:03.847,1,P,26,Creature — Elemental,4,3,,15.0,21.95,43.96,16.66,,Foil,
+549570,Vengevine (Winner),Vengevine Winner,https://tcgplayer-cdn.tcgplayer.com/product/549570_200w.jpg,1,52,https://cpt.tcgcsv.com/qRp6,2024-05-06T14:58:26.89,1,P,26,Creature — Elemental,4,3,,74.99,74.99,74.99,38.91,,Normal,
+557319,Transcendent Message (Top 8),Transcendent Message Top 8,https://tcgplayer-cdn.tcgplayer.com/product/557319_200w.jpg,1,52,https://cpt.tcgcsv.com/pXs6,2024-07-01T16:57:10.87,0,P,16,Instant,,,"Convoke
+<br>
+Draw X cards.",16.64,19.99,43.64,15.74,,Normal,
+562097,Monastery Swiftspear,Monastery Swiftspear,https://tcgplayer-cdn.tcgplayer.com/product/562097_200w.jpg,1,52,https://cpt.tcgcsv.com/ZRv6,2026-03-10T19:25:28.427,1,P,27,Creature — Human Monk,1,2,"Prowess, haste",0.25,0.7,7.35,0.58,,Normal,
+562098,Shark Typhoon,Shark Typhoon,https://tcgplayer-cdn.tcgplayer.com/product/562098_200w.jpg,1,52,https://cpt.tcgcsv.com/-Rv6,2026-03-10T19:58:40.387,1,P,28,Enchantment,,,"Whenever you cast a noncreature spell, create an X/X blue Shark creature token with flying, where X is that spell’s mana value.
+<br>
+Cycling X1U
+<br>
+When you cycle Shark Typhoon, create an X/X blue Shark creature token with flying.",5.0,6.45,13.89,5.27,,Foil,
+562099,Urza's Saga,Urzas Saga,https://tcgplayer-cdn.tcgplayer.com/product/562099_200w.jpg,1,52,https://cpt.tcgcsv.com/_Rv6,2026-05-12T12:59:47.5,1,P,29,Enchantment Land — Urza's Saga,,,,524.99,598.01,5191.59,534.3,597.97,Foil,
+562365,Moonshaker Cavalry (Winner),Moonshaker Cavalry Winner,https://tcgplayer-cdn.tcgplayer.com/product/562365_200w.jpg,1,52,https://cpt.tcgcsv.com/kZv6,2024-08-07T16:28:57.31,0,P,17,,6,6,,80.0,84.99,8888.0,84.97,,Normal,
+565264,Urza's Saga (Winner),Urzas Saga Winner,https://tcgplayer-cdn.tcgplayer.com/product/565264_200w.jpg,1,52,https://cpt.tcgcsv.com/j7x6,2024-08-26T12:37:03.713,0,P,29,Enchantment Land — Urza's Saga,,,,700.0,700.0,700.0,,,Normal,
+565265,Shark Typhoon (Top 8),Shark Typhoon Top 8,https://tcgplayer-cdn.tcgplayer.com/product/565265_200w.jpg,1,52,https://cpt.tcgcsv.com/k7x6,2024-08-26T12:42:25.14,0,P,28,Enchantment,,,"Whenever you cast a noncreature spell, create an X/X blue Shark creature token with flying, where X is that spell’s converted mana cost.
+<br>Cycling X1U
+<br>When you cycle Shark Typhoon, create an X/X blue Shark creature token with flying.",6.46,7.24,11.2,7.15,,Normal,
+587948,Void Winnower,Void Winnower,https://tcgplayer-cdn.tcgplayer.com/product/587948_200w.jpg,1,52,https://cpt.tcgcsv.com/-bK6,2026-04-21T03:04:03.89,1,P,32,Creature — Eldrazi,11,9,,350.0,373.01,427.28,132.05,,Normal,
+587948,Void Winnower,Void Winnower,https://tcgplayer-cdn.tcgplayer.com/product/587948_200w.jpg,1,52,https://cpt.tcgcsv.com/-bK6,2026-04-21T03:04:03.89,1,P,32,Creature — Eldrazi,11,9,,169.98,228.9,9999.0,128.84,169.98,Foil,
+588077,Chromatic Sphere,Chromatic Sphere,https://tcgplayer-cdn.tcgplayer.com/product/588077_200w.jpg,1,52,https://cpt.tcgcsv.com/zfK6,2026-03-10T16:49:10,1,P,30,Artifact,,,"1, T, Sacrifice Chromatic Sphere: Add one mana of any color. Draw a card.",0.22,0.75,8.69,0.53,,Normal,
+588079,Reality Smasher,Reality Smasher,https://tcgplayer-cdn.tcgplayer.com/product/588079_200w.jpg,1,52,https://cpt.tcgcsv.com/CfK6,2026-03-10T19:34:57.947,1,P,31,Creature — Eldrazi,5,5,"Trample, haste
+<br>
+Whenever Reality Smasher becomes the target of a spell an opponent controls, counter that spell unless its controller discards a card.",0.49,1.87,2.89,1.98,,Normal,
+588079,Reality Smasher,Reality Smasher,https://tcgplayer-cdn.tcgplayer.com/product/588079_200w.jpg,1,52,https://cpt.tcgcsv.com/CfK6,2026-03-10T19:34:57.947,1,P,31,Creature — Eldrazi,5,5,"Trample, haste
+<br>
+Whenever Reality Smasher becomes the target of a spell an opponent controls, counter that spell unless its controller discards a card.",0.7,1.67,10.0,1.47,,Foil,
+624063,Virtue of Persistence,Virtue of Persistence,https://tcgplayer-cdn.tcgplayer.com/product/624063_200w.jpg,1,52,https://cpt.tcgcsv.com/hF_6,2026-06-25T02:56:30.31,1,P,35,Enchantment,,,"At the beginning of your upkeep, put target creature card from a graveyard onto the battlefield under your control.
+<br>
+<strong>Locthwain Scorn</strong> 1B
+<br>
+Sorcery — Adventure
+<br>
+Target creature gets -3/-3 until end of turn. You gain 2 life.",24.99,29.55,50.85,25.85,,Foil,
+625638,Deep-Cavern Bat,Deep Cavern Bat,https://tcgplayer-cdn.tcgplayer.com/product/625638_200w.jpg,1,52,https://cpt.tcgcsv.com/Ng07,2025-10-31T18:55:30.443,1,P,33,Creature — Bat,1,1,"Flying, lifelink
+<br>When this creature enters, look at target opponent’s hand. You may exile a nonland card from it until this creature leaves the battlefield.",0.25,0.84,3.99,0.78,,Normal,
+625639,Preacher of the Schism,Preacher of the Schism,https://tcgplayer-cdn.tcgplayer.com/product/625639_200w.jpg,1,52,https://cpt.tcgcsv.com/Pg07,2025-04-01T13:09:00.487,1,P,34,Creature — Vampire Cleric,2,4,"Deathtouch
+<br>Whenever this creature attacks the player with the most life or tied for most life, create a 1/1 white Vampire creature token with lifelink.
+<br>Whenever this creature attacks while you have the most life or are tied for most life, you draw a card and you lose 1 life.",1.49,2.39,5.99,2.27,,Normal,
+625639,Preacher of the Schism,Preacher of the Schism,https://tcgplayer-cdn.tcgplayer.com/product/625639_200w.jpg,1,52,https://cpt.tcgcsv.com/Pg07,2025-04-01T13:09:00.487,1,P,34,Creature — Vampire Cleric,2,4,"Deathtouch
+<br>Whenever this creature attacks the player with the most life or tied for most life, create a 1/1 white Vampire creature token with lifelink.
+<br>Whenever this creature attacks while you have the most life or are tied for most life, you draw a card and you lose 1 life.",0.96,1.77,19.99,1.66,,Foil,
+625640,Gilded Goose (Top 8),Gilded Goose Top 8,https://tcgplayer-cdn.tcgplayer.com/product/625640_200w.jpg,1,52,https://cpt.tcgcsv.com/Qg07,2026-07-29T16:21:43.207,1,P,5,Creature — Bird,0,2,"<strong>Please Note:</strong> This printing of Gilded Goose features a Top 8 stamp commemorating a Store Championship Top 8 win, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+<br><br>
+Flying
+<br>When Gilded Goose enters the battlefield, create a Food token.
+<br>1G, T: Create a Food token.
+<br>T, Sacrifice a Food: Add one mana of any color.",20.0,20.0,20.0,9.95,,Normal,
+625644,Reality Smasher (Top 8),Reality Smasher Top 8,https://tcgplayer-cdn.tcgplayer.com/product/625644_200w.jpg,1,52,https://cpt.tcgcsv.com/Vg07,2025-05-29T14:32:54.06,1,P,31,Creature — Eldrazi,5,5,"<strong>Please Note:</strong> This printing of Reality Smasher features a Top 8 stamp commemorating a Store Championship Top 8 win, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+<br><br>
+Trample, haste
+<br>Whenever Reality Smasher becomes the target of a spell an opponent controls, counter that spell unless its controller discards a card.",11.99,12.05,13.19,12.05,,Normal,
+625645,Virtue of Persistence (Top 8),Virtue of Persistence Top 8,https://tcgplayer-cdn.tcgplayer.com/product/625645_200w.jpg,1,52,https://cpt.tcgcsv.com/Wg07,2026-03-10T20:47:49.853,1,P,35,Enchantment,,,"<strong>Please Note:</strong> This printing of Virtue of Persistence features a Top 8 stamp commemorating a Store Championship Top 8 win, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+<br><br>
+At the beginning of your upkeep, put target creature card from a graveyard onto the battlefield under your control.
+<br><strong>Locthwain Scorn</strong> 1B
+<br>Sorcery — Adventure
+<br>Target creature gets -3/-3 until end of turn. You gain 2 life.",,,,,,,
+631780,Virtue of Persistence (Winner),Virtue of Persistence Winner,https://tcgplayer-cdn.tcgplayer.com/product/631780_200w.jpg,1,52,https://cpt.tcgcsv.com/DK37,2026-03-10T20:47:57.827,1,P,35,Enchantment,,,"<strong>Please Note:</strong> This printing of Virtue of Persistence features a Winner stamp commemorating a Store Championship Winner, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+<br><br>
+At the beginning of your upkeep, put target creature card from a graveyard onto the battlefield under your control.
+<br><strong>Locthwain Scorn</strong> 1B
+<br>Sorcery — Adventure
+<br>Target creature gets -3/-3 until end of turn. You gain 2 life.",138.0,151.04,164.07,,,Foil,
+631782,Preacher of the Schism (Top 8),Preacher of the Schism Top 8,https://tcgplayer-cdn.tcgplayer.com/product/631782_200w.jpg,1,52,https://cpt.tcgcsv.com/GK37,2025-05-29T14:31:21.02,1,P,34,Creature — Vampire Cleric,2,4,"<strong>Please Note:</strong> This printing of Virtue of Persistence features a Top 8 stamp commemorating a Store Championship Top 8 win, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+<br><br>
+Deathtouch
+<br>Whenever this creature attacks the player with the most life or tied for most life, create a 1/1 white Vampire creature token with lifelink.
+<br>Whenever this creature attacks while you have the most life or are tied for most life, you draw a card and you lose 1 life.",6.49,6.6,7.79,6.56,,Normal,
+631784,Void Winnower (Winner),Void Winnower Winner,https://tcgplayer-cdn.tcgplayer.com/product/631784_200w.jpg,1,52,https://cpt.tcgcsv.com/JK37,2026-03-10T20:48:44.103,1,P,32,Creature — Eldrazi,11,9,"<strong>Please Note:</strong> This printing of Virtue of Persistence features a Winner stamp commemorating a Store Championship Winner, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>",249.0,285.0,390.0,128.95,,Normal,
+637451,Charming Scoundrel,Charming Scoundrel,https://tcgplayer-cdn.tcgplayer.com/product/637451_200w.jpg,1,52,https://cpt.tcgcsv.com/2_67,2025-06-10T15:09:39.977,1,P,37,Creature — Human Rogue,1,1,"Haste
+<br>When this creature enters, choose one —
+<br>• Discard a card, then draw a card.
+<br>• Create a Treasure token.
+<br>• Create a Wicked Role token attached to target creature you control.",0.67,0.85,10.59,0.69,,Foil,
+637451,Charming Scoundrel,Charming Scoundrel,https://tcgplayer-cdn.tcgplayer.com/product/637451_200w.jpg,1,52,https://cpt.tcgcsv.com/2_67,2025-06-10T15:09:39.977,1,P,37,Creature — Human Rogue,1,1,"Haste
+<br>When this creature enters, choose one —
+<br>• Discard a card, then draw a card.
+<br>• Create a Treasure token.
+<br>• Create a Wicked Role token attached to target creature you control.",0.45,1.58,11.0,0.64,,Normal,
+637452,Charming Scoundrel (Top 8),Charming Scoundrel Top 8,https://tcgplayer-cdn.tcgplayer.com/product/637452_200w.jpg,1,52,https://cpt.tcgcsv.com/3_67,2025-06-10T21:07:53.31,1,P,37,Creature — Human Rogue,1,1,"Haste
+<br>When this creature enters, choose one —
+<br>• Discard a card, then draw a card.
+<br>• Create a Treasure token.
+<br>• Create a Wicked Role token attached to target creature you control.",6.75,8.86,11.0,7.58,,Normal,
+637992,Gleeful Demolition,Gleeful Demolition,https://tcgplayer-cdn.tcgplayer.com/product/637992_200w.jpg,1,52,https://cpt.tcgcsv.com/Sc77,2025-09-08T13:00:39.56,1,P,36,Sorcery,,,"Destroy target artifact. If you controlled that artifact, create three 1/1 red Phyrexian Goblin creature tokens.",0.13,0.4,7.99,0.25,,Normal,
+639608,"Diabolos, Guardian Force - Death's Shadow",Diabolos Guardian Force Deaths Shadow,https://tcgplayer-cdn.tcgplayer.com/product/639608_200w.jpg,1,52,https://cpt.tcgcsv.com/bS77,2026-11-30T21:35:23.92,1,P,40,Creature — Avatar,13,13,"This creature gets -X/-X, where X is your life total.",5.08,6.99,96.95,6.14,5.6,Foil,<em>“Who dares disturb my sleep?”</em>
+641612,"Bhujerba, Floating City - City of Brass",Bhujerba Floating City City of Brass,https://tcgplayer-cdn.tcgplayer.com/product/641612_200w.jpg,1,52,https://cpt.tcgcsv.com/gG87,2026-03-10T16:43:57.56,1,P,41,Land,,,"Whenever this land becomes tapped, it deals 1 damage to you.
+<br>T: Add one mana of any color.",245.0,259.99,320.37,248.39,,Foil,<em>Many visitors come to Bhujerba to enjoy the open-air parks with spectacular views only available to those who live in the sky.</em>
+642097,Prophetic Beginning - Preordain,Prophetic Beginning Preordain,https://tcgplayer-cdn.tcgplayer.com/product/642097_200w.jpg,1,52,https://cpt.tcgcsv.com/ZR87,2025-09-09T14:01:27.243,1,P,39,Sorcery,,,"Scry 2, then draw a card.",1.15,2.5,27.12,2.08,2.04,Normal,"<em>As the four Warriors of Light, they felt overwhelmed by the great task destiny had placed before them.</em>"
+643302,"Goddric, Cloaked Reveler",Goddric Cloaked Reveler,https://tcgplayer-cdn.tcgplayer.com/product/643302_200w.jpg,1,52,https://cpt.tcgcsv.com/3l97,2026-03-10T19:04:01.473,1,P,38,Legendary Creature — Human Noble,3,3,,5.5,7.58,32.43,6.91,,Foil,
+643302,"Goddric, Cloaked Reveler",Goddric Cloaked Reveler,https://tcgplayer-cdn.tcgplayer.com/product/643302_200w.jpg,1,52,https://cpt.tcgcsv.com/3l97,2026-03-10T19:04:01.473,1,P,38,Legendary Creature — Human Noble,3,3,,5.0,7.24,14.25,5.96,,Normal,
+650711,Bitter Triumph,Bitter Triumph,https://tcgplayer-cdn.tcgplayer.com/product/650711_200w.jpg,1,52,https://cpt.tcgcsv.com/fjd7,2025-10-31T18:55:30.38,1,P,42,Instant,,,"As an additional cost to cast this spell, discard a card or pay 3 life.
+<br>Destroy target creature or planeswalker.",0.58,1.0,10.99,0.75,,Normal,
+650730,Slickshot Show-Off,Slickshot Show Off,https://tcgplayer-cdn.tcgplayer.com/product/650730_200w.jpg,1,52,https://cpt.tcgcsv.com/Djd7,2025-08-25T13:17:54.43,1,P,43,Creature — Bird Wizard,1,2,"Flying, haste
+<br>
+Whenever you cast a noncreature spell, this creature gets +2/+0 until end of turn.
+<br>
+Plot 1R",4.93,7.93,14.3,6.92,,Normal,
+650730,Slickshot Show-Off,Slickshot Show Off,https://tcgplayer-cdn.tcgplayer.com/product/650730_200w.jpg,1,52,https://cpt.tcgcsv.com/Djd7,2025-08-25T13:17:54.43,1,P,43,Creature — Bird Wizard,1,2,"Flying, haste
+<br>
+Whenever you cast a noncreature spell, this creature gets +2/+0 until end of turn.
+<br>
+Plot 1R",5.59,7.48,33.48,6.85,7.84,Foil,
+650732,Fable of the Mirror-Breaker,Fable of the Mirror Breaker,https://tcgplayer-cdn.tcgplayer.com/product/650732_200w.jpg,1,52,https://cpt.tcgcsv.com/Gjd7,2026-10-28T19:50:37.63,2,P,44,Enchantment — Saga // Enchantment Creature — Goblin Shaman,2,2,"[I] Create a 2/2 red Goblin Shaman token with ""Whenever this creature attacks, create a Treasure token.""
+<br>
+[II] You may discard up to two cards. If you do, draw that many cards.
+<br>
+[III] Exile this Saga, then return it to the battlefield transformed under your control.
+<br>//<br>
+<strong>Reflection of Kiki-Jiki</strong>
+<br>
+1, T: Create a token that's a copy of another target nonlegendary creature you control, except it has haste. Sacrifice it at the beginning of the next end step.",40.0,42.99,45.98,46.65,,Normal,
+650732,Fable of the Mirror-Breaker,Fable of the Mirror Breaker,https://tcgplayer-cdn.tcgplayer.com/product/650732_200w.jpg,1,52,https://cpt.tcgcsv.com/Gjd7,2026-10-28T19:50:37.63,2,P,44,Enchantment — Saga // Enchantment Creature — Goblin Shaman,2,2,"[I] Create a 2/2 red Goblin Shaman token with ""Whenever this creature attacks, create a Treasure token.""
+<br>
+[II] You may discard up to two cards. If you do, draw that many cards.
+<br>
+[III] Exile this Saga, then return it to the battlefield transformed under your control.
+<br>//<br>
+<strong>Reflection of Kiki-Jiki</strong>
+<br>
+1, T: Create a token that's a copy of another target nonlegendary creature you control, except it has haste. Sacrifice it at the beginning of the next end step.",48.99,54.99,9999.0,52.04,60.99,Foil,
+651397,"Bhujerba, Floating City - City of Brass (Winner)",Bhujerba Floating City City of Brass Winner,https://tcgplayer-cdn.tcgplayer.com/product/651397_200w.jpg,1,52,https://cpt.tcgcsv.com/Zzd7,2026-03-10T16:44:24.717,0,P,41,Land,,,"<strong>Please Note:</strong> This printing of Bhujerba, Floating City - City of Brass features a Winner stamp commemorating a Store Championship Winner, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+<br>
+<br>Whenever this land becomes tapped, it deals 1 damage to you.
+<br>T: Add one mana of any color.",,,,,,,<em>Many visitors come to Bhujerba to enjoy the open-air parks with spectacular views only available to those who live in the sky.</em>
+659949,"Diabolos, Guardian Force - Death's Shadow (Top 8)",Diabolos Guardian Force Deaths Shadow Top 8,https://tcgplayer-cdn.tcgplayer.com/product/659949_200w.jpg,1,52,https://cpt.tcgcsv.com/_-h7,2025-10-23T13:04:18.62,1,P,40,Creature — Avatar,13,13,"This creature gets -X/-X, where X is your life total.",8888.0,8888.0,8888.0,27.89,,Normal,<em>“Who dares disturb my sleep?”</em>
+677290,Goblin Bombardment,Goblin Bombardment,https://tcgplayer-cdn.tcgplayer.com/product/677290_200w.jpg,1,52,https://cpt.tcgcsv.com/QWq7,2026-10-14T13:32:30.417,1,P,45,Enchantment,,,Sacrifice a creature: This enchantment deals 1 damage to any target.,2.0,3.29,19.98,4.13,,Normal,
+677291,Guide of Souls,Guide of Souls,https://tcgplayer-cdn.tcgplayer.com/product/677291_200w.jpg,1,52,https://cpt.tcgcsv.com/RWq7,2026-09-09T03:49:47.893,1,P,46,Creature — Human Cleric,1,2,"Whenever another creature you control enters, you gain 1 life and get E.
+<br>
+Whenever you attack, you may pay EEE. When you do, put two +1/+1 counters and a flying counter on target attacking creature. It becomes an Angel in addition to its other types.",6.3,8.35,40.3,7.93,8.35,Foil,
+677293,Ocelot Pride,Ocelot Pride,https://tcgplayer-cdn.tcgplayer.com/product/677293_200w.jpg,1,52,https://cpt.tcgcsv.com/TWq7,2026-06-08T12:37:08.813,1,P,47,Creature — Cat,1,1,,203.99,233.17,599.64,202.69,,Foil,
+685556,"Goddric, Cloaked Reveler (Winner)",Goddric Cloaked Reveler Winner,https://tcgplayer-cdn.tcgplayer.com/product/685556_200w.jpg,1,52,https://cpt.tcgcsv.com/8fv7,2026-10-28T19:55:33.073,1,P,38,,3,3,"<strong>Please Note:</strong> This printing of Goddric, Cloaked Reveler features a metallic Winner stamp commemorating winning a Store Championship and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong>. For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+<br><br>",19.99,22.49,24.99,19.99,,Normal,
+685557,Slickshot Show-Off (Top 8),Slickshot Show Off Top 8,https://tcgplayer-cdn.tcgplayer.com/product/685557_200w.jpg,1,52,https://cpt.tcgcsv.com/9fv7,2026-03-24T13:50:02.417,1,P,43,Creature — Bird Wizard,1,2,"<strong>Please Note:</strong> This printing of Archmage's Charm features a metallic Top 8 stamp commemorating a Store Championship Top 8 win, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+<br><br>
+Flying, haste
+<br>Whenever you cast a noncreature spell, this creature gets +2/+0 until end of turn.
+<br>Plot 1R",15.0,20.99,21.24,20.39,,Normal,
+688469,Unearth,Unearth,https://tcgplayer-cdn.tcgplayer.com/product/688469_200w.jpg,1,52,https://cpt.tcgcsv.com/ppw7,2026-05-08T17:47:09.03,1,R,48,Sorcery,,,"Return target creature card with mana value 3 or less from your graveyard to the battlefield.
+<br>Cycling 2",0.35,0.66,4.71,0.43,,Normal,
+688470,Psychic Frog,Psychic Frog,https://tcgplayer-cdn.tcgplayer.com/product/688470_200w.jpg,1,52,https://cpt.tcgcsv.com/qpw7,2026-08-21T16:29:00.627,1,P,49,Creature — Frog,1,2,"Whenever this creature deals combat damage to a player or planeswalker, draw a card.
+<br>
+Discard a card: Put a +1/+1 counter on this creature.
+<br>
+Exile three cards from your graveyard: This creature gains flying until end of turn.",9.0,11.8,100.0,11.38,12.67,Foil,
+688471,Abhorrent Oculus,Abhorrent Oculus,https://tcgplayer-cdn.tcgplayer.com/product/688471_200w.jpg,1,52,https://cpt.tcgcsv.com/rpw7,2026-05-08T17:46:54.073,1,P,50,Creature — Eye,5,5,,60.0,64.99,120.99,60.07,,Foil,
+716340,Thought Scour,Thought Scour,https://tcgplayer-cdn.tcgplayer.com/product/716340_200w.jpg,1,52,https://cpt.tcgcsv.com/QxL7,2026-10-08T19:29:37.303,1,P,51,Instant,,,Target player mills two cards.<br>Draw a card.,0.25,0.74,8.31,0.46,,Normal,
+716345,Mastermind's Acquisition,Masterminds Acquisition,https://tcgplayer-cdn.tcgplayer.com/product/716345_200w.jpg,1,52,https://cpt.tcgcsv.com/WxL7,2026-10-08T19:29:28.02,1,P,52,Sorcery,,,"Chose one —
+<br>
+• Search your library for a card, put it into your hand, then shuffle.
+<br>
+• Choose a card you own from outside the game and put it into your hand.",0.25,0.91,8.98,0.53,,Foil,
+716347,Jace Reawakened,Jace Reawakened,https://tcgplayer-cdn.tcgplayer.com/product/716347_200w.jpg,1,52,https://cpt.tcgcsv.com/ZxL7,2026-10-08T19:29:19.393,1,P,53,Legendary Planeswalker — Jace,,,"You can't cast  Jace Reawakened during your first, second, or third turns of the game.
+<br>
+[+1]: Draw a card, then discard a card.
+<br>
+[+1]: You may exile a nonland card with mana value 3 or less from your hand. If you do, it becomes plotted.
+<br>
+[-6]: Until end of turn, whenever you cast a spell, copy it. You may choose new targets for the copy.",30.17,38.68,98.0,40.32,,Foil,
+723305,Ocelot Pride (Winner),Ocelot Pride Winner,https://tcgplayer-cdn.tcgplayer.com/product/723305_200w.jpg,1,52,https://cpt.tcgcsv.com/7lP7,2026-10-15T17:38:05.647,1,P,47,Creature — Cat,1,1,"<strong>Please Note:</strong> This printing of Ocelot Pride features a metallic Winner stamp commemorating winning a Store Championship and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong>. For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>",394.99,394.99,394.99,,,Normal,
+723664,Guide of Souls (Top 8),Guide of Souls Top 8,https://tcgplayer-cdn.tcgplayer.com/product/723664_200w.jpg,1,52,https://cpt.tcgcsv.com/jtP7,2026-10-28T19:39:09.07,1,P,46,Creature — Human Cleric,1,2,"<strong>Please Note:</strong> This printing of Collected Company features a metallic Top 8 stamp commemorating a Store Championship Top 8 win, and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong> For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+
+<br><br>Whenever another creature you control enters, you gain 1 life and get E.
+<br>
+Whenever you attack, you may pay EEE. When you do, put two +1/+1 counters and a flying counter on target attacking creature. It becomes an Angel in addition to its other types.",15.0,17.42,20.9,15.0,,Normal,
+726944,Fable of the Mirror-Breaker (Winner),Fable of the Mirror Breaker Winner,https://tcgplayer-cdn.tcgplayer.com/product/726944_200w.jpg,1,52,https://cpt.tcgcsv.com/VNQ7,2026-10-28T19:55:52.687,0,P,44,Enchantment — Saga // Enchantment Creature — Goblin Shaman,2,2,"<strong>Please Note:</strong> This printing of Fable of the Mirror-Breaker features a metallic Winner stamp commemorating winning a Store Championship and a Store Name. <strong><em>The Store Name on the card you will receive will be RANDOM</strong>. For a non-randomized version of this Store Championship Promo, please shop Listings with Photos.</em>
+<br><br>
+[I] Create a 2/2 red Goblin Shaman token with ""Whenever this creature attacks, create a Treasure token.""
+<br>
+[II] You may discard up to two cards. If you do, draw that many cards.
+<br>
+[III] Exile this Saga, then return it to the battlefield transformed under your control.
+<br>//<br>
+<strong>Reflection of Kiki-Jiki</strong>
+<br>
+1, T: Create a token that's a copy of another target nonlegendary creature you control, except it has haste. Sacrifice it at the beginning of the next end step.",,,,,,,

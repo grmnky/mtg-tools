@@ -1,0 +1,119 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extP,extT
+82213,Spear of the General,Spear of the General,https://tcgplayer-cdn.tcgplayer.com/product/82213_200w.jpg,1,1524,https://cpt.tcgcsv.com/hVG,2025-03-11T13:03:26.663,1,S,7a,Hero Artifact — Equipment,"Equipped creature gets +2/+0 and has first strike. 
+<br>
+Equip 2",1.0,1.51,26.55,1.43,,Normal,,
+82214,Cloak of the Philosopher,Cloak of the Philosopher,https://tcgplayer-cdn.tcgplayer.com/product/82214_200w.jpg,1,1524,https://cpt.tcgcsv.com/jVG,2025-03-10T13:31:52.54,1,S,7b,Hero Artifact — Equipment,"Equipped creature gets +1/+1.
+<br>
+2: Untap equipped creature.
+<br>
+Equip 2",0.41,1.0,2.28,1.14,,Normal,,
+82215,Lash of the Tyrant,Lash of the Tyrant,https://tcgplayer-cdn.tcgplayer.com/product/82215_200w.jpg,1,1524,https://cpt.tcgcsv.com/kVG,2025-03-10T15:45:10.387,1,S,7c,Hero Artifact — Equipment,"Equipped creature gets +1/+2 and has deathtouch.
+<br>
+Equip 2",1.69,3.49,13.68,3.49,3.51,Normal,,
+82216,Axe of the Warmonger,Axe of the Warmonger,https://tcgplayer-cdn.tcgplayer.com/product/82216_200w.jpg,1,1524,https://cpt.tcgcsv.com/lVG,2025-03-10T13:25:09.993,1,S,7d,Hero Artifact — Equipment,"Equipped creature gets +2/+1 and has haste.
+<br>
+Equip 2",0.39,0.59,2.18,0.58,,Normal,,
+82217,Bow of the Hunter,Bow of the Hunter,https://tcgplayer-cdn.tcgplayer.com/product/82217_200w.jpg,1,1524,https://cpt.tcgcsv.com/mVG,2025-03-10T13:27:03.7,1,S,7e,Hero Artifact — Equipment,"Equipped creature has ""T: This creature deals 2 damage to target creature or player.""
+<br>
+Equip 2",3.03,5.0,19.99,5.0,,Normal,,
+82218,The Destined,The Destined,https://tcgplayer-cdn.tcgplayer.com/product/82218_200w.jpg,1,1524,https://cpt.tcgcsv.com/nVG,2026-06-23T15:18:32.387,1,S,8,Hero,Spells that target a creature you control cost 2 less to cast.,0.1,0.48,11.5,0.37,0.21,Normal,,
+96911,The Explorer,The Explorer,https://tcgplayer-cdn.tcgplayer.com/product/96911_200w.jpg,1,1524,https://cpt.tcgcsv.com/fNN,2025-03-11T13:07:39.163,1,S,5,Hero,You may play an additional land on each of your turns.,0.15,0.39,1.73,0.3,,Normal,,
+96912,The Slayer,The Slayer,https://tcgplayer-cdn.tcgplayer.com/product/96912_200w.jpg,1,1524,https://cpt.tcgcsv.com/gNN,2025-03-11T13:23:10.523,1,S,3,Hero,You start the game with an additional 7 life.,0.23,0.43,1.0,0.26,,Normal,,
+96915,The Champion,The Champion,https://tcgplayer-cdn.tcgplayer.com/product/96915_200w.jpg,1,1524,https://cpt.tcgcsv.com/kNN,2025-03-11T13:54:22.937,1,S,9,Hero,"2, T, Exile The Champion: Search your library for a legendary artifact card that isn't a creature, reveal it, and put it onto the battlefield. Then shuffle your library.",0.22,0.45,1.55,0.34,,Normal,,
+96916,The Vanquisher,The Vanquisher,https://tcgplayer-cdn.tcgplayer.com/product/96916_200w.jpg,1,1524,https://cpt.tcgcsv.com/lNN,2025-03-11T13:30:18.273,1,S,6,Hero,"Your starting hand size is increased by one.
+<br>
+Your maximum hand size is increased by one.",0.25,0.46,7.17,0.36,0.32,Normal,,
+96917,The Protector,The Protector,https://tcgplayer-cdn.tcgplayer.com/product/96917_200w.jpg,1,1524,https://cpt.tcgcsv.com/mNN,2025-03-11T13:20:28.297,1,S,1a,Hero,T: Prevent the next 1 damage that would be dealt to target creature or player this turn.,0.58,1.01,3.0,0.9,,Normal,,
+96918,The Philosopher,The Philosopher,https://tcgplayer-cdn.tcgplayer.com/product/96918_200w.jpg,1,1524,https://cpt.tcgcsv.com/nNN,2025-03-11T13:19:27.793,1,S,1b,Hero,"2, T: Tap target creature.",0.35,0.7,3.0,0.49,,Normal,,
+96919,The Avenger,The Avenger,https://tcgplayer-cdn.tcgplayer.com/product/96919_200w.jpg,1,1524,https://cpt.tcgcsv.com/pNN,2025-03-11T13:05:41.457,1,S,1c,Hero,"3, T: Target creature you control gains deathtouch until end of turn.",0.35,0.73,2.42,0.83,,Normal,,
+96920,The Warrior,The Warrior,https://tcgplayer-cdn.tcgplayer.com/product/96920_200w.jpg,1,1524,https://cpt.tcgcsv.com/qNN,2026-02-24T02:02:25.363,1,S,1d,Hero,T: Target creature you control gains haste until end of turn.,0.4,0.99,7.17,1.6,6.81,Normal,,
+96921,The Hunter,The Hunter,https://tcgplayer-cdn.tcgplayer.com/product/96921_200w.jpg,1,1524,https://cpt.tcgcsv.com/rNN,2025-03-11T13:09:03.513,1,S,1e,Hero,T: Target creature you control gets +1/+1 until end of turn.,0.2,0.7,2.24,0.63,,Normal,,
+96922,The Harvester,The Harvester,https://tcgplayer-cdn.tcgplayer.com/product/96922_200w.jpg,1,1524,https://cpt.tcgcsv.com/sNN,2026-01-21T01:34:29.32,1,S,2,Hero,"T: Draw a card, then discard a card.",0.2,0.4,35.0,0.35,,Normal,,
+96923,The General,The General,https://tcgplayer-cdn.tcgplayer.com/product/96923_200w.jpg,1,1524,https://cpt.tcgcsv.com/tNN,2025-03-11T13:08:12.2,1,S,4a,Hero,Exile The General: Creatures you control get +1/+1 until end of turn. Untap them.,0.25,0.64,20.0,0.73,,Normal,,
+96924,The Savant,The Savant,https://tcgplayer-cdn.tcgplayer.com/product/96924_200w.jpg,1,1524,https://cpt.tcgcsv.com/vNN,2026-03-16T23:16:16.74,1,S,4b,Hero,Exile The Savant: Tap all creatures your opponents control. Those creatures don't untap during their controller's next untap steps.,0.39,0.73,2.07,0.76,,Normal,,
+96925,The Tyrant,The Tyrant,https://tcgplayer-cdn.tcgplayer.com/product/96925_200w.jpg,1,1524,https://cpt.tcgcsv.com/wNN,2025-03-11T13:29:06.82,1,S,4c,Hero,Exile The Tyrant: Creatures your opponents control get -1/-1 until end of turn.,0.44,0.67,2.0,0.63,,Normal,,
+96926,The Warmonger,The Warmonger,https://tcgplayer-cdn.tcgplayer.com/product/96926_200w.jpg,1,1524,https://cpt.tcgcsv.com/xNN,2025-03-11T13:31:01.977,1,S,4d,Hero,Exile The Warmonger: Creatures you control get +2/+0 and gain haste until end of turn.,0.21,0.8,20.0,0.74,,Normal,,
+96927,The Provider,The Provider,https://tcgplayer-cdn.tcgplayer.com/product/96927_200w.jpg,1,1524,https://cpt.tcgcsv.com/zNN,2025-03-11T13:22:06.527,1,S,4e,Hero,Exile The Provider: Put two +1/+1 counters on target creature you control. You gain life equal to that creature's toughness.,0.4,0.61,2.09,0.64,,Normal,,
+224156,Hydra Head,Hydra Head,https://tcgplayer-cdn.tcgplayer.com/product/224156_200w.jpg,1,1524,https://cpt.tcgcsv.com/8HP2,2025-03-10T15:34:20.033,2,S,1,Creature — Head,"<em>Hero’s Reward</em> — When Hydra Head leaves the battlefield, each player gains 2 life.",0.4,0.65,10.0,0.87,,Normal,0,3
+224157,Ravenous Brute Head,Ravenous Brute Head,https://tcgplayer-cdn.tcgplayer.com/product/224157_200w.jpg,1,1524,https://cpt.tcgcsv.com/9HP2,2025-03-11T12:57:47.147,2,S,2,Creature — Head,"<em>Hero’s Reward</em> — When Ravenous Brute Head leaves the battlefield, each player gains 2 life and draws a card.",0.81,1.03,20.0,0.85,0.82,Normal,0,6
+224158,Savage Vigor Head,Savage Vigor Head,https://tcgplayer-cdn.tcgplayer.com/product/224158_200w.jpg,1,1524,https://cpt.tcgcsv.com/bHP2,2025-03-11T13:01:03.433,2,S,3,Creature — Head,"At the beginning of the Hydra’s end step, reveal the top card of the Hydra’s library and the Hydra casts that card.
+<br>
+<em>Hero’s Reward</em> — When Savage Vigor Head leaves the battlefield, each player gains 4 life and draws a card.",8.95,12.0,118.85,9.95,11.31,Normal,0,8
+224159,Shrieking Titan Head,Shrieking Titan Head,https://tcgplayer-cdn.tcgplayer.com/product/224159_200w.jpg,1,1524,https://cpt.tcgcsv.com/cHP2,2025-03-11T13:02:32.56,2,S,4,Creature — Head,"At the beginning of the Hydra’s end step, each player discards a card.
+<br>
+<em>Hero’s Reward</em> — When Shrieking Titan Head leaves the battlefield, each player gains 4 life and draws a card.",5.88,7.28,35.36,7.28,7.06,Normal,0,8
+224160,Snapping Fang Head,Snapping Fang Head,https://tcgplayer-cdn.tcgplayer.com/product/224160_200w.jpg,1,1524,https://cpt.tcgcsv.com/dHP2,2025-03-11T13:02:49.787,2,S,5,Creature — Head,"At the beginning of the Hydra’s end step, Snapping Fang Head deals 1 damage to each player.
+<br>
+<em>Hero’s Reward</em> — When Snapping Fang Head leaves the battlefield, each player gains 4 life and draws a card.",0.5,4.97,30.0,4.04,,Normal,0,8
+231420,Xenagos Ascended,Xenagos Ascended,https://tcgplayer-cdn.tcgplayer.com/product/231420_200w.jpg,1,1524,https://cpt.tcgcsv.com/qBS2,2025-03-11T13:51:32.463,1,S,1,Legendary Enchantment Creature — God,"Xenagos Ascended can’t leave the battlefield as long as a Reveler is on the battlefield.
+<br>
+When Xenagos Ascended leaves the battlefield, each player wins the game.",3.8,8.32,96.95,4.99,5.88,Normal,6,5
+231421,Rollicking Throng,Rollicking Throng,https://tcgplayer-cdn.tcgplayer.com/product/231421_200w.jpg,1,1524,https://cpt.tcgcsv.com/rBS2,2026-06-25T17:01:07.05,1,S,2,Creature — Human Reveler,"When Rollicking Throng enters the battlefield, reveal the top card of Xenagos’s library and Xenagos casts that card. <em>(This ability doesn’t trigger as the game begins.)</em>",0.4,0.57,96.95,0.52,0.57,Normal,1,3
+231422,Impulsive Charge,Impulsive Charge,https://tcgplayer-cdn.tcgplayer.com/product/231422_200w.jpg,1,1524,https://cpt.tcgcsv.com/sBS2,2025-03-10T15:34:56.223,1,S,8,Sorcery,"At the beginning of combat this turn, all Revelers gain haste until end of turn and attack this combat if able.",0.26,0.4,7.17,0.35,0.26,Normal,,
+231423,Impulsive Destruction,Impulsive Destruction,https://tcgplayer-cdn.tcgplayer.com/product/231423_200w.jpg,1,1524,https://cpt.tcgcsv.com/tBS2,2025-03-10T15:42:21.933,1,S,9,Sorcery,Each player may sacrifice an artifact or enchantment. Impulsive Destruction deals 3 damage to each player who didn’t sacrifice a permanent this way.,0.25,0.52,7.17,0.34,0.48,Normal,,
+231424,Impulsive Return,Impulsive Return,https://tcgplayer-cdn.tcgplayer.com/product/231424_200w.jpg,1,1524,https://cpt.tcgcsv.com/vBS2,2025-03-10T15:42:57.003,1,S,10,Sorcery,"Return two cards named Ecstatic Piper from Xenagos’s graveyard to the battlefield. At the beginning of combat this turn, Impulsive Return deals damage to each player equal to the number of Revelers on the battlefield.",0.2,0.4,7.17,0.29,0.22,Normal,,
+231425,Rip to Pieces,Rip to Pieces,https://tcgplayer-cdn.tcgplayer.com/product/231425_200w.jpg,1,1524,https://cpt.tcgcsv.com/wBS2,2025-03-11T13:00:15.333,1,S,11,Sorcery,"At the beginning of combat this turn, each Reveler deals 1 damage to each player and each creature those players control.",0.31,0.55,7.17,0.35,0.48,Normal,,
+231426,Xenagos's Scorn,Xenagoss Scorn,https://tcgplayer-cdn.tcgplayer.com/product/231426_200w.jpg,1,1524,https://cpt.tcgcsv.com/xBS2,2025-03-11T13:53:47.917,1,S,12,Sorcery,Xenagos Ascended gains trample until end of turn and attacks this turn if able.,0.3,0.47,7.17,0.34,0.38,Normal,,
+231427,Xenagos's Strike,Xenagoss Strike,https://tcgplayer-cdn.tcgplayer.com/product/231427_200w.jpg,1,1524,https://cpt.tcgcsv.com/zBS2,2025-03-11T13:54:02.823,1,S,13,Sorcery,Xenagos’s Strike deals 4 damage to each player.,0.38,0.49,7.17,0.46,0.56,Normal,,
+231428,Dance of Flame,Dance of Flame,https://tcgplayer-cdn.tcgplayer.com/product/231428_200w.jpg,1,1524,https://cpt.tcgcsv.com/BBS2,2025-03-10T13:34:47.63,1,S,14,Enchantment,"Whenever a Reveler attacks, Dance of Flame deals 1 damage to each player.",0.2,0.48,3.37,0.24,,Normal,,
+231429,Dance of Panic,Dance of Panic,https://tcgplayer-cdn.tcgplayer.com/product/231429_200w.jpg,1,1524,https://cpt.tcgcsv.com/CBS2,2025-03-10T13:39:03.03,1,S,15,Enchantment,"As long as five or more Revelers are on the battlefield, all Revelers have haste and attack each turn if able.",0.29,0.41,7.17,0.33,0.48,Normal,,
+231430,Ecstatic Piper,Ecstatic Piper,https://tcgplayer-cdn.tcgplayer.com/product/231430_200w.jpg,1,1524,https://cpt.tcgcsv.com/DBS2,2026-06-25T17:00:09.297,1,S,3,Creature — Satyr Reveler,"When Ecstatic Piper enters the battlefield, Xenagos Ascended attacks this turn if able.
+<br>
+<em>Hero’s Reward</em> — When Ecstatic Piper leaves the battlefield, each player gains 2 life.",0.18,0.33,96.95,0.29,0.2,Normal,2,2
+231431,Maddened Oread,Maddened Oread,https://tcgplayer-cdn.tcgplayer.com/product/231431_200w.jpg,1,1524,https://cpt.tcgcsv.com/FBS2,2026-06-25T17:00:34.173,1,S,4,Enchantment Creature — Nymph Reveler,"As long as five or more Revelers are on the battlefield, Maddened Oread attacks each turn if able.
+<br>
+<em>Hero’s Reward</em> — When Maddened Oread leaves the battlefield, each player gains 3 life.",0.4,0.57,96.95,0.51,0.43,Normal,4,2
+231432,Pheres-Band Revelers,Pheres Band Revelers,https://tcgplayer-cdn.tcgplayer.com/product/231432_200w.jpg,1,1524,https://cpt.tcgcsv.com/GBS2,2026-06-25T17:00:50.72,1,S,5,Creature — Centaur Reveler,"<em>Hero’s Reward</em> — When Pheres-Band Revelers leaves the battlefield, each player draws a card.",0.3,0.47,96.95,0.37,0.39,Normal,4,4
+231433,Serpent Dancers,Serpent Dancers,https://tcgplayer-cdn.tcgplayer.com/product/231433_200w.jpg,1,1524,https://cpt.tcgcsv.com/HBS2,2026-06-25T17:01:27.93,1,S,6,Creature — Human Reveler,"Deathtouch
+<br>
+<em>Hero’s Reward</em> — When Serpent Dancers leaves the battlefield, each player draws a card.",0.49,0.79,96.95,0.56,0.79,Normal,2,4
+231434,Wild Maenads,Wild Maenads,https://tcgplayer-cdn.tcgplayer.com/product/231434_200w.jpg,1,1524,https://cpt.tcgcsv.com/JBS2,2026-06-25T17:03:22.88,1,S,7,Creature — Human Reveler,"First strike
+<br>
+<em>Hero’s Reward</em> — When Wild Maenads leaves the battlefield, each player gains 3 life.",0.38,0.61,96.95,0.57,0.66,Normal,3,1
+231482,Disorienting Glower,Disorienting Glower,https://tcgplayer-cdn.tcgplayer.com/product/231482_200w.jpg,1,1524,https://cpt.tcgcsv.com/GCS2,2025-03-10T13:47:52.343,1,S,6,Sorcery,Players can’t cast spells until the Hydra’s next turn.,0.39,0.49,96.95,0.39,0.43,Normal,,
+231483,Distract the Hydra,Distract the Hydra,https://tcgplayer-cdn.tcgplayer.com/product/231483_200w.jpg,1,1524,https://cpt.tcgcsv.com/HCS2,2025-03-10T13:54:43.887,1,S,7,Sorcery,Each player may sacrifice a creature. Each player who sacrificed a creature this way chooses a Head and taps it. Each player who didn’t sacrifice a creature loses 3 life.,0.25,0.52,7.17,0.42,0.5,Normal,,
+231484,Grown from the Stump,Grown from the Stump,https://tcgplayer-cdn.tcgplayer.com/product/231484_200w.jpg,1,1524,https://cpt.tcgcsv.com/JCS2,2025-03-10T15:29:23.647,1,S,8,Sorcery,"Place exactly two cards named Hydra Head onto the battlefield from the Hydra’s graveyard. If you can’t, reveal cards from the top of the Hydra’s library until you reveal a Head card. Put that card onto the battlefield and the rest into the Hydra’s graveyard.",0.37,0.54,96.95,0.37,,Normal,,
+231485,Hydra's Impenetrable Hide,Hydras Impenetrable Hide,https://tcgplayer-cdn.tcgplayer.com/product/231485_200w.jpg,1,1524,https://cpt.tcgcsv.com/KCS2,2025-03-10T15:34:35.13,1,S,9,Sorcery,Each head gains indestructible until the end of the Hydra’s next turn.,0.73,0.77,96.95,0.77,0.75,Normal,,
+231486,Neck Tangle,Neck Tangle,https://tcgplayer-cdn.tcgplayer.com/product/231486_200w.jpg,1,1524,https://cpt.tcgcsv.com/LCS2,2025-03-11T12:49:48.957,1,S,10,Sorcery,"If there are five or more Heads on the battlefield, tap two of them and they don’t untap during the Hydra’s next untap step. Otherwise, reveal the top card of the Hydra’s library and the Hydra casts that card.",0.6,0.7,96.95,0.67,0.7,Normal,,
+231487,Noxious Hydra Breath,Noxious Hydra Breath,https://tcgplayer-cdn.tcgplayer.com/product/231487_200w.jpg,1,1524,https://cpt.tcgcsv.com/MCS2,2025-03-11T12:50:21.62,1,S,11,Sorcery,Choose one — Noxious Hydra Breath deals 5 damage to each player; or destroy each tapped non-Head creature.,0.4,0.99,2.0,1.0,,Normal,,
+231488,Strike the Weak Spot,Strike the Weak Spot,https://tcgplayer-cdn.tcgplayer.com/product/231488_200w.jpg,1,1524,https://cpt.tcgcsv.com/NCS2,2025-03-11T13:04:03.94,1,S,12,Sorcery,"Destroy target Head. If that Head was elite, the Hydra takes an extra turn after this one.",0.96,1.06,2.4,0.95,,Normal,,
+231489,Swallow the Hero Whole,Swallow the Hero Whole,https://tcgplayer-cdn.tcgplayer.com/product/231489_200w.jpg,1,1524,https://cpt.tcgcsv.com/PCS2,2025-03-11T13:05:06.25,1,S,13,Sorcery,"Each player exiles a creature they control. Until the Hydra’s next turn, when a Head leaves the battlefield, return the exiled cards to the battlefield under their owners’ control.",0.37,0.51,7.17,0.37,0.39,Normal,,
+231490,Torn Between Heads,Torn Between Heads,https://tcgplayer-cdn.tcgplayer.com/product/231490_200w.jpg,1,1524,https://cpt.tcgcsv.com/QCS2,2025-03-11T13:46:19.613,1,S,14,Sorcery,Tap up to two Heads. They don’t untap during the Hydra’s next untap step. Torn Between Heads deals 5 damage to each player.,0.5,0.64,2.0,0.65,,Normal,,
+231491,Unified Lunge,Unified Lunge,https://tcgplayer-cdn.tcgplayer.com/product/231491_200w.jpg,1,1524,https://cpt.tcgcsv.com/RCS2,2025-03-11T13:46:27.777,1,S,15,Sorcery,"Unified Lunge deals X damage to each player, where X is the number of Heads on the battlefield.",0.36,0.5,7.3,0.41,,Normal,,
+231492,Minotaur Goreseeker,Minotaur Goreseeker,https://tcgplayer-cdn.tcgplayer.com/product/231492_200w.jpg,1,1524,https://cpt.tcgcsv.com/SCS2,2025-03-10T15:47:38.16,1,S,1,Creature — Minotaur,"Haste
+<br>
+Minotaur Goreseeker attacks each turn if able.",0.24,0.5,7.29,0.42,,Normal,3,2
+231493,Minotaur Younghorn,Minotaur Younghorn,https://tcgplayer-cdn.tcgplayer.com/product/231493_200w.jpg,1,1524,https://cpt.tcgcsv.com/TCS2,2025-03-10T15:47:50.507,1,S,2,Creature — Minotaur,"Haste
+<br>
+Minotaur Younghorn attacks each turn if able.",0.27,0.45,7.17,0.45,0.57,Normal,2,2
+231494,Mogis's Chosen,Mogiss Chosen,https://tcgplayer-cdn.tcgplayer.com/product/231494_200w.jpg,1,1524,https://cpt.tcgcsv.com/VCS2,2025-03-10T15:48:05.377,1,S,3,Creature — Minotaur,"Mogis’s Chosen enters the battlefield tapped.
+<br>
+Mogis’s Chosen attacks each turn if able.",0.32,0.53,7.17,0.4,0.5,Normal,5,4
+231495,Phoberos Reaver,Phoberos Reaver,https://tcgplayer-cdn.tcgplayer.com/product/231495_200w.jpg,1,1524,https://cpt.tcgcsv.com/WCS2,2025-03-11T12:53:29.783,1,S,4,Creature — Minotaur,"Haste
+<br>
+Phoberos Reaver attacks each turn if able.",0.23,0.5,7.17,0.39,0.41,Normal,2,3
+231496,Reckless Minotaur,Reckless Minotaur,https://tcgplayer-cdn.tcgplayer.com/product/231496_200w.jpg,1,1524,https://cpt.tcgcsv.com/XCS2,2025-03-11T12:58:08.63,1,S,5,Creature — Minotaur,"Haste
+<br>
+Reckless Minotaur attacks each turn if able.
+<br>
+At the beginning of the end step, destroy Reckless Minotaur.",0.31,0.5,1.39,0.34,,Normal,4,1
+231497,Consuming Rage,Consuming Rage,https://tcgplayer-cdn.tcgplayer.com/product/231497_200w.jpg,1,1524,https://cpt.tcgcsv.com/ZCS2,2026-02-18T00:11:56.957,1,S,6,Sorcery,"Whenever a Minotaur attacks this turn, it gets +2/+0 until end of turn. Destroy that creature at end of combat.",0.36,0.5,1.18,0.37,,Normal,,
+231498,Descend on the Prey,Descend on the Prey,https://tcgplayer-cdn.tcgplayer.com/product/231498_200w.jpg,1,1524,https://cpt.tcgcsv.com/-CS2,2025-03-10T13:46:56.777,1,S,7,Sorcery,"Whenever a Minotaur attacks this turn, it gains first strike until end of turn and must be blocked this turn if able.",0.44,0.55,1.0,0.54,,Normal,,
+231499,Intervention of Keranos,Intervention of Keranos,https://tcgplayer-cdn.tcgplayer.com/product/231499_200w.jpg,1,1524,https://cpt.tcgcsv.com/_CS2,2025-03-10T15:43:55.367,1,S,8,Sorcery,"At the beginning of combat this turn, Intervention of Keranos deals 3 damage to each creature.",0.45,0.73,5.0,0.73,,Normal,,
+231500,Touch of the Horned God,Touch of the Horned God,https://tcgplayer-cdn.tcgplayer.com/product/231500_200w.jpg,1,1524,https://cpt.tcgcsv.com/0DS2,2025-03-11T13:46:22.337,1,S,9,Sorcery,"Whenever a Minotaur attacks this turn, it gains deathtouch until end of turn.",0.46,1.04,5.0,0.46,,Normal,,
+231501,Unquenchable Fury (Battle the Horde),Unquenchable Fury Battle the Horde,https://tcgplayer-cdn.tcgplayer.com/product/231501_200w.jpg,1,1524,https://cpt.tcgcsv.com/2DS2,2025-03-11T13:46:42.643,1,S,10,Sorcery,Each Minotaur can’t be blocked this turn except by two or more creatures.,0.48,0.59,9.99,0.5,,Normal,,
+231502,Altar of Mogis,Altar of Mogis,https://tcgplayer-cdn.tcgplayer.com/product/231502_200w.jpg,1,1524,https://cpt.tcgcsv.com/3DS2,2025-03-10T13:24:52.073,1,S,11,Artifact,"At the beginning of the Horde’s precombat main phase, reveal an additional card from the top of the Horde’s library. The Horde casts that card.
+<br>
+<em>Hero’s Reward</em> — When Altar of Mogis is put into a graveyard from anywhere, the Horde sacrifices two Minotaurs.",1.51,3.64,19.99,1.52,,Normal,,
+231503,Massacre Totem,Massacre Totem,https://tcgplayer-cdn.tcgplayer.com/product/231503_200w.jpg,1,1524,https://cpt.tcgcsv.com/5DS2,2025-03-10T15:47:07.473,1,S,12,Artifact,"At the beginning of the Horde’s precombat main phase, reveal an additional card from the top of the Horde’s library. The Horde casts that card.
+<br>
+<em>Hero’s Reward</em> — When Massacre Totem is put into a graveyard from anywhere, put the top seven cards of the Horde’s library into its graveyard.",0.56,0.99,9.99,0.83,,Normal,,
+231504,Plundered Statue,Plundered Statue,https://tcgplayer-cdn.tcgplayer.com/product/231504_200w.jpg,1,1524,https://cpt.tcgcsv.com/6DS2,2025-03-11T12:57:23.673,1,S,13,Artifact,"At the beginning of the Horde’s precombat main phase, reveal an additional card from the top of the Horde’s library.
+<br>
+<em>Hero’s Reward</em> — When Plundered Statue is put into a graveyard from anywhere, each player draws a card.",0.49,0.87,2.99,0.83,,Normal,,
+231505,Vitality Salve,Vitality Salve,https://tcgplayer-cdn.tcgplayer.com/product/231505_200w.jpg,1,1524,https://cpt.tcgcsv.com/7DS2,2025-03-11T13:47:07.56,1,S,15,Artifact,"At the beginning of the Horde’s precombat main phase, reveal an additional card from the top of the Horde’s library. The Horde casts that card.
+<br>
+<em>Hero’s Reward</em> — When Vitality Salve is put into a graveyard from anywhere, each player returns a creature card from their graveyard to the battlefield.",1.0,1.66,2.99,1.66,,Normal,,
+239067,Refreshing Elixir,Refreshing Elixir,https://tcgplayer-cdn.tcgplayer.com/product/239067_200w.jpg,1,1524,https://cpt.tcgcsv.com/mFW2,2025-03-11T12:59:25.52,1,C,14,Artifact,"At the beginning of the Horde’s precombat main phase, reveal an additional card from the top of the Horde’s library. The Horde casts that card.
+<br>
+<em>Hero’s Reward</em> — When Refreshing Elixir is put into a graveyard from anywhere, each player gains 5 life.",0.58,0.99,7.54,0.98,,Normal,,

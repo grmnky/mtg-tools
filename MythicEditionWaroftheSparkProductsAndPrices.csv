@@ -1,0 +1,45 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extP,extT
+188892,War of the Spark: Mythic Edition,War of the Spark Mythic Edition,https://tcgplayer-cdn.tcgplayer.com/product/188892_200w.jpg,1,2444,https://cpt.tcgcsv.com/Szw2,2019-05-01T20:34:53.283,1,"Draft-sized (24 pack) box of War of the Spark, with the twist that eight packs (they'll be clearly marked) will each come with one of 8 different foil planeswalker cards inside the pack (plus the normal rare or mythic rare card). You will know which packs have these special planeswalkers, so this can make for an exciting Draft experience. <em>War of the Spark Mythic Edition will be limited to only 12,000 units.</em>",319.0,389.99,999.99,310.36,,Normal,,,,,
+188896,"Jace, the Mind Sculptor",Jace the Mind Sculptor,https://tcgplayer-cdn.tcgplayer.com/product/188896_200w.jpg,1,2444,https://cpt.tcgcsv.com/Xzw2,2026-10-26T20:51:26.463,1,"[+2]: Look at the top card of target player's library. You may put that card on the bottom of that player's library
+<br>[0]: Draw three cards, then put two cards from your hand on top of your library in any order.
+<br>[-1]: Return target creature to its owner's hand.
+<br>[-12]: Exile all cards from target player's library, then that player shuffles their hand into their library.",72.64,79.5,553.61,70.14,,Foil,M,WS3,Legendary Planeswalker — Jace,,
+188898,"Ugin, the Spirit Dragon",Ugin the Spirit Dragon,https://tcgplayer-cdn.tcgplayer.com/product/188898_200w.jpg,1,2444,https://cpt.tcgcsv.com/-zw2,2026-10-26T20:50:00.8,1,"[+2]: Ugin, the Spirit Dragon deals 3 damage to any target.
+<br>
+[-X]: Exile each permanent with converted mana cost X or less that's one or more colors. 
+<br>
+[-10]: You gain 7 life, draw seven cards, then put up to seven permanent cards from your hand onto the battlefield.",46.95,54.15,108.55,50.92,,Foil,M,WS1,Legendary Planeswalker — Ugin,,
+188901,Gideon Blackblade,Gideon Blackblade,https://tcgplayer-cdn.tcgplayer.com/product/188901_200w.jpg,1,2444,https://cpt.tcgcsv.com/2Bw2,2026-10-26T20:50:38.26,1,"As long as it's your turn, Gideon Blackblade is a 4/4 Human Soldier creature with indestructible that's still a planeswalker.
+<br>Prevent all damage that would be dealt to Gideon Blackblade during your turn.
+<br>
+[+1]: Up to one other target creature you control gains your choice of vigilance, lifelink, or indestructible until end of turn.
+<br>
+[-6]: Exile target nonland permanent.",6.5,8.72,119.99,8.81,12.37,Foil,M,WS2,Legendary Planeswalker — Gideon,,
+188902,Tezzeret the Seeker,Tezzeret the Seeker,https://tcgplayer-cdn.tcgplayer.com/product/188902_200w.jpg,1,2444,https://cpt.tcgcsv.com/3Bw2,2026-10-26T20:51:51.197,1,"[+1]: Untap up to two target artifacts.
+<br>[-X]: Search your library for an artifact card with converted mana cost X or less and put it onto the battlefield. Then shuffle your library. 
+<br>[-5]: Artifacts you control become 5/5 artifact creatures until end of turn.",53.53,64.0,774.89,62.7,56.99,Foil,M,WS4,Legendary Planeswalker — Tezzeret,,
+188903,"Garruk, Apex Predator",Garruk Apex Predator,https://tcgplayer-cdn.tcgplayer.com/product/188903_200w.jpg,1,2444,https://cpt.tcgcsv.com/5Bw2,2026-10-26T20:52:26.54,1,"[+1]: Destroy another target planeswalker.
+<br>
+[+1]: Create a 3/3 black Beast creature token with deathtouch.
+<br>
+[-3]: Destroy target creature. You gain life equal to its toughness.
+<br>
+[-8]: Target opponent gets an emblem with ""Whenever a creature attacks you, it gets +5/+5 and gains trample until end of turn.""",7.25,10.06,71.15,10.03,8.97,Foil,M,WS5,Legendary Planeswalker — Garruk,,
+188904,"Nicol Bolas, Dragon-God",Nicol Bolas Dragon God,https://tcgplayer-cdn.tcgplayer.com/product/188904_200w.jpg,1,2444,https://cpt.tcgcsv.com/6Bw2,2026-10-26T20:53:07.75,1,"Nicol Bolas, Dragon-God has all loyalty abilities of all other planeswalkers on the battlefield.
+<br>
+[+1]: You draw a card. Each opponent exiles a card from their hand or a permanent they control.
+<br>
+[-3]: Destroy target creature or planeswalker.
+<br>
+[-8]: Each opponent who doesn’t control a legendary creature or planeswalker loses the game.",86.27,148.97,5259.99,113.97,99.98,Foil,M,WS6,Legendary Planeswalker — Bolas,,
+188905,"Nahiri, the Harbinger",Nahiri the Harbinger,https://tcgplayer-cdn.tcgplayer.com/product/188905_200w.jpg,1,2444,https://cpt.tcgcsv.com/7Bw2,2026-10-26T20:53:29.57,1,"[+2]: You may discard a card. If you do, draw a card.
+<br>
+[-2]: Exile target enchantment, tapped artifact, or tapped creature.
+<br>
+[-8]: Search your library for an artifact or creature card, put it onto the battlefield, then shuffle your library. It gains haste. Return it to your hand at the beginning of the next end step.",6.85,9.41,75.0,10.19,7.52,Foil,M,WS7,Legendary Planeswalker — Nahiri,,
+188907,Sarkhan Unbroken,Sarkhan Unbroken,https://tcgplayer-cdn.tcgplayer.com/product/188907_200w.jpg,1,2444,https://cpt.tcgcsv.com/9Bw2,2026-10-26T20:53:51.257,1,"[+1]: Draw a card, then add one mana of any color.
+<br>[-2]: Create a 4/4 red Dragon creature token with flying.
+<br>[-8]: Search your library for any number of Dragon creature cards and put them onto the battlefield. Then shuffle your library.",36.92,47.0,653.75,45.94,44.96,Foil,M,WS8,Legendary Planeswalker — Sarkhan,,
+190579,Beast Token,Beast Token,https://tcgplayer-cdn.tcgplayer.com/product/190579_200w.jpg,1,2444,https://cpt.tcgcsv.com/Cfx2,2026-10-26T20:17:47.07,1,Deathtouch,0.74,1.3,3.19,1.43,,Normal,T,1,Token Creature — Beast,3,3
+190580,Dragon Token,Dragon Token,https://tcgplayer-cdn.tcgplayer.com/product/190580_200w.jpg,1,2444,https://cpt.tcgcsv.com/Dfx2,2026-10-26T20:21:31.34,1,Flying,2.05,2.64,14.6,2.34,2.99,Normal,T,2,Token Creature — Dragon,4,4
+190581,"Emblem - Garruk, Apex Predator",Emblem Garruk Apex Predator,https://tcgplayer-cdn.tcgplayer.com/product/190581_200w.jpg,1,2444,https://cpt.tcgcsv.com/Ffx2,2026-10-26T20:26:54.943,1,"Whenever a creature attacks you, it gets +5/+5 and gains trample until end of turn.",2.45,4.7,9.49,4.45,,Normal,T,3,Emblem — Garruk,,

@@ -1,0 +1,58 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extOracleText,extFlavorText,extP,extT
+120968,From the Vault: Lore - Box Set,From the Vault Lore Box Set,https://tcgplayer-cdn.tcgplayer.com/product/120968_200w.jpg,1,1821,https://cpt.tcgcsv.com/np-,2016-08-22T20:16:25.21,1,58.0,98.1,495.95,73.26,,Normal,,,,,,,
+121167,Beseech the Queen,Beseech the Queen,https://tcgplayer-cdn.tcgplayer.com/product/121167_200w.jpg,1,1821,https://cpt.tcgcsv.com/mt-,2025-10-10T18:58:47.353,1,4.25,6.73,34.88,6.21,6.02,Foil,M,1,Sorcery,"Search your library for a card with converted mana cost less than or equal to the number of lands you control, reveal it, and put it into your hand. Then shuffle your library.",<em>Those who hear her go mad with inspiration.</em>,,
+121168,Cabal Ritual,Cabal Ritual,https://tcgplayer-cdn.tcgplayer.com/product/121168_200w.jpg,1,1821,https://cpt.tcgcsv.com/nt-,2026-02-20T23:23:30.31,1,25.23,32.42,143.22,32.12,34.53,Foil,M,2,Instant,"Add BBB to your mana pool.
+<br>
+<em>Threshold</em> — Add BBBBB to your mana pool instead if seven or more cards are in your graveyard.","<em>The Patriarch is long dead, but his name still stains the lips of cultists.</em>",,
+121169,Conflux,Conflux,https://tcgplayer-cdn.tcgplayer.com/product/121169_200w.jpg,1,1821,https://cpt.tcgcsv.com/pt-,2026-02-20T23:23:34.973,1,1.1,2.62,96.95,2.44,3.02,Foil,M,3,Sorcery,"Search your library for a white card, a blue card, a black card, a red card, and a green card. Reveal those cards and put them into your hand. Then shuffle your library.","<em>""It's self-indulgent, I admit, but I do like to watch my own symphony play itself out.""
+<br>
+—Nicol Bolas</em>",,
+121170,Dark Depths,Dark Depths,https://tcgplayer-cdn.tcgplayer.com/product/121170_200w.jpg,1,1821,https://cpt.tcgcsv.com/qt-,2025-05-01T18:45:51.597,1,2.55,4.35,19.99,3.67,5.99,Foil,M,4,Legendary Snow Land,"Dark Depths enters the battlefield with ten ice counters on it.
+<br>
+3: Remove an ice counter from Dark Depths.
+<br>
+When Dark Depths has no ice counters on it, sacrifice it. If you do, put a legendary 20/20 black Avatar creature token with flying and indestructible named Marit Lage onto the battlefield.",,,
+121171,"Glissa, the Traitor",Glissa the Traitor,https://tcgplayer-cdn.tcgplayer.com/product/121171_200w.jpg,1,1821,https://cpt.tcgcsv.com/rt-,2026-02-20T23:25:06.117,1,1.87,5.23,14.99,5.51,5.73,Foil,M,5,Legendary Creature — Zombie Elf,"First strike, deathtouch
+<br>
+Whenever a creature an opponent controls dies, you may return target artifact card from your graveyard to your hand.",<em>Once Mirrodin's brightest hope. Now Phyrexia's cruel champion.</em>,3,3
+121172,Helvault,Helvault,https://tcgplayer-cdn.tcgplayer.com/product/121172_200w.jpg,1,1821,https://cpt.tcgcsv.com/st-,2025-05-01T18:46:55.16,1,0.24,0.5,20.0,0.5,0.24,Foil,M,6,Legendary Artifact,"1, T: Exile target creature you control.
+<br>
+7, T: Exile target creature you don't control.
+<br>
+When Helvault is put into a graveyard from the battlefield, return all cards exiled with it to the battlefield under their owner's control.",,,
+121173,Marit Lage Token,Marit Lage Token,https://tcgplayer-cdn.tcgplayer.com/product/121173_200w.jpg,1,1821,https://cpt.tcgcsv.com/tt-,2025-11-21T20:18:28.8,1,3.5,5.54,96.95,5.76,6.62,Foil,M,16,Token Legendary Creature — Avatar,"Flying, indestructible","<em>Marit Lage lies dreaming, not dead. When will she awake from her icy prison?</em>",20,20
+121174,Memnarch,Memnarch,https://tcgplayer-cdn.tcgplayer.com/product/121174_200w.jpg,1,1821,https://cpt.tcgcsv.com/vt-,2025-05-01T18:47:42.517,1,3.65,5.94,23.43,5.77,8.28,Foil,M,7,Legendary Artifact Creature — Wizard,"1UU: Target permanent becomes an artifact in addition to its other types.
+<br>
+3U: Gain control of target artifact.","<em>""An imperfection in the perfect world? We can't allow that.""</em>",4,5
+121175,Mind's Desire,Minds Desire,https://tcgplayer-cdn.tcgplayer.com/product/121175_200w.jpg,1,1821,https://cpt.tcgcsv.com/wt-,2026-09-14T13:40:37.323,1,0.83,1.33,14.0,1.16,,Foil,M,8,Sorcery,"Shuffle your library. Then exile the top card of your library. Until end of turn, you may play that card without paying its mana cost.
+<br>
+Storm <em>(When you cast this spell, copy it for each spell cast before it this turn.)</em>",,,
+121176,"Momir Vig, Simic Visionary",Momir Vig Simic Visionary,https://tcgplayer-cdn.tcgplayer.com/product/121176_200w.jpg,1,1821,https://cpt.tcgcsv.com/xt-,2026-07-31T20:56:07.493,1,0.45,1.13,7.17,1.02,0.98,Foil,M,9,Legendary Creature — Elf Wizard,"Whenever you cast a green creature spell, you may search your library for a creature card and reveal it. If you do, shuffle your library and put that card on top of it.
+<br>
+Whenever you cast a blue creature spell, reveal the top card of your library. If it's a creature card, put that card into your hand.",,2,2
+121177,Near-Death Experience,Near Death Experience,https://tcgplayer-cdn.tcgplayer.com/product/121177_200w.jpg,1,1821,https://cpt.tcgcsv.com/zt-,2025-05-01T18:50:38.147,1,0.25,0.78,30.46,0.44,,Foil,M,10,Enchantment,"At the beginning of your upkeep, if you have exactly 1 life, you win the game.","<em>Lands ravaged, cities in ruins, so many lives sacrificed, and yet there was no other word for it but victory.</em>",,
+121178,Obliterate,Obliterate,https://tcgplayer-cdn.tcgplayer.com/product/121178_200w.jpg,1,1821,https://cpt.tcgcsv.com/Bt-,2026-03-27T00:55:12.67,1,3.85,5.76,42.14,5.82,,Foil,M,11,Sorcery,"Obliterate can't be countered.
+<br>
+Destroy all artifacts, creatures, and lands. They can't be regenerated.","<em>For his family, Barrin made a funeral pyre of Tolaria.</em>",,
+121179,Phyrexian Processor,Phyrexian Processor,https://tcgplayer-cdn.tcgplayer.com/product/121179_200w.jpg,1,1821,https://cpt.tcgcsv.com/Ct-,2025-05-01T18:51:56.36,1,0.5,1.33,20.0,1.24,1.23,Foil,M,12,Artifact,"As Phyrexian Processor enters the battlefield, pay any amount of life.
+<br>
+4, T: Put an X/X black Minion creature token onto the battlefield, where X is the life paid as Phyrexian Processor entered the battlefield.",,,
+121180,Tolaria West,Tolaria West,https://tcgplayer-cdn.tcgplayer.com/product/121180_200w.jpg,1,1821,https://cpt.tcgcsv.com/Dt-,2025-10-10T18:57:40.94,1,0.8,2.79,29.99,2.63,3.49,Foil,M,13,Land,"Tolaria West enters the battlefield tapped.
+<br>
+T: Add U to your mana pool.
+<br>
+Transmute 1UU <em>(1UU, Discard this card: Search your library for a card with converted mana cost 0, reveal it, and put it into your hand. Then shuffle your library. Transmute only as a sorcery.)</em>",,,
+121181,Umezawa's Jitte,Umezawas Jitte,https://tcgplayer-cdn.tcgplayer.com/product/121181_200w.jpg,1,1821,https://cpt.tcgcsv.com/Ft-,2026-05-13T20:03:36.067,1,6.99,11.55,75.0,10.35,10.7,Foil,M,14,Legendary Artifact — Equipment,"Whenever equipped creature deals combat damage, put two charge counters on Umezawa's Jitte. 
+<br>
+Remove a charge counter form Umezawa's Jitte: Choose one —
+<br>
+• Equipped creature gets +2/+2 until end of turn.
+<br>
+• Target creature gets -1/-1 until end of turn.
+<br>
+• You gain 2 life.
+<br>
+Equip 2",,,
+121182,Unmask,Unmask,https://tcgplayer-cdn.tcgplayer.com/product/121182_200w.jpg,1,1821,https://cpt.tcgcsv.com/Gt-,2026-07-31T20:58:04.723,1,3.5,8.22,37.37,6.62,7.49,Foil,M,15,Sorcery,"You may exile a black card from your hand rather than pay Unmask's mana cost.
+<br>
+Target player reveals his or her hand. You choose a nonland card from it. That player discards that card.",,,

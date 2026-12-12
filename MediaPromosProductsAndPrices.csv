@@ -1,0 +1,831 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extSubType,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extP,extT,extFlavorText,extNumber,extUPC
+21465,Arena,Arena,https://tcgplayer-cdn.tcgplayer.com/product/21465_200w.jpg,1,72,https://cpt.tcgcsv.com/kCb,2026-03-23T18:36:44.933,1,P,Land,"3, T: Choose one of your creatures and have your opponent choose one of his or her creatures. Both target creatures become tapped. Your creature does its power in damage to your opponent’s creature, and your opponent’s creature does its power in damage to yours.",4.67,8.5,39.99,10.39,39.98,Normal,,,,,
+21466,Giant Badger,Giant Badger,https://tcgplayer-cdn.tcgplayer.com/product/21466_200w.jpg,1,72,https://cpt.tcgcsv.com/lCb,2024-06-12T19:12:36.627,1,P,Summon Badger,"If assigned as a blocker, Giant Badger gets +2/+2 until end of turn.",5.45,9.22,40.0,9.31,7.32,Normal,2,2,<em>The wizard Greensleeves called a Giant Badger to her aid in an battle with the desert mage Karli.</em>,,
+21467,Mana Crypt,Mana Crypt,https://tcgplayer-cdn.tcgplayer.com/product/21467_200w.jpg,1,72,https://cpt.tcgcsv.com/mCb,2024-06-13T20:03:12.027,1,P,Artifact,"During your upkeep, flip a coin. Opponent calls heads or tails while coin is in the air. If flip ends up in opponent’s favor, Mana Crypt deals 3 damage to you.
+<br>
+T: Add two colorless mana to your mana pool. Play this ability as an interrupt.",159.94,273.45,2750.0,157.09,269.68,Normal,,,,,
+21468,Nalathni Dragon,Nalathni Dragon,https://tcgplayer-cdn.tcgplayer.com/product/21468_200w.jpg,1,72,https://cpt.tcgcsv.com/nCb,2024-11-21T13:44:11.447,1,P,Summon Dragon,"Flying, bands
+<br>
+R: +1/+0 until end of turn. If more than RRR is spent in this manner during one turn, bury Nalathni Dragon at end of turn.",0.78,2.49,41.68,3.9,41.68,Normal,1,1,<em>These small but intelligent Dragons and their Olesian allies held back the tide of Pashalik Mons’s hordes of Goblin Raiders.</em><br> DragonCon 1994,,
+21469,Sewers of Estark,Sewers of Estark,https://tcgplayer-cdn.tcgplayer.com/product/21469_200w.jpg,1,72,https://cpt.tcgcsv.com/pCb,2024-06-13T20:39:48.41,1,P,Instant,"If target creature is attacking, it cannot be blocked until end of turn; play before defense is chosen. If target creature is blocking, it and all creatures it blocks do no damage during combat.",0.53,1.16,4.99,1.27,,Normal,,,,,
+21470,Windseeker Centaur,Windseeker Centaur,https://tcgplayer-cdn.tcgplayer.com/product/21470_200w.jpg,1,72,https://cpt.tcgcsv.com/qCb,2024-06-14T17:41:10.117,1,P,Summon Centaur,Attacking does not cause Windseeker Centaur to tap.,0.95,3.23,7.67,3.96,,Normal,2,2,"<em>Loyal and passionate in battle, the Windseeker tribe roams the Green Lands near the Honeyed Sea.</em>",,
+21701,Blue Elemental Blast,Blue Elemental Blast,https://tcgplayer-cdn.tcgplayer.com/product/21701_200w.jpg,1,72,https://cpt.tcgcsv.com/2Jb,2026-03-05T00:12:05.15,1,P,Interrupt,"Counter target red spell or destroy target red permanent.
+<br>
+<em>Released with Shadow Mage #2, same art as 4th Edition but copyright date 1994.</em>",1.39,4.94,9.36,4.84,,Normal,,,,,
+21703,Fireball,Fireball,https://tcgplayer-cdn.tcgplayer.com/product/21703_200w.jpg,1,72,https://cpt.tcgcsv.com/5Jb,2024-06-12T19:02:58.447,1,P,Sorcery,"Fireball deals X damage divided evenly (round down) among any number of target creatures and/or players. Pay an additional 1 for each target beyond the first.
+<br>
+<em>Same art as 4th Edition but copyright date 1994.</em>",0.6,0.98,4.04,0.97,,Normal,,,,,
+21706,Scent of Cinder,Scent of Cinder,https://tcgplayer-cdn.tcgplayer.com/product/21706_200w.jpg,1,72,https://cpt.tcgcsv.com/8Jb,2023-05-18T10:21:44.073,1,P,Sorcery,"Reveal any number of red cards in your hand. Scent of Cinder deals X damage to target creature or player, where X is the number of cards revealed this way.",2.9,6.33,13.52,6.99,,Normal,,,,96a,
+38248,Jace Beleren,Jace Beleren,https://tcgplayer-cdn.tcgplayer.com/product/38248_200w.jpg,1,72,https://cpt.tcgcsv.com/-jk,2021-01-30T19:31:19.29,1,P,Planeswalker — Jace,"[+2]: Each player draws a card.
+<br>[-1]: Target player draws a card. 
+<br>[-10]: Target player puts the top twenty cards of his or her library into his or her graveyard.",30.6,37.66,112.07,36.13,74.97,Normal,,,,1,
+38327,Nissa Revane,Nissa Revane,https://tcgplayer-cdn.tcgplayer.com/product/38327_200w.jpg,1,72,https://cpt.tcgcsv.com/zlk,2026-03-05T20:30:06.003,1,P,Planeswalker — Nissa,"[+1]: Search your library for a card named Nissa's Chosen and put it onto the battlefield. Then shuffle your library.
+<br>[+1]: You gain 2 life for each Elf you control.
+<br>[-7]: Search your library for any number of Elf creature cards and put them onto the battlefield. Then shuffle your library.
+
+<br><br><em>This promotional card was part of the Duel of the Planeswalkers PC Game Pre-Order Promotion.</em>",4.0,6.05,29.11,5.65,,Foil,,,,Duels 2010,
+38349,Brion Stoutarm,Brion Stoutarm,https://tcgplayer-cdn.tcgplayer.com/product/38349_200w.jpg,1,72,https://cpt.tcgcsv.com/_lk,2024-06-12T15:31:48.13,1,P,Legendary Creature — Giant Warrior,"Lifelink <em>(Damage dealt by this creature also causes you to gain that much life.)</em>
+<br>
+R, T, Sacrifice a creature other than Brion Stoutarm: Brion Stoutarm deals damage equal to the sacrificed creature's power to target player.",0.68,1.0,11.14,1.23,,Foil,4,4,,A2,
+38350,Broodmate Dragon,Broodmate Dragon,https://tcgplayer-cdn.tcgplayer.com/product/38350_200w.jpg,1,72,https://cpt.tcgcsv.com/0mk,2024-06-12T15:33:07.693,1,P,Creature — Dragon,"Flying
+<br>
+When Broodmate Dragon comes into play, put a 4/4 red Dragon creature token with flying into play.",0.31,0.73,8.0,0.73,,Foil,4,4,"<em>Frozen in fear, the goblins stared upward at the circling hunter—and were promptly eaten by its diving mate.</em>",A3,
+38353,Garruk Wildspeaker,Garruk Wildspeaker,https://tcgplayer-cdn.tcgplayer.com/product/38353_200w.jpg,1,72,https://cpt.tcgcsv.com/5mk,2023-03-01T08:31:11.987,1,P,Planeswalker — Garruk,"[+1]: Untap two target lands.
+<br>[-1]: Put a 3/3 green Beast creature token into play.
+<br>[-4]: Creatures you control get +3/+3 and gain trample until end of turn.",2.5,5.03,20.0,5.21,,Foil,,,,XBLA 2009,
+38355,"Jaya Ballard, Task Mage",Jaya Ballard Task Mage,https://tcgplayer-cdn.tcgplayer.com/product/38355_200w.jpg,1,72,https://cpt.tcgcsv.com/7mk,2024-10-17T14:39:40.89,1,P,Legendary Creature — Human Spellshaper,"R, T, Discard a card: Destroy target blue permanent.
+<br>
+1R, T, Discard a card: Jaya Ballard, Task Mage deals 3 damage to target creature or player. A creature dealt damage this way can't be regenerated this turn.
+<br>
+5RR, T, Discard a card: Jaya Ballard deals 6 damage to each creature and each player.
+<br><br>
+<span style=""color:DarkRed""><em>The Japanese version features ""a1 2007"" while the English version features ""A1 2007""</em></span>",0.2,0.53,9.99,0.49,0.35,Foil,2,2,,A1,
+38356,Kor Skyfisher,Kor Skyfisher,https://tcgplayer-cdn.tcgplayer.com/product/38356_200w.jpg,1,72,https://cpt.tcgcsv.com/8mk,2024-06-12T20:56:41.353,1,P,Creature — Kor Soldier,"Flying
+<br>
+When Kor Skyfisher enters the battlefield, return a permanent you control to its owner's hand.
+<br><br>
+<em>This promo is from PAX East 2010 (Boston)</em>",8.96,12.26,17.19,11.37,,Foil,2,3,<em>www.MagicTheGathering.com</em>,,
+38357,Lightning Hounds,Lightning Hounds,https://tcgplayer-cdn.tcgplayer.com/product/38357_200w.jpg,1,72,https://cpt.tcgcsv.com/9mk,2026-02-18T18:36:08.41,1,P,Creature — Hound,First strike,0.35,0.63,5.99,0.66,0.69,Foil,3,2,"<em>Quick enough to avoid jhovalls when alone and fierce enough to attack them in packs, the hounds were as at home in the mountains as the Mercadians were atop theirs.</em>",201a,
+38358,Phyrexian Rager,Phyrexian Rager,https://tcgplayer-cdn.tcgplayer.com/product/38358_200w.jpg,1,72,https://cpt.tcgcsv.com/bmk,2024-06-13T20:26:02.7,1,P,Creature — Horror,"When Phyrexian Rager enters the battlefield, you draw a card and you lose 1 life.",,,,,,,2,2,"<em>It takes no prisoners, but it keeps the choicest bits for Phyrexia.</em>",49,
+38359,Retaliator Griffin,Retaliator Griffin,https://tcgplayer-cdn.tcgplayer.com/product/38359_200w.jpg,1,72,https://cpt.tcgcsv.com/cmk,2024-06-13T20:28:57.59,1,P,Creature — Griffin,"Flying
+<br>
+Whenever a source an opponent controls deals damage to you, you may put that many +1/+1 counters on Retaliator Griffin.",0.2,0.49,20.0,0.35,0.5,Foil,2,2,"<em>For every eye, an eye. For every tooth, a tooth. Griffins are nothing if not fair.</em>",A4,
+38361,Silver Drake,Silver Drake,https://tcgplayer-cdn.tcgplayer.com/product/38361_200w.jpg,1,72,https://cpt.tcgcsv.com/fmk,2024-06-13T20:44:32.373,1,P,Creature — Drake,"Flying  
+<br>When Silver Drake enters the battlefield, return a white or blue creature you control to its owner's hand.",,,,,,,3,3,,125,
+38362,Spined Wurm,Spined Wurm,https://tcgplayer-cdn.tcgplayer.com/product/38362_200w.jpg,1,72,https://cpt.tcgcsv.com/gmk,2024-06-13T20:47:57.83,1,P,Creature — Wurm,,0.24,0.99,7.17,0.99,5.29,Normal,5,4,"<em>""As it moved, the wurm's spines gathered up bits of flowstone, which took the shapes of dead villagers' heads. Each head spoke a single sound, but if taken together, they said, 'Alas for the living.'""
+<br>
+—Dal myth of the wurm</em>",,
+38363,Steward of Valeron,Steward of Valeron,https://tcgplayer-cdn.tcgplayer.com/product/38363_200w.jpg,1,72,https://cpt.tcgcsv.com/hmk,2024-06-13T20:52:09.61,1,P,Creature — Human Druid Knight,"Vigilance
+<br>
+T: Add G to your mana pool.",2.49,3.85,19.69,3.85,4.49,Foil,2,2,<em>www.MagicTheGathering.com</em>,2009,
+38364,Warmonger,Warmonger,https://tcgplayer-cdn.tcgplayer.com/product/38364_200w.jpg,1,72,https://cpt.tcgcsv.com/jmk,2024-06-14T17:39:18.147,1,P,Creature — Monger,2: Warmonger deals 1 damage to each creature without flying and each player. Any player may play this ability.,0.99,2.35,8.99,3.97,,Foil,3,3,<em>Funny how money and war travel so well together.</em>,225,
+48139,Liliana Vess,Liliana Vess,https://tcgplayer-cdn.tcgplayer.com/product/48139_200w.jpg,1,72,https://cpt.tcgcsv.com/Pgp,2024-06-13T20:00:54.773,1,P,Planeswalker — Liliana,"[+1]: Target player discards a card. 
+<br>[-2]: Search your library for a card, then shuffle your library and put that card on top of it. 
+<br>[-8]: Put all creature cards in all graveyards onto the battlefield under your control.",10.24,13.6,77.89,13.06,,Foil,,,,PS3 2010,
+48144,Bloodthrone Vampire,Bloodthrone Vampire,https://tcgplayer-cdn.tcgplayer.com/product/48144_200w.jpg,1,72,https://cpt.tcgcsv.com/Vgp,2024-06-12T15:25:53.747,1,P,Creature — Vampire,Sacrifice a creature: Bloodthrone Vampire gets +2/+2 until end of turn.,3.99,5.68,21.29,5.85,,Foil,1,1,<em>www.MagicTheGathering.com</em>,,
+57647,Treasure Hunt (IDW Comics 2012),Treasure Hunt IDW Comics 2012,https://tcgplayer-cdn.tcgplayer.com/product/57647_200w.jpg,1,72,https://cpt.tcgcsv.com/Z3t,2026-01-15T08:04:24.067,1,P,Sorcery,"Reveal cards from the top of your library until you reveal a nonland card, then put all cards revealed this way into your hand.<br><br><em>Promo card from IDW Comic Book Magic: The Gathering Issue #1.</em>",1.4,2.48,5.6,2.15,2.08,Normal,,,"<em>""Some call me a thief. I prefer to think of myself as a discreet borrower.""
+<br>
+—Dack Fayden, Planeswalker</em>",P1,
+70707,"Jace, Memory Adept (SDCC 2013 Exclusive)",Jace Memory Adept SDCC 2013 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/70707_200w.jpg,1,72,https://cpt.tcgcsv.com/9jB,2024-06-12T20:43:46.587,1,P,Planeswalker — Jace,"[+1]: Draw a card. Target player puts the top card of his or her library into his or her graveyard.
+<br>
+[0]: Target player puts the top ten cards of his or her library into his or her graveyard.
+<br>
+[-7]: Any number of target players each draw twenty cards.",193.79,201.45,250.0,145.07,,Foil,,,,60,
+70708,"Ajani, Caller of the Pride (SDCC 2013 Exclusive)",Ajani Caller of the Pride SDCC 2013 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/70708_200w.jpg,1,72,https://cpt.tcgcsv.com/bjB,2019-12-24T16:47:37.48,1,P,Planeswalker — Ajani,"[+1]: Put a +1/+1 counter on up to one target creature.
+<BR>[-3]: Target creature gains flying and double strike until end of turn.
+<BR>[-8]: Put X 2/2 white Cat creature tokens onto the battlefield, where X is your life total.",139.97,170.13,201.0,189.98,201.0,Foil,,,,1,
+70709,"Chandra, Pyromaster (SDCC 2013 Exclusive)",Chandra Pyromaster SDCC 2013 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/70709_200w.jpg,1,72,https://cpt.tcgcsv.com/cjB,2019-12-24T17:31:08.64,1,P,Planeswalker — Chandra,"[+1]: Chandra, Pyromaster deals 1 damage to target player and 1 damage to up to one target creature that player controls. That creature can't block this turn.
+<br>[0]: Exile the top card of your library. You may play it this turn.
+<br>[-7]: Exile the top ten cards of your library. Choose an instant or sorcery card exiled this way and copy it three times. You may cast the copies without paying their mana costs.",116.53,144.24,202.35,145.7,200.0,Foil,,,,132,
+70710,Liliana of the Dark Realms (SDCC 2013 Exclusive),Liliana of the Dark Realms SDCC 2013 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/70710_200w.jpg,1,72,https://cpt.tcgcsv.com/djB,2021-12-11T16:54:50.82,1,P,Planeswalker — Liliana,"[+1]: Search your library for a Swamp card, reveal it, and put it into your hand. Then shuffle your library.
+<br>[-3]: Target creature gets +X/+X or -X/-X until end of turn, where X is the number of Swamps you control.
+<br>[-6]: You get an emblem with ""Swamps you control have 'T: Add BBBB to your mana pools.'""",279.99,308.0,699.99,380.32,,Foil,,,,102,
+70711,"Garruk, Caller of Beasts (SDCC 2013 Exclusive)",Garruk Caller of Beasts SDCC 2013 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/70711_200w.jpg,1,72,https://cpt.tcgcsv.com/fjB,2024-06-12T19:11:02.067,1,P,Planeswalker — Garruk,"[+1]: Reveal the top 5 cards of your library. Put all creature cards revealed this way into your hand and the rest on the bottom of your library in any order.
+<br>
+[-3]: You may put a Green creature card from your hand onto the battlefield.
+<br>
+[-7]: You get an emblem with ""Whenever you cast a creature spell, you may search your library for a creature card, put it onto the battlefield, then shuffle your library.""",66.41,91.16,188.63,88.54,,Foil,,,,172,
+70712,Scavenging Ooze,Scavenging Ooze,https://tcgplayer-cdn.tcgplayer.com/product/70712_200w.jpg,1,72,https://cpt.tcgcsv.com/gjB,2025-06-02T12:36:27.567,1,P,Creature — Ooze,"G: Exile target card from a graveyard. If it was a creature card, put a +1/+1 counter on Scavenging Ooze and you gain 1 life.",0.15,0.76,13.99,0.53,,Foil,2,2,"<em>In nature, not a single bone or scrap of flesh goes to waste.</em>",3,
+70795,SDCC 2013 EXCLUSIVE M14 Black Planeswalkers Set,SDCC 2013 EXCLUSIVE M14 Black Planeswalkers Set,https://tcgplayer-cdn.tcgplayer.com/product/70795_200w.jpg,1,72,https://cpt.tcgcsv.com/WkB,2015-03-30T21:56:30.52,1,,,,699.99,767.97,179971.99,,,Normal,,,,,
+71285,Terastodon,Terastodon,https://tcgplayer-cdn.tcgplayer.com/product/71285_200w.jpg,1,72,https://cpt.tcgcsv.com/KwB,2024-11-18T05:54:46.663,1,P,Creature — Elephant,"When Terastodon enters the battlefield, you may destroy up to three target noncreature permanents. For each permanent put into a graveyard this way, its controller puts a 3/3 green Elephant creature token onto the battlefield.",0.3,0.58,3.06,0.46,,Foil,9,9,,A6,
+71289,Knight Exemplar,Knight Exemplar,https://tcgplayer-cdn.tcgplayer.com/product/71289_200w.jpg,1,72,https://cpt.tcgcsv.com/PwB,2025-11-13T05:56:43.25,1,P,Creature — Human Knight,"First strike
+<br>
+Other Knight creatures you control get +1/+1 and are indestructible.",3.99,5.75,29.99,5.25,6.65,Foil,2,2,"<em>""If you think you are brave enough to walk the path of honor, follow me into the dragon's den.""</em>",A7,
+71415,Bonescythe Sliver,Bonescythe Sliver,https://tcgplayer-cdn.tcgplayer.com/product/71415_200w.jpg,1,72,https://cpt.tcgcsv.com/kBB,2026-03-05T18:23:16.58,1,P,Creature — Sliver,Sliver creatures you control have double strike. <em>(They deal both first-strike and regular combat damage.)</em>,7.25,10.9,49.42,10.98,11.38,Foil,2,2,"<em>""Their appendages are sharper than our words and quicker than our bows.""
+<br>
+—Hastric, Thunian scout</em>",1,
+71416,Standstill (IDW Comics 2012),Standstill IDW Comics 2012,https://tcgplayer-cdn.tcgplayer.com/product/71416_200w.jpg,1,72,https://cpt.tcgcsv.com/lBB,2026-03-21T03:15:47.563,1,P,Enchantment,"When a player casts a spell, sacrifice Standstill. If you do, each of that player's opponents draws three cards.<br><br><em>Promo card from DW Comic Book The Spell Thief Issue #3.</em>",5.75,8.32,46.97,8.12,,Normal,,,"<em>""You learn a lot in no time when you're about to get your neck snapped.""
+<br>
+—Dack Fayden</em>",P7,
+71417,Arrest (IDW Comics 2012),Arrest IDW Comics 2012,https://tcgplayer-cdn.tcgplayer.com/product/71417_200w.jpg,1,72,https://cpt.tcgcsv.com/mBB,2024-06-12T15:22:59.01,1,P,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature can't attack or block, and its activated abilities can't be activated.
+<br><br><em>Promo card from IDW Comic Book The Spell Thief Issue #1.",0.34,1.09,11.65,1.19,0.61,Normal,,,<em>Fayden didn’t know if the giant had created the spehere’s magic—only that he had to escape it to find Sifa.</em>,P5,
+71420,Breath of Malfegor (IDW Comics 2012),Breath of Malfegor IDW Comics 2012,https://tcgplayer-cdn.tcgplayer.com/product/71420_200w.jpg,1,72,https://cpt.tcgcsv.com/qBB,2024-06-12T15:31:31.42,1,P,Instant,"Breath of Malfegor deals 5 damage to each opponent.
+<br><br><em>Promo card from IDW Comic Book The Spell Thief Issue #4.",5.48,7.19,13.26,6.19,,Normal,,,"<em>The Draconic demon loomed over Dack, and he suddenly sensed he was the only Planeswalker that Malfegor had encountered.</em>",P8,
+71421,Consume Spirit (IDW Comics 2012),Consume Spirit IDW Comics 2012,https://tcgplayer-cdn.tcgplayer.com/product/71421_200w.jpg,1,72,https://cpt.tcgcsv.com/rBB,2024-06-12T15:49:06.163,1,P,Sorcery,"Spend only black mana on X.
+<br>
+Consume Spirit deals X damage to target creature or player and you gain X life.<br><br><em>Promo card from IDW Comic Book The Spell Thief Issue #2.",4.99,7.99,17.16,8.06,,Normal,,,"<em>""Youth is wasted on the young. So I help myself to some of it from time to time.""
+<br>—Sifa Grent</em>",P6,
+71899,Angel of Glory's Rise,Angel of Glorys Rise,https://tcgplayer-cdn.tcgplayer.com/product/71899_200w.jpg,1,72,https://cpt.tcgcsv.com/_MB,2024-06-12T20:15:45.78,1,P,Creature — Angel,"Flying
+<br>
+When Angel of Glory's Rise enters the battlefield, exile all Zombies, then return all Human creatures cards from your graveyard to the battlefield.",0.25,0.49,20.0,0.41,,Foil,4,6,"<em>""Justice isn't done until undeath is undone.""</em>",A9,
+72053,Sunblast Angel,Sunblast Angel,https://tcgplayer-cdn.tcgplayer.com/product/72053_200w.jpg,1,72,https://cpt.tcgcsv.com/5RB,2026-03-11T04:56:43.873,1,P,Creature — Angel,"Flying
+<br>
+When Sunblast Angel enters the battlefield, destroy all tapped creatures.",0.59,1.32,20.0,1.35,0.68,Foil,4,5,<em>There may exist powers even greater than Phyrexia.</em>,A8,
+72347,Grave Titan,Grave Titan,https://tcgplayer-cdn.tcgplayer.com/product/72347_200w.jpg,1,72,https://cpt.tcgcsv.com/ZXB,2026-03-12T10:43:44.833,1,P,Creature — Giant,"Deathtouch
+<br>
+Whenever Grave Titan enters the battlefield or attacks, put two 2/2 black Zombie creature tokens onto the battlefield.",6.41,15.74,73.0,15.83,15.92,Foil,6,6,<em>Death in form and function.</em>,XBLA 2012,
+72348,Frost Titan,Frost Titan,https://tcgplayer-cdn.tcgplayer.com/product/72348_200w.jpg,1,72,https://cpt.tcgcsv.com/-XB,2026-05-05T17:29:31.943,1,P,Creature — Giant,"Whenever Frost Titan becomes the target of a spell or ability an opponent controls, counter that spell or ability unless its controller pays 2.
+<br>
+Whenever Frost Titan enters the battlefield or attacks, tap target permanent. It doesn't untap during its controller's next untap step.",0.59,1.71,9.99,1.63,,Foil,6,6,,,
+72349,Inferno Titan,Inferno Titan,https://tcgplayer-cdn.tcgplayer.com/product/72349_200w.jpg,1,72,https://cpt.tcgcsv.com/_XB,2026-05-21T17:39:46.937,1,P,Creature — Giant,"R: Inferno Titan gets +1/+0 until end of turn.
+<br>
+Whenever Inferno Titan enters the battlefield or attacks, it deals 3 damage divided as you choose among one, two, or three target creatures and/or players.",0.68,1.53,24.95,1.47,1.34,Foil,6,6,,PS3 2012,
+72350,Primordial Hydra,Primordial Hydra,https://tcgplayer-cdn.tcgplayer.com/product/72350_200w.jpg,1,72,https://cpt.tcgcsv.com/0ZB,2025-06-16T04:03:23.52,1,P,Creature — Hydra,"Primordial Hydra enters the battlefield with X +1/+1 counters on it.<br>At the beginning of your upkeep, double the number of +1/+1 counters on Primordial Hydra.
+<br>
+Primordial Hydra has trample as long as it has ten or more +1/+1 counters on it.",5.0,11.05,96.95,11.77,34.46,Normal,0,0,,XBLA 2013,
+72351,Serra Avatar,Serra Avatar,https://tcgplayer-cdn.tcgplayer.com/product/72351_200w.jpg,1,72,https://cpt.tcgcsv.com/2ZB,2024-08-13T12:19:44.593,1,P,Creature — Avatar,"Serra Avatar's power and toughness are each equal to your life total.
+<br>
+When Serra Avatar is put into a graveyard from anywhere, shuffle it into its owner's library.",1.5,3.76,19.45,3.76,,Normal,*,*,,Duels 2013,
+72352,Vampire Nocturnus,Vampire Nocturnus,https://tcgplayer-cdn.tcgplayer.com/product/72352_200w.jpg,1,72,https://cpt.tcgcsv.com/3ZB,2026-01-06T18:46:47.237,1,P,Creature — Vampire,"Play with the top card of your library revealed.
+<br>
+As long as the top card of your library is black, Vampire Nocturnus and other Vampire creatures you control get +2/+1 and have flying.",6.29,8.38,20.41,9.53,18.33,Normal,3,3,"<em>""Your life will set with the sun.""</em>",PSN 2013,
+72353,Ogre Battledriver,Ogre Battledriver,https://tcgplayer-cdn.tcgplayer.com/product/72353_200w.jpg,1,72,https://cpt.tcgcsv.com/5ZB,2024-06-13T20:21:25.263,1,P,Creature — Ogre Warrior,"Whenever another creature enters the battlefield under your control, that creature gets +2/+0 and gains haste until end of turn.<em>(It can attack and T this turn.)</em>",1.02,1.62,77.77,1.57,,Foil,3,3,"<em>Ogres are driven by passion, rage, and another ogre standing behind them with a whip.</em>",2,
+77437,High Tide (IDW Comics 2013),High Tide IDW Comics 2013,https://tcgplayer-cdn.tcgplayer.com/product/77437_200w.jpg,1,72,https://cpt.tcgcsv.com/M-D,2024-06-12T20:35:28.45,1,P,Instant,"Until end of turn, whenever a player taps an Island for Mana that player adds U to his or her mana pool <em>(in addition to the mana the land produces)</em>.
+<br><br>
+<em>Promo card from IDW Comic Book Theros Issue #1.</em>",7.52,13.23,49.99,11.96,,Normal,,,"<em>""There's nothing like the high seas to clear your head or escape pursuers.""</em>",P13,
+77453,Merfolk Mesmerist,Merfolk Mesmerist,https://tcgplayer-cdn.tcgplayer.com/product/77453_200w.jpg,1,72,https://cpt.tcgcsv.com/5_D,2024-06-13T20:04:54.887,1,P,Creature — Merfolk Wizard,"U, T: Target player puts the top two cards of his or her library into his or her graveyard.",0.75,1.95,4.09,1.91,,Foil,1,2,<em>www.MagicTheGathering.com</em>,2012,
+77980,Hamletback Goliath,Hamletback Goliath,https://tcgplayer-cdn.tcgplayer.com/product/77980_200w.jpg,1,72,https://cpt.tcgcsv.com/DcF,2026-05-05T19:21:58.623,1,P,Creature — Giant Warrior,"Whenever another creature enters the battlefield, you may put X +1/+1 counters on Hamletback Goliath, where X is that creature's power.",0.14,0.35,20.0,0.31,0.24,Foil,6,6,"<em>""If you live on a giant's back, there's only one individual you'll ever need to fear.""
+<br>
+—Gaddock Teeg</em>",A10,
+78069,Gaze of Granite (IDW Comics 2013),Gaze of Granite IDW Comics 2013,https://tcgplayer-cdn.tcgplayer.com/product/78069_200w.jpg,1,72,https://cpt.tcgcsv.com/pfF,2024-06-12T19:11:37.617,1,P,Sorcery,"Destroy each nonland permanent with converted mana cost X or less.
+<br><br><em>Promo card from IDW Comic Book Theros Issue #2.</em>",2.49,3.41,6.24,2.89,,Normal,,,"<em>""Show yourself, thief.""</em>",P14,
+79346,Chandra's Fury,Chandras Fury,https://tcgplayer-cdn.tcgplayer.com/product/79346_200w.jpg,1,72,https://cpt.tcgcsv.com/XLF,2025-10-21T19:10:18.243,1,P,Instant,Chandra's Fury deals 4 damage to target player and 1 damage to each creature that player controls.,0.9,1.05,27.56,1.0,,Foil,,,<em>www.MagicTheGathering.com</em>,2013,
+79911,Acquire (IDW Comics 2014),Acquire IDW Comics 2014,https://tcgplayer-cdn.tcgplayer.com/product/79911_200w.jpg,1,72,https://cpt.tcgcsv.com/f-F,2024-06-12T15:18:37.94,1,P,Sorcery,"Search target opponent's library for an artifact card and put that card onto the battlefield under your control. Then that player shuffles his or her library.
+<br><br>
+<em>Promo card from IDW Comic Book Theros Issue #4</em>",6.95,9.77,22.88,10.7,,Normal,,,"<em>""'Ownership' is such a gray area.""</em>",16,
+79912,Wash Out (IDW Comics 2014),Wash Out IDW Comics 2014,https://tcgplayer-cdn.tcgplayer.com/product/79912_200w.jpg,1,72,https://cpt.tcgcsv.com/g-F,2024-06-14T17:39:43.39,1,P,Sorcery,"Return all permanents of the color of your choice to their owners' hands.
+<br><br><em>Promo card from DW Comic Book Theros Issue #3.</em>",5.36,6.99,19.25,7.83,,Normal,,,"<em>""Perhaps planning should become a higher priority for me.""
+<br>—Dack Fayden</em>",P15,
+81794,Corrupt (IDW Comics 2013),Corrupt IDW Comics 2013,https://tcgplayer-cdn.tcgplayer.com/product/81794_200w.jpg,1,72,https://cpt.tcgcsv.com/VKG,2025-11-21T21:55:26.787,1,P,Sorcery,Corrupt deals damage equal to the number of Swamps you control to target creature or player. You gain life equal to the damage dealt this way.<br><br><em>Promo card from IDW Comic Book Path of Vengeance Issue #4.,5.39,8.41,17.94,8.4,17.41,Normal,,,,P12,
+82191,Duress (IDW Comics 2014),Duress IDW Comics 2014,https://tcgplayer-cdn.tcgplayer.com/product/82191_200w.jpg,1,72,https://cpt.tcgcsv.com/RTG,2025-11-21T21:56:24.343,1,P,Sorcery,"Target opponent reveals his or her hand. Choose a noncreature, nonland card from it. That player discards that card.<br><br><em>Promo card from IDW Comic Book Theros Issue #5.",19.0,21.03,113.01,19.27,19.99,Normal,,,"<em>""Your nightmares inspire me, Dack.""</em>",P17,
+82192,Electrolyze (IDW Comics 2012),Electrolyze IDW Comics 2012,https://tcgplayer-cdn.tcgplayer.com/product/82192_200w.jpg,1,72,https://cpt.tcgcsv.com/STG,2024-06-12T18:46:15.76,1,P,Instant,"Electrolyze deals 2 damage divided as you choose among any number of target creatures and/or players.
+<br>
+Draw a card.
+<br><br>
+<em>Promo card from IDW Comic Book Magic: The Gathering Issue #4.</em>",0.97,1.67,7.17,1.67,1.26,Normal,,,,P3,
+82193,Faithless Looting (IDW Comics 2012),Faithless Looting IDW Comics 2012,https://tcgplayer-cdn.tcgplayer.com/product/82193_200w.jpg,1,72,https://cpt.tcgcsv.com/TTG,2024-06-12T18:46:51.003,1,P,Sorcery,"Draw two cards, then discard two cards.
+<br>
+Flashback 2R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>
+<br><br>
+<em>Promo card from IDW Comic Book Magic: The Gathering Issue #2.</em>",2.69,3.81,96.95,3.42,3.66,Normal,,,,P2,
+82194,Feast of Blood (IDW Comics 2012),Feast of Blood IDW Comics 2012,https://tcgplayer-cdn.tcgplayer.com/product/82194_200w.jpg,1,72,https://cpt.tcgcsv.com/VTG,2024-06-12T18:59:25.023,1,P,Sorcery,"Cast Feast of Blood only if you control two or more Vampires.
+<br>
+Destroy target creature. You gain 4 life.
+<br><br>
+<em>Promo card from IDW Comic Book Magic: The Gathering Issue #3.</em>",1.45,2.96,9.34,3.41,6.87,Normal,,,<em>Imbued in the Ancient Fang were spells far darker than any Dack Fayden would cast.</em>,P4,
+82195,Ogre Arsonist (IDW Comics 2013),Ogre Arsonist IDW Comics 2013,https://tcgplayer-cdn.tcgplayer.com/product/82195_200w.jpg,1,72,https://cpt.tcgcsv.com/WTG,2024-06-13T20:20:25.717,1,P,Creature — Ogre,"When Ogre Arsonist enters the battlefield, destroy target land.
+<br><br><em>Promo card from IDW Comic Book Path of Vengeance Issue #3.</em>",0.5,1.0,3.99,0.96,,Normal,3,3,"<em>“All of Ravnica’s looking for you, Dack, from the Wojek on down.”
+<br>
+—Maytov</em>",P11,
+82196,Turnabout (IDW Comics 2012),Turnabout IDW Comics 2012,https://tcgplayer-cdn.tcgplayer.com/product/82196_200w.jpg,1,72,https://cpt.tcgcsv.com/XTG,2024-06-14T17:31:59.393,1,P,Instant,"Choose artifact, creature, or land. Tap all untapped permanents of the chosen type target player controls, or untap all tapped permanents of that type that player controls.<br><br><em>Promo card from IDW Comic Book Path of Vengeance Issue #1.</em>",4.99,5.82,49.99,5.62,,Normal,,,,P9,
+82197,Voidmage Husher (IDW Comics 2013),Voidmage Husher IDW Comics 2013,https://tcgplayer-cdn.tcgplayer.com/product/82197_200w.jpg,1,72,https://cpt.tcgcsv.com/ZTG,2025-12-05T07:06:25.543,1,P,Creature — Human Wizard,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>When Voidmage Husher enters the battlefield, counter target activated ability.
+<br>Whenever you cast a spell, you may return Voidmage Husher to its owner's hand.
+<br><br><em>Promo card from IDW Comic Book Path of Vengeance Issue #2.</em>",0.91,2.29,10.0,1.95,,Normal,2,2,,P10,
+91628,SDCC 2014 Exclusive M15 Black Planeswalkers Set,SDCC 2014 Exclusive M15 Black Planeswalkers Set,https://tcgplayer-cdn.tcgplayer.com/product/91628_200w.jpg,1,72,https://cpt.tcgcsv.com/BGL,2024-07-11T14:47:16.503,1,,,"This sealed San Diego Comic Con 2014 exclusive contains six limited-edition alternate-art Planeswalkers cards illustrated by comic-book artist Jae Lee.
+<br>
+<br>• <a href=""https://www.tcgplayer.com/product/91635/Magic-Media%20Promos-Garruk%20Apex%20Predator%20SDCC%202014%20Exclusive?xid=a67e3a050-8df2-4264-a273-7472704474e9&Language=English"">Garruk, Apex Predator</a>
+<br>• <a href=""https://www.tcgplayer.com/product/91630/Magic-Media%20Promos-Ajani%20Steadfast%20SDCC%202014%20Exclusive?xid=a7e4bef7d-0867-4313-9b09-5400abfbe04d&Language=English"">Ajani Steadfast</a>
+<br>• <a href=""https://www.tcgplayer.com/product/91631/Magic-Media%20Promos-Jace%20the%20Living%20Guildpact%20SDCC%202014%20Exclusive?xid=ad38cfac6-4838-4570-88b0-1080f02c558b&Language=English"">Jace, the Living Guildpact</a>
+<br>• <a href=""https://www.tcgplayer.com/product/91632/Magic-Media%20Promos-Liliana%20Vess%20SDCC%202014%20Exclusive?xid=a188c3834-3136-44ce-8692-9386e7e9e113&Language=English"">Liliana Vess</a>
+<br>• <a href=""https://www.tcgplayer.com/product/91633/Magic-Media%20Promos-Chandra%20Pyromaster%20SDCC%202014%20Exclusive?xid=a9a6a60ef-58b6-421e-8962-b404af58e33b&Language=English"">Chandra Pyromaster</a>
+<br>• <a href=""https://www.tcgplayer.com/product/91634/Magic-Media%20Promos-Nissa%20Worldwaker%20SDCC%202014%20Exclusive?xid=ad7612628-488f-4ba9-a600-cbcb3d245cb1&Language=English"">Nissa, Worldwaker</a>",269.96,285.95,391.99,251.25,,Normal,,,,,
+91629,SDCC 2014 Exclusive M15 Black Planeswalkers Set w/ Axe,SDCC 2014 Exclusive M15 Black Planeswalkers Set w Axe,https://tcgplayer-cdn.tcgplayer.com/product/91629_200w.jpg,1,72,https://cpt.tcgcsv.com/CGL,2024-07-11T14:47:05.563,1,,,"This sealed San Diego Comic Con 2014 exclusive contains six limited-edition alternate-art Planeswalkers cards illustrated by comic-book artist Jae Lee.
+<br>
+<br>• <a href=""https://www.tcgplayer.com/product/91635/Magic-Media%20Promos-Garruk%20Apex%20Predator%20SDCC%202014%20Exclusive?xid=a67e3a050-8df2-4264-a273-7472704474e9&Language=English"">Garruk, Apex Predator</a>
+<br>• <a href=""https://www.tcgplayer.com/product/91630/Magic-Media%20Promos-Ajani%20Steadfast%20SDCC%202014%20Exclusive?xid=a7e4bef7d-0867-4313-9b09-5400abfbe04d&Language=English"">Ajani Steadfast</a>
+<br>• <a href=""https://www.tcgplayer.com/product/91631/Magic-Media%20Promos-Jace%20the%20Living%20Guildpact%20SDCC%202014%20Exclusive?xid=ad38cfac6-4838-4570-88b0-1080f02c558b&Language=English"">Jace, the Living Guildpact</a>
+<br>• <a href=""https://www.tcgplayer.com/product/91632/Magic-Media%20Promos-Liliana%20Vess%20SDCC%202014%20Exclusive?xid=a188c3834-3136-44ce-8692-9386e7e9e113&Language=English"">Liliana Vess</a>
+<br>• <a href=""https://www.tcgplayer.com/product/91633/Magic-Media%20Promos-Chandra%20Pyromaster%20SDCC%202014%20Exclusive?xid=a9a6a60ef-58b6-421e-8962-b404af58e33b&Language=English"">Chandra Pyromaster</a>
+<br>• <a href=""https://www.tcgplayer.com/product/91634/Magic-Media%20Promos-Nissa%20Worldwaker%20SDCC%202014%20Exclusive?xid=ad7612628-488f-4ba9-a600-cbcb3d245cb1&Language=English"">Nissa, Worldwaker</a>
+<br>
+<br><span style=""color:red""><strong>Disclaimer: This version of the SDCC 2014 Exclusive M15 Black Planeswalkers Set includes a large replica of Garruk's Axe, manufactured by Nerf. Since the exclusive Axe is approximately 3 feet in length, this version of this item must be shipped as an Extra Large package.</strong></span>",1199.99,1199.99,1199.99,,,Normal,,,,,
+91630,Ajani Steadfast (SDCC 2014 Exclusive),Ajani Steadfast SDCC 2014 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/91630_200w.jpg,1,72,https://cpt.tcgcsv.com/DGL,2024-06-12T15:20:00.47,1,P,Planeswalker — Ajani,"[+1]: Until end of turn, up to one target creature gets +1/+1 and gains first strike, vigilance, and lifelink.
+<br>
+[-2]: Put a +1/+1 counter on each creature you control and a loyalty counter on each other planeswalker you control.
+<br>
+[-7]: You get an emblem with ""If a source would deal damage to you or a planeswalker you control, prevent all but 1 of that damage.""",49.49,58.04,106.6,47.84,,Foil,,,,1,
+91631,"Jace, the Living Guildpact (SDCC 2014 Exclusive)",Jace the Living Guildpact SDCC 2014 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/91631_200w.jpg,1,72,https://cpt.tcgcsv.com/FGL,2024-06-12T20:44:30.167,1,P,Planeswalker — Jace,"[+1]: Look at the top two cards of your library. Put one of them into your graveyard.
+<br>
+[-3]: Return another target nonland permanent to its owner's hand.
+<br>
+[-8]: Each player shuffles his or her hand and graveyard into his or her library. You draw seven cards.",63.0,85.0,134.29,38.84,99.88,Foil,,,,62,
+91632,Liliana Vess (SDCC 2014 Exclusive),Liliana Vess SDCC 2014 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/91632_200w.jpg,1,72,https://cpt.tcgcsv.com/GGL,2026-08-20T17:58:09.62,1,P,Planeswalker — Liliana,"[+1]: Target player discards a card.
+<br>
+[-2]: Search your library for a card, then shuffle your library and put that card on top of it.
+<br>
+[-8]: Put all creature cards from all graveyards onto the battlefield under your control.",109.95,147.58,299.99,106.18,234.26,Foil,,,,103,
+91633,"Chandra, Pyromaster (SDCC 2014 Exclusive)",Chandra Pyromaster SDCC 2014 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/91633_200w.jpg,1,72,https://cpt.tcgcsv.com/HGL,2026-05-11T19:46:23.777,1,P,Planeswalker — Chandra,"[+1]: Chandra, Pyromaster deals 1 damage to target player and 1 damage to up to one target creature that player controls. That creature can't block this turn.
+<BR>[0]: Exile the top card of your library. You may play it this turn.
+<BR>[-7]: Exile the top ten cards of your library. Choose an instant or sorcery card exiled this way and copy it three times. You may cast the copies without paying their mana costs.",43.51,49.31,244.22,43.51,48.99,Foil,,,,134,
+91634,"Nissa, Worldwaker (SDCC 2014 Exclusive)",Nissa Worldwaker SDCC 2014 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/91634_200w.jpg,1,72,https://cpt.tcgcsv.com/JGL,2024-06-13T20:17:26.107,1,P,Planeswalker — Nissa,"[+1]: Target land you control becomes a 4/4 elemental creature with trample. It's still a land. 
+<br>[+1]: Untap up to four target forests.
+<br>[-7]: Search your library for any number of basic land cards, put them onto the battlefield, then shuffle your library. Those lands become 4/4 elemental creatures with trample. They're still lands.",42.86,51.99,199.99,45.12,,Foil,,,,187,
+91635,"Garruk, Apex Predator (SDCC 2014 Exclusive)",Garruk Apex Predator SDCC 2014 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/91635_200w.jpg,1,72,https://cpt.tcgcsv.com/KGL,2024-06-12T19:05:22.837,1,P,Planeswalker — Garruk,"[+1]: Destroy another target planeswalker.
+<br>
+[+1]: Put a 3/3 black Beast creature token with deathtouch onto the battlefield.
+<br>
+[-3]: Destroy target creature. You gain life equal to its toughness.
+<br>
+[-8]: Target opponent gets an emblem with ""Whenever a creature attacks you, it gets +5/+5 and gains trample until end of turn.""",24.99,43.33,147.7,25.88,32.99,Foil,,,,210,
+91648,Soul of Zendikar,Soul of Zendikar,https://tcgplayer-cdn.tcgplayer.com/product/91648_200w.jpg,1,72,https://cpt.tcgcsv.com/-GL,2026-05-05T19:24:51.853,1,M,Creature — Avatar,"Reach
+<br>3GG: Put a 3/3 green Beast creature token onto the battlefield.
+<br>3GG, Exile Soul of Zendikar from your graveyard: Put a 3/3 green Beast creature token onto the battlefield.",0.17,0.49,9999.0,0.29,,Foil,6,6,,201,
+92835,Soul of Ravnica,Soul of Ravnica,https://tcgplayer-cdn.tcgplayer.com/product/92835_200w.jpg,1,72,https://cpt.tcgcsv.com/K8M,2026-03-16T13:01:29.45,1,M,Creature — Avatar,"Flying
+<br>
+5UU: Draw a card for each color among permanents you control.
+<br>
+5UU, Exile Soul of Ravnica from your graveyard: Draw a card for each color among permanents you control.",0.1,0.5,7.3,0.29,,Foil,6,6,,78,
+92978,Xathrid Necromancer,Xathrid Necromancer,https://tcgplayer-cdn.tcgplayer.com/product/92978_200w.jpg,1,72,https://cpt.tcgcsv.com/BcM,2025-12-09T06:02:29.827,1,P,Creature — Human Wizard,"Whenever Xathrid Necromancer or another Human creature you control dies, put a 2/2 black Zombie creature token onto the battlefield tapped.",0.01,0.4,999.95,0.37,,Foil,2,2,"<em>""My commands shall echo forever in their dusty skulls.""</em>",A12,
+93515,Angelic Skirmisher,Angelic Skirmisher,https://tcgplayer-cdn.tcgplayer.com/product/93515_200w.jpg,1,72,https://cpt.tcgcsv.com/kqM,2026-05-21T17:40:31.133,1,P,Creature — Angel,"Flying
+<br>
+At the beginning of each combat, choose first strike, vigilance, or lifelink. Creatures you control gain that ability until end of turn.",1.65,4.98,999.0,6.41,12.82,Foil,4,4,"<em>""A keen mind wields an army as a deft hand wields a sword.""</em>",A11,
+99080,Genesis Hydra,Genesis Hydra,https://tcgplayer-cdn.tcgplayer.com/product/99080_200w.jpg,1,72,https://cpt.tcgcsv.com/DFP,2024-06-12T19:12:10.257,1,P,Creature — Plant Hydra,"When you cast Genesis Hydra, reveal the top X cards of your library. You may put a nonland permanent card with converted mana cost X or less from among them onto the battlefield. Then shuffle the rest into your library.
+<br>
+Genesis Hydra enters the battlefield with X +1/+1 counters on it.",0.25,0.56,999.95,0.38,0.5,Foil,0,0,,176,
+101347,"Jace, Vryn's Prodigy (SDCC 2015 Exclusive)",Jace Vryns Prodigy SDCC 2015 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/101347_200w.jpg,1,72,https://cpt.tcgcsv.com/ZxQ,2024-06-12T20:48:10.803,2,P,Legendary Creature — Human Wizard // Planeswalker — Jace,"T: Draw a card, then discard a card. If there are five or more cards in your graveyard, exile Jace, Vryn's Prodigy, then return him to the battlefield transformed under his owner's control.
+<br>//<br>
+<strong>Jace, Telepath Unbound</strong>
+<br>[+1] Up to one target creature gets -2/-0 until your next turn.
+<br>[-3] You may cast target instant or sorcery card from your graveyard this turn. If that card would be put into your graveyard this turn, exile it instead.
+<br>[-9] You get an emblem with ""Whenever you cast a spell, target opponent puts the top five cards of his or her library into his or her graveyard.""",200.0,322.47,2188.29,144.39,,Foil,0,2,,60,
+101348,"Chandra, Fire of Kaladesh (SDCC 2015 Exclusive)",Chandra Fire of Kaladesh SDCC 2015 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/101348_200w.jpg,1,72,https://cpt.tcgcsv.com/-xQ,2026-04-01T16:24:27.763,2,P,Legendary Creature — Human Shaman // Planeswalker — Chandra,"Whenever you cast a red spell, untap Chandra, Fire of Kaladesh.
+<br>T: Chandra, Fire of Kaladesh deals 1 damage to target player. If Chandra has dealt 3 or more damage this turn, exile her, then return her to the battlefield transformed under her owner's control.
+<br>//<br>
+<strong>Chandra, Roaring Flame</strong>
+<br>
+[+1]: Chandra, Roaring Flame deals 2 damage to target player.
+<br>
+[-2]: Chandra, Roaring Flame deals 2 damage to target creature.
+<br>
+[-7]: Chandra, Roaring Flame deals 6 damage to each opponent. Each player dealt damage this way gets an emblem with ""At the beginning of your upkeep, this emblem deals 3 damage to you.""",82.99,116.98,191.49,89.87,109.98,Foil,2,2,,135,
+101349,"Kytheon, Hero of Akros (SDCC 2015 Exclusive)",Kytheon Hero of Akros SDCC 2015 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/101349_200w.jpg,1,72,https://cpt.tcgcsv.com/_xQ,2025-12-09T05:55:50.187,2,P,Legendary Creature — Human Soldier // Planeswalker — Gideon,"At end of combat, if Kytheon, Hero of Akros and at least two other creatures attacked this combat, exile Kytheon, then return him to the battlefield transformed under his owner's control.
+<br>
+2W: Kytheon gains indestructible until end of turn.
+<br>//<br>
+<strong>Gideon, Battle-Forged [3]</strong>
+<br>
+[+2]: Up to one target creature an opponent controls attacks Gideon, Battle-Forged during its controller's next turn if able.
+<br>
+[+1]: Until your next turn, target creature gains indestructible. Untap that creature.
+<br>
+[0]: Until end of turn, Gideon, Battle-Forged becomes a 4/4 Human Soldier creature with indestructible that's still a planeswalker. Prevent all damage that would be dealt to him this turn.",28.09,38.72,163.49,29.61,31.98,Foil,2,1,,23,
+101350,"Liliana, Heretical Healer (SDCC 2015 Exclusive)",Liliana Heretical Healer SDCC 2015 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/101350_200w.jpg,1,72,https://cpt.tcgcsv.com/0zQ,2024-06-13T19:56:22.037,2,P,Legendary Creature — Human Cleric // Planeswalker — Liliana,"Lifelink
+<br>Whenever another nontoken creature you control dies, exile Liliana, Herectical Healer, then return her to the battlefield transformed under her owner's control. If you do, put a 2/2 black Zombie creature token onto the battlefield.
+<br>//<br>
+<strong>Liliana, Defiant Necromancer</strong>
+<br>
+[+2]: Each player discards a card.
+<br>
+[-X]: Return target nonlegendary creature card with converted mana cost X from your graveyard to the battlefield.
+<br>
+[-8]: You get an emblem with ""Whenever a creature dies, return it to the battlefield under your control at the beginning of the next end step.""",260.24,294.95,499.99,239.73,,Foil,2,3,,106,
+101351,"Nissa, Vastwood Seer (SDCC 2015 Exclusive)",Nissa Vastwood Seer SDCC 2015 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/101351_200w.jpg,1,72,https://cpt.tcgcsv.com/2zQ,2024-06-13T20:13:09.3,2,P,Legendary Creature — Elf Scout // Planeswalker — Nissa,"When Nissa, Vastwood Seer enters the battlefield, you may search your library for a basic Forest card, reveal it, and put it into your hand, then shuffle your library.
+<br>Whenever a land enters the battlefield under your control, if you control seven or more lands, exile Nissa, then return her onto the battlefield transformed under her owner's control.
+<br>//<br>
+<strong>Nissa, Sage Animist</strong>
+<br>
+[+1]: Reveal the top card of your library. If it's a land, put it onto the battlefield. Otherwise, put it into your hand.
+<br>
+[-2]: Put a legendary 4/4 green Elemental creature token named Ashaya, the Awoken World onto the battlefield.
+<br>
+[-7]: Untap up to six target lands. They become 6/6 Elemental creatures. They're still lands.",36.0,59.68,105.75,45.39,,Foil,2,2,,189,
+101352,SDCC 2015 EXCLUSIVE Magic Origins Black Planeswalkers Set,SDCC 2015 EXCLUSIVE Magic Origins Black Planeswalkers Set,https://tcgplayer-cdn.tcgplayer.com/product/101352_200w.jpg,1,72,https://cpt.tcgcsv.com/3zQ,2015-07-20T16:08:21.36,1,,,,550.0,724.99,899.98,377.5,,Normal,,,,,
+106210,Stocking Tiger (No Date),Stocking Tiger No Date,https://tcgplayer-cdn.tcgplayer.com/product/106210_200w.jpg,1,72,https://cpt.tcgcsv.com/dvS,2026-07-20T14:57:58.4,1,P,Artifact Creature — Cat Construct,"Stocking Tiger enters the battlefield with a sealed Magic booster pack under it.<br>
+When Stocking Tiger deals combat damage to a player, unwrap the booster pack and put it into your hand.",69.98,119.75,469.17,79.97,140.0,Foil,3,3,<em>Just hope yours isn't full of coal golems.</em>,HH 2013,
+120960,"Liliana, the Last Hope (SDCC 2016 Exclusive)",Liliana the Last Hope SDCC 2016 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/120960_200w.jpg,1,72,https://cpt.tcgcsv.com/dp-,2024-08-31T20:54:38.137,1,P,Planeswalker — Liliana,"[+1]: Up to one target creature gets -2/-1 until your next turn.
+<br>[-2]: Put the top two cards of your library into your graveyard, then you may return a creature card from your graveyard to your hand.
+<br>[-7]: You get an emblem with ""At the beginning of your end step, put X 2/2 black Zombie creature tokens onto the battlefield, where X is two plus the number of Zombies you control.""",27.85,54.89,9999.0,29.79,54.89,Foil,,,,93,
+120961,"Jace, Unraveler of Secrets (SDCC 2016 Exclusive)",Jace Unraveler of Secrets SDCC 2016 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/120961_200w.jpg,1,72,https://cpt.tcgcsv.com/fp-,2024-06-12T20:45:58.327,1,P,Planeswalker — Jace,"[+1]: Scry 1, then draw a card.
+<br>
+[-2]: Return target creature to its owner's hand.
+<br>
+[-8]: You get an emblem with ""Whenever an opponent casts his or her first spell each turn, counter that spell.""",29.79,45.99,99.99,25.95,54.5,Foil,,,,69,
+120962,"Nissa, Voice of Zendikar (SDCC 2016 Exclusive)",Nissa Voice of Zendikar SDCC 2016 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/120962_200w.jpg,1,72,https://cpt.tcgcsv.com/gp-,2024-06-13T20:16:59.443,1,P,Planeswalker — Nissa,"[+1]: Put a 0/1 green Plant creature token onto the battlefield.
+<br>
+[-2]: Put a +1/+1 counter on each creature you control.
+<br>
+[-7]: You gain X life and draw X cards where X is the number of lands you control.",13.96,17.2,47.99,14.4,14.06,Foil,,,,138,
+120963,"Gideon, Ally of Zendikar (SDCC 2016 Exclusive)",Gideon Ally of Zendikar SDCC 2016 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/120963_200w.jpg,1,72,https://cpt.tcgcsv.com/hp-,2026-05-16T04:49:43.137,1,P,Planeswalker — Gideon,"[+1]: Until end of turn, Gideon, Ally of Zendikar becomes a 5/5 Human Soldier Ally Creature with indestructible that's still a planeswalker. Prevent all damage that would be dealt to him this turn.
+<br>
+[0]: Put a 2/2 white Knight Ally creature token onto the battlefield.
+<br>
+[-4]: You get an emblem with ""Creatures you control get +1/+1.""",12.74,19.8,69.99,19.38,31.99,Foil,,,,29,
+120964,"Chandra, Flamecaller (SDCC 2016 Exclusive)",Chandra Flamecaller SDCC 2016 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/120964_200w.jpg,1,72,https://cpt.tcgcsv.com/jp-,2024-06-12T15:42:55.873,1,P,Planeswalker — Chandra,"[+1]: Put two 3/1 red Elemental creature tokens with haste onto the battlefield. Exile them at the beginning of the next end step.
+<br>
+[0]: Discard all cards in your hand, then draw that many cards plus one.
+<br>
+[-X]: Chandra, Flamecaller deals X damage to each creature.",22.51,28.53,59.95,25.93,,Foil,,,,104,
+121360,SDCC 2016 EXCLUSIVE Zombie Planeswalker Set,SDCC 2016 EXCLUSIVE Zombie Planeswalker Set,https://tcgplayer-cdn.tcgplayer.com/product/121360_200w.jpg,1,72,https://cpt.tcgcsv.com/dz-,2016-08-08T13:01:58.86,1,,,"This sealed San Diego Comic Con EXCLUSIVE contains Zombified versions of:
+<br>
+<br><b>-</b> <a href=""http://shop.tcgplayer.com/magic/media-promos/liliana-the-last-hope-sdcc-2016-exclusive""><b>Liliana, the Last Hope</b></a>
+<br><b>-</b> <a href=""http://shop.tcgplayer.com/magic/media-promos/gideon-ally-of-zendikar-sdcc-2016-exclusive""><b>Gideon, Ally of Zendikar</b></a>
+<br><b>-</b> <a href=""http://shop.tcgplayer.com/magic/media-promos/jace-unraveler-of-secrets-sdcc-2016-exclusive""><b>Jace, Unraveler of Secrets</b></a>
+<br><b>-</b> <a href=""http://shop.tcgplayer.com/magic/media-promos/chandra-flamecaller-sdcc-2016-exclusive""><b>Chandra, Flamecaller</b></a>
+<br><b>-</b> <a href=""http://shop.tcgplayer.com/magic/media-promos/nissa-voice-of-zendikar-sdcc-2016-exclusive""><b>Nissa, Voice of Zendikar</b></a>",134.93,168.96,386.95,134.93,,Normal,,,,,
+122169,Felidar Sovereign,Felidar Sovereign,https://tcgplayer-cdn.tcgplayer.com/product/122169_200w.jpg,1,72,https://cpt.tcgcsv.com/pT-,2024-06-12T19:00:28.643,1,P,Creature — Cat Beast,"Vigilance, lifelink
+<br>
+At the beginning of your upkeep, if you have 40 or more life, you win the game.",3.5,4.6,9.0,4.6,,Foil,4,6,"<em>It surveys the withering landscape, waiting for a victory only it can see.</em>",26,
+129536,Thalia's Lancers,Thalias Lancers,https://tcgplayer-cdn.tcgplayer.com/product/129536_200w.jpg,1,72,https://cpt.tcgcsv.com/LQ22,2026-03-10T22:37:48.277,1,P,Creature — Human Knight,"First strike
+<br>When Thalia's Lancers enters the battlefield, you may search your library for a legendary card, reveal it, put it into your hand, then shuffle your library.",0.24,0.48,10.1,0.39,,Foil,4,4,"<em>""Let the points of our lances lead the way.""</em>",47,
+131908,Aeronaut Tinkerer (2015 Convention Promo),Aeronaut Tinkerer 2015 Convention Promo,https://tcgplayer-cdn.tcgplayer.com/product/131908_200w.jpg,1,72,https://cpt.tcgcsv.com/bN32,2025-12-10T03:41:29.81,1,P,Creature — Human Artificer,Aeronaut Tinkerer has flying as long as you control an artifact. <em>(It can't be blocked except by creatures with flying or reach.)</em>,0.48,0.79,21.03,0.78,0.49,Foil,2,3,<em>Magic.Wizards.com</em>,43,
+137953,"Jace, Unraveler of Secrets (SDCC 2017 Exclusive)",Jace Unraveler of Secrets SDCC 2017 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/137953_200w.jpg,1,72,https://cpt.tcgcsv.com/5c72,2026-04-15T20:17:43.8,1,P,Planeswalker — Jace,"[+1]: Scry 1, then draw a card.
+<br>[-2]: Return target creature to its owner's hand.
+<br>[-8]: You get an emblem with ""Whenever an opponent casts his or her first spell each turn, counter that spell.""",74.99,114.98,135.47,24.38,74.99,Foil,,,,69,
+137954,"Liliana, Death's Majesty (SDCC 2017 Exclusive)",Liliana Deaths Majesty SDCC 2017 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/137954_200w.jpg,1,72,https://cpt.tcgcsv.com/6c72,2020-01-22T13:27:22.417,1,P,Planeswalker — Liliana,"[+1]: Create a 2/2 black Zombie creature token. Put the top two cards of your library into your graveyard.
+<br>[-3]: Return target creature card from your graveyard to the battlefield. That creature is a black Zombie in addition to its other colors and types.
+<br>[-7]: Destroy all non-Zombie creatures.",54.99,89.99,125.0,65.61,,Foil,,,,97,
+137955,"Nissa, Steward of Elements (SDCC 2017 Exclusive)",Nissa Steward of Elements SDCC 2017 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/137955_200w.jpg,1,72,https://cpt.tcgcsv.com/7c72,2024-06-13T20:11:27.327,1,P,Planeswalker — Nissa,"[+2]: Scry 2.
+<br>
+[0]: Look at the top card of your library. If it's a land card or a creature card with converted mana cost less than or equal to the number of loyalty counters on Nissa, Steward of Elements, you may put that card onto the battlefield.
+<br>
+[-6]: Untap up to two target lands you control. They become 5/5 Elemental creatures with flying and haste until end of turn. They're still lands.",8.13,13.49,69.99,8.56,,Foil,,,,204,
+137956,"Chandra, Torch of Defiance (SDCC 2017 Exclusive)",Chandra Torch of Defiance SDCC 2017 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/137956_200w.jpg,1,72,https://cpt.tcgcsv.com/8c72,2025-12-10T03:46:48.923,1,P,Planeswalker — Chandra,"[+1]: Exile the top card of your library. You may cast that card. If you don't, Chandra, Torch of Defiance deals 2 damage to each opponent.
+<br>[+1]: Add RR to your mana pool.
+<br>[-3]: Chandra, Torch of Defiance deals 4 damage to target creature.
+<br>[-7]: You get an emblem with ""Whenever you cast a spell, this emblem deals 5 damage to target creature or player.""",29.0,43.34,207.88,33.5,34.99,Foil,,,,110,
+137957,Gideon of the Trials (SDCC 2017 Exclusive),Gideon of the Trials SDCC 2017 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/137957_200w.jpg,1,72,https://cpt.tcgcsv.com/9c72,2023-02-24T20:58:08.767,1,P,Planeswalker — Gideon,"[+1]: Until your next turn, prevent all damage target permanent would deal.
+<br>[0]: Until end of turn, Gideon of the Trials becomes a 4/4 Human Soldier creature with indestructible that's still a planeswalker. Prevent all damage that would be dealt to him this turn.
+<br>[0]: You get an emblem with ""As long as you control a Gideon planeswalker, you can't lose the game and your opponents can't win the game.""",10.7,15.4,63.3,10.58,14.99,Foil,,,,14,
+137958,"Nicol Bolas, God-Pharaoh (SDCC 2017 Exclusive)",Nicol Bolas God Pharaoh SDCC 2017 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/137958_200w.jpg,1,72,https://cpt.tcgcsv.com/bc72,2022-07-30T13:22:18.293,1,P,Planeswalker —  Bolas,"[+2]: Target opponent exiles cards from the top of his or her library until he or she exiles a nonland card. Until end of turn, you may cast that card without paying its mana cost.
+<br>[+1]: Each opponent exiles two cards from his or her hand.
+<br>[-4]: Nicol Bolas, God-Pharaoh deals 7 damage to target opponent or creature an opponent controls.
+<br>[-12]: Exile each nonland permanent your opponents control.",52.55,93.18,126.88,59.51,,Foil,,,,140,
+139426,SDCC 2017 EXCLUSIVE Planeswalker Set,SDCC 2017 EXCLUSIVE Planeswalker Set,https://tcgplayer-cdn.tcgplayer.com/product/139426_200w.jpg,1,72,https://cpt.tcgcsv.com/xN72,2024-07-11T14:22:24.633,1,,,"This sealed San Diego Comic Con 2017 EXCLUSIVE contains a 24” x 36” screen print of Nicol Bolas illustrated by Brandon Holt and Egyptian-styled versions of planeswalkers with exclusive artwork by illustrator, Vincent Proce.
+<br>
+<br>• <a href=""http://shop.tcgplayer.com/magic/media-promos/chandra-torch-of-defiance-sdcc-2017-exclusive"">Chandra, Torch of Defiance</a>
+<br>• <a href=""http://shop.tcgplayer.com/magic/media-promos/gideon-of-the-trials-sdcc-2017-exclusive"">Gideon of the Trials</a>
+<br>• <a href=""http://shop.tcgplayer.com/magic/media-promos/jace-unraveler-of-secrets-sdcc-2017-exclusive"">Jace, Unraveler of Secrets</a>
+<br>• <a href=""http://shop.tcgplayer.com/magic/media-promos/liliana-deaths-majesty-sdcc-2017-exclusive"">Liliana, Death's Majesty</a>
+<br>• <a href=""http://shop.tcgplayer.com/magic/media-promos/nicol-bolas-god-pharaoh-sdcc-2017-exclusive"">Nicol Bolas, God-Pharaoh</a>
+<br>• <a href=""http://shop.tcgplayer.com/magic/media-promos/nissa-steward-of-elements-sdcc-2017-exclusive"">Nissa, Steward of the Elements</a>",209.31,270.98,330.44,211.81,,Normal,,,,,0630509590438
+145811,Bristling Hydra,Bristling Hydra,https://tcgplayer-cdn.tcgplayer.com/product/145811_200w.jpg,1,72,https://cpt.tcgcsv.com/flb2,2026-03-19T15:15:23.277,1,P,Creature — Hydra,"When Bristling Hydra enters the battlefield, you get EEE <em>(three energy counters)</em>.
+<br>
+Pay EEE: Put a +1/+1 counter on Bristling Hydra. It gains hexproof until end of turn.",0.1,0.41,999.95,0.32,0.11,Foil,4,3,,147,
+145874,Sword of Dungeons & Dragons,Sword of Dungeons and Dragons,https://tcgplayer-cdn.tcgplayer.com/product/145874_200w.jpg,1,72,https://cpt.tcgcsv.com/vmb2,2024-06-14T17:26:11.08,1,P,Artifact — Equipment,"Equipped creature gets +2/+2 and has protection from Rogues and from Clerics. 
+<br>Whenever equipped creature deals combat damage to a player, create a 4/4 gold Dragon creature token with flying and roll a d20. If you roll a 20, repeat this process. 
+<br>Equip 2 
+<br>
+<br><em>This promotional card is from Hascon 2017.</em>",29.47,33.99,196.93,33.62,,Foil,,,,3,
+145875,Nerf War,Nerf War,https://tcgplayer-cdn.tcgplayer.com/product/145875_200w.jpg,1,72,https://cpt.tcgcsv.com/wmb2,2024-06-13T20:09:23.387,1,P,Sorcery,"Fire a Nerf blaster until empty at target library from at least two meters away. For each card knocked off the library, put it into its owner's graveyard and Nerf War deals 1/2 damage to that player. <em>(Foam darts only.)</em>
+<br>
+<br><em>This promotional card is from Hascon 2017.</em>",63.0,70.0,145.98,69.43,,Foil,,,"<em>""I'll tell you one thing—it's not nothin'!""
+<br>
+—Garj Grabclaw, goblin sergeant</em>",2,
+145876,Dragon Token (Gold),Dragon Token Gold,https://tcgplayer-cdn.tcgplayer.com/product/145876_200w.jpg,1,72,https://cpt.tcgcsv.com/xmb2,2024-06-12T16:42:31.923,1,P,Token Creature — Dragon,Flying,15.9,18.0,104.63,16.07,,Foil,4,4,,4,
+145877,"Grimlock, Dinobot Leader // Grimlock, Ferocious King",Grimlock Dinobot Leader Grimlock Ferocious King,https://tcgplayer-cdn.tcgplayer.com/product/145877_200w.jpg,1,72,https://cpt.tcgcsv.com/zmb2,2025-01-29T18:08:39.123,2,P,Legendary Artifact Creature — Autobot // Legendary Artifact Creature — Dinosaur,"Dinosaurs, Vehicles, and other Transformers creatures you control get +2/+0.
+<br>2, Convert a Transformers toy you own to its other mode: Grimlock, Dinobot Leader becomes Grimlock, Ferocious King.
+<br>//<br>
+<strong>Grimlock, Ferocious King</strong>
+<br>
+Trample
+<br>
+2, Convert a Transformers toy you own to its other mode: Grimlock, Ferocious King becomes Grimlock, Dinobot Leader.",231.78,259.37,395.95,237.94,258.74,Foil,4/8,4/8,"<em>""Me Grimlock no like you.""
+<br>//<br>
+""Why you think Grimlock stupid? Me not stupid. Grimlock smartest Dinobot.""</em>",1,
+145878,2017 Magic: The Gathering Hascon Collection,2017 Magic The Gathering Hascon Collection,https://tcgplayer-cdn.tcgplayer.com/product/145878_200w.jpg,1,72,https://cpt.tcgcsv.com/Bmb2,2017-09-20T20:28:20.187,1,,,This sealed promo set was exclusive to 2017 Hascon.,290.0,399.0,1099.99,297.2,,Normal,,,,,
+158931,Deeproot Champion (2018 Convention Exclusive),Deeproot Champion 2018 Convention Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/158931_200w.jpg,1,72,https://cpt.tcgcsv.com/FBh2,2019-11-05T15:14:01.197,1,P,Creature — Merfolk Shaman,"Whenever you cast a noncreature spell, put a +1/+1 counter on Deeproot Champion.",7.32,8.41,11.99,8.26,,Foil,1,1,,185,
+170272,Death Baron (2018 Convention Promo),Death Baron 2018 Convention Promo,https://tcgplayer-cdn.tcgplayer.com/product/170272_200w.jpg,1,72,https://cpt.tcgcsv.com/s7n2,2026-03-28T01:50:36.467,1,P,Creature — Zombie Wizard,Skeltons you control and other Zombies you control get +1/+1 and have deathtouch.,12.0,16.03,96.95,15.63,16.19,Foil,2,2,,90,
+170787,SDCC 2018 EXCLUSIVE Planeswalker Set,SDCC 2018 EXCLUSIVE Planeswalker Set,https://tcgplayer-cdn.tcgplayer.com/product/170787_200w.jpg,1,72,https://cpt.tcgcsv.com/Mkn2,2018-08-13T14:07:50.307,1,,,"<strong>Timeless Legends</strong>
+<br>
+<br>Every hero’s legacy is shaped by those who came before them. Celebrate Magic’s return home to Dominaria with this limited-availability collection of five powerful Planeswalker cards. Featuring all-new art by Terese Nielsen, each card explores the ties that bind the heroes of Dominaria’s present to the icons of its past.
+<br>
+<br>• 5 Planeswalker cards with exclusive artwork by Terese Nielson.
+<br>• Characters include Gideon Jura, Jace Beleren, Liliana Vess, Chandra Nalaar, and Nissa Revane.",235.0,250.0,1199.99,201.2,,Normal,,,,,630509732753
+170788,"Chandra, Torch of Defiance (SDCC 2018 Exclusive)",Chandra Torch of Defiance SDCC 2018 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/170788_200w.jpg,1,72,https://cpt.tcgcsv.com/Nkn2,2026-09-17T22:22:52.823,1,P,Legendary Planeswalker — Chandra,"[+1]: Exile the top card of your library. You may cast that card. If you don't, Chandra, Torch of Defiance deals 2 damage to each opponent.
+<br>
+[+1]: Add RR.
+<br>
+[-3]: Chandra, Torch of Defiance deals 4 damage to target creature.
+<br>
+[-7]: You get an emblem with ""Whenever you cast a spell, this emblem deals 5 damage to target any target.""",67.49,90.0,349.65,64.11,67.49,Foil,,,,110,
+170789,Gideon of the Trials (SDCC 2018 Exclusive),Gideon of the Trials SDCC 2018 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/170789_200w.jpg,1,72,https://cpt.tcgcsv.com/Pkn2,2026-03-10T23:06:55.793,1,P,Legendary Planeswalker — Gideon,"[+1]: Until your next turn, prevent all damage target permanent would deal.
+<br>
+[0]: Until end of turn, Gideon of the Trials becomes a 4/4 Human Soldier creature with indestructible that's still a planeswalker. Prevent all damage that would be dealt to him this turn.
+<br>
+[0]: You get an emblem with ""As long as you control a Gideon planeswalker, you can't lose the game and your opponents can't win the game.""",16.37,22.4,100.98,19.44,19.73,Foil,,,,14,
+170790,"Jace, Cunning Castaway (SDCC 2018 Exclusive)",Jace Cunning Castaway SDCC 2018 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/170790_200w.jpg,1,72,https://cpt.tcgcsv.com/Qkn2,2024-06-12T20:42:23.417,1,P,Legendary Planeswalker — Jace,"[+1]: Whenever one or more creatures you control deal combat damage to a player this turn, draw a card, then discard a card.
+<br>
+[-2]: Create a 2/2 blue Illusion creature token with ""When this creature becomes the target of a spell, sacrifice it.""
+<br>
+[-5]: Create two tokens that are copies of Jace, Cunning Castaway, except they're not legendary",99.95,114.49,199.9,41.61,,Foil,,,,60,
+170791,"Liliana, Untouched by Death (SDCC 2018 Exclusive)",Liliana Untouched by Death SDCC 2018 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/170791_200w.jpg,1,72,https://cpt.tcgcsv.com/Rkn2,2024-06-13T20:00:36.24,1,P,Legendary Planeswalker — Liliana,"[+1]: Put the top three cards of your library into your graveyard. If at least one of them is a Zombie card, each opponent loses 2 life and you gain 2 life.
+<br>[-2]: Target creature gets -X/-X until end of turn, where X is the number of Zombies you control.
+<br>[-3]: You may cast Zombie cards from your graveyard this turn.",77.0,85.51,164.06,75.84,,Foil,,,,106,
+170792,"Nissa, Vital Force (SDCC 2018 Exclusive)",Nissa Vital Force SDCC 2018 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/170792_200w.jpg,1,72,https://cpt.tcgcsv.com/Skn2,2024-01-26T18:29:35.773,1,P,Legendary Planeswalker — Nissa,"[+1]: Untap target land you control. Until your next turn, it becomes a 5/5 Elemental creature with haste. It's still a land.
+<br>[-3]: Return target permanent card from your graveyard to your hand.
+<br>[-6]: You get an emblem with ""Whenever a land enters the battlefield under your control, you may draw a card.""",48.68,54.82,296.99,54.15,,Foil,,,,163,
+173945,"Etali, Primal Storm",Etali Primal Storm,https://tcgplayer-cdn.tcgplayer.com/product/173945_200w.jpg,1,72,https://cpt.tcgcsv.com/WBp2,2026-06-15T14:51:03.157,1,R,Legendary Creature — Elder Dinosaur,"Whenever Etali, Primal Storm attacks, exile the top card of each player's library, then you may cast any number of nonland cards exiled this way without paying their mana costs.",0.43,1.04,20.0,1.26,4.75,Foil,6,6,<em>The storm rages and the earth breaks.</em>,100,
+179080,Curator of Mysteries,Curator of Mysteries,https://tcgplayer-cdn.tcgplayer.com/product/179080_200w.jpg,1,72,https://cpt.tcgcsv.com/DFr2,2026-03-16T17:31:18.837,1,P,Creature — Sphinx,"Flying
+<br>
+Whenever you cycle or discard another card, scry 1.
+<br>
+Cycling U <em>(U, Discard this card: Draw a card.)</em>",0.16,0.4,20.0,0.32,0.21,Foil,4,4,<em>To consult a sphinx is a test in patience. Perhaps that's the point.</em>,49,
+183116,Stealer of Secrets (2014 Convention Promo),Stealer of Secrets 2014 Convention Promo,https://tcgplayer-cdn.tcgplayer.com/product/183116_200w.jpg,1,72,https://cpt.tcgcsv.com/lgt2,2024-06-13T20:51:18.973,1,P,Creature — Human Rogue,"Whenever Stealer of Secrets deals combat damage to a player, draw a card.",1.25,3.59,18.87,3.45,,Foil,2,2,<em>www.MagicTheGathering.com</em>,2014,
+186431,"Lathliss, Dragon Queen",Lathliss Dragon Queen,https://tcgplayer-cdn.tcgplayer.com/product/186431_200w.jpg,1,72,https://cpt.tcgcsv.com/FBv2,2026-09-03T17:41:24.91,1,P,Legendary Creature — Dragon,"Flying
+<br>
+Whenever another nontoken Dragon enters the battlefield under your control, create a 5/5 red Dragon creature token with flying.
+<br>
+1R: Dragons you control get +1/+0 until end of turn.",1.09,3.51,19.9,4.29,4.29,Foil,6,6,,149,
+186472,Nalathni Dragon (Redemption Program),Nalathni Dragon Redemption Program,https://tcgplayer-cdn.tcgplayer.com/product/186472_200w.jpg,1,72,https://cpt.tcgcsv.com/sCv2,2024-06-13T20:07:39.943,1,P,Summon Dragon,"Flying, bands
+<br>
+R: +1/+0 until end of turn. If more than RRR is spent in this manner during one turn, bury Nalathni Dragon at end of turn.",,,,,,,1,1,<em>These small but intelligent Dragons and their Olesian allies held back the tide of Pashalik Mons’s hordes of Goblin Raiders. DragonCon 1994</em>,,
+192198,Chaos Orb (1 of 9) (Ultra Pro Puzzle Quest),Chaos Orb 1 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192198_200w.jpg,1,72,https://cpt.tcgcsv.com/-Tx2,2019-06-11T16:44:36.433,1,S,,"This listing is for Chaos Orb piece 1 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",39.99,44.79,46.22,43.32,,Normal,,,,1,
+192199,Chaos Orb (2 of 9) (Ultra Pro Puzzle Quest),Chaos Orb 2 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192199_200w.jpg,1,72,https://cpt.tcgcsv.com/_Tx2,2019-06-11T16:47:35.923,1,S,,"This listing is for Chaos Orb piece 2 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",25.5,36.97,69.99,25.0,,Normal,,,,1,
+192200,Chaos Orb (3 of 9) (Ultra Pro Puzzle Quest),Chaos Orb 3 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192200_200w.jpg,1,72,https://cpt.tcgcsv.com/0Vx2,2019-06-11T16:48:00.04,1,S,,"This listing is for Chaos Orb piece 3 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",23.61,34.6,79.99,34.59,,Normal,,,,1,
+192201,Chaos Orb (4 of 9) (Ultra Pro Puzzle Quest),Chaos Orb 4 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192201_200w.jpg,1,72,https://cpt.tcgcsv.com/2Vx2,2019-06-11T16:49:27.017,1,S,,"This listing is for Chaos Orb piece 4 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",36.99,40.49,43.99,29.74,,Normal,,,,1,
+192202,Chaos Orb (5 of 9) (Ultra Pro Puzzle Quest),Chaos Orb 5 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192202_200w.jpg,1,72,https://cpt.tcgcsv.com/3Vx2,2019-06-11T16:55:51.453,1,S,,"This listing is for Chaos Orb piece 5 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",19.6,31.66,37.95,31.67,,Normal,,,,1,
+192203,Chaos Orb (6 of 9) (Ultra Pro Puzzle Quest),Chaos Orb 6 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192203_200w.jpg,1,72,https://cpt.tcgcsv.com/5Vx2,2019-06-11T16:56:31.027,1,S,,"This listing is for Chaos Orb piece 6 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",33.0,36.49,200.0,29.99,,Normal,,,,1,
+192204,Chaos Orb (7 of 9) (Ultra Pro Puzzle Quest),Chaos Orb 7 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192204_200w.jpg,1,72,https://cpt.tcgcsv.com/6Vx2,2019-06-11T16:57:40.537,1,S,,"This listing is for Chaos Orb piece 7 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",,,,,,,,,,1,
+192205,Chaos Orb (8 of 9) (Ultra Pro Puzzle Quest),Chaos Orb 8 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192205_200w.jpg,1,72,https://cpt.tcgcsv.com/7Vx2,2019-06-11T16:58:10.027,1,S,,"This listing is for Chaos Orb piece 8 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",25.5,30.5,34.25,30.99,,Normal,,,,1,
+192206,Chaos Orb (9 of 9) (Ultra Pro Puzzle Quest),Chaos Orb 9 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192206_200w.jpg,1,72,https://cpt.tcgcsv.com/8Vx2,2019-06-11T16:58:33.21,1,S,,"This listing is for Chaos Orb piece 9 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",25.48,35.0,36.99,37.92,,Normal,,,,1,
+192207,Black Lotus (9 of 9) (Ultra Pro Puzzle Quest),Black Lotus 9 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192207_200w.jpg,1,72,https://cpt.tcgcsv.com/9Vx2,2019-06-11T17:01:19.527,1,S,,"This listing is for Black Lotus piece 9 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",,,,,,,,,,1,
+192208,Black Lotus (8 of 9) (Ultra Pro Puzzle Quest),Black Lotus 8 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192208_200w.jpg,1,72,https://cpt.tcgcsv.com/bVx2,2019-06-11T17:01:45.497,1,S,,"This listing is for Black Lotus piece 8 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",35.99,39.75,49.99,,,Normal,,,,1,
+192209,Black Lotus (7 of 9) (Ultra Pro Puzzle Quest),Black Lotus 7 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192209_200w.jpg,1,72,https://cpt.tcgcsv.com/cVx2,2019-06-11T17:04:07.337,1,S,,"This listing is for Black Lotus piece 7 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",65.99,79.99,99.99,,,Normal,,,,1,
+192210,Black Lotus (6 of 9) (Ultra Pro Puzzle Quest),Black Lotus 6 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192210_200w.jpg,1,72,https://cpt.tcgcsv.com/dVx2,2019-06-11T17:04:49.167,1,S,,"This listing is for Black Lotus piece 6 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",58.42,58.43,83.99,,,Normal,,,,1,
+192211,Black Lotus (5 of 9) (Ultra Pro Puzzle Quest),Black Lotus 5 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192211_200w.jpg,1,72,https://cpt.tcgcsv.com/fVx2,2019-06-11T17:05:29.397,1,S,,"This listing is for Black Lotus piece 5 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",43.69,79.99,401.98,40.8,,Normal,,,,1,
+192212,Black Lotus (4 of 9) (Ultra Pro Puzzle Quest),Black Lotus 4 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192212_200w.jpg,1,72,https://cpt.tcgcsv.com/gVx2,2019-06-11T17:05:53.113,1,S,,"This listing is for Black Lotus piece 4 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",46.44,58.96,76.48,,,Normal,,,,1,
+192213,Black Lotus (3 of 9) (Ultra Pro Puzzle Quest),Black Lotus 3 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192213_200w.jpg,1,72,https://cpt.tcgcsv.com/hVx2,2019-06-11T17:06:32.607,1,S,,"This listing is for Black Lotus piece 3 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",39.99,47.99,47.99,39.99,,Normal,,,,1,
+192214,Black Lotus (2 of 9) (Ultra Pro Puzzle Quest),Black Lotus 2 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192214_200w.jpg,1,72,https://cpt.tcgcsv.com/jVx2,2019-06-11T17:06:54.903,1,S,,"This listing is for Black Lotus piece 2 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",40.0,44.93,68.24,,,Normal,,,,1,
+192215,Black Lotus (1 of 9) (Ultra Pro Puzzle Quest),Black Lotus 1 of 9 Ultra Pro Puzzle Quest,https://tcgplayer-cdn.tcgplayer.com/product/192215_200w.jpg,1,72,https://cpt.tcgcsv.com/kVx2,2019-06-11T17:07:14.093,1,S,,"This listing is for Black Lotus piece 1 of 9 from the Ultra Pro Puzzle Quest contest. The puzzle cards were inserted randomly in a selection of 1996 Ultra Pro Deck Protector boxes and nine-pocket page refills.
+<br>
+<br><span style=""color:red""><em>This card is not a playable Magic: The Gathering card.</em></span>",64.99,64.99,74.98,61.42,,Normal,,,,1,
+193821,God-Eternal Kefnet (SDCC 2019 Exclusive),God Eternal Kefnet SDCC 2019 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/193821_200w.jpg,1,72,https://cpt.tcgcsv.com/rxz2,2026-08-10T17:43:16.207,1,P,Legendary Creature — Zombie God,"Flying
+<br>
+You may reveal the first card you draw each turn as you draw it. Whenever you reveal an instant or sorcery card this way, copy that card and you may cast the copy. That copy costs 2 less to cast.
+<br>
+When God-Eternal Kefnet dies or is put into exile from the battlefield, you may put it into its owner’s library third from the top.",24.99,29.23,155.0,28.7,25.81,Normal,4,5,,53,
+193822,God-Eternal Bontu (SDCC 2019 Exclusive),God Eternal Bontu SDCC 2019 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/193822_200w.jpg,1,72,https://cpt.tcgcsv.com/sxz2,2025-12-05T06:36:15.36,1,P,Legendary Creature — Zombie God,"Menace
+<br>
+When God-Eternal Bontu enters the battlefield, sacrifice any number of other permanents, then draw that many cards.
+<br>
+When God-Eternal Bontu dies or is put into exile from the battlefield, you may put it into its owner's library third from the top.",31.53,36.37,173.85,32.2,35.42,Normal,5,6,,92,
+193823,God-Eternal Rhonas (SDCC 2019 Exclusive),God Eternal Rhonas SDCC 2019 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/193823_200w.jpg,1,72,https://cpt.tcgcsv.com/txz2,2026-04-27T22:35:04.693,1,P,Legendary Creature — Zombie God,"Deathtouch
+<br>
+When God-Eternal Rhonas enters the battlefield, double the power of each other creature you control until end of turn. Those creatures gain vigilance until end of turn.
+<br>
+When God-Eternal Rhonas dies or is put into exile from the battlefield, you may put it into its owner’s library third from the top.",26.0,30.07,172.17,27.17,29.99,Normal,5,5,,163,
+193824,God-Eternal Oketra (SDCC 2019 Exclusive),God Eternal Oketra SDCC 2019 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/193824_200w.jpg,1,72,https://cpt.tcgcsv.com/vxz2,2026-01-30T20:02:02.173,1,P,Legendary Creature — Zombie God,"Double strike
+<br>
+Whenever you cast a creature spell, create a 4/4 black Zombie Warrior creature token with vigilance.
+<br>
+When God-Eternal Oketra dies or is put into exile from the battlefield, you may put it into its owner’s library third from the top.",57.06,84.13,199.91,71.43,78.57,Normal,3,6,,16,
+193825,"Nicol Bolas, Dragon-God (SDCC 2019 Exclusive)",Nicol Bolas Dragon God SDCC 2019 Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/193825_200w.jpg,1,72,https://cpt.tcgcsv.com/wxz2,2024-06-13T20:10:18.83,1,P,Legendary Planeswalker — Bolas,"Nicol Bolas, Dragon-God has all loyalty abilities of all other planeswalkers on the battlefield. 
+<br>[+1]: You draw a card. Each opponent exiles a card from their hand or a permanent they control. 
+<br>[-3]: Destroy target creature or planeswalker. 
+<br>[-8]: Each opponent who doesn't control a legendary creature or planeswalker loses the game.",92.93,112.74,169.86,86.94,,Normal,,,,207,
+193826,SDCC 2019 EXCLUSIVE Dragon's Endgame Set,SDCC 2019 EXCLUSIVE Dragons Endgame Set,https://tcgplayer-cdn.tcgplayer.com/product/193826_200w.jpg,1,72,https://cpt.tcgcsv.com/xxz2,2019-07-02T22:02:40.107,1,,,,171.78,229.99,289.5,196.89,,Normal,,,,,
+193854,Cast Down (JP Magazine Promo),Cast Down JP Magazine Promo,https://tcgplayer-cdn.tcgplayer.com/product/193854_200w.jpg,1,72,https://cpt.tcgcsv.com/6zz2,2019-07-03T14:50:06.07,1,P,Instant,"Destroy target nonlegendary creature.
+<br>
+<br><em>Card can be obtained as an insert in the Coro Coro Aniki Spring Edition magazine.</em>",,,,,,,,,,1,
+194003,Diabolic Edict (JP Graphic Novel Insert),Diabolic Edict JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/194003_200w.jpg,1,72,https://cpt.tcgcsv.com/5Dz2,2024-06-12T16:39:50.14,1,P,Instant,"Target player sacrifices a creature.
+<br>
+<br><em>Card can be obtained as an insert in the Kadokawa Comics Ace ""destroy all humankind. they can't be regenerated"" Volume 1.</em>",,,,,,,,,<em>Greven </em>il-<em>Vec lifted Vhati off his feet. “The fall will give you time to think on your failure.”</em>,1,
+195017,Beast Whisperer,Beast Whisperer,https://tcgplayer-cdn.tcgplayer.com/product/195017_200w.jpg,1,72,https://cpt.tcgcsv.com/m0B2,2026-09-17T22:34:46.397,1,P,Creature — Elf Druid,"Whenever you cast a creature spell, draw a card.",4.48,6.56,57.19,5.36,,Foil,2,3,"<em>""The tiniest mouse speaks louder to me than all the festival crowds on Tin Street.""</em>",123,
+195018,Nightpack Ambusher (2019 Convention Exclusive),Nightpack Ambusher 2019 Convention Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/195018_200w.jpg,1,72,https://cpt.tcgcsv.com/n0B2,2022-03-20T08:15:44.26,1,P,Creature — Wolf,"Flash
+<br>Other Wolves and Werewolves you control get +1/+1.
+<br>At the beginning of your end step, if you didn't cast a spell this turn, create a 2/2 green Wolf creature token.",4.91,7.15,41.99,5.88,,Foil,4,4,,185,
+197860,Shock (JP Graphic Novel Insert),Shock JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/197860_200w.jpg,1,72,https://cpt.tcgcsv.com/d9C2,2024-06-13T20:43:25.057,1,P,Instant,"Shock deals 2 damage to any target.
+<br><br><em>Card can be obtained as an insert in the Kadokawa Comics Ace ""destroy all humankind. they cannot be regenerated"" Volume 2.</em>",,,,,,,,,"<em>“The beauty of it is they never see it coming. Ever.”
+<br>—Razzix, sparkmage</em>",1,
+205926,Duress (JP Graphic Novel Insert),Duress JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/205926_200w.jpg,1,72,https://cpt.tcgcsv.com/xnG2,2024-06-12T18:44:13.187,1,P,Sorcery,"Target opponent reveals his or her hand. You choose a noncreature, nonland card from it. That player discards that card.
+<br><br><em>Card can be obtained as an insert in the Kadokawa Comics Ace ""destroy all humankind. they cannot be regenerated"" Volume 3.</em>",,,,,,,,,"<em>""We decide who is worthy of our works.""
+<br>
+—Gix, Yawgmoth praetor</em>",1,
+205945,Lava Coil (JP Magazine Insert),Lava Coil JP Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/205945_200w.jpg,1,72,https://cpt.tcgcsv.com/WnG2,2024-06-13T19:53:31.443,1,P,Sorcery,"Lava Coil deals 4 damage to target creature. If that creature would die this turn, exile it instead.
+<br><br><em>Card can be obtained as an insert in the Korokoro Aniki July 2019: Korokoro Comic Extra Edition</em>",,,,,,,,,"<em>""Commander, we caught the Dimir spy and took her ashes into custody.""
+<br>
+—Kramm, Wojek security officer</em>",1,
+206662,Goblin Chieftain (Japanese Promo),Goblin Chieftain Japanese Promo,https://tcgplayer-cdn.tcgplayer.com/product/206662_200w.jpg,1,72,https://cpt.tcgcsv.com/gHG2,2024-06-12T20:07:35.473,1,P,Creature — Goblin,"Haste <em>(This creature can attack and T as soon as it comes under your control.)</em>
+<br>
+Other Goblin creatures you control get +1/+1 and have haste.",,,,,,,2,2,"<em>“We are goblinkind, heirs to the mountain empires of chieftains past. Rest is death to us, and arson is our call to war.”</em>",141,
+206663,"Oran-Rief, the Vastwood (Japanese Promo)",Oran Rief the Vastwood Japanese Promo,https://tcgplayer-cdn.tcgplayer.com/product/206663_200w.jpg,1,72,https://cpt.tcgcsv.com/hHG2,2024-06-13T20:22:28.373,1,P,Land,"Oran-Rief, the Vastwood enters the battlefield tapped.
+<br>T: Add G to your mana pool. 
+<br>T: Put a +1/+1 counter on each green creature that entered the battlefield this turn.",,,,,,,,,,221,
+206664,Loam Lion (Japanese Promo),Loam Lion Japanese Promo,https://tcgplayer-cdn.tcgplayer.com/product/206664_200w.jpg,1,72,https://cpt.tcgcsv.com/jHG2,2024-06-13T20:02:42.353,1,P,Creature — Cat,Loam Lion gets +1/+2 as long as you control a Forest.,,,,,,,1,1,"<em>In Zendikar, today's grassland could be tomorrow's jungle, and hunting grounds change as quickly as the weather.</em>",13,
+210880,Darksteel Juggernaut (Coro Coro Insert),Darksteel Juggernaut Coro Coro Insert,https://tcgplayer-cdn.tcgplayer.com/product/210880_200w.jpg,1,72,https://cpt.tcgcsv.com/DmJ2,2020-03-18T20:28:56.463,1,P,Artifact Creature — Juggernaut,Darksteel Juggernaut's power and toughness are each equal to the number of artifacts you control.<BR>Darksteel Juggernaut is indestructible and attacks each turn if able.,,,,,,,*,*,"<em>One part unstoppable force, one part immovable object.</em>",150,
+210883,Staggering Insight (JP Graphic Novel Insert),Staggering Insight JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/210883_200w.jpg,1,72,https://cpt.tcgcsv.com/HmJ2,2024-06-13T20:49:17.683,1,P,Enchantment — Aura,"Enchant creature
+<br>Enchanted creature gets +1/+1 and has lifelink and ""Whenever this creature deals combat damage to a player, draw a card..""
+<br><br><em>Card can be obtained as an insert in CoroCoro Comic's ""Trump Katsumai is Magic: Keeping the Gathering"" Volume 1.</em>",,,,,,,,,"<em>""Only cowards flee from the truth.""<br>—Perisophia the philosopher</em>",1,
+218310,Chandra's Outrage (Dengeki Maoh Promo),Chandras Outrage Dengeki Maoh Promo,https://tcgplayer-cdn.tcgplayer.com/product/218310_200w.jpg,1,72,https://cpt.tcgcsv.com/dlM2,2024-06-12T15:45:44.197,1,P,Instant,Chandra's Outrage deals 4 damage to target creature and 2 damage to that creature's controller.,,,,,,,,,"<em>“Her mind is an incredible mix of emotion and power. Even if I could grasp it, I couldn’t hold it for long.”
+<br>
+—Jace Beleren, on Chandra Nalaar</em>",128,
+218311,Chandra's Spitfire (Dengeki Maoh Promo),Chandras Spitfire Dengeki Maoh Promo,https://tcgplayer-cdn.tcgplayer.com/product/218311_200w.jpg,1,72,https://cpt.tcgcsv.com/flM2,2024-06-12T15:47:53,1,P,Creature — Elemental,"Flying
+<br>
+Whenever an opponent is dealt noncombat damage, Chandra's Spitfire gets +3/+0 until end of turn.",,,,,,,1,3,"<em>“I’ve lit most everything on fire—trees, rocks, even the water. Now it’s time to burn the clouds.”</em>",129,
+218312,Cunning Sparkmage (Dengeki Maoh Promo),Cunning Sparkmage Dengeki Maoh Promo,https://tcgplayer-cdn.tcgplayer.com/product/218312_200w.jpg,1,72,https://cpt.tcgcsv.com/glM2,2024-06-12T15:51:52.153,1,P,Creature — Human Shaman,"Haste
+<br>
+T: Cunning Sparkmage deals 1 damage to target creature or player.",,,,,,,0,1,"<em>""I see the weaknesses you hide even from yourself.""</em>",79,
+218313,Shepherd of the Lost (Dengeki Maoh Promo),Shepherd of the Lost Dengeki Maoh Promo,https://tcgplayer-cdn.tcgplayer.com/product/218313_200w.jpg,1,72,https://cpt.tcgcsv.com/hlM2,2024-06-13T20:41:26.33,1,P,Creature — Angel,"Flying, first strike, vigilance",,,,,,,3,3,"<em>www.MagicTheGathering.com
+<br>
+www.mtg-jp.com</em>",34,
+218630,Dark Ritual (JP Graphic Novel Insert),Dark Ritual JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/218630_200w.jpg,1,72,https://cpt.tcgcsv.com/DsM2,2024-06-12T16:30:58.147,1,P,Instant,"Add BBB to your mana pool.
+<br>
+<br><em>Card can be obtained as an insert in the Kadokawa Comics Ace ""destroy all humankind. they can't be regenerated"" Volume 5.</em>",,,,,,,,,"<em>“If there is such a thing as too much power, I have not discovered it.”
+<br>
+—Volrath</em>",1,
+218631,Sprite Dragon (JP Magazine Insert),Sprite Dragon JP Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/218631_200w.jpg,1,72,https://cpt.tcgcsv.com/FsM2,2024-06-13T20:48:29.217,1,P,Creature — Faerie Dragon,"Flying, haste
+<br>Whenever you cast a noncreature spell, put a +1/+1 counter on Sprite Dragon.
+<br><br><em>Card can be obtained as an insert in the Summer 2020 issue of Korokoro Aniki</em>",,,,,,,1,1,"<em>Size of a pixie, rage of a hellkite.</em>",1,
+218632,Voltaic Key (JP Graphic Novel Insert),Voltaic Key JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/218632_200w.jpg,1,72,https://cpt.tcgcsv.com/GsM2,2024-06-14T17:38:56.617,1,P,Artifact,"1, T: Untap target artifact.
+<br>
+<br><em>Card can be obtained as an insert in the Kadokawa Comics Ace ""destroy all humankind. they can't be regenerated"" Volume 4.</em>",,,,,,,,,"<em>The key did not work on a single lock, yet it opened many doors.</em>",1,
+218633,"Daxos, Blessed by the Sun (JP Magazine Insert)",Daxos Blessed by the Sun JP Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/218633_200w.jpg,1,72,https://cpt.tcgcsv.com/HsM2,2024-06-12T16:29:38.8,1,P,Legendary Enchantment Creature — Demigod,"Daxos’s toughness is equal to your devotion to white. <em>(Each W in the mana costs of permanents you control counts toward your devotion to white.)</em>
+<br>
+Whenever another creature you control enters the battlefield or dies, you gain 1 life.
+<br><br><em>Card can be obtained as an insert in Card Gamer Vol.50</em>",,,,,,,2,*,,9,
+226913,Crop Rotation (JP Graphic Novel Insert),Crop Rotation JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/226913_200w.jpg,1,72,https://cpt.tcgcsv.com/hNQ2,2024-06-12T15:50:27.8,1,P,Instant,"As an additional cost to cast this spell, sacrifice a land.
+<br>Search your library for a land card and put that card onto the battlefield, then shuffle your library.
+<br>
+<br><em>Card can be obtained as an insert in the Kadokawa Comics Ace ""destroy all humankind. they can't be regenerated"" Volume 6.</em>",,,,,,,,,<em>“Hmm . . . maybe lotuses this year.”</em>,1,
+228891,"Gargos, Vicious Watcher",Gargos Vicious Watcher,https://tcgplayer-cdn.tcgplayer.com/product/228891_200w.jpg,1,72,https://cpt.tcgcsv.com/RzR2,2026-08-21T16:18:24.69,1,P,Legendary Creature — Hydra,"Vigilance
+<br>
+Hydra spells you cast cost 4 less to cast.
+<br>
+Whenever a creature you control becomes the target of a spell, Gargos, Vicious Watcher fights up to one target creature you don't control.",0.5,1.2,9.65,1.2,2.45,Foil,8,7,,172,
+228892,Terra Stomper,Terra Stomper,https://tcgplayer-cdn.tcgplayer.com/product/228892_200w.jpg,1,72,https://cpt.tcgcsv.com/SzR2,2024-06-14T17:28:49.92,1,R,Creature  — Beast,"Terra Stomper can't be countered.
+<br>Trample",,,,,,,8,8,"<em>Sometimes violent earthquakes, hurtling boulders, and unseasonable dust storms are wrongly attributed to the Roil.</em>",A5,
+233822,"Neheb, Dreadhorde Champion",Neheb Dreadhorde Champion,https://tcgplayer-cdn.tcgplayer.com/product/233822_200w.jpg,1,72,https://cpt.tcgcsv.com/sxT2,2024-06-13T20:08:34.883,1,P,Legendary Creature — Zombie Minotaur Warrior,"Trample
+<br>Whenever Neheb, Dreadhorde Champion deals combat damage to a player or planeswalker, you may discard any number of cards. If you do, draw that many cards and add that much R. Until end of turn, you don't lose this mana as steps and phases end.",0.59,1.27,20.0,1.52,,Foil,5,4,,140,
+233823,Stonecoil Serpent,Stonecoil Serpent,https://tcgplayer-cdn.tcgplayer.com/product/233823_200w.jpg,1,72,https://cpt.tcgcsv.com/txT2,2026-03-16T19:59:20.657,1,P,Artifact Creature — Snake,"Reach, trample, protection from multicolored
+<br>Stonecoil Serpent enters the battlefield with X +1/+1 counters on it.",0.41,1.38,19.98,1.38,0.8,Foil,0,0,"<em>Cast out of Garenbrig for his crimes, Ennor turned to fae magic to fashion the perfect weapon for his revenge.</em>",235,
+237629,Opportunistic Dragon,Opportunistic Dragon,https://tcgplayer-cdn.tcgplayer.com/product/237629_200w.jpg,1,72,https://cpt.tcgcsv.com/C3W2,2024-06-13T20:22:07.233,1,P,Creature — Dragon,"Flying
+<br>When Opportunistic Dragon enters the battlefield, choose target Human or artifact an opponent controls. For as long as Opportunistic Dragon remains on the battlefield, gain control of that permanent, it loses all abilities, and it can't attack or block.",0.2,0.45,3.99,0.28,,Foil,4,3,,133,
+238037,Counterspell (JP Graphic Novel Insert),Counterspell JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/238037_200w.jpg,1,72,https://cpt.tcgcsv.com/MdW2,2021-05-03T17:01:21.727,1,P,Instant,"Counter target spell.
+<br><br><em>Card can be obtained as an insert in the Kadokawa Comics Ace ""destroy all humankind. they cannot be regenerated"" Volume 7.</em>",,,,,,,,,,1,
+251180,Nyx Lotus,Nyx Lotus,https://tcgplayer-cdn.tcgplayer.com/product/251180_200w.jpg,1,72,https://cpt.tcgcsv.com/Dt03,2026-10-06T18:15:43.007,1,P,Legendary Artifact,"Nyx Lotus enters the battlefield tapped.
+<br>T: Choose a color. Add an amount of mana of that color equal to your devotion to that color. <em>(Your devotion is the number of mana symbols of that color in the mana costs of permanents you control.)</em>",3.89,5.77,105.3,5.77,6.36,Foil,,,,235,
+251181,Scute Swarm,Scute Swarm,https://tcgplayer-cdn.tcgplayer.com/product/251181_200w.jpg,1,72,https://cpt.tcgcsv.com/Ft03,2025-12-09T06:00:30.58,1,P,Creature — Insect,"<em>Landfall</em> — Whenever a land enters the battlefield under your control, create a 1/1 green Insect creature token. If you control six or more lands, create a token that’s a copy of Scute Swarm instead.",7.12,9.49,96.9,9.5,8.6,Foil,1,1,"<em>“Survival rule 782: There are always more scute bugs.”
+<br>
+—Zurdi, goblin shortcutter</em>",203,
+251182,"Vito, Thorn of the Dusk Rose",Vito Thorn of the Dusk Rose,https://tcgplayer-cdn.tcgplayer.com/product/251182_200w.jpg,1,72,https://cpt.tcgcsv.com/Gt03,2026-08-21T15:58:17.463,1,P,Legendary Creature — Vampire Cleric,"Whenever you gain life, target opponent loses that much life.
+<br>3BB: Creatures you control gain lifelink until end of turn.",9.5,13.54,96.95,14.94,21.77,Foil,1,3,"<em>“Through the blood of the wicked, we shall be redeemed. Let us pray.”</em>",127,
+251803,"Kogla, the Titan Ape",Kogla the Titan Ape,https://tcgplayer-cdn.tcgplayer.com/product/251803_200w.jpg,1,72,https://cpt.tcgcsv.com/5L03,2026-03-19T15:17:03.4,1,P,Legendary Creature — Ape,"When Kogla, the Titan Ape enters the battlefield, it fights up to one target creature you don't control.
+<br>
+Whenever Kogla attacks, destroy target artifact or enchantment defending player controls.
+<br>
+1G: Return target Human you control to its owner's hand. Kogla gains indestructible until end of turn.",2.3,3.0,6.99,2.89,,Foil,7,6,,162,
+255921,End-Raze Forerunners,End Raze Forerunners,https://tcgplayer-cdn.tcgplayer.com/product/255921_200w.jpg,1,72,https://cpt.tcgcsv.com/rn33,2025-10-15T01:55:04.013,1,P,Creature — Boar,"Vigilance, trample, haste
+<br>
+When End-Raze Forerunners enters the battlefield, other creatures you control get +2/+2 and gain vigilance and trample until end of turn.",1.24,1.93,87.36,1.88,87.35,Foil,7,7,"<em>“Smash this city to pieces.” 
+<br>
+—Domri Rade</em>",124,
+256133,Bone Shredder (JP Graphic Novel Insert),Bone Shredder JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/256133_200w.jpg,1,72,https://cpt.tcgcsv.com/Hs33,2026-08-05T13:28:22.697,1,P,Creature — Phyrexian Minion,"Flying
+<br>Echo 2B <em>(At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)</em>
+<br>When Bone Shredder enters the battlefield, destroy target nonartifact, nonblack creature.",,,,,,,1,1,,1,
+261820,Disenchant (JP Graphic Novel Insert),Disenchant JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/261820_200w.jpg,1,72,https://cpt.tcgcsv.com/qL63,2024-06-12T16:41:09.603,1,P,Instant,"Destroy target artifact or enchantment.
+<br>
+<br><em>Card can be obtained as an insert in the Kadokawa Comics Ace ""destroy all humankind. they can't be regenerated"" Volume 9.</em>",,,,,,,,,"<em>Where the holy light of the angels has shone, only purity remains.</em>",1,
+276109,Wild Growth (JP Graphic Novel Insert),Wild Growth JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/276109_200w.jpg,1,72,https://cpt.tcgcsv.com/csd3,2024-06-14T17:40:47.767,1,P,Enchantment — Aura,"Enchant land
+<br>Whenever enchanted land is tapped for mana, its controller adds an additional G.",,,,,,,,,,1,
+283408,Parallax Dementia (JP Magazine Insert),Parallax Dementia JP Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/283408_200w.jpg,1,72,https://cpt.tcgcsv.com/bnh3,2022-08-24T15:59:41.533,1,P,Enchantment — Aura,"Enchant creature
+<br>
+Fading 1 </em>(This enchantment enters the battlefield with one fade counter on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Enchanted creature gets +3/+2.
+<br>
+When Parallax Dementia leaves the battlefield, destroy enchanted creature. That creature can’t be regenerated.",,,,,,,,,,27,
+283410,Archangel (JP Magazine Insert),Archangel JP Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/283410_200w.jpg,1,72,https://cpt.tcgcsv.com/dnh3,2024-06-12T15:21:48.41,1,P,Creature — Angel,"Flying, vigilance",,,,,,,5,5,,2,
+283411,Ascendant Evincar (JP Magazine Insert),Ascendant Evincar JP Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/283411_200w.jpg,1,72,https://cpt.tcgcsv.com/fnh3,2022-08-24T16:02:49.713,1,P,Legendary Creature — Phyrexian Vampire Noble,"Flying <em>(This creature can’t be blocked except by creatures with flying or reach.)</em>
+<br>
+Other black creatures get +1/+1.
+<br>
+Nonblack creatures get -1/-1.
+<br>",,,,,,,3,3,"<em>""Things are going to change around here.""<br>—Crovax</em>",28,
+283412,Thorn Elemental (JP Magazine Insert),Thorn Elemental JP Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/283412_200w.jpg,1,72,https://cpt.tcgcsv.com/gnh3,2024-06-14T17:30:06.93,2,P,Creature — Elemental,You may have Thorn Elemental assign its combat damage as though it weren't blocked.,,,,,,,7,7,<em>Rain from this storm leaves you pinned to the ground like an insect.</em>,123,
+448413,Phantasmal Dragon (JP Magazine Insert),Phantasmal Dragon JP Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/448413_200w.jpg,1,72,https://cpt.tcgcsv.com/hnC5,2024-08-18T16:44:10.94,1,P,Creature — Dragon Illusion,"Flying
+<br>
+When Phantasmal Dragon becomes the target of a spell or ability, sacrifice it.",,,,,,,5,5,<em>Its hunger and ire are no less for being wrought of lies and mist.</em>,71,
+450256,Valkyrie Harbinger,Valkyrie Harbinger,https://tcgplayer-cdn.tcgplayer.com/product/450256_200w.jpg,1,72,https://cpt.tcgcsv.com/87D5,2026-06-25T04:02:16.603,1,P,Creature — Angel Cleric,"Flying, lifelink
+<br>At the beginning of each end step, if you gain 4 or more life this turn, create a 4/4 white Angel creature token with flying and vigilance.",1.5,5.5,999.95,5.08,,Foil,4,5,"<em>Where she flies, the Light of Starnheim shines.</em>",374,
+450467,Cyclone Summoner,Cyclone Summoner,https://tcgplayer-cdn.tcgplayer.com/product/450467_200w.jpg,1,72,https://cpt.tcgcsv.com/mcD5,2026-06-23T16:06:32.777,1,P,Creature — Giant Wizard,"When Cyclone Summoner enters the battlefield, if you cast it from your hand, return all permanents to their owners' hands except for Giants, Wizards, and lands.",0.16,0.4,10.59,0.31,0.25,Foil,7,7,"<em>Frost giants study for centuries in isolation, honing their ability to harness elemental mayhem.</em>",52,
+451148,Frantic Search (JP Graphic Novel Insert),Frantic Search JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/451148_200w.jpg,1,72,https://cpt.tcgcsv.com/-sD5,2024-06-12T19:04:16.123,1,P,Instant,"Draw two cards, then discard two cards. Untap up to three lands.",,,,,,,,,,1,
+454930,Cleaving Reaper,Cleaving Reaper,https://tcgplayer-cdn.tcgplayer.com/product/454930_200w.jpg,1,72,https://cpt.tcgcsv.com/D-F5,2024-06-12T15:48:14.823,1,P,Creature — Angel Berserker,"Flying, trample
+<br>
+Pay 3 life: Return Cleaving Reaper from your graveyard to your hand. Activate this ability only if you had an Angel or Berserker enter the battlefield under your control this turn.",0.09,0.38,20.0,0.29,,Foil,5,3,"<em>“I won’t pollute my blade with your blood, demon. You’ll die by your own axe!”</em>",376,
+475437,Shivan Dragon (JP Magazine Insert),Shivan Dragon JP Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/475437_200w.jpg,1,72,https://cpt.tcgcsv.com/MbQ5,2024-06-13T20:41:19.743,1,P,Creature — Dragon,"Flying
+<br>
+R: Shivan Dragon gets +1/+0 until end of turn.",,,,,,,5,5,<em>The undisputed master of the mountains of Shiv.</em>,218,
+489667,Usher of the Fallen (JP Exclusive),Usher of the Fallen JP Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/489667_200w.jpg,1,72,https://cpt.tcgcsv.com/mTW5,2024-06-14T17:35:24.15,1,P,Creature — Spirit Warrior,Boast — 1W: Create a 1/1 white Human Warrior creature token. <em>(Activate this ability only if this creature attacked this turn and only once each turn.)</em>,,,,,,,2,1,<em>“I have led ten thousand through these mists and never lost the way.”</em>,1,
+490302,Worn Powerstone (JP Graphic Novel Insert),Worn Powerstone JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/490302_200w.jpg,1,72,https://cpt.tcgcsv.com/38X5,2023-08-16T19:25:55.087,1,P,Artifact,"Worn Powerstone enters the battlefield tapped.
+<br>T: Add CC to your mana pool.",,,,,,,,,,1,
+492141,Tangled Florahedron (JP Magazine Insert),Tangled Florahedron JP Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/492141_200w.jpg,1,72,https://cpt.tcgcsv.com/RSX5,2024-06-14T17:27:19.713,2,P,Creature — Elemental // Land,"T: Add G.
+<br>//<br>
+<strong>Tangled Vale</strong>
+<br>
+Tangled Vale enters the battlefield tapped.
+<br>
+T: Add G.",,,,,,,,,"<em>“As Bala Ged regrows, new forms of life blossom with unfettered wonder.”
+<br>
+—Doral, Bala Ged guide
+<br>//<br>
+“We would do well to open our eyes and remember what it is to wonder.”
+<br>
+—Doral, Bala Ged guide</em>",1,
+492562,Calamity Bearer,Calamity Bearer,https://tcgplayer-cdn.tcgplayer.com/product/492562_200w.jpg,1,72,https://cpt.tcgcsv.com/g2Z5,2024-06-12T15:33:35.15,1,P,Creature — Giant Berserker,"If a Giant source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.",0.17,0.43,3.32,0.2,,Foil,3,4,<em>He'd ignite the World Tree itself if he could.</em>,125,
+511499,Gingerbrute (Retro Frame) (JP Graphic Novel Insert),Gingerbrute Retro Frame JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/511499_200w.jpg,1,72,https://cpt.tcgcsv.com/_C66,2023-08-08T19:35:24.983,1,P,Artifact Creature — Food Golem,"Haste
+<br>1: Gingerbrute can't be blocked this turn except by creatures with haste.
+<br>2, T, Sacrifice Gingerbrute: You gain 3 life.",,,,,,,1,1,<em>The unlabeled vial was not vanilla extract after all.</em>,1,
+511511,Ruin Crab (Retro Frame) (JP Graphic Novel Insert),Ruin Crab Retro Frame JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/511511_200w.jpg,1,72,https://cpt.tcgcsv.com/fD66,2024-06-13T20:30:22.67,1,P,Creature — Crab,"<em>Landfall</em> — Whenever a land enters the battlefield under your control, each opponent mills three cards.",,,,,,,0,3,"<em>To an explorer, a priceless treasure. To the crab, a rock to call home.</em>",2,
+512576,Mental Misstep (Phyrexian),Mental Misstep Phyrexian,https://tcgplayer-cdn.tcgplayer.com/product/512576_200w.jpg,1,72,https://cpt.tcgcsv.com/x276,2024-04-16T19:04:17.027,1,P,Instant,"<em>((U/P) can be paid with either U or 2 life.)</em>
+<br>Counter target spell with mana value 1.",319.99,340.0,499.99,240.14,,Foil,,,,1,
+514812,Llanowar Elves (Retro Frame),Llanowar Elves Retro Frame,https://tcgplayer-cdn.tcgplayer.com/product/514812_200w.jpg,1,72,https://cpt.tcgcsv.com/gX76,2026-07-20T15:00:32.843,1,P,Creature — Elf Druid,T: Add G.,1.87,3.36,20.26,2.32,3.8,Foil,1,1,"<em>As patient and generous as life, as harsh and merciless as nature.</em>",1,
+514818,"Lathril, Blade of the Elves (Foil Etched)",Lathril Blade of the Elves Foil Etched,https://tcgplayer-cdn.tcgplayer.com/product/514818_200w.jpg,1,72,https://cpt.tcgcsv.com/nX76,2026-09-14T14:14:00.39,1,P,Legendary Creature — Elf Noble,"Menace
+<br>
+Whenever Lathril, Blade of the Elves deals combat damage to a player, create that many 1/1 green Elf Warrior creature tokens.
+<br>
+T, Tap ten untapped Elves you control: Each opponent loses 10 life and you gain 10 life.",0.89,1.5,11.7,1.29,1.45,Foil,2,3,,2,
+515300,Treasure Token (JP Graphic Novel Insert),Treasure Token JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/515300_200w.jpg,1,72,https://cpt.tcgcsv.com/0886,2023-12-15T14:32:35.657,0,T,Token Artifact — Treasure,,,,,,,,,,,,
+515301,Human Token (JP Graphic Novel Insert),Human Token JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/515301_200w.jpg,1,72,https://cpt.tcgcsv.com/2886,2023-12-15T14:19:28.26,1,T,Token Creature — Human,,59.99,59.99,59.99,59.99,,Normal,1,1,,,
+515302,Food Token (JP Graphic Novel Insert),Food Token JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/515302_200w.jpg,1,72,https://cpt.tcgcsv.com/3886,2023-12-15T14:31:47.01,0,T,Token Artifact — Food,,,,,,,,,,,,
+515303,Blood Token (JP Graphic Novel Insert),Blood Token JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/515303_200w.jpg,1,72,https://cpt.tcgcsv.com/5886,2023-12-15T14:19:54.283,0,T,Token Artifact — Blood,,,,,,,,,,,,
+515304,Beast Token (JP Graphic Novel Insert),Beast Token JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/515304_200w.jpg,1,72,https://cpt.tcgcsv.com/6886,2023-12-15T14:32:50.313,0,T,Token Creature — Beast,,,,,,,,3,3,,,
+519140,Avalanche Riders (JP Graphic Novel Insert),Avalanche Riders JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/519140_200w.jpg,1,72,https://cpt.tcgcsv.com/QG96,2023-10-04T12:51:28.563,1,P,Creature — Human Nomad,"Haste
+<br>Echo 3R <em>(At the beginning of your next upkeep after this permanent comes under your control, sacrifice it unless you pay its mana cost.)</em>
+<br>When Avalanche Riders comes into play, destroy target land.",,,,,,,2,2,,1,
+522642,Ihsan's Shade (Hobby Japan Reprint),Ihsans Shade Hobby Japan Reprint,https://tcgplayer-cdn.tcgplayer.com/product/522642_200w.jpg,1,72,https://cpt.tcgcsv.com/S3c6,2024-06-12T20:36:57.77,1,P,Legendary Creature — Shade Knight,Protection from white,,,,,,,5,5,"<em>“Ihsan, the weak. Ihsan, the fallen. Ihsan, the betrayer. He has brought shame to the Serra paladins where none existed before. May his suffering equal his betrayal.”
+<br>
+—Baris, Serra inquisitor</em>",2,
+525178,Pyromancer's Gauntlet (Retro Frame),Pyromancers Gauntlet Retro Frame,https://tcgplayer-cdn.tcgplayer.com/product/525178_200w.jpg,1,72,https://cpt.tcgcsv.com/B5d6,2024-06-13T20:27:28.637,1,P,Artifact,"If a red instant or sorcery spell you control or a red planeswalker you control would deal damage to a permanent or player, it deals that much damage plus 2 to that permanent or player instead.",271.31,271.31,315.0,272.16,,Foil,,,<em>An inferno is just a gesture away.</em>,1,
+525642,Kuldotha Phoenix (Japanese Promo),Kuldotha Phoenix Japanese Promo,https://tcgplayer-cdn.tcgplayer.com/product/525642_200w.jpg,1,72,https://cpt.tcgcsv.com/Sgd6,2024-06-12T20:58:20.2,1,P,Creature — Phoenix,"Flying, haste
+<br>
+<em>Metalcraft</em> — 4: Return Kuldotha Phoenix from your graveyard to the battlefield. Activate this ability only during your upkeep and only if you control three or more artifacts.",,,,,,,4,4,,95,
+526572,Hypnotic Sprite (JP Magazine Insert),Hypnotic Sprite JP Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/526572_200w.jpg,1,72,https://cpt.tcgcsv.com/sFd6,2024-06-12T20:36:14.72,1,P,Creature — Faerie,"Flying
+<br>
+<strong>Mesmeric Glare</strong> 2U
+<br>
+Instant — Adventure 
+<br>
+Counter target spell with converted mana cost 3 or less. <em>(Then exile this card. You may cast the creature later from exile.)</em>",,,,,,,2,1,,1,
+526573,Heliod's Pilgrim (JP Magazine Insert),Heliods Pilgrim JP Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/526573_200w.jpg,1,72,https://cpt.tcgcsv.com/tFd6,2023-11-06T13:45:47.987,1,P,Creature — Human Cleric,"When Heliod's Pilgrim enters the battlefield, you may search your library for an Aura card, reveal it, put it into your hand, then shuffle your library.",,,,,,,1,2,,1,
+528310,Yavimaya Ants (Hobby Japan Reprint),Yavimaya Ants Hobby Japan Reprint,https://tcgplayer-cdn.tcgplayer.com/product/528310_200w.jpg,1,72,https://cpt.tcgcsv.com/dlf6,2024-06-14T17:43:04.84,1,P,Creature — Insect,"Trample, haste
+<br>
+Cumulative upkeep GG <em>(At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)</em>",,,,,,,5,1,"<em>""Few natural forces are as devastating as hunger.”
+<br>—Kaysa, elder druid of the Juniper Order</em>",5,
+528311,Krovikan Vampire (Hobby Japan Reprint),Krovikan Vampire Hobby Japan Reprint,https://tcgplayer-cdn.tcgplayer.com/product/528311_200w.jpg,1,72,https://cpt.tcgcsv.com/flf6,2023-11-22T16:30:42.02,1,P,Creature — Vampire,"At the beginning of each end step, if a creature dealt damage by Krovikan Vampire this turn died, put that card onto the battlefield under your control. Sacrifice it when you lose control of Krovikan Vampire.",,,,,,,3,3,,3,
+528312,Surge of Strength (Hobby Japan Reprint),Surge of Strength Hobby Japan Reprint,https://tcgplayer-cdn.tcgplayer.com/product/528312_200w.jpg,1,72,https://cpt.tcgcsv.com/glf6,2023-11-22T16:33:12.52,1,P,Instant,"As an additional cost to cast this spell, discard a red or green card.
+<br>
+Target creature gains trample and gets +X/+0 until end of turn, where X is that creature's mana value.",,,,,,,,,,4,
+528313,Goblin Mutant (Hobby Japan Reprint),Goblin Mutant Hobby Japan Reprint,https://tcgplayer-cdn.tcgplayer.com/product/528313_200w.jpg,1,72,https://cpt.tcgcsv.com/hlf6,2024-06-12T20:09:59.19,1,P,Creature — Goblin Mutant,"Trample
+<br>
+Goblin Mutant can't attack if defending player controls an untapped creature with power 3 or greater.
+<br>
+Goblin Mutant can't block creatures with power 3 or greater.",,,,,,,5,3,"<em>If only it had brains, too.</em>",1,
+531578,Winged Boots,Winged Boots,https://tcgplayer-cdn.tcgplayer.com/product/531578_200w.jpg,1,72,https://cpt.tcgcsv.com/BFg6,2023-12-22T16:26:39.743,1,P,Artifact — Equipment,"Equipped creature has flying and ward 4.
+<br>
+Equip 1",128.76,151.05,169.75,151.05,,Foil,,,"<em>Grant limitless flight through the clouds, into battle, and across hardwood floors.</em>",1,
+531778,Culling the Weak (JP Graphic Novel Insert),Culling the Weak JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/531778_200w.jpg,1,72,https://cpt.tcgcsv.com/BKg6,2024-06-12T15:50:49.207,1,P,Instant,"As an additional cost to cast this spell, sacrifice a creature.
+<br>
+Add BBBB.",,,,,,,,,"<em>""The blood of the weak shall be the ink with which we scribe great Yawgmoth's glorious name.""
+<br>—Stronghold architect, journal</em>",1,
+537591,"Goro-Goro, Disciple of Ryusei",Goro Goro Disciple of Ryusei,https://tcgplayer-cdn.tcgplayer.com/product/537591_200w.jpg,1,72,https://cpt.tcgcsv.com/R2k6,2024-06-12T20:24:52.95,1,P,Legendary Creature — Goblin Samurai,"R: Creatures you control gain haste until end of turn.
+<br>
+3RR: Create a 5/5 red Dragon Spirit creature token with flying. Activate only if you control an attacking modified creature. <em>(Equipment, Auras you control, and counters are all modifications.)</em>",1.8,2.99,6.5,2.84,,Foil,2,2,,145,
+543853,"Raiyuu, Storm's Edge",Raiyuu Storms Edge,https://tcgplayer-cdn.tcgplayer.com/product/543853_200w.jpg,1,72,https://cpt.tcgcsv.com/5zm6,2024-06-13T20:28:36.003,1,R,Legendary Creature — Human Samurai,"First strike
+<br>
+Whenever a Samurai or Warrior you control attacks alone, untap it. If it's the first combat phase of the turn, there is an additional combat phase after this phase.",0.77,2.36,4.29,2.0,,Foil,3,3,"<em>""The tempest is the only ally I need.""</em>",232,
+547699,"Saryth, the Viper's Fang",Saryth the Vipers Fang,https://tcgplayer-cdn.tcgplayer.com/product/547699_200w.jpg,1,72,https://cpt.tcgcsv.com/_5p6,2026-03-17T01:57:43.56,1,P,Legendary Creature — Human Warlock,"Other tapped creatures you control have deathtouch.
+<br>
+Other untapped creatures you control have hexproof.
+<br>
+1, T: Untap another target creature or land you control.",0.5,1.9,999.95,1.67,,Foil,3,4,,197,
+549561,"Liesa, Forgotten Archangel",Liesa Forgotten Archangel,https://tcgplayer-cdn.tcgplayer.com/product/549561_200w.jpg,1,72,https://cpt.tcgcsv.com/fRp6,2025-12-23T18:41:41.987,1,R,Legendary Creature — Angel,"Flying, lifelink
+<br>
+Whenever another nontoken creature you controls dies, return that card to its owner's hand at the beginning of the next end step.
+<br>
+If a creature an opponent controls would die, exile it instead.",1.07,1.82,96.9,1.54,,Foil,4,5,,232,
+549663,Snuff Out (JP Graphic Novel Insert),Snuff Out JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/549663_200w.jpg,1,72,https://cpt.tcgcsv.com/hTp6,2024-06-13T20:46:02.747,1,P,Instant,"If you control a Swamp, you may pay 4 life rather than pay this spell's mana cost.
+<br>
+Destroy target nonblack creature. It can't be regenerated.",,,,,,,,,<em>Squee watched his Kyren cousins fall with a mixture of sympathy and relief.</em>,1,
+550628,Headless Rider,Headless Rider,https://tcgplayer-cdn.tcgplayer.com/product/550628_200w.jpg,1,72,https://cpt.tcgcsv.com/Bgq6,2025-11-26T23:03:07.79,1,P,Creature — Zombie,"Whenever Headless Rider or another nontoken Zombie you control dies, create a 2/2 black Zombie creature token.",0.71,1.24,20.0,1.13,,Foil,3,1,<em>He wanders the Moorlands hoping to one day chop off a head worthy of replacing his own.</em>,118,
+550629,Welcoming Vampire,Welcoming Vampire,https://tcgplayer-cdn.tcgplayer.com/product/550629_200w.jpg,1,72,https://cpt.tcgcsv.com/Cgq6,2024-12-23T19:20:45.333,1,P,Creature — Vampire,"Flying
+<br>
+Whenever one or more other creatures with power 2 or less enter the battlefield under your control, draw a card. This ability triggers only once each turn.",1.99,2.69,96.95,2.32,,Foil,2,3,"<em>From the moment they arrived, wedding guests were met with a pageant of wealth and excess.</em>",46,
+551636,Sleight of Hand,Sleight of Hand,https://tcgplayer-cdn.tcgplayer.com/product/551636_200w.jpg,1,72,https://cpt.tcgcsv.com/LGq6,2024-05-15T12:51:06.157,1,P,Sorcery,Look at the top two cards of your library. Put one of them into your hand and the other on the bottom of your library.,,,,,,,,,"<em>The farmer was amazed to see the penny vanish into thin air, but the goose knew he'd just slipped it to the faerie.</em>",2,
+551638,Lay Down Arms,Lay Down Arms,https://tcgplayer-cdn.tcgplayer.com/product/551638_200w.jpg,1,72,https://cpt.tcgcsv.com/NGq6,2024-05-15T12:52:49.867,1,P,Sorcery,Exile target creature with mana value less than or equal to the number of Plains you control. Its controller gains 3 life.,,,,,,,,,"<em>She'll swing a blade all her life, but never again for war.</em>",1,
+554329,Patrician Geist,Patrician Geist,https://tcgplayer-cdn.tcgplayer.com/product/554329_200w.jpg,1,72,https://cpt.tcgcsv.com/CLr6,2025-08-05T12:32:36.82,1,P,Creature — Spirit Knight,"Flying
+<br>Other Spirits you control get +1/+1.
+<br>Spells you cast from your graveyard cost 1 less to cast.",0.1,0.3,20.0,0.24,,Foil,2,2,"<em>He rides in agitated circles, snapping orders at servants who've long since found their peace.</em>",69,
+555013,Park Heights Pegasus,Park Heights Pegasus,https://tcgplayer-cdn.tcgplayer.com/product/555013_200w.jpg,1,72,https://cpt.tcgcsv.com/h0s6,2025-04-10T10:41:27.77,1,R,Creature — Pegasus,"Flying, trample
+<br>
+Whenever Park Heights Pegasus deals combat damage to a player, draw a card if you had two or more creatures enter the battlefield under your control this turn.",0.05,0.31,3.12,0.3,,Foil,2,1,"<em>The burglar turned, bowed, and dropped from the ledge onto her waiting mount.</em>",211,
+583855,Gush (JP Graphic Novel Insert),Gush JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/583855_200w.jpg,1,72,https://cpt.tcgcsv.com/7zH6,2024-09-27T12:29:23.56,1,P,Instant,"You may return two Islands you control to their owner's hand rather than pay Gush's mana cost.
+<br>Draw two cards.",,,,,,,,,,1,
+586020,Diabolic Edict (Graphic Novel Insert),Diabolic Edict Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/586020_200w.jpg,1,72,https://cpt.tcgcsv.com/qqJ6,2025-11-26T18:50:24.343,1,P,Instant,Target player sacrifices a creature.,7.0,13.8,96.96,14.46,14.65,Foil,,,<em>Greven </em>il-<em>Vec lifted Vhati off his feet. “The fall will give you time to think on your failure.”</em>,6,
+589737,Counterspell (0002),Counterspell 0002,https://tcgplayer-cdn.tcgplayer.com/product/589737_200w.jpg,1,72,https://cpt.tcgcsv.com/MVK6,2026-06-24T11:33:32.133,1,P,Instant,Counter target spell.,91.78,102.37,177.0,91.98,,Foil,,,"<em>""By the Hoary Hosts of Hoggoth, I deny you!""</em>",2,
+599989,Cut Down (JP Exclusive),Cut Down JP Exclusive,https://tcgplayer-cdn.tcgplayer.com/product/599989_200w.jpg,1,72,https://cpt.tcgcsv.com/P_P6,2024-12-02T17:10:30.757,1,P,Instant,Destroy target creature with total power and toughness 5 or less.,,,,,,,,,"<em>“There can be no mercy, no half measures. When facing Phyrexians, it’s kill swiftly or die.”
+<br>—Jodah</em>",3,
+604247,Liliana of the Dark Realms,Liliana of the Dark Realms,https://tcgplayer-cdn.tcgplayer.com/product/604247_200w.jpg,1,72,https://cpt.tcgcsv.com/ZJR6,2026-09-17T22:24:44.55,1,P,Legendary Planeswalker — Liliana,"[+1]: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.
+<br>
+[-3]: Target creature gets +X/+X or -X/-X until end of turn, where X is the number of Swamps you control.
+<br>
+[-6]: You get an emblem with ""Swamps you control have 'T: Add BBBB.""",6.94,8.3,41.56,7.79,9.81,Foil,,,,4,
+604894,Patchwork Banner,Patchwork Banner,https://tcgplayer-cdn.tcgplayer.com/product/604894_200w.jpg,1,72,https://cpt.tcgcsv.com/VZR6,2026-09-17T22:25:58.207,1,P,Artifact,"As Patchwork Banner enters, choose a creature type.<br>
+Creatures you control of the chosen type get +1/+1.<br>
+T: Add one mana of any color.",2.87,3.68,17.65,3.6,3.47,Foil,,,,1,
+614058,Shock (Graphic Novel Insert),Shock Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/614058_200w.jpg,1,72,https://cpt.tcgcsv.com/bFW6,2025-01-21T14:38:09.067,1,P,Instant,Shock deals 2 damage to any target.,0.99,2.0,16.79,1.88,,Foil,,,"<em>Lightning tethers souls to the world.
+<br>—Kor saying</em>",8,
+619220,Ancestral Mask (JP Graphic Novel Insert),Ancestral Mask JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/619220_200w.jpg,1,72,https://cpt.tcgcsv.com/qJZ6,2025-02-20T19:09:58.423,1,P,Enchantment — Aura,"Enchant creature
+<br>Enchanted creature gets +2/+2 for each other enchantment on the battlefield.",,,,,,,,,"<em>The masks, like the ancient trees they’re grown from, lend strength to the dryads.</em>",1,
+627738,Duress (Graphic Novel Insert),Duress Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/627738_200w.jpg,1,72,https://cpt.tcgcsv.com/N627,2026-06-08T12:35:38.873,1,P,Sorcery,"Target opponent reveals their hand. You choose a noncreature, nonland card from it. That player discards that card.",6.06,7.96,19.99,7.89,,Foil,,,"<em>""We decide who is worthy of our works.""
+<br>—Gix, Yawgmoth praetor</em>",7,
+639710,Wrath of God (JP Graphic Novel Insert),Wrath of God JP Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/639710_200w.jpg,1,72,https://cpt.tcgcsv.com/dV77,2025-07-01T20:58:55.697,1,P,Sorcery,"Destroy all creatures.
+<br>They can't be regenerated.",,,,,,,,,,1,
+641883,Voltaic Key (Graphic Novel Insert),Voltaic Key Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/641883_200w.jpg,1,72,https://cpt.tcgcsv.com/HM87,2026-05-12T15:53:01.203,1,P,Artifact,"1, T: Untap target artifact.
+<br>
+<br><em>Card can be obtained as an insert in “Destroy All Humans, They Can't Be Regenerated” volume 4.</em>",15.46,18.05,34.45,16.12,,Foil,,,"<em>The key did not work on a single lock, yet it opened many doors.</em>",11,
+646521,"Katara, the Fearless (Extended Art)",Katara the Fearless Extended Art,https://tcgplayer-cdn.tcgplayer.com/product/646521_200w.jpg,1,72,https://cpt.tcgcsv.com/rDb7,2026-11-12T14:49:47.627,1,P,Legendary Creature — Human Warrior Ally,"If a triggered ability of an Ally you control triggers, that ability triggers an additional time.",127.99,130.54,199.99,116.77,,Foil,3,3,,3,
+651135,"Anti-Venom, Horrifying Healer (Borderless)",Anti Venom Horrifying Healer Borderless,https://tcgplayer-cdn.tcgplayer.com/product/651135_200w.jpg,1,72,https://cpt.tcgcsv.com/Ksd7,2026-07-06T16:43:11.317,1,P,Legendary Creature — Symbiote Hero,"When Anti-Venom enters, if he was cast, return target creature card from your graveyard to the battlefield.
+<br>If damage would be dealt to Anti-Venom, prevent that damage and put that many +1/+1 counters on him.",42.69,48.33,97.6,43.94,,Foil,5,5,,1,
+651136,Spectacular Spider-Man (Borderless),Spectacular Spider Man Borderless,https://tcgplayer-cdn.tcgplayer.com/product/651136_200w.jpg,1,72,https://cpt.tcgcsv.com/Lsd7,2025-10-01T12:11:04.69,1,P,Legendary Creature — Spider Human Hero,"Flash
+<br>1: Spectacular Spider-Man gains flying until end of turn.
+<br>1, Sacrifice Spectacular Spider-Man: Creatures you control gain hexproof and indestructible until end of turn.",17.49,23.39,86.71,21.84,,Foil,3,2,,2,
+651137,"Iron Spider, Stark Upgrade (Borderless)",Iron Spider Stark Upgrade Borderless,https://tcgplayer-cdn.tcgplayer.com/product/651137_200w.jpg,1,72,https://cpt.tcgcsv.com/Msd7,2025-10-01T12:27:06.7,1,P,Legendary Artifact Creature — Spider Hero,"Vigilance
+<br>T: Put a +1/+1 counter on each artifact creature and/or Vehicle you control.
+<br>2, Remove two +1/+1 counters from among artifacts you control: Draw a card.",33.0,42.26,99.0,34.26,,Foil,2,3,,4,
+651139,Colonel John Jameson - Huntmaster of the Fells (Borderless),Colonel John Jameson Huntmaster of the Fells Borderless,https://tcgplayer-cdn.tcgplayer.com/product/651139_200w.jpg,1,72,https://cpt.tcgcsv.com/Psd7,2025-10-01T12:28:38.207,2,P,Creature — Human Werewolf // Creature — Werewolf,"Whenever this creature enters or transforms into Colonel John Jameson, create a 2/2 green Wolf creature token and you gain 2 life.
+<br>At the beginning of each upkeep, if no spells were cast last turn, transform this creature.
+<br>//<br>
+<strong>Man-Wolf</strong>
+<br>Trample
+<br>Whenever this creature transforms into Man-Wolf, it deals 2 damage to target opponent or planeswalker and 2 damage to up to one target creature that player or that planeswalker's controller controls.
+<br>At the beginning of each upkeep, if a player cast two or more spells last turn, transform this creature.",8.16,13.07,40.99,11.02,,Foil,2,2,,3,
+656393,"Sokka, Bold Boomeranger (Extended Art)",Sokka Bold Boomeranger Extended Art,https://tcgplayer-cdn.tcgplayer.com/product/656393_200w.jpg,1,72,https://cpt.tcgcsv.com/Tzg7,2025-09-29T20:27:19.12,1,P,Legendary Creature — Human Warrior Ally,"When Sokka enters, discard up to two cards, then draw that many cards.
+<br>Whenever you cast an artifact or Lesson spell, put a +1/+1 counter on Sokka.",1.53,3.49,199.99,2.91,,Foil,1,1,,4,
+657749,Unbreakable Formation,Unbreakable Formation,https://tcgplayer-cdn.tcgplayer.com/product/657749_200w.jpg,1,72,https://cpt.tcgcsv.com/_6h7,2025-10-10T16:49:03.86,1,P,Instant,"Creatures you control gain indestructible until end of turn.
+<br><em>Addendum</em> — If you cast this spell during your main phase, put a +1/+1 counter on each of those creatures and they gain vigilance until end of turn.",26.21,29.64,59.0,28.23,,Foil,,,,1,
+660168,Dark Ritual (Graphic Novel Insert),Dark Ritual Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/660168_200w.jpg,1,72,https://cpt.tcgcsv.com/n5j7,2025-10-27T12:59:21.43,1,P,Instant,"Add BBB.
+<br>
+<br><em>Card can be obtained as an insert in the Kadokawa Comics Ace ""destroy all humankind. they can't be regenerated"" Volume 5.</em>",15.16,18.25,45.0,16.98,,Foil,,,"<em>""From void evolved Phyrexia. Great Yawgmoth, Father of Machines, saw its perfection. Thus the Grand Evolution began.""</em>
+—Phyrexian Scriptures",5,
+664955,"Aang, Air Nomad",Aang Air Nomad,https://tcgplayer-cdn.tcgplayer.com/product/664955_200w.jpg,1,72,https://cpt.tcgcsv.com/7_k7,2025-11-24T20:14:54.987,1,R,Legendary Creature — Human Avatar Ally,"Flying <em>(This creature can't be blocked except by creatures with flying or reach.)</em>
+<br>Vigilance <em>(Attacking doesn't cause this creature to tap.)</em>
+<br>Other creatures you control have vigilance.",0.15,0.44,50.0,0.29,,Foil,5,4,"<em>Monk Gyatso taught Aang many things, most importantly to live with joy.</em>",1,
+672480,Crop Rotation (Graphic Novel Insert),Crop Rotation Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/672480_200w.jpg,1,72,https://cpt.tcgcsv.com/D_n7,2026-01-15T14:11:41.297,1,P,instant,"As an additional cost to cast this spell, sacrifice a land.
+<br>Search your library for a land card, put that card onto the battlefield, then shuffle.",12.55,15.83,28.28,14.08,,Foil,,,"<em>""Hmm ... maybe lotuses this year.""</em>",9,
+686341,"Gishath, Sun's Avatar",Gishath Suns Avatar,https://tcgplayer-cdn.tcgplayer.com/product/686341_200w.jpg,1,72,https://cpt.tcgcsv.com/Rxv7,2026-03-29T15:34:54.313,1,M,Legendary Creature — Dinosaur Avatar,"Trample, vigilance, haste
+<br>Whenever Gishath, Sun's Avatar deals combat damage to a player, reveal that many cards from the top of your library. Put any number of Dinosaur creature cards from among them onto the battlefield and the rest on the bottom of your library in a random order.",1.99,4.94,49.44,4.57,,Foil,7,6,,11,
+689815,Command Tower (Strixhaven: Omens of Chaos),Command Tower Strixhaven Omens of Chaos,https://tcgplayer-cdn.tcgplayer.com/product/689815_200w.jpg,1,72,https://cpt.tcgcsv.com/kXw7,2026-06-10T15:33:40.587,1,P,Land,T: Add one mana of any color in your commander's color identity.,27.0,32.93,74.99,30.26,,Foil,,,"<em>“We hope you’ll thrive here, and by thriving, prove Strixhaven is the best magical university in existence, capable of meeting the needs of students from across the Planes.”
+<br>—Kasmina</em>",1,
+691607,"Appa, Aang's Companion",Appa Aangs Companion,https://tcgplayer-cdn.tcgplayer.com/product/691607_200w.jpg,1,72,https://cpt.tcgcsv.com/9Gx7,2026-06-30T20:18:20.967,1,P,Legendary Creature — Bison Ally,"Flying <em>(This creature can't be blocked except by creatures with flying or reach.)</em>
+<br>Whenever Appa attacks, another target attacking creature without flying gains flying until end of turn.",0.01,0.35,15.94,0.22,,Foil,2,4,<em>A sky bison is a companion for life.</em>,2,
+692502,Counterspell (Graphic Novel Insert),Counterspell Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/692502_200w.jpg,1,72,https://cpt.tcgcsv.com/30z7,2026-04-30T12:24:27.753,1,P,Instant,Counter target spell.,12.31,16.32,23.0,15.39,,Foil,,,,2,
+693906,Hulking Raptor,Hulking Raptor,https://tcgplayer-cdn.tcgplayer.com/product/693906_200w.jpg,1,72,https://cpt.tcgcsv.com/8Bz7,2026-05-13T15:02:42.207,1,P,Creature — Dinosaur,"Ward 2
+<br>
+At the beginning of your precombat main phase, add GG.",0.73,1.11,4.99,1.09,,Foil,5,3,"<em>""I watched him rip a Phyrexian dreadnought in half once. A few vampires will barely slow him down.""<br>—Huatli</em>",7,
+694832,Swords to Plowshares (Borderless) (Magazine Insert),Swords to Plowshares Borderless Magazine Insert,https://tcgplayer-cdn.tcgplayer.com/product/694832_200w.jpg,1,72,https://cpt.tcgcsv.com/GXz7,2026-05-19T13:17:07.177,1,P,Instant,Exile target creature. Its controller gains life equal to its power.,25.0,40.0,333.33,25.72,,Foil,,,"<em>""Power. Such an ephemeral commodity-hard to gain, easy to lose. And I once thought I understood it. What vanity.""</em>",1,
+695511,"Zetalpa, Primal Dawn",Zetalpa Primal Dawn,https://tcgplayer-cdn.tcgplayer.com/product/695511_200w.jpg,1,72,https://cpt.tcgcsv.com/fdB7,2026-05-28T12:32:32.33,1,R,Legendary Creature — Elder Dinosaur,"Flying, double strike, vigilance, trample, indestructible",0.25,0.5,6.99,0.39,,Foil,4,8,<em>The sky takes flight and the earth trembles.</em>,1,
+695513,Zack Fair,Zack Fair,https://tcgplayer-cdn.tcgplayer.com/product/695513_200w.jpg,1,72,https://cpt.tcgcsv.com/hdB7,2026-06-03T12:46:54.813,1,P,Legendary Creature — Human Soldier,"Zack Fair enters with a +1/+1 counter on it.
+<br>
+1, Sacrifice Zack Fair: Target creature you control gains indestructible until end of turn. Put Zack Fair's counters on that creature and attach an Equipment that was attached to Zack Fair to that creature.",24.5,34.86,100.0,28.84,,Foil,0,1,,1,
+695514,Warstorm Surge,Warstorm Surge,https://tcgplayer-cdn.tcgplayer.com/product/695514_200w.jpg,1,72,https://cpt.tcgcsv.com/jdB7,2026-08-12T18:56:30.713,1,P,Enchantment,"Whenever a creature enters the battlefield under your control, it deals damage equal to its power to any target.",8.47,10.95,60.98,9.61,,Foil,,,,1,
+697889,"Loki, God of Mischief",Loki God of Mischief,https://tcgplayer-cdn.tcgplayer.com/product/697889_200w.jpg,1,72,https://cpt.tcgcsv.com/P9C7,2026-07-27T11:42:25.03,1,P,Legendary Creature — God Sorcerer Villain,"Whenever a player or permanent becomes the target of an ability you control, draw a card. This ability triggers only once each turn.",4.9,7.09,30.2,5.59,,Foil,2,1,<em>“Am I the only one around here having any fun?”</em>,1,
+697890,Command Tower,Command Tower,https://tcgplayer-cdn.tcgplayer.com/product/697890_200w.jpg,1,72,https://cpt.tcgcsv.com/Q9C7,2026-06-24T11:36:30.813,1,P,Land,T: Add one mana of any color in your commander's color identity.,27.5,37.49,75.8,30.56,,Foil,,,"<em>“On today’s tour, you will be allowed into my most secured inner sanctum to see, in the flesh, my newest acquisitions: The Guardians of the Galaxy.”
+<br>—The Collector</em>",1,
+702348,"Captain America, Living Legend",Captain America Living Legend,https://tcgplayer-cdn.tcgplayer.com/product/702348_200w.jpg,1,72,https://cpt.tcgcsv.com/-XD7,2026-06-26T04:11:10.343,1,P,Legendary Creature — Human Soldier Hero,"Vigilance
+<br>Whenever a creature you control becomes tapped during your turn, if it’s the first time that creature has become tapped this turn, untap it.",12.9,16.6,48.0,13.07,,Foil,3,4,"<em>By dawn’s early light, through the perilous fight, Steve Rogers was still there.</em>",3,
+707945,"Kirk, Enterprising Captain (Extended Art)",Kirk Enterprising Captain Extended Art,https://tcgplayer-cdn.tcgplayer.com/product/707945_200w.jpg,1,72,https://cpt.tcgcsv.com/WbH7,2026-07-24T16:17:56.75,1,P,Legendary Creature — Human Officer,"Menace
+<br>Whenever Kirk attacks while creatures you control have total power 8 or greater, exile the top card of your library. You may play that card this turn.",10.5,14.49,116.45,12.91,,Foil,4,3,"<em>""Risk is our business.""</em>",6,
+709984,Bone Shredder (Graphic Novel Insert),Bone Shredder Graphic Novel Insert,https://tcgplayer-cdn.tcgplayer.com/product/709984_200w.jpg,1,72,https://cpt.tcgcsv.com/J_H7,2026-08-05T13:30:23.207,1,P,Creature — Phyrexian Minion,"Flying
+<br>Echo 2B
+<br>When Bone Shredder enters the battlefield, destroy target nonartifact, nonblack creature.",2.34,5.34,10.66,4.97,,Foil,1,1,,4,
+712837,"Shuri, Wakandan Inventor",Shuri Wakandan Inventor,https://tcgplayer-cdn.tcgplayer.com/product/712837_200w.jpg,1,72,https://cpt.tcgcsv.com/M8K7,2026-08-24T11:07:20.167,1,P,Legendary Creature — Human Artificer Hero,"Artifact spells you cast cost 1 less to cast.<br>
+1, T: Target artifact you control becomes a copy of a second target artifact you control until end of turn, except it isn't legendary. Activate only as a sorcery.",66.99,69.99,148.72,69.76,,Foil,2,1,<em>Shuri enjoys rhythms as complex as her algorithms.</em>,2,
+713784,Dain Ironfoot,Dain Ironfoot,https://tcgplayer-cdn.tcgplayer.com/product/713784_200w.jpg,1,72,https://cpt.tcgcsv.com/JwK7,2026-08-28T12:43:57.473,1,P,Legendary Creature — Dwarf Warrior,"When Dáin enters, create a colorless Equipment artifact token named Axe with ""Equipped creature gets +1/+0"" and equip 2. When you do, attach it to target creature you control.
+<br>Whenever Dáin attacks, each equipped attacking creature gains double strike until end of turn.",0.2,0.55,9.0,0.29,,Foil,1,4,,1,
+716337,"Picard, Steadfast Captain (Extended Art)",Picard Steadfast Captain Extended Art,https://tcgplayer-cdn.tcgplayer.com/product/716337_200w.jpg,1,72,https://cpt.tcgcsv.com/MxL7,2026-09-11T12:34:41.34,1,P,Legendary Creature — Human Officer,"Whenever Picard enters or attacks, put two +1/+1 counters on another target creature you control.",7.99,9.77,18.0,8.34,,Foil,4,4,"<em>""That is what it is to be human: to make yourself more than you are.""</em>",1,
+717030,"Spock, Logical Choice (Extended Art)",Spock Logical Choice Extended Art,https://tcgplayer-cdn.tcgplayer.com/product/717030_200w.jpg,1,72,https://cpt.tcgcsv.com/DQL7,2026-09-14T18:47:02.473,1,M,Legendary Creature — Vulcan Human Scientist,"Vigilance
+<br>T: Draw a card.",5.25,6.93,21.95,6.35,,Foil,3,5,"<em>""In critical moments, men sometimes see exactly what they wish to see.""</em>",4,
+723340,"Borg Queen, Perfection Manifest (Extended Art)",Borg Queen Perfection Manifest Extended Art,https://tcgplayer-cdn.tcgplayer.com/product/723340_200w.jpg,1,72,https://cpt.tcgcsv.com/QlP7,2026-10-13T16:51:04.517,1,P,Legendary Artifact Creature — Borg Noble,"Artifact creatures you control get +2/+0.
+<br>When Borg Queen enters, assimilate target creature card from an opponent's graveyard. <em>(Put it onto the battlefield under your control with a +1/+1 counter. It's a Borg artifact creature and loses all other creature types.)</em>",16.5,23.16,30.0,20.19,,Foil,1,4,"<em>""I am the beginning, the end, the one who is many. I am the Borg.""</em>",5,
+733448,Call of the Ring,Call of the Ring,https://tcgplayer-cdn.tcgplayer.com/product/733448_200w.jpg,1,72,https://cpt.tcgcsv.com/-nT7,2026-11-24T19:32:36.857,1,R,Enchantment,"At the beginning of your upkeep, the Ring tempts you.
+<br>
+Whenever you choose a creature as your Ring-bearer, you may pay 2 life. If you do, draw a card.",0.99,2.18,7.75,1.86,,Foil,,,"<em>""The Ring is mine!""</em>",1,
+736111,Archmage of Runes,Archmage of Runes,https://tcgplayer-cdn.tcgplayer.com/product/736111_200w.jpg,1,72,https://cpt.tcgcsv.com/fsV7,2026-12-01T20:33:31.337,1,P,Creature — Giant wizard,"Instant and sorcery spells you cast cost 1 less to cast.<br>
+Whenever you cast an instant or sorcery spell, draw a card.",3.51,3.91,8.92,3.92,,Foil,3,6,<em>He's so intent on his study that others think him frozen in place.,2,

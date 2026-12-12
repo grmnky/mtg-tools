@@ -1,0 +1,894 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extSubType,extP,extT,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extNumber
+97094,Air Elemental (IE),Air Elemental IE,https://tcgplayer-cdn.tcgplayer.com/product/97094_200w.jpg,1,1527,https://cpt.tcgcsv.com/VRN,2017-04-24T11:04:22.96,1,U,Creature Elemental,4,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying",3.23,3.8,3.99,3.16,,Normal,
+97095,Ancestral Recall (IE),Ancestral Recall IE,https://tcgplayer-cdn.tcgplayer.com/product/97095_200w.jpg,1,1527,https://cpt.tcgcsv.com/WRN,2017-04-14T13:26:03.703,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Draw 3 cards or force opponent to draw 3 cards.",550.0,550.0,550.0,699.99,,Normal,
+97096,Animate Artifact (IE),Animate Artifact IE,https://tcgplayer-cdn.tcgplayer.com/product/97096_200w.jpg,1,1527,https://cpt.tcgcsv.com/XRN,2018-09-05T14:57:53.41,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target artifact is now a creature with both power and toughness equal to its casting cost; target retains all its original abilities as well. This will destroy artifacts with 0 casting cost.",1.23,3.25,13.94,2.38,3.99,Normal,
+97097,Animate Dead (IE),Animate Dead IE,https://tcgplayer-cdn.tcgplayer.com/product/97097_200w.jpg,1,1527,https://cpt.tcgcsv.com/ZRN,2017-04-14T13:53:48.83,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Any creature in either player’s graveyard comes into play on your side with -1 to its original power. If this enchantment is removed, or at end of game, target creature is returned to its owner’s graveyard. Target creature may be killed as normal.",65.0,68.69,70.0,60.03,,Normal,
+97098,Animate Wall (IE),Animate Wall IE,https://tcgplayer-cdn.tcgplayer.com/product/97098_200w.jpg,1,1527,https://cpt.tcgcsv.com/-RN,2017-04-15T02:37:31.343,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target wall can now attack. Target wall’s power and toughness are unchanged, even if its power is 0.",8.49,9.99,47.65,3.67,8.49,Normal,
+97099,Ankh of Mishra (IE),Ankh of Mishra IE,https://tcgplayer-cdn.tcgplayer.com/product/97099_200w.jpg,1,1527,https://cpt.tcgcsv.com/_RN,2017-04-15T02:37:44.27,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Ankh does 2 damage to anyone who puts a new land into play.",25.0,30.0,99.99,16.33,,Normal,
+97100,Armageddon (IE),Armageddon IE,https://tcgplayer-cdn.tcgplayer.com/product/97100_200w.jpg,1,1527,https://cpt.tcgcsv.com/0SN,2017-04-15T02:37:58.773,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All lands in play are destroyed.",50.0,64.5,69.99,15.13,,Normal,
+97101,Aspect of Wolf (IE),Aspect of Wolf IE,https://tcgplayer-cdn.tcgplayer.com/product/97101_200w.jpg,1,1527,https://cpt.tcgcsv.com/2SN,2017-04-15T02:38:12.897,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature’s power and toughness are increased by half the number of forests you have in play, rounding down for power and up for toughness.",5.55,5.84,9.99,5.84,,Normal,
+97102,Bad Moon (IE),Bad Moon IE,https://tcgplayer-cdn.tcgplayer.com/product/97102_200w.jpg,1,1527,https://cpt.tcgcsv.com/3SN,2017-04-15T02:38:26.943,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All black creatures in play gain +1/+1.",21.99,23.84,29.97,,,Normal,
+97103,Badlands (IE),Badlands IE,https://tcgplayer-cdn.tcgplayer.com/product/97103_200w.jpg,1,1527,https://cpt.tcgcsv.com/5SN,2022-10-19T12:45:13.377,1,R,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counts as both mountains and swamp and is affected by spells that affect either. Tap to add either R or B to your mana pool.",349.99,349.99,349.99,297.5,,Normal,
+97104,Balance (IE),Balance IE,https://tcgplayer-cdn.tcgplayer.com/product/97104_200w.jpg,1,1527,https://cpt.tcgcsv.com/6SN,2017-04-15T02:39:59.13,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Whichever player has more lands in play must discard enough lands of his or her choice to equalize the number of lands both players have in play. Cards in hand and creatures in play must be equalized the same way. Creatures lost in this manner may not be regenerated.",48.77,60.0,883.86,,,Normal,
+97105,Basalt Monolith (IE),Basalt Monolith IE,https://tcgplayer-cdn.tcgplayer.com/product/97105_200w.jpg,1,1527,https://cpt.tcgcsv.com/7SN,2017-04-15T02:40:10.14,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add 3 colorless mana to your mana pool. Does not untap as normal during untap phase; spend 3 to untap. Tapping this artifact can be played as an interrupt.",19.99,24.69,69.99,19.99,,Normal,
+97106,Bayou (IE),Bayou IE,https://tcgplayer-cdn.tcgplayer.com/product/97106_200w.jpg,1,1527,https://cpt.tcgcsv.com/8SN,2017-04-15T02:40:22.513,1,R,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counts as both swamp and forest and is affected by spells that affect either. Tap to add either B or G to your mana pool.",260.0,270.0,280.0,,,Normal,
+97107,Benalish Hero (IE),Benalish Hero IE,https://tcgplayer-cdn.tcgplayer.com/product/97107_200w.jpg,1,1527,https://cpt.tcgcsv.com/9SN,2022-09-19T05:31:59.007,1,C,Creature Hero,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Bands",4.7,6.12,62.65,4.72,10.14,Normal,
+97108,Berserk (IE),Berserk IE,https://tcgplayer-cdn.tcgplayer.com/product/97108_200w.jpg,1,1527,https://cpt.tcgcsv.com/bSN,2017-04-17T19:04:54.16,1,U,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Until end of turn, target creature’s current power doubles and it gains trample ability. If it attacks, target creature is destroyed at end of turn. This spell cannot be cast after current turn’s attack is completed.",78.29,85.0,89.99,89.99,89.99,Normal,
+97109,Birds of Paradise (IE),Birds of Paradise IE,https://tcgplayer-cdn.tcgplayer.com/product/97109_200w.jpg,1,1527,https://cpt.tcgcsv.com/cSN,2017-04-17T19:05:12.703,1,R,Creature Mana Birds,0,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying
+<br>Tap to add one mana of any color to your mana pool. This tap may be played as an interrupt.",100.0,147.49,174.99,134.34,,Normal,
+97110,Black Knight (IE),Black Knight IE,https://tcgplayer-cdn.tcgplayer.com/product/97110_200w.jpg,1,1527,https://cpt.tcgcsv.com/dSN,2017-04-17T19:17:11.65,1,U,Creature Knight,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Protection from white, first strike",19.83,21.67,23.83,21.67,,Normal,
+97111,Black Lotus (IE),Black Lotus IE,https://tcgplayer-cdn.tcgplayer.com/product/97111_200w.jpg,1,1527,https://cpt.tcgcsv.com/fSN,2017-04-17T19:19:28.65,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Adds 3 mana of any single color of your choice to your mana pool, then is discarded. Tapping this artifact can be played as an interrupt.",,,,,,,
+97112,Black Vise (IE),Black Vise IE,https://tcgplayer-cdn.tcgplayer.com/product/97112_200w.jpg,1,1527,https://cpt.tcgcsv.com/gSN,2017-04-17T19:20:34.393,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+If opponent has more than four cards in hand during upkeep, black vise does 1 damage to opponent for each card in excess of four.",36.69,60.81,95.48,,,Normal,
+97113,Black Ward (IE),Black Ward IE,https://tcgplayer-cdn.tcgplayer.com/product/97113_200w.jpg,1,1527,https://cpt.tcgcsv.com/hSN,2017-04-17T19:20:47.487,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains protection from black.",4.29,5.98,6.05,4.57,,Normal,
+97114,Blaze of Glory (IE),Blaze of Glory IE,https://tcgplayer-cdn.tcgplayer.com/product/97114_200w.jpg,1,1527,https://cpt.tcgcsv.com/jSN,2017-04-17T19:21:02.03,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target defending creature can and must block all attacking creatures it can legally block. For example, a normal non-flying target defender can and must block all normal non-flying attackers at once, but it cannot block any flying attackers. Controller of target defender may distribute damage among attackers as desired. Play before defense is chosen.",21.26,44.67,64.99,10.94,,Normal,
+97115,Blessing (IE),Blessing IE,https://tcgplayer-cdn.tcgplayer.com/product/97115_200w.jpg,1,1527,https://cpt.tcgcsv.com/kSN,2022-09-19T05:32:13.99,2,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+W: Target creature gains +1/+1 until end of turn.",4.01,7.36,44.51,5.39,7.99,Normal,
+97116,Blue Elemental Blast (IE),Blue Elemental Blast IE,https://tcgplayer-cdn.tcgplayer.com/product/97116_200w.jpg,1,1527,https://cpt.tcgcsv.com/lSN,2017-04-17T19:21:13.587,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counters a red spell being cast or destroys a red card in play.",11.45,15.99,29.99,6.0,,Normal,
+97117,Blue Ward (IE),Blue Ward IE,https://tcgplayer-cdn.tcgplayer.com/product/97117_200w.jpg,1,1527,https://cpt.tcgcsv.com/mSN,2017-04-17T19:21:28.853,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains protection from blue.",4.98,6.13,45.35,3.99,6.13,Normal,
+97118,Bog Wraith (IE),Bog Wraith IE,https://tcgplayer-cdn.tcgplayer.com/product/97118_200w.jpg,1,1527,https://cpt.tcgcsv.com/nSN,2023-07-14T20:46:49.083,1,U,Creature Wraith,3,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Swampwalk",4.28,5.39,14.99,4.24,,Normal,
+97119,Braingeyser (IE),Braingeyser IE,https://tcgplayer-cdn.tcgplayer.com/product/97119_200w.jpg,1,1527,https://cpt.tcgcsv.com/pSN,2017-04-17T19:21:53.867,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Draw X cards or force opponent to draw X cards.",38.69,39.99,149.0,35.6,,Normal,
+97120,Burrowing (IE),Burrowing IE,https://tcgplayer-cdn.tcgplayer.com/product/97120_200w.jpg,1,1527,https://cpt.tcgcsv.com/qSN,2022-07-26T17:01:59.01,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains mountainwalk.",3.93,5.0,20.7,4.99,3.99,Normal,
+97121,Camouflage (IE),Camouflage IE,https://tcgplayer-cdn.tcgplayer.com/product/97121_200w.jpg,1,1527,https://cpt.tcgcsv.com/rSN,2022-09-27T10:29:14.727,1,U,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+You may rearrange your attacking creatures and place them face down, revealing which is which only after defense is chosen. If this results in impossible blocks, such as non-flying creatures blocking flying creatures, illegal blockers cannot block this turn.",7.99,8.72,51.34,8.45,,Normal,
+97122,Castle (IE),Castle IE,https://tcgplayer-cdn.tcgplayer.com/product/97122_200w.jpg,1,1527,https://cpt.tcgcsv.com/sSN,2017-04-17T19:22:35.593,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Your untapped creatures gain +0/+2. Attacking creatures lose this bonus.",1.5,9.99,9.99,1.25,,Normal,
+97123,Celestial Prism (IE),Celestial Prism IE,https://tcgplayer-cdn.tcgplayer.com/product/97123_200w.jpg,1,1527,https://cpt.tcgcsv.com/tSN,2017-04-17T19:22:45.43,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+2: Provides 1 mana of any color. This use can be played as an interrupt.",1.99,2.81,5.05,1.99,,Normal,
+97124,Channel (IE),Channel IE,https://tcgplayer-cdn.tcgplayer.com/product/97124_200w.jpg,1,1527,https://cpt.tcgcsv.com/vSN,2017-04-17T19:24:19.9,1,U,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Until end of turn, you may add colorless mana to your mana pool, at a cost of 1 life each. These additions are played with the speed of an interrupt. Effects that prevent damage may not be used to counter this loss of life.",4.99,13.46,29.99,4.12,13.46,Normal,
+97125,Chaos Orb (IE),Chaos Orb IE,https://tcgplayer-cdn.tcgplayer.com/product/97125_200w.jpg,1,1527,https://cpt.tcgcsv.com/wSN,2017-04-17T19:24:33.383,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Flip Chaos Orb onto the playing area from a height of at least one foot. Chaos Orb must turn completely over at least once or it is discarded with no effect. When Chaos Orb lands, any cards in play that it touches are destroyed, as is Chaos Orb.",475.0,487.5,499.99,,,Normal,
+97126,Chaoslace (IE),Chaoslace IE,https://tcgplayer-cdn.tcgplayer.com/product/97126_200w.jpg,1,1527,https://cpt.tcgcsv.com/xSN,2022-03-22T18:19:59.45,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Changes the color of one card either being played or already in play to red. Cost to cast, tap, maintain, or use a special ability of target card remains entirely unchanged.",2.1,5.47,32.65,2.1,5.99,Normal,
+97127,Circle of Protection: Black (IE),Circle of Protection Black IE,https://tcgplayer-cdn.tcgplayer.com/product/97127_200w.jpg,1,1527,https://cpt.tcgcsv.com/zSN,2017-04-17T19:24:56.473,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Prevents all damage against you from one black source. If a source does damage to you more than once in a turn, you must pay 1 mana each time you want to prevent the damage.",2.0,3.19,4.99,3.19,,Normal,
+97128,Circle of Protection: Blue (IE),Circle of Protection Blue IE,https://tcgplayer-cdn.tcgplayer.com/product/97128_200w.jpg,1,1527,https://cpt.tcgcsv.com/BSN,2023-10-29T03:48:39.097,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Prevents all damage against you from one blue source. If a source does damage to you more than once in a turn, you must pay 1 mana each time you want to prevent the damage.",2.0,4.98,7.9,2.0,,Normal,
+97129,Circle of Protection: Green (IE),Circle of Protection Green IE,https://tcgplayer-cdn.tcgplayer.com/product/97129_200w.jpg,1,1527,https://cpt.tcgcsv.com/CSN,2023-12-24T06:16:06.813,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Prevents all damage against you from one green source. If a source does damage to you more than once in a turn, you must pay 1 mana each time you want to prevent the damage.",4.69,5.0,20.7,4.99,4.99,Normal,
+97130,Circle of Protection: Red (IE),Circle of Protection Red IE,https://tcgplayer-cdn.tcgplayer.com/product/97130_200w.jpg,1,1527,https://cpt.tcgcsv.com/DSN,2017-04-21T18:15:45.03,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Prevents all damage against you from one red source. If a source does damage to you more than once in a turn, you must pay 1 mana each time you want to prevent the damage.",2.62,3.5,18.61,2.62,3.16,Normal,
+97131,Circle of Protection: White (IE),Circle of Protection White IE,https://tcgplayer-cdn.tcgplayer.com/product/97131_200w.jpg,1,1527,https://cpt.tcgcsv.com/FSN,2017-04-21T18:15:55.337,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Prevents all damage against you from one white source. If a source does damage to you more than once in a turn, you must pay 1 mana each time you want to prevent the damage.",4.0,4.5,7.67,3.84,,Normal,
+97132,Clockwork Beast (IE),Clockwork Beast IE,https://tcgplayer-cdn.tcgplayer.com/product/97132_200w.jpg,1,1527,https://cpt.tcgcsv.com/GSN,2017-04-21T18:16:07.393,1,R,Artifact Creature,0,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Put seven +1/+0 counters on Beast. After Beast attacks or blocks a creature, discard a counter. During the untap phase, controller may buy back lost counters for 1 mana per counter instead of tapping Beast; this taps Beast if it wasn’t tapped already.",5.63,5.99,30.39,5.99,5.63,Normal,
+97133,Clone (IE),Clone IE,https://tcgplayer-cdn.tcgplayer.com/product/97133_200w.jpg,1,1527,https://cpt.tcgcsv.com/HSN,2017-11-28T11:43:59.49,1,U,Summon Clone,*,*,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Upon summoning, Clone acquires all characteristics, including color, of any one creature in play on either side; any creature enchantments on original creature are not copied. Clone retains these characteristics even after original creature is destroyed. Clone cannot be played if there are no creatures in play.",8.6,13.7,78.07,,13.99,Normal,
+97134,Cockatrice (IE),Cockatrice IE,https://tcgplayer-cdn.tcgplayer.com/product/97134_200w.jpg,1,1527,https://cpt.tcgcsv.com/JSN,2017-04-21T18:16:34.907,1,R,Creature Cockatrice,2,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying
+<br>Any non-wall creature blocking Cockatrice is destroyed, as is any creature blocked by Cockatrice. Creatures destroyed in this way deal their damage before dying.",8.01,9.99,56.65,,9.99,Normal,
+97135,Consecrate Land (IE),Consecrate Land IE,https://tcgplayer-cdn.tcgplayer.com/product/97135_200w.jpg,1,1527,https://cpt.tcgcsv.com/KSN,2017-04-21T18:16:45.83,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All enchantments on target land are destroyed. Land cannot be destroyed or further enchanted until Consecrate Land has been destroyed.",2.96,7.58,999.99,2.99,94.12,Normal,
+97136,Conservator (IE),Conservator IE,https://tcgplayer-cdn.tcgplayer.com/product/97136_200w.jpg,1,1527,https://cpt.tcgcsv.com/LSN,2023-12-24T06:15:56.867,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+3: Prevent the loss of up to 2 life.",2.2,3.79,22.45,2.19,3.79,Normal,
+97137,Contract from Below (IE),Contract from Below IE,https://tcgplayer-cdn.tcgplayer.com/product/97137_200w.jpg,1,1527,https://cpt.tcgcsv.com/MSN,2022-05-01T04:39:48.507,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Discard your current hand and draw eight new cards, adding the first drawn to your ante. Remove this card from your deck before playing if you are not playing for ante.",39.56,99.99,527.8,22.12,39.56,Normal,
+97138,Control Magic (IE),Control Magic IE,https://tcgplayer-cdn.tcgplayer.com/product/97138_200w.jpg,1,1527,https://cpt.tcgcsv.com/NSN,2017-04-21T18:17:25.487,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+You control target creature until enchantment is discarded or game ends. You can’t tap target creature this turn, but if it was already tapped it stays tapped until you can untap it. If destroyed, target creature is put in its owner’s graveyard.",9.34,12.45,18.7,6.35,,Normal,
+97139,Conversion (IE),Conversion IE,https://tcgplayer-cdn.tcgplayer.com/product/97139_200w.jpg,1,1527,https://cpt.tcgcsv.com/PSN,2021-03-02T20:40:57.187,1,U,Enchantment,,,(not tournament legal)<br/>All mountains are considered plains while Conversion is in play. Pay WW during upkeep or Conversion is discarded.,3.99,5.52,24.99,3.19,,Normal,
+97140,Copper Tablet (IE),Copper Tablet IE,https://tcgplayer-cdn.tcgplayer.com/product/97140_200w.jpg,1,1527,https://cpt.tcgcsv.com/QSN,2024-07-26T19:29:13.243,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Copper Tablet does 1 damage to each player during his or her upkeep.",49.99,64.58,249.96,,249.96,Normal,
+97141,Copy Artifact (IE),Copy Artifact IE,https://tcgplayer-cdn.tcgplayer.com/product/97141_200w.jpg,1,1527,https://cpt.tcgcsv.com/RSN,2024-07-26T19:29:13.29,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Select any artifact in play. This enchantment acts as a duplicate of that artifact; enchantment copy is affected by cards that affect either enchantments or artifacts. Enchantment copy remains even if original artifact is destroyed.",85.0,124.0,259.99,47.97,,Normal,
+97142,Counterspell (IE),Counterspell IE,https://tcgplayer-cdn.tcgplayer.com/product/97142_200w.jpg,1,1527,https://cpt.tcgcsv.com/SSN,2017-04-21T18:18:15.19,1,U,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counters target spell as it is being cast.",65.0,249.98,999.99,61.0,249.98,Normal,
+97143,Craw Wurm (IE),Craw Wurm IE,https://tcgplayer-cdn.tcgplayer.com/product/97143_200w.jpg,1,1527,https://cpt.tcgcsv.com/TSN,2025-12-11T21:01:09.75,1,C,Creature Wurm,6,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",45.93,68.49,80.5,20.0,,Normal,
+97144,Creature Bond (IE),Creature Bond IE,https://tcgplayer-cdn.tcgplayer.com/product/97144_200w.jpg,1,1527,https://cpt.tcgcsv.com/VSN,2017-04-21T18:18:41.297,1,C,Enchantment,,,"(not tourna<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+If target creature is destroyed, Creature Bond does an amount of damage equal to creature’s toughness to creature’s controller.",10.0,10.0,10.0,4.5,,Normal,
+97146,Crystal Rod (IE),Crystal Rod IE,https://tcgplayer-cdn.tcgplayer.com/product/97146_200w.jpg,1,1527,https://cpt.tcgcsv.com/XSN,2017-04-21T18:19:11.733,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Any blue spell cast by any player gives you 1 life.",2.39,3.36,5.0,1.44,,Normal,
+97147,Cursed Land (IE),Cursed Land IE,https://tcgplayer-cdn.tcgplayer.com/product/97147_200w.jpg,1,1527,https://cpt.tcgcsv.com/ZSN,2017-04-21T18:19:22.16,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Cursed Land does 1 damage to target land’s controller during each upkeep.",2.79,3.42,16.4,2.1,5.02,Normal,
+97148,Cyclopean Tomb (IE),Cyclopean Tomb IE,https://tcgplayer-cdn.tcgplayer.com/product/97148_200w.jpg,1,1527,https://cpt.tcgcsv.com/-SN,2017-04-21T18:19:34.44,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+2: Turn any one non-swamp land into swamp during upkeep. Mark the changed lands with tokens. If Cyclopean Tomb is destroyed, remove one token of your choice each upkeep, returning that land to its original nature.",28.0,79.99,80.69,,,Normal,
+97149,Dark Ritual (IE),Dark Ritual IE,https://tcgplayer-cdn.tcgplayer.com/product/97149_200w.jpg,1,1527,https://cpt.tcgcsv.com/_SN,2017-04-21T18:19:48.6,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Add 3 black mana to your mana pool.",46.99,49.99,91.31,49.99,,Normal,
+97150,Darkpact (IE),Darkpact IE,https://tcgplayer-cdn.tcgplayer.com/product/97150_200w.jpg,1,1527,https://cpt.tcgcsv.com/0TN,2017-04-21T18:20:01.643,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Without looking at it first, swap top card of your library with either card of the ante; this swap is permanent. You must have a card in your library to cast this spell. Remove this card from your deck before playing if you are not playing for ante.",23.99,25.67,141.46,7.0,,Normal,
+97151,Death Ward (IE),Death Ward IE,https://tcgplayer-cdn.tcgplayer.com/product/97151_200w.jpg,1,1527,https://cpt.tcgcsv.com/2TN,2017-04-21T18:20:12.3,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Regenerates target creature.",0.73,2.99,16.52,2.99,2.81,Normal,
+97152,Deathgrip (IE),Deathgrip IE,https://tcgplayer-cdn.tcgplayer.com/product/97152_200w.jpg,1,1527,https://cpt.tcgcsv.com/3TN,2017-04-21T18:20:23.493,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+BB: Destroy a green spell as it is being cast. This action may be played as an interrupt, and does not affect green cards already in play.",2.99,3.71,6.89,3.09,,Normal,
+97153,Deathlace (IE),Deathlace IE,https://tcgplayer-cdn.tcgplayer.com/product/97153_200w.jpg,1,1527,https://cpt.tcgcsv.com/5TN,2017-04-21T18:20:35.74,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Changes the color of one card either being played or already in play to black. Cost to cast, tap, maintain, or use a special ability of target card remains entirely unchanged.",5.82,6.19,27.82,6.19,6.19,Normal,
+97154,Demonic Attorney (IE),Demonic Attorney IE,https://tcgplayer-cdn.tcgplayer.com/product/97154_200w.jpg,1,1527,https://cpt.tcgcsv.com/6TN,2017-04-21T18:20:46.693,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+If opponent doesn’t concede the game immediately, each player must ante an additional card from the top of his or her library. Remove this card from your deck before playing if you are not playing for ante.",13.36,17.93,199.69,13.49,13.36,Normal,
+97155,Demonic Hordes (IE),Demonic Hordes IE,https://tcgplayer-cdn.tcgplayer.com/product/97155_200w.jpg,1,1527,https://cpt.tcgcsv.com/7TN,2023-09-08T18:50:09.393,1,R,Creature Demons,5,5,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to destroy 1 land. Pay BBB during upkeep or the Hordes become tapped and you lose a land of opponent’s choice.",12.08,26.42,96.95,5.87,28.69,Normal,
+97156,Demonic Tutor (IE),Demonic Tutor IE,https://tcgplayer-cdn.tcgplayer.com/product/97156_200w.jpg,1,1527,https://cpt.tcgcsv.com/8TN,2017-04-21T18:21:24.477,1,U,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+You may search your library for one card and take it into your hand. Reshuffle your library afterwards.",79.69,82.08,199.99,83.8,,Normal,
+97157,Dingus Egg (IE),Dingus Egg IE,https://tcgplayer-cdn.tcgplayer.com/product/97157_200w.jpg,1,1527,https://cpt.tcgcsv.com/9TN,2017-04-21T18:21:35.697,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Whenever anyone loses a land, Egg does 2 damage to that player for each land lost.",6.38,10.99,12.69,6.38,,Normal,
+97158,Disenchant (IE),Disenchant IE,https://tcgplayer-cdn.tcgplayer.com/product/97158_200w.jpg,1,1527,https://cpt.tcgcsv.com/bTN,2017-04-21T18:21:47.97,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target enchantment or artifact must be discarded.",11.87,14.13,81.49,9.98,12.93,Normal,
+97159,Disintegrate (IE),Disintegrate IE,https://tcgplayer-cdn.tcgplayer.com/product/97159_200w.jpg,1,1527,https://cpt.tcgcsv.com/cTN,2017-04-21T18:21:59.853,1,C,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Disintegrate does X damage to one target. If target dies this turn, it is removed from game entirely and cannot be regenerated. Return target to its owner’s deck only when game is over.",5.56,14.99,53.9,14.99,5.56,Normal,
+97160,Disrupting Scepter (IE),Disrupting Scepter IE,https://tcgplayer-cdn.tcgplayer.com/product/97160_200w.jpg,1,1527,https://cpt.tcgcsv.com/dTN,2017-04-21T18:22:11.48,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+3: Opponent must discard one card of his or her choice. Can only be used during your turn.",13.49,17.49,92.71,,13.49,Normal,
+97161,Dragon Whelp (IE),Dragon Whelp IE,https://tcgplayer-cdn.tcgplayer.com/product/97161_200w.jpg,1,1527,https://cpt.tcgcsv.com/fTN,2022-06-17T07:28:28.063,1,U,Creature Dragon,2,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying
+<br>R: +1/+0 until end of turn; if more than RRR is spent in this way, Dragon Whelp is destroyed at end of turn.",9.98,11.89,56.54,10.0,11.89,Normal,
+97162,Drain Life (IE),Drain Life IE,https://tcgplayer-cdn.tcgplayer.com/product/97162_200w.jpg,1,1527,https://cpt.tcgcsv.com/gTN,2017-04-21T18:22:48.007,1,C,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Drain Life does 1 damage to a single target for each B spent in addition to the casting cost. Caster gains 1 life for each damage inflicted. If you drain life from a creature, you cannot gain more life than the creature’s toughness.",7.76,9.89,50.11,7.84,8.99,Normal,
+97163,Drain Power (IE),Drain Power IE,https://tcgplayer-cdn.tcgplayer.com/product/97163_200w.jpg,1,1527,https://cpt.tcgcsv.com/hTN,2021-09-30T21:48:33.28,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap all opponent’s land, taking all this mana and all mana in opponent’s mana pool into your mana pool. You can’t tap fewer than all opponent’s lands.",22.56,28.98,29.99,10.0,,Normal,
+97164,Drudge Skeletons (IE),Drudge Skeletons IE,https://tcgplayer-cdn.tcgplayer.com/product/97164_200w.jpg,1,1527,https://cpt.tcgcsv.com/jTN,2017-04-21T18:23:11.297,1,C,Creature Skeletons,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+B: Regenerates",7.99,17.49,96.95,15.67,,Normal,
+97165,Dwarven Demolition Team (IE),Dwarven Demolition Team IE,https://tcgplayer-cdn.tcgplayer.com/product/97165_200w.jpg,1,1527,https://cpt.tcgcsv.com/kTN,2017-04-21T18:23:30.84,1,U,Creature Dwarves,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to destroy a wall.",5.0,9.99,56.65,2.0,9.99,Normal,
+97166,Dwarven Warriors (IE),Dwarven Warriors IE,https://tcgplayer-cdn.tcgplayer.com/product/97166_200w.jpg,1,1527,https://cpt.tcgcsv.com/lTN,2017-04-21T18:23:40.977,1,C,Creature Dwarves,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to make a creature of power no greater than 2 unblockable until end of turn. Other cards may later be used to increase target creature’s power beyond 2 after defense is chosen.",3.06,5.0,16.44,1.2,4.99,Normal,
+97167,Earth Elemental (IE),Earth Elemental IE,https://tcgplayer-cdn.tcgplayer.com/product/97167_200w.jpg,1,1527,https://cpt.tcgcsv.com/mTN,2015-04-15T14:09:04.21,1,U,Creature Elemental,4,5,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",2.99,3.92,5.87,2.65,,Normal,
+97168,Earthbind (IE),Earthbind IE,https://tcgplayer-cdn.tcgplayer.com/product/97168_200w.jpg,1,1527,https://cpt.tcgcsv.com/nTN,2017-04-21T18:23:50.42,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Earthbind does 2 damage to target flying creature, which also loses flying ability.",40.0,180.88,197.92,,,Normal,
+97169,Earthquake (IE),Earthquake IE,https://tcgplayer-cdn.tcgplayer.com/product/97169_200w.jpg,1,1527,https://cpt.tcgcsv.com/pTN,2017-04-21T18:24:01.793,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Does X damage to each player and each non-flying creature in play.",19.63,26.48,131.42,19.83,131.39,Normal,
+97170,Elvish Archers (IE),Elvish Archers IE,https://tcgplayer-cdn.tcgplayer.com/product/97170_200w.jpg,1,1527,https://cpt.tcgcsv.com/qTN,2017-04-21T18:24:12.187,1,R,Creature Elves,2,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+First strike",9.99,17.84,90.97,6.81,13.76,Normal,
+97171,Evil Presence (IE),Evil Presence IE,https://tcgplayer-cdn.tcgplayer.com/product/97171_200w.jpg,1,1527,https://cpt.tcgcsv.com/rTN,2017-04-21T18:24:26.067,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target land is now a swamp.",7.99,8.48,38.59,1.94,8.01,Normal,
+97172,False Orders (IE),False Orders IE,https://tcgplayer-cdn.tcgplayer.com/product/97172_200w.jpg,1,1527,https://cpt.tcgcsv.com/sTN,2017-04-21T18:24:36.17,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+You decide whether and how one defending creature blocks, though you can’t make a choice the defender couldn’t legally make. Play after defender has chosen defense but before damage is dealt.",5.02,5.29,22.44,5.29,5.29,Normal,
+97173,Farmstead (IE),Farmstead IE,https://tcgplayer-cdn.tcgplayer.com/product/97173_200w.jpg,1,1527,https://cpt.tcgcsv.com/tTN,2017-04-21T18:24:49.493,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target land’s controller gains 1 life each upkeep if WW is spent. Target land still generates mana as usual.",4.89,6.19,27.91,3.3,4.89,Normal,
+97174,Fastbond (IE),Fastbond IE,https://tcgplayer-cdn.tcgplayer.com/product/97174_200w.jpg,1,1527,https://cpt.tcgcsv.com/vTN,2022-08-29T14:20:07.62,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+You may put as many lands into play as you want each turn. Fastbond does 1 damage to you for every land beyond the first that you play in a single turn.",75.0,98.53,463.25,31.46,98.53,Normal,
+97175,Fear (IE),Fear IE,https://tcgplayer-cdn.tcgplayer.com/product/97175_200w.jpg,1,1527,https://cpt.tcgcsv.com/wTN,2017-04-21T18:25:09.09,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature cannot be blocked by any creatures other than artifact creatures and black creatures.",1.32,5.39,9.99,1.32,,Normal,
+97176,Feedback (IE),Feedback IE,https://tcgplayer-cdn.tcgplayer.com/product/97176_200w.jpg,1,1527,https://cpt.tcgcsv.com/xTN,2017-04-21T18:25:21.027,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Feedback does 1 damage to controller of target enchantment during each upkeep.",1.75,3.24,23.58,0.77,2.31,Normal,
+97177,Fire Elemental (IE),Fire Elemental IE,https://tcgplayer-cdn.tcgplayer.com/product/97177_200w.jpg,1,1527,https://cpt.tcgcsv.com/zTN,2023-08-23T09:59:29.64,1,U,Creature Elemental,5,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",4.99,5.49,5.49,5.49,,Normal,
+97178,Fireball (IE),Fireball IE,https://tcgplayer-cdn.tcgplayer.com/product/97178_200w.jpg,1,1527,https://cpt.tcgcsv.com/BTN,2017-04-21T18:26:35.98,1,C,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Fireball does X damage total, divided evenly (round down) among any number of targets. Pay 1 extra mana for each target beyond the first.",19.14,49.99,88.1,14.22,,Normal,
+97179,Firebreathing (IE),Firebreathing IE,https://tcgplayer-cdn.tcgplayer.com/product/97179_200w.jpg,1,1527,https://cpt.tcgcsv.com/CTN,2017-04-21T18:26:46.307,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+R: +1/+0",6.83,19.49,96.95,4.77,19.49,Normal,
+97180,Flashfires (IE),Flashfires IE,https://tcgplayer-cdn.tcgplayer.com/product/97180_200w.jpg,1,1527,https://cpt.tcgcsv.com/DTN,2017-04-21T18:26:55.637,1,U,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All plains in play are destroyed.",4.94,6.99,22.05,2.4,4.94,Normal,
+97181,Flight (IE),Flight IE,https://tcgplayer-cdn.tcgplayer.com/product/97181_200w.jpg,1,1527,https://cpt.tcgcsv.com/FTN,2017-04-21T18:27:09.87,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature is now a flying creature.",3.99,5.02,29.99,3.14,4.13,Normal,
+97182,Fog (IE),Fog IE,https://tcgplayer-cdn.tcgplayer.com/product/97182_200w.jpg,1,1527,https://cpt.tcgcsv.com/GTN,2023-06-30T11:49:12.507,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Creatures attack and block as normal, but none deal any damage. All attacking creatures are still tapped. Play any time before attack damage is dealt.",2.99,7.95,8.89,2.3,,Normal,
+97183,Force of Nature (IE),Force of Nature IE,https://tcgplayer-cdn.tcgplayer.com/product/97183_200w.jpg,1,1527,https://cpt.tcgcsv.com/HTN,2017-04-21T18:27:36.8,1,R,Creature Elemental,8,8,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Trample
+<br>You must pay GGGG during upkeep or Force of Nature does 8 damage to you. You may still attack with Force of Nature even if you failed to pay the upkeep.",25.52,37.98,66.99,,35.95,Normal,
+97184,Forcefield (IE),Forcefield IE,https://tcgplayer-cdn.tcgplayer.com/product/97184_200w.jpg,1,1527,https://cpt.tcgcsv.com/JTN,2017-04-21T18:27:47.403,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Lose only 1 life to an unblocked creature.",85.0,143.0,459.12,78.29,106.25,Normal,
+97185,Fork (IE),Fork IE,https://tcgplayer-cdn.tcgplayer.com/product/97185_200w.jpg,1,1527,https://cpt.tcgcsv.com/KTN,2017-04-21T18:27:57.347,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Any sorcery or instant spell just cast is doubled. Treat Fork as an exact copy of target spell except that Fork remains red. Copy and original may have different targets.",57.99,73.68,198.87,,,Normal,
+97186,Frozen Shade (IE),Frozen Shade IE,https://tcgplayer-cdn.tcgplayer.com/product/97186_200w.jpg,1,1527,https://cpt.tcgcsv.com/LTN,2017-04-21T18:28:08.803,1,C,Creature Shade,0,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+B: +1/+1",2.81,2.99,5.11,2.4,,Normal,
+97187,Fungusaur (IE),Fungusaur IE,https://tcgplayer-cdn.tcgplayer.com/product/97187_200w.jpg,1,1527,https://cpt.tcgcsv.com/MTN,2017-04-21T18:28:27.92,1,R,Creature Fungusaur,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Each time Fungusaur is damaged but not destroyed, put a +1/+1 counter on it.",7.49,10.48,13.47,6.4,,Normal,
+97188,Gaea's Liege (IE),Gaeas Liege IE,https://tcgplayer-cdn.tcgplayer.com/product/97188_200w.jpg,1,1527,https://cpt.tcgcsv.com/NTN,2020-01-12T10:39:53.317,1,R,Summon Gaea’s Liege,*,*,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+When defending, Gaea’s Liege has power and toughness equal to the number of forests you have in play; when it’s attacking, they are equal to the number of forests opponent has in play. Tap to turn any one land into a forest until Gaea’s Liege leaves play. Mark changed lands with counters, removing the counters when Gaea’s Liege leaves play.",8.53,9.99,71.67,9.69,8.53,Normal,
+97189,Gauntlet of Might (IE),Gauntlet of Might IE,https://tcgplayer-cdn.tcgplayer.com/product/97189_200w.jpg,1,1527,https://cpt.tcgcsv.com/PTN,2017-04-21T18:28:52.12,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All red creatures gain +1/+1 and all mountains provide an extra red mana when tapped.",220.0,380.0,459.69,,,Normal,
+97190,Giant Growth (IE),Giant Growth IE,https://tcgplayer-cdn.tcgplayer.com/product/97190_200w.jpg,1,1527,https://cpt.tcgcsv.com/QTN,2017-04-21T18:29:10.48,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains +3/+3 until end of turn.",5.36,8.99,14.99,8.15,,Normal,
+97191,Giant Spider (IE),Giant Spider IE,https://tcgplayer-cdn.tcgplayer.com/product/97191_200w.jpg,1,1527,https://cpt.tcgcsv.com/RTN,2017-04-21T18:29:20.83,1,C,Creature Spider,2,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Does not fly, but can block flying creatures.",4.04,6.73,29.77,5.91,5.89,Normal,
+97192,Glasses of Urza (IE),Glasses of Urza IE,https://tcgplayer-cdn.tcgplayer.com/product/97192_200w.jpg,1,1527,https://cpt.tcgcsv.com/STN,2023-04-17T07:35:59.17,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+You may look at opponent’s hand.",3.81,138.32,2673.26,3.81,39.99,Normal,
+97193,Gloom (IE),Gloom IE,https://tcgplayer-cdn.tcgplayer.com/product/97193_200w.jpg,1,1527,https://cpt.tcgcsv.com/TTN,2017-04-21T18:29:48.947,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+White spells cost 3 more mana to cast. Circles of Protection cost 3 more mana to use.",14.74,20.64,20.64,14.99,20.64,Normal,
+97194,Goblin Balloon Brigade (IE),Goblin Balloon Brigade IE,https://tcgplayer-cdn.tcgplayer.com/product/97194_200w.jpg,1,1527,https://cpt.tcgcsv.com/VTN,2017-04-21T18:29:59.203,1,U,Creature Goblins,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+R: Goblins gain flying ability until end of turn. Controller may not choose to make Goblins fly after they have been blocked.",10.99,13.39,15.76,,,Normal,
+97195,Goblin King (IE),Goblin King IE,https://tcgplayer-cdn.tcgplayer.com/product/97195_200w.jpg,1,1527,https://cpt.tcgcsv.com/WTN,2017-04-21T18:30:12.393,1,R,Creature Lord,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Goblins in play gain mountainwalk and +1/+1 while this card remains in play.",35.0,70.74,199.69,,,Normal,
+97196,Granite Gargoyle (IE),Granite Gargoyle IE,https://tcgplayer-cdn.tcgplayer.com/product/97196_200w.jpg,1,1527,https://cpt.tcgcsv.com/XTN,2017-04-21T18:31:43.42,1,R,Creature Gargoyle,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying; R: +0/+1 until end of turn.",12.68,13.49,30.69,13.49,,Normal,
+97197,Gray Ogre (IE),Gray Ogre IE,https://tcgplayer-cdn.tcgplayer.com/product/97197_200w.jpg,1,1527,https://cpt.tcgcsv.com/ZTN,2017-04-21T18:31:53.963,1,C,Creature Ogre,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",1.99,5.0,38.83,1.55,5.02,Normal,
+97198,Green Ward (IE),Green Ward IE,https://tcgplayer-cdn.tcgplayer.com/product/97198_200w.jpg,1,1527,https://cpt.tcgcsv.com/-TN,2017-04-21T18:32:03.543,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains protection from green.",2.35,2.99,17.59,2.69,2.99,Normal,
+97199,Grizzly Bears (IE),Grizzly Bears IE,https://tcgplayer-cdn.tcgplayer.com/product/97199_200w.jpg,1,1527,https://cpt.tcgcsv.com/_TN,2017-04-21T18:32:13.61,1,C,Creature Bears,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",2.97,8.95,96.92,2.99,2.97,Normal,
+97200,Guardian Angel (IE),Guardian Angel IE,https://tcgplayer-cdn.tcgplayer.com/product/97200_200w.jpg,1,1527,https://cpt.tcgcsv.com/0VN,2017-04-21T18:32:22.89,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Prevents X damage from being dealt to any one target. Any further damage to the same target this turn can be canceled by spending 1 mana per point of damage to be canceled.",2.45,3.56,10.46,2.45,,Normal,
+97201,Healing Salve (IE),Healing Salve IE,https://tcgplayer-cdn.tcgplayer.com/product/97201_200w.jpg,1,1527,https://cpt.tcgcsv.com/2VN,2017-04-21T18:32:41.22,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Gain 3 life, or prevent up to 3 damage from being dealt to a single target.",2.5,2.99,17.59,2.99,2.99,Normal,
+97202,Helm of Chatzuk (IE),Helm of Chatzuk IE,https://tcgplayer-cdn.tcgplayer.com/product/97202_200w.jpg,1,1527,https://cpt.tcgcsv.com/3VN,2017-04-21T18:32:53.263,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: You may give one creature the ability to band until end of turn.",6.3,6.65,7.0,4.46,,Normal,
+97203,Hill Giant (IE),Hill Giant IE,https://tcgplayer-cdn.tcgplayer.com/product/97203_200w.jpg,1,1527,https://cpt.tcgcsv.com/5VN,2017-04-21T18:33:03.52,1,C,Creature Giant,3,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",2.43,3.06,3.68,3.68,,Normal,
+97204,Holy Armor (IE),Holy Armor IE,https://tcgplayer-cdn.tcgplayer.com/product/97204_200w.jpg,1,1527,https://cpt.tcgcsv.com/6VN,2024-02-11T06:22:33.683,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains +0/+2. W: Target creature gets extra +0/+1 until end of turn.",2.19,5.63,22.33,0.98,5.79,Normal,
+97205,Holy Strength (IE),Holy Strength IE,https://tcgplayer-cdn.tcgplayer.com/product/97205_200w.jpg,1,1527,https://cpt.tcgcsv.com/7VN,2017-04-21T18:33:39.96,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains +1/+2.",3.0,3.99,18.85,3.0,3.19,Normal,
+97206,Howl from Beyond (IE),Howl from Beyond IE,https://tcgplayer-cdn.tcgplayer.com/product/97206_200w.jpg,1,1527,https://cpt.tcgcsv.com/8VN,2023-12-10T06:46:41.303,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains +X/+0 until end of turn.",2.12,4.17,9.99,2.23,2.48,Normal,
+97207,Howling Mine (IE),Howling Mine IE,https://tcgplayer-cdn.tcgplayer.com/product/97207_200w.jpg,1,1527,https://cpt.tcgcsv.com/9VN,2017-04-21T18:34:02.547,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Each player draws one extra card each turn during his or her draw phase.",40.0,54.97,269.69,49.64,,Normal,
+97208,Hurloon Minotaur (IE),Hurloon Minotaur IE,https://tcgplayer-cdn.tcgplayer.com/product/97208_200w.jpg,1,1527,https://cpt.tcgcsv.com/bVN,2017-04-21T18:34:13.233,1,C,Creature Minotaur,2,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",6.99,7.99,16.62,7.99,,Normal,
+97209,Hurricane (IE),Hurricane IE,https://tcgplayer-cdn.tcgplayer.com/product/97209_200w.jpg,1,1527,https://cpt.tcgcsv.com/cVN,2017-04-21T18:34:30.597,1,U,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All players and flying creatures suffer X damage.",3.15,3.57,4.99,3.15,,Normal,
+97210,Hypnotic Specter (IE),Hypnotic Specter IE,https://tcgplayer-cdn.tcgplayer.com/product/97210_200w.jpg,1,1527,https://cpt.tcgcsv.com/dVN,2017-04-21T18:34:41.653,1,U,Creature Specter,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying<br>
+An opponent damaged by Specter must discard a card at random from his or her hand. Ignore this effect if opponent has no cards left in hand.",99.99,99.99,99.99,80.0,,Normal,
+97211,Ice Storm (IE),Ice Storm IE,https://tcgplayer-cdn.tcgplayer.com/product/97211_200w.jpg,1,1527,https://cpt.tcgcsv.com/fVN,2020-01-03T19:14:31.55,1,U,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Destroys any one land.",49.99,55.43,99.99,48.97,,Normal,
+97212,Icy Manipulator (IE),Icy Manipulator IE,https://tcgplayer-cdn.tcgplayer.com/product/97212_200w.jpg,1,1527,https://cpt.tcgcsv.com/gVN,2017-04-21T18:35:07.58,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: You may tap any land, creature, or artifact in play on either side. No effects are generated by the target card.",49.0,99.47,145.0,0.5,,Normal,
+97213,Illusionary Mask (IE),Illusionary Mask IE,https://tcgplayer-cdn.tcgplayer.com/product/97213_200w.jpg,1,1527,https://cpt.tcgcsv.com/hVN,2017-04-24T11:04:13.67,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+X: You can summon a creature face down so opponent doesn’t know what it is. The X cost can be any amount of mana, even 0; it serves to hide the true casting cost of the creature, which you still have to spend. As soon as a face-down creature receives damage, deals damage, or is tapped, you must turn it face up.",47.76,117.34,283.27,39.72,64.99,Normal,
+97214,Instill Energy (IE),Instill Energy IE,https://tcgplayer-cdn.tcgplayer.com/product/97214_200w.jpg,1,1527,https://cpt.tcgcsv.com/jVN,2017-04-21T18:35:20.52,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+You may untap target creature both during your untap phase and one additional time during your turn. Target creature may attack the turn it comes into play.",5.9,11.99,11.99,5.0,,Normal,
+97215,Invisibility (IE),Invisibility IE,https://tcgplayer-cdn.tcgplayer.com/product/97215_200w.jpg,1,1527,https://cpt.tcgcsv.com/kVN,2021-10-13T08:23:54.687,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature can be blocked only by walls.",4.99,5.0,5.49,4.99,,Normal,
+97216,Iron Star (IE),Iron Star IE,https://tcgplayer-cdn.tcgplayer.com/product/97216_200w.jpg,1,1527,https://cpt.tcgcsv.com/lVN,2017-04-21T18:35:39.66,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Any red spell cast by any player gives you 1 life.",4.29,5.19,499.0,3.19,4.29,Normal,
+97217,Ironclaw Orcs (IE),Ironclaw Orcs IE,https://tcgplayer-cdn.tcgplayer.com/product/97217_200w.jpg,1,1527,https://cpt.tcgcsv.com/mVN,2017-04-21T18:35:50.28,1,C,Creature Orcs,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Cannot be used to block any creature of power more than 1.",4.77,5.0,20.77,,4.96,Normal,
+97218,Ironroot Treefolk (IE),Ironroot Treefolk IE,https://tcgplayer-cdn.tcgplayer.com/product/97218_200w.jpg,1,1527,https://cpt.tcgcsv.com/nVN,2017-04-21T18:36:06.517,1,C,Creature Treefolk,3,5,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",5.0,5.49,9.99,3.79,,Normal,
+97219,Island Sanctuary (IE),Island Sanctuary IE,https://tcgplayer-cdn.tcgplayer.com/product/97219_200w.jpg,1,1527,https://cpt.tcgcsv.com/pVN,2017-04-21T18:36:29.47,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+You may decline to draw a card from your library during draw phase. In exchange, until start of your next turn the only creatures that may attack you are those that fly or have islandwalk.",20.0,35.36,89835.27,46.99,,Normal,
+97220,Ivory Cup (IE),Ivory Cup IE,https://tcgplayer-cdn.tcgplayer.com/product/97220_200w.jpg,1,1527,https://cpt.tcgcsv.com/qVN,2017-04-21T18:36:41.76,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Any white spell cast by any player gives you 1 life.",3.87,4.68,22.08,2.99,3.99,Normal,
+97221,Jade Monolith (IE),Jade Monolith IE,https://tcgplayer-cdn.tcgplayer.com/product/97221_200w.jpg,1,1527,https://cpt.tcgcsv.com/rVN,2017-04-21T18:36:50.95,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: You may take damage done to any creature on yourself instead, but you must take all of it. Source of damage is unchanged.",2.0,5.37,69.69,2.59,2.59,Normal,
+97222,Jade Statue (IE),Jade Statue IE,https://tcgplayer-cdn.tcgplayer.com/product/97222_200w.jpg,1,1527,https://cpt.tcgcsv.com/sVN,2017-04-21T18:37:21.793,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+2: Jade Statue becomes a creature for the duration of the current attack exchange. Can be a creature only during an attack or defense.",12.0,13.69,13.99,,,Normal,
+97223,Jayemdae Tome (IE),Jayemdae Tome IE,https://tcgplayer-cdn.tcgplayer.com/product/97223_200w.jpg,1,1527,https://cpt.tcgcsv.com/tVN,2017-04-21T18:37:33.72,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+4: You may draw one extra card.",49.99,49.99,99.98,44.34,,Normal,
+97224,Juggernaut (IE),Juggernaut IE,https://tcgplayer-cdn.tcgplayer.com/product/97224_200w.jpg,1,1527,https://cpt.tcgcsv.com/vVN,2017-04-21T18:37:43.997,1,U,Artifact Creature,5,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Must attack each turn if possible. Can’t be blocked by walls.",15.0,19.99,107.74,19.99,19.99,Normal,
+97225,Jump (IE),Jump IE,https://tcgplayer-cdn.tcgplayer.com/product/97225_200w.jpg,1,1527,https://cpt.tcgcsv.com/wVN,2017-04-21T18:37:54.59,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature is a flying creature until end of turn.",0.89,2.89,9.99,0.9,,Normal,
+97226,Karma (IE),Karma IE,https://tcgplayer-cdn.tcgplayer.com/product/97226_200w.jpg,1,1527,https://cpt.tcgcsv.com/xVN,2017-04-21T18:38:09.103,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+For each swamp in play, Karma does 1 damage to the swamp owner during the swamp owner’s upkeep.",4.99,6.19,6.39,4.99,,Normal,
+97227,Keldon Warlord (IE),Keldon Warlord IE,https://tcgplayer-cdn.tcgplayer.com/product/97227_200w.jpg,1,1527,https://cpt.tcgcsv.com/zVN,2021-01-13T16:17:07.163,1,U,Creature Lord,*,*,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+The Xs below are the number of non-wall creatures on your side, including Warlord. Thus if you have 2 other non-wall creatures, Warlord is 3/3. If one of those creatures is killed during the turn, Warlord immediately becomes 2/2.",5.0,9.99,9999.0,0.74,9.99,Normal,
+97228,Kormus Bell (IE),Kormus Bell IE,https://tcgplayer-cdn.tcgplayer.com/product/97228_200w.jpg,1,1527,https://cpt.tcgcsv.com/BVN,2017-04-21T18:38:32.33,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Treat all swamps in play as 1/1 creatures. Now they can be enchanted, killed, and so forth, and they can be tapped either for mana or to attack. Swamps have no color; they are not considered black cards.",9.29,15.99,69.69,8.9,,Normal,
+97229,Kudzu (IE),Kudzu IE,https://tcgplayer-cdn.tcgplayer.com/product/97229_200w.jpg,1,1527,https://cpt.tcgcsv.com/CVN,2017-04-21T18:38:44.44,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+When target land becomes tapped, it is destroyed. Unless that was the last land in play, Kudzu is not discarded; instead, the player whose land it just destroyed may place it on any other land of his or her choice.",100.0,999.99,999.99,8.0,,Normal,
+97230,Lance (IE),Lance IE,https://tcgplayer-cdn.tcgplayer.com/product/97230_200w.jpg,1,1527,https://cpt.tcgcsv.com/DVN,2017-04-21T18:38:55.243,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains first strike.",2.26,5.19,21.91,1.81,5.19,Normal,
+97231,Ley Druid (IE),Ley Druid IE,https://tcgplayer-cdn.tcgplayer.com/product/97231_200w.jpg,1,1527,https://cpt.tcgcsv.com/FVN,2017-04-21T18:39:05.51,1,U,Creature Cleric,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap Druid to untap a land of your choice. This action can be played as an interrupt.",7.09,14.63,107.38,2.87,19.49,Normal,
+97232,Library of Leng (IE),Library of Leng IE,https://tcgplayer-cdn.tcgplayer.com/product/97232_200w.jpg,1,1527,https://cpt.tcgcsv.com/GVN,2017-04-21T18:39:21.453,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+There is no limit to size of your hand. If a card forces you to discard, you may choose to discard to top of your library rather than to graveyard. If discard is random, you may look at card before deciding where to discard it.",14.99,19.99,22.2,,,Normal,
+97233,Lich (IE),Lich IE,https://tcgplayer-cdn.tcgplayer.com/product/97233_200w.jpg,1,1527,https://cpt.tcgcsv.com/HVN,2023-05-25T17:57:25.71,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+You lose all life. If you gain life later in the game, instead draw one card from your library for each life. For each point of damage you suffer, you must destroy one of your cards in play. Creatures destroyed in this way cannot be regenerated. You lose if this enchantment is destroyed or if you suffer a point of damage without sending a card to the graveyard.",60.0,72.98,408.97,,71.99,Normal,
+97234,Lifeforce (IE),Lifeforce IE,https://tcgplayer-cdn.tcgplayer.com/product/97234_200w.jpg,1,1527,https://cpt.tcgcsv.com/JVN,2017-04-21T18:39:44.207,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+GG: Destroy a black spell as it is being cast. This use may be played as an interrupt, and does not affect black cards already in play.",7.04,7.49,41.65,5.59,7.04,Normal,
+97235,Lifelace (IE),Lifelace IE,https://tcgplayer-cdn.tcgplayer.com/product/97235_200w.jpg,1,1527,https://cpt.tcgcsv.com/KVN,2023-03-29T10:30:23.183,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Changes the color of one card either being played or already in play to green. Cost to cast, tap, maintain, or use a special ability of target card remains entirely unchanged.",3.0,5.0,25.37,2.78,,Normal,
+97236,Lifetap (IE),Lifetap IE,https://tcgplayer-cdn.tcgplayer.com/product/97236_200w.jpg,1,1527,https://cpt.tcgcsv.com/LVN,2017-04-21T18:40:11.18,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+You gain 1 life each time any forest of opponent’s becomes tapped.",6.99,80.65,976.76,6.52,13.57,Normal,
+97237,Lightning Bolt (IE),Lightning Bolt IE,https://tcgplayer-cdn.tcgplayer.com/product/97237_200w.jpg,1,1527,https://cpt.tcgcsv.com/MVN,2024-03-15T05:17:36.667,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Lightning Bolt does 3 damage to one target.",65.0,77.0,94.0,,,Normal,
+97238,Living Artifact (IE),Living Artifact IE,https://tcgplayer-cdn.tcgplayer.com/product/97238_200w.jpg,1,1527,https://cpt.tcgcsv.com/NVN,2017-04-21T18:40:56.027,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Put a counter on target artifact for each life you lose. During upkeep you may trade one counter for one life, but you can only trade in one counter each turn.",5.99,8.77,26.71,5.02,5.99,Normal,
+97239,Living Lands (IE),Living Lands IE,https://tcgplayer-cdn.tcgplayer.com/product/97239_200w.jpg,1,1527,https://cpt.tcgcsv.com/PVN,2017-04-21T18:41:14.663,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Treat all forests in play as 1/1 creatures. Now they can be enchanted, killed, and so forth, and they can be tapped either for mana or to attack. The living lands have no color; they are not considered green cards.",7.5,10.79,61.26,10.79,10.79,Normal,
+97240,Living Wall (IE),Living Wall IE,https://tcgplayer-cdn.tcgplayer.com/product/97240_200w.jpg,1,1527,https://cpt.tcgcsv.com/QVN,2017-04-21T18:41:25.92,1,U,Artifact Creature,0,6,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counts as a wall. 1: Regenerates.",5.79,11.19,100.69,5.23,,Normal,
+97241,Llanowar Elves (IE),Llanowar Elves IE,https://tcgplayer-cdn.tcgplayer.com/product/97241_200w.jpg,1,1527,https://cpt.tcgcsv.com/RVN,2017-04-21T18:41:36.277,1,C,Creature Elves,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add 1 green mana to your mana pool. This tap can be played as an interrupt.",27.49,29.0,44.99,20.36,,Normal,
+97242,Lord of Atlantis (IE),Lord of Atlantis IE,https://tcgplayer-cdn.tcgplayer.com/product/97242_200w.jpg,1,1527,https://cpt.tcgcsv.com/SVN,2017-04-21T18:41:57.42,1,R,Creature Lord of Atlantis,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All Merfolk in play gain islandwalk and +1/+1 while this card is in play.",22.12,26.13,47.69,,,Normal,
+97243,Lord of the Pit (IE),Lord of the Pit IE,https://tcgplayer-cdn.tcgplayer.com/product/97243_200w.jpg,1,1527,https://cpt.tcgcsv.com/TVN,2015-04-15T16:27:49,1,R,Creature Demon,7,7,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying, trample
+<br>You must sacrifice one of your own creatures during upkeep or Lord of the Pit does 7 damage to you. You may still attack with Lord of the Pit even if you failed to sacrifice a creature.",14.99,103.99,199.69,12.04,,Normal,
+97244,Lure (IE),Lure IE,https://tcgplayer-cdn.tcgplayer.com/product/97244_200w.jpg,1,1527,https://cpt.tcgcsv.com/VVN,2026-02-13T01:45:14.85,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All creatures able to block target creature must do so. If a creature has the ability to block more than one creature, Lure does not prevent this. If there is more than one attacking creature with Lure, defender may choose which of them each defending creature blocks.",1.99,3.99,3.99,3.99,,Normal,
+97245,Magical Hack (IE),Magical Hack IE,https://tcgplayer-cdn.tcgplayer.com/product/97245_200w.jpg,1,1527,https://cpt.tcgcsv.com/WVN,2017-04-21T18:42:25.343,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Change the text of any card being played or already in play by replacing one basic land type with another. For example, you can change “swampwalk” to “plainswalk.”",10.38,18.79,95.65,,56.79,Normal,
+97246,Mahamoti Djinn (IE),Mahamoti Djinn IE,https://tcgplayer-cdn.tcgplayer.com/product/97246_200w.jpg,1,1527,https://cpt.tcgcsv.com/XVN,2022-05-13T04:47:20.89,1,R,Creature Djinn,5,6,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying",25.0,39.99,478.8,16.04,39.99,Normal,
+97247,Mana Flare (IE),Mana Flare IE,https://tcgplayer-cdn.tcgplayer.com/product/97247_200w.jpg,1,1527,https://cpt.tcgcsv.com/ZVN,2023-09-08T10:48:44.147,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Whenever either player taps land for mana, each land produces 1 extra mana of the appropriate type.",20.0,39.97,43.99,19.97,,Normal,
+97248,Mana Short (IE),Mana Short IE,https://tcgplayer-cdn.tcgplayer.com/product/97248_200w.jpg,1,1527,https://cpt.tcgcsv.com/-VN,2017-04-21T18:43:15.547,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All opponent’s lands are tapped, and opponent’s mana pool is emptied. Opponent takes no damage from unspent mana.",14.99,70.0,74.99,12.0,,Normal,
+97249,Mana Vault (IE),Mana Vault IE,https://tcgplayer-cdn.tcgplayer.com/product/97249_200w.jpg,1,1527,https://cpt.tcgcsv.com/_VN,2017-04-21T18:43:26.303,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add 3 colorless mana to your mana pool. Mana Vault doesn’t untap normally during untap phase; to untap it, you must pay 4 mana. If Mana Vault remains tapped during upkeep it does 1 damage to you. Tapping this artifact can be played as an interrupt.",100.0,199.69,224.99,65.5,224.98,Normal,
+97250,Manabarbs (IE),Manabarbs IE,https://tcgplayer-cdn.tcgplayer.com/product/97250_200w.jpg,1,1527,https://cpt.tcgcsv.com/0WN,2017-04-21T18:43:38.163,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Whenever any land is tapped, Manabarbs does 1 damage to the land’s controller.",7.41,10.18,28.99,,,Normal,
+97251,Meekstone (IE),Meekstone IE,https://tcgplayer-cdn.tcgplayer.com/product/97251_200w.jpg,1,1527,https://cpt.tcgcsv.com/2WN,2023-09-08T21:27:38.423,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Any creature with power greater than 2 may not be untapped as normal during the untap phase.",15.99,25.74,92.65,,15.99,Normal,
+97252,Merfolk of the Pearl Trident (IE),Merfolk of the Pearl Trident IE,https://tcgplayer-cdn.tcgplayer.com/product/97252_200w.jpg,1,1527,https://cpt.tcgcsv.com/3WN,2017-04-21T18:44:14.843,1,C,Creature Merfolk,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",3.92,8.35,29.99,3.96,,Normal,
+97253,Mesa Pegasus (IE),Mesa Pegasus IE,https://tcgplayer-cdn.tcgplayer.com/product/97253_200w.jpg,1,1527,https://cpt.tcgcsv.com/5WN,2025-12-11T21:16:30.307,1,C,Creature Pegasus,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying, bands",6.4,12.36,17.87,5.12,,Normal,
+97254,Mind Twist (IE),Mind Twist IE,https://tcgplayer-cdn.tcgplayer.com/product/97254_200w.jpg,1,1527,https://cpt.tcgcsv.com/6WN,2017-04-21T18:44:36.063,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Opponent must discard X cards at random from hand. If opponent doesn’t have enough cards in hand, entire hand is discarded.",30.0,37.48,199.69,37.49,,Normal,
+97255,Mons's Goblin Raiders (IE),Monss Goblin Raiders IE,https://tcgplayer-cdn.tcgplayer.com/product/97255_200w.jpg,1,1527,https://cpt.tcgcsv.com/7WN,2017-04-21T18:44:52.69,1,C,Creature Goblins,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",5.0,7.21,9.99,7.19,,Normal,
+97256,Mox Emerald (IE),Mox Emerald IE,https://tcgplayer-cdn.tcgplayer.com/product/97256_200w.jpg,1,1527,https://cpt.tcgcsv.com/8WN,2017-04-21T18:45:06.597,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Add 1 green mana to your mana pool. Tapping this artifact can be played as an interrupt.",,,,,,,
+97257,Mox Jet (IE),Mox Jet IE,https://tcgplayer-cdn.tcgplayer.com/product/97257_200w.jpg,1,1527,https://cpt.tcgcsv.com/9WN,2017-04-21T18:45:24.673,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Add 1 black mana to your mana pool. Tapping this artifact can be played as an interrupt.",,,,,,,
+97258,Mox Pearl (IE),Mox Pearl IE,https://tcgplayer-cdn.tcgplayer.com/product/97258_200w.jpg,1,1527,https://cpt.tcgcsv.com/bWN,2017-04-21T18:45:35.077,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Add 1 white mana to your mana pool. Tapping this artifact can be played as an interrupt.",969.1,7190.47,7799.84,,7190.45,Normal,
+97259,Mox Ruby (IE),Mox Ruby IE,https://tcgplayer-cdn.tcgplayer.com/product/97259_200w.jpg,1,1527,https://cpt.tcgcsv.com/cWN,2017-04-21T18:45:46.483,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Add 1 red mana to your mana pool. Tapping this artifact can be played as an interrupt.",,,,,,,
+97260,Mox Sapphire (IE),Mox Sapphire IE,https://tcgplayer-cdn.tcgplayer.com/product/97260_200w.jpg,1,1527,https://cpt.tcgcsv.com/dWN,2017-04-21T18:45:58.213,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Add 1 blue mana to your mana pool. Tapping this artifact can be played as an interrupt.",1130.56,1314.78,1498.99,,,Normal,
+97261,Natural Selection (IE),Natural Selection IE,https://tcgplayer-cdn.tcgplayer.com/product/97261_200w.jpg,1,1527,https://cpt.tcgcsv.com/fWN,2018-01-23T18:48:37.057,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Look at top three cards of any player’s library. You may opt to rearrange those three cards or shuffle the entire library.",25.11,32.99,60.69,,,Normal,
+97262,Nether Shadow (IE),Nether Shadow IE,https://tcgplayer-cdn.tcgplayer.com/product/97262_200w.jpg,1,1527,https://cpt.tcgcsv.com/gWN,2017-04-21T18:46:21.22,1,R,Creature Shadow,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+If Shadow is in graveyard with any combination of cards above it that includes at least three creatures, it can be returned to play during upkeep for its normal casting cost. Shadow can attack on same turn summoned or returned to play.",6.48,7.49,9.48,6.55,,Normal,
+97263,Nettling Imp (IE),Nettling Imp IE,https://tcgplayer-cdn.tcgplayer.com/product/97263_200w.jpg,1,1527,https://cpt.tcgcsv.com/hWN,2017-04-21T18:46:30.49,1,U,Creature Imp,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to force a particular one of opponent’s non-wall creatures to attack. If target creature cannot attack, it is destroyed at end of turn. This tap should be played during opponent’s turn, before the attack. May not be used on creatures summoned this turn.",4.49,5.62,6.74,3.35,,Normal,
+97264,Nevinyrral's Disk (IE),Nevinyrrals Disk IE,https://tcgplayer-cdn.tcgplayer.com/product/97264_200w.jpg,1,1527,https://cpt.tcgcsv.com/jWN,2017-04-21T18:46:41.193,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Destroys all creatures, enchantments, and artifacts in play. Disk begins tapped but can be untapped as usual. Disk destroys itself when used.",59.99,70.69,199.69,,,Normal,
+97265,Nightmare (IE),Nightmare IE,https://tcgplayer-cdn.tcgplayer.com/product/97265_200w.jpg,1,1527,https://cpt.tcgcsv.com/kWN,2017-11-28T11:30:33.073,1,R,Summon Nightmare,*,*,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying
+<br>Nightmare’s power and toughness both equal the number of swamps its controller has in play.",13.32,26.43,99.69,10.33,,Normal,
+97266,Northern Paladin (IE),Northern Paladin IE,https://tcgplayer-cdn.tcgplayer.com/product/97266_200w.jpg,1,1527,https://cpt.tcgcsv.com/lWN,2017-04-21T18:47:01.64,1,R,Creature Paladin,3,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+WW and T: Destroys a black card in play. Cannot be used to cancel a black spell as it is being cast.",6.1,7.99,89.69,7.99,,Normal,
+97267,Obsianus Golem (IE),Obsianus Golem IE,https://tcgplayer-cdn.tcgplayer.com/product/97267_200w.jpg,1,1527,https://cpt.tcgcsv.com/mWN,2017-04-21T18:47:12.047,1,U,Artifact Creature,4,6,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",5.0,6.79,96.94,5.0,6.79,Normal,
+97268,Orcish Artillery (IE),Orcish Artillery IE,https://tcgplayer-cdn.tcgplayer.com/product/97268_200w.jpg,1,1527,https://cpt.tcgcsv.com/nWN,2017-04-21T18:47:22.297,1,U,Creature Orcs,1,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to do 2 damage to any target, but you suffer 3 damage as well.",1.99,4.97,9.99,1.49,,Normal,
+97269,Orcish Oriflamme (IE),Orcish Oriflamme IE,https://tcgplayer-cdn.tcgplayer.com/product/97269_200w.jpg,1,1527,https://cpt.tcgcsv.com/pWN,2024-02-22T10:04:15.68,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+When attacking, all of your attacking creatures gain +1/+0.",8.99,16.99,98.65,2.91,16.99,Normal,
+97270,Paralyze (IE),Paralyze IE,https://tcgplayer-cdn.tcgplayer.com/product/97270_200w.jpg,1,1527,https://cpt.tcgcsv.com/qWN,2017-04-21T18:47:51.14,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature is not untapped as normal during untap phase unless 4 mana are spent. Tap target creature when Paralyze is cast.",4.04,6.2,29.65,3.18,6.39,Normal,
+97271,Pearled Unicorn (IE),Pearled Unicorn IE,https://tcgplayer-cdn.tcgplayer.com/product/97271_200w.jpg,1,1527,https://cpt.tcgcsv.com/rWN,2017-04-21T18:48:03.593,1,C,Creature Unicorn,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",3.35,4.09,28.72,1.1,3.35,Normal,
+97272,Personal Incarnation (IE),Personal Incarnation IE,https://tcgplayer-cdn.tcgplayer.com/product/97272_200w.jpg,1,1527,https://cpt.tcgcsv.com/sWN,2017-04-21T18:48:15.667,1,R,Creature Avatar,6,6,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Caster can redirect any or all damage done to Personal Incarnation to self instead. The source of the damage is unchanged. If Personal Incarnation is destroyed, caster loses half his or her remaining life points, rounding up the loss.",6.73,12.36,63.72,6.37,10.79,Normal,
+97273,Pestilence (IE),Pestilence IE,https://tcgplayer-cdn.tcgplayer.com/product/97273_200w.jpg,1,1527,https://cpt.tcgcsv.com/tWN,2017-04-21T18:48:40.33,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+B: Do 1 damage to each creature and to both players. Pestilence must be discarded at end of any turn in which there are no creatures in play at end of turn.",6.49,6.79,35.54,6.49,6.49,Normal,
+97274,Phantasmal Forces (IE),Phantasmal Forces IE,https://tcgplayer-cdn.tcgplayer.com/product/97274_200w.jpg,1,1527,https://cpt.tcgcsv.com/vWN,2017-04-21T18:48:58.97,1,U,Creature Phantasm,4,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying
+<br>Controller must spend U during upkeep to maintain or Phantasmal Forces are destroyed.",2.42,5.69,30.85,2.46,5.02,Normal,
+97275,Phantasmal Terrain (IE),Phantasmal Terrain IE,https://tcgplayer-cdn.tcgplayer.com/product/97275_200w.jpg,1,1527,https://cpt.tcgcsv.com/wWN,2024-07-17T12:10:36.297,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target land changes to any basic land type of caster’s choice. Land type is set when cast and may not be further altered by this enchantment.",2.11,5.98,9.99,3.35,6.89,Normal,
+97276,Phantom Monster (IE),Phantom Monster IE,https://tcgplayer-cdn.tcgplayer.com/product/97276_200w.jpg,1,1527,https://cpt.tcgcsv.com/xWN,2024-10-20T10:08:00.51,1,U,Creature Phantasm,3,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying",1.94,2.68,17.65,1.94,2.37,Normal,
+97277,Pirate Ship (IE),Pirate Ship IE,https://tcgplayer-cdn.tcgplayer.com/product/97277_200w.jpg,1,1527,https://cpt.tcgcsv.com/zWN,2022-06-27T16:23:07.11,1,R,Creature Ship,4,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to do 1 damage to any target. Cannot attack unless opponent has islands in play, though controller may still tap. Pirate Ship is destroyed immediately if at any time controller has no islands in play.",8.09,9.08,976.76,5.28,9.49,Normal,
+97278,Plague Rats (IE),Plague Rats IE,https://tcgplayer-cdn.tcgplayer.com/product/97278_200w.jpg,1,1527,https://cpt.tcgcsv.com/BWN,2017-11-28T11:21:06.15,1,C,Creature — Rats,*/*,*/*,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+The Xs below are the number of Plague Rats in play, counting both sides. Thus if there are 2 Plague Rats in play, each has power and toughness 2/2.",5.28,5.29,17.85,5.29,,Normal,
+97279,Plateau (IE),Plateau IE,https://tcgplayer-cdn.tcgplayer.com/product/97279_200w.jpg,1,1527,https://cpt.tcgcsv.com/CWN,2017-04-21T18:49:56.313,1,R,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counts as both mountains and plains and is affected by spells that affect either. Tap to add either R or W to your mana pool.",264.99,264.99,321.98,262.5,,Normal,
+97280,Power Leak (IE),Power Leak IE,https://tcgplayer-cdn.tcgplayer.com/product/97280_200w.jpg,1,1527,https://cpt.tcgcsv.com/DWN,2017-04-21T18:50:10.31,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target enchantment costs 2 extra mana each turn during upkeep. If target enchantment’s controller cannot or will not pay this extra mana, Power Leak does 1 damage to him or her for each unpaid mana.",2.99,3.14,19.99,2.99,,Normal,
+97281,Power Sink (IE),Power Sink IE,https://tcgplayer-cdn.tcgplayer.com/product/97281_200w.jpg,1,1527,https://cpt.tcgcsv.com/FWN,2019-10-25T14:52:07.93,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target spell is countered unless its caster spends X more mana; caster of target spell can’t choose to let it be countered. If caster of target spell doesn’t have enough mana, all available mana from lands and mana pool must be paid but target spell will still be countered.",5.99,7.0,7.99,4.94,,Normal,
+97282,Power Surge (IE),Power Surge IE,https://tcgplayer-cdn.tcgplayer.com/product/97282_200w.jpg,1,1527,https://cpt.tcgcsv.com/GWN,2017-04-21T18:50:41.343,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Before untapping lands at the start of a turn, each player takes 1 damage for each land he or she controls but did not tap during the previous turn.",5.56,7.99,44.51,7.3,7.99,Normal,
+97283,Prodigal Sorcerer (IE),Prodigal Sorcerer IE,https://tcgplayer-cdn.tcgplayer.com/product/97283_200w.jpg,1,1527,https://cpt.tcgcsv.com/HWN,2017-04-21T18:50:51.983,1,C,Creature Wizard,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to do 1 damage to any target.",4.99,5.49,29.56,4.99,4.99,Normal,
+97284,Psionic Blast (IE),Psionic Blast IE,https://tcgplayer-cdn.tcgplayer.com/product/97284_200w.jpg,1,1527,https://cpt.tcgcsv.com/JWN,2017-04-21T18:51:36.077,1,U,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Psionic Blast does 4 damage to any target, but it does 2 damage to you as well.",38.51,42.71,189.69,36.78,,Normal,
+97285,Psychic Venom (IE),Psychic Venom IE,https://tcgplayer-cdn.tcgplayer.com/product/97285_200w.jpg,1,1527,https://cpt.tcgcsv.com/KWN,2023-12-10T06:46:55.573,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Whenever target land is tapped, Psychic Venom does 2 damage to target land’s controller.",2.99,5.0,17.59,2.99,2.99,Normal,
+97286,Purelace (IE),Purelace IE,https://tcgplayer-cdn.tcgplayer.com/product/97286_200w.jpg,1,1527,https://cpt.tcgcsv.com/LWN,2023-12-10T06:47:13.203,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Changes the color of one card either being played or already in play to white. Cost to cast, tap, maintain, or use a special ability of target card remains entirely unchanged.",2.51,4.45,23.65,2.51,3.99,Normal,
+97287,Raging River (IE),Raging River IE,https://tcgplayer-cdn.tcgplayer.com/product/97287_200w.jpg,1,1527,https://cpt.tcgcsv.com/MWN,2022-02-03T17:05:05.48,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+When you attack, non-flying defending creatures must be divided as opponent wishes between the left and right sides of the River. You then choose on which side of the River to place each attacking creature, and attacking creatures can only be blocked by flying creatures or those on the same side of the River.",45.0,50.0,122.19,49.99,122.16,Normal,
+97288,Raise Dead (IE),Raise Dead IE,https://tcgplayer-cdn.tcgplayer.com/product/97288_200w.jpg,1,1527,https://cpt.tcgcsv.com/NWN,2017-04-21T19:32:23.397,1,C,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Return creature from your graveyard to your hand.",5.0,7.69,50.71,6.99,9.96,Normal,
+97289,Red Elemental Blast (IE),Red Elemental Blast IE,https://tcgplayer-cdn.tcgplayer.com/product/97289_200w.jpg,1,1527,https://cpt.tcgcsv.com/PWN,2022-07-15T22:32:05.89,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counters a blue spell being cast or destroys a blue card in play.",19.75,121.59,149.99,,139.98,Normal,
+97290,Red Ward (IE),Red Ward IE,https://tcgplayer-cdn.tcgplayer.com/product/97290_200w.jpg,1,1527,https://cpt.tcgcsv.com/QWN,2017-04-21T19:32:41.257,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains protection from red.",2.8,2.99,17.65,0.84,2.99,Normal,
+97291,Regeneration (IE),Regeneration IE,https://tcgplayer-cdn.tcgplayer.com/product/97291_200w.jpg,1,1527,https://cpt.tcgcsv.com/RWN,2022-05-25T16:05:43.433,1,C,Enchant Creature,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+G: Target creature regenerates.",0.94,8.17,22.02,0.96,7.99,Normal,
+97292,Regrowth (IE),Regrowth IE,https://tcgplayer-cdn.tcgplayer.com/product/97292_200w.jpg,1,1527,https://cpt.tcgcsv.com/SWN,2017-04-21T19:32:59.96,1,U,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Return any card from your graveyard to your hand.",10.0,19.99,289.69,15.6,19.99,Normal,
+97293,Resurrection (IE),Resurrection IE,https://tcgplayer-cdn.tcgplayer.com/product/97293_200w.jpg,1,1527,https://cpt.tcgcsv.com/TWN,2017-04-21T19:33:08.74,1,U,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Take a creature from your graveyard and put it directly into play. You can’t tap it until your next turn.",6.69,7.79,129.69,6.0,7.79,Normal,
+97294,Reverse Damage (IE),Reverse Damage IE,https://tcgplayer-cdn.tcgplayer.com/product/97294_200w.jpg,1,1527,https://cpt.tcgcsv.com/VWN,2017-04-21T19:33:18.34,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All damage you have taken from any one source this turn is added to your life total instead of subtracted from it.",3.66,5.3,28.36,5.3,5.29,Normal,
+97295,Righteousness (IE),Righteousness IE,https://tcgplayer-cdn.tcgplayer.com/product/97295_200w.jpg,1,1527,https://cpt.tcgcsv.com/WWN,2024-07-17T12:11:14.433,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target defending creature gains +7/+7 until end of turn.",2.43,6.84,101.19,5.0,7.99,Normal,
+97296,Roc of Kher Ridges (IE),Roc of Kher Ridges IE,https://tcgplayer-cdn.tcgplayer.com/product/97296_200w.jpg,1,1527,https://cpt.tcgcsv.com/XWN,2017-04-21T19:33:38.777,1,R,Creature Roc,3,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying",8.19,15.52,81.01,,15.99,Normal,
+97297,Rock Hydra (IE),Rock Hydra IE,https://tcgplayer-cdn.tcgplayer.com/product/97297_200w.jpg,1,1527,https://cpt.tcgcsv.com/ZWN,2017-04-21T19:33:48.427,1,R,Creature Hydra,0,0,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Put X +1/+1 counters (heads) on Hydra. Each point of damage Hydra suffers destroys one head unless R is spent. During upkeep, new heads may be grown for RRR apiece.",14.13,15.4,18.78,,,Normal,
+97298,Rod of Ruin (IE),Rod of Ruin IE,https://tcgplayer-cdn.tcgplayer.com/product/97298_200w.jpg,1,1527,https://cpt.tcgcsv.com/-WN,2017-04-21T19:33:57.5,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+3: Rod of Ruin does 1 damage to any target.",2.99,3.62,10.04,3.29,10.01,Normal,
+97299,Royal Assassin (IE),Royal Assassin IE,https://tcgplayer-cdn.tcgplayer.com/product/97299_200w.jpg,1,1527,https://cpt.tcgcsv.com/_WN,2017-04-21T19:34:05.85,1,R,Creature Assassin,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to destroy any tapped creature.",15.0,36.0,189.69,18.86,34.34,Normal,
+97300,Sacrifice (IE),Sacrifice IE,https://tcgplayer-cdn.tcgplayer.com/product/97300_200w.jpg,1,1527,https://cpt.tcgcsv.com/0XN,2017-04-21T19:34:15.19,1,U,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Destroy one of your creatures without regenerating it, and add to your mana pool a number of black mana equal to creature’s casting cost.",7.99,11.99,39.52,4.72,,Normal,
+97301,Samite Healer (IE),Samite Healer IE,https://tcgplayer-cdn.tcgplayer.com/product/97301_200w.jpg,1,1527,https://cpt.tcgcsv.com/2XN,2017-04-21T19:34:26.72,1,C,Creature Cleric,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to prevent 1 damage to any target.",1.0,2.24,7.72,1.11,2.24,Normal,
+97302,Savannah (IE),Savannah IE,https://tcgplayer-cdn.tcgplayer.com/product/97302_200w.jpg,1,1527,https://cpt.tcgcsv.com/3XN,2022-05-28T14:53:15.143,1,R,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counts as both plains and forest and is affected by spells that affect either. Tap to add either W or G to your mana pool.",1010.58,1122.16,1233.74,250.0,,Normal,
+97303,Savannah Lions (IE),Savannah Lions IE,https://tcgplayer-cdn.tcgplayer.com/product/97303_200w.jpg,1,1527,https://cpt.tcgcsv.com/5XN,2017-04-21T19:34:47.117,1,R,Creature Lions,2,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",65.0,108.09,354.96,59.99,354.93,Normal,
+97304,Scathe Zombies (IE),Scathe Zombies IE,https://tcgplayer-cdn.tcgplayer.com/product/97304_200w.jpg,1,1527,https://cpt.tcgcsv.com/6XN,2017-04-21T19:34:57.1,1,C,Creature Zombies,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",1.99,5.25,13.74,2.46,,Normal,
+97305,Scavenging Ghoul (IE),Scavenging Ghoul IE,https://tcgplayer-cdn.tcgplayer.com/product/97305_200w.jpg,1,1527,https://cpt.tcgcsv.com/7XN,2024-12-20T10:19:26.803,1,U,Creature Ghoul,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+At the end of each turn, put one counter on the Ghoul for each other creature that was destroyed without regenerating during the turn. If Ghoul dies, you may use a counter to regenerate it; counters remain until used.",2.99,4.04,8.99,2.9,,Normal,
+97306,Scrubland (IE),Scrubland IE,https://tcgplayer-cdn.tcgplayer.com/product/97306_200w.jpg,1,1527,https://cpt.tcgcsv.com/8XN,2022-03-04T14:18:56.233,1,R,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counts as both plains and swamp and is affected by spells that affect either. Tap to add either W or B to your mana pool.",325.0,325.0,1713.79,297.5,325.0,Normal,
+97307,Scryb Sprites (IE),Scryb Sprites IE,https://tcgplayer-cdn.tcgplayer.com/product/97307_200w.jpg,1,1527,https://cpt.tcgcsv.com/9XN,2017-04-21T19:35:27.993,1,C,Creature Faeries,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying",2.99,3.76,6.99,2.38,,Normal,
+97308,Sea Serpent (IE),Sea Serpent IE,https://tcgplayer-cdn.tcgplayer.com/product/97308_200w.jpg,1,1527,https://cpt.tcgcsv.com/bXN,2017-04-21T19:35:41.193,1,C,Creature Serpent,5,5,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Serpent cannot attack unless opponent has islands in play. Serpent is destroyed immediately if at any time controller has no islands in play.",1.68,4.54,23.65,1.7,3.09,Normal,
+97309,Sedge Troll (IE),Sedge Troll IE,https://tcgplayer-cdn.tcgplayer.com/product/97309_200w.jpg,1,1527,https://cpt.tcgcsv.com/cXN,2017-04-21T19:35:58.783,1,R,Creature Troll,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+B: Regenerates. Troll gains +1/+1 if controller has swamps in play.",36.49,40.0,99.69,36.49,,Normal,
+97310,Sengir Vampire (IE),Sengir Vampire IE,https://tcgplayer-cdn.tcgplayer.com/product/97310_200w.jpg,1,1527,https://cpt.tcgcsv.com/dXN,2017-04-21T19:36:09.52,1,U,Creature Vampire,4,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying
+<br>Vampire gets a +1/+1 counter each time a creature dies during a turn in which Vampire damaged it, unless the dead creature is regenerated.",16.5,25.0,29.07,15.0,,Normal,
+97311,Serra Angel (IE),Serra Angel IE,https://tcgplayer-cdn.tcgplayer.com/product/97311_200w.jpg,1,1527,https://cpt.tcgcsv.com/fXN,2017-04-21T19:36:18.41,1,U,Creature Angel,4,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying
+<br>Does not tap when attacking.",74.99,80.29,99.99,,,Normal,
+97312,Shanodin Dryads (IE),Shanodin Dryads IE,https://tcgplayer-cdn.tcgplayer.com/product/97312_200w.jpg,1,1527,https://cpt.tcgcsv.com/gXN,2024-02-11T06:22:24.81,1,C,Creature Nymphs,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Forestwalk",1.1,3.87,18.25,2.76,3.99,Normal,
+97313,Shatter (IE),Shatter IE,https://tcgplayer-cdn.tcgplayer.com/product/97313_200w.jpg,1,1527,https://cpt.tcgcsv.com/hXN,2017-04-21T19:36:37.127,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Shatter destroys target artifact.",2.99,53.13,96.95,2.55,53.11,Normal,
+97314,Shivan Dragon (IE),Shivan Dragon IE,https://tcgplayer-cdn.tcgplayer.com/product/97314_200w.jpg,1,1527,https://cpt.tcgcsv.com/jXN,2017-04-21T19:36:46.643,1,R,Creature Dragon,5,5,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying, R: +1/+0 until end of turn.",119.99,192.2,396.0,66.27,119.99,Normal,
+97315,Simulacrum (IE),Simulacrum IE,https://tcgplayer-cdn.tcgplayer.com/product/97315_200w.jpg,1,1527,https://cpt.tcgcsv.com/kXN,2021-03-02T20:40:57.187,1,U,Instant,,,"(not tournament legal)<br/>All damage done to you so far this turn is instead retroactively applied to one of your creatures in play. If this damage kills the creature it can be regenerated; even if there’s more than enough damage to kill the creature, you don’t suffer any of it. Further damage this turn is treated normally.",2.25,34.99,96.95,1.49,6.7,Normal,
+97316,Sinkhole (IE),Sinkhole IE,https://tcgplayer-cdn.tcgplayer.com/product/97316_200w.jpg,1,1527,https://cpt.tcgcsv.com/lXN,2017-04-21T19:36:55.367,1,C,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Destroys any one land.",43.68,65.7,159.69,,,Normal,
+97317,Siren's Call (IE),Sirens Call IE,https://tcgplayer-cdn.tcgplayer.com/product/97317_200w.jpg,1,1527,https://cpt.tcgcsv.com/mXN,2017-04-21T19:37:05.067,1,U,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All of opponent’s creatures that can attack must do so. Any non-wall creatures that cannot attack are destroyed at end of turn. Play only during opponent’s turn, before opponent’s attack. Creatures summoned this turn are unaffected by Siren’s Call.",2.17,2.99,976.76,2.17,2.24,Normal,
+97318,Sleight of Mind (IE),Sleight of Mind IE,https://tcgplayer-cdn.tcgplayer.com/product/97318_200w.jpg,1,1527,https://cpt.tcgcsv.com/nXN,2017-04-21T19:37:16.247,1,R,Interrupt,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Change the text of any card being played or already in play by replacing one color word with another. For example, you can change “Counters red spells” to “Counters black spells.” Cannot change mana symbols.",29.95,99.99,100.69,9.14,,Normal,
+97319,Smoke (IE),Smoke IE,https://tcgplayer-cdn.tcgplayer.com/product/97319_200w.jpg,1,1527,https://cpt.tcgcsv.com/pXN,2017-04-21T19:37:26.557,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Each player can only untap one creature during his or her untap phase.",16.75,18.79,23.08,5.08,,Normal,
+97320,Sol Ring (IE),Sol Ring IE,https://tcgplayer-cdn.tcgplayer.com/product/97320_200w.jpg,1,1527,https://cpt.tcgcsv.com/qXN,2017-04-21T19:37:35.543,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Add 2 colorless mana to your mana pool. Tapping this artifact can be played as an interrupt.",77.25,91.0,435.83,77.25,,Normal,
+97321,Soul Net (IE),Soul Net IE,https://tcgplayer-cdn.tcgplayer.com/product/97321_200w.jpg,1,1527,https://cpt.tcgcsv.com/rXN,2017-04-21T19:37:46.43,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: You gain 1 life every time a creature is destroyed, unless it is then regenerated.",1.99,2.99,17.59,2.41,2.99,Normal,
+97322,Spell Blast (IE),Spell Blast IE,https://tcgplayer-cdn.tcgplayer.com/product/97322_200w.jpg,1,1527,https://cpt.tcgcsv.com/sXN,2017-04-21T19:37:56.57,1,C,Interrupt,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target spell is countered; X is cost of target spell.",1.56,25.82,25.82,2.83,,Normal,
+97323,Stasis (IE),Stasis IE,https://tcgplayer-cdn.tcgplayer.com/product/97323_200w.jpg,1,1527,https://cpt.tcgcsv.com/tXN,2017-04-21T19:38:09.42,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Players do not get an untap phase. Pay U during your upkeep or Stasis is destroyed.",45.0,47.5,150.89,28.69,,Normal,
+97324,Steal Artifact (IE),Steal Artifact IE,https://tcgplayer-cdn.tcgplayer.com/product/97324_200w.jpg,1,1527,https://cpt.tcgcsv.com/vXN,2017-04-21T19:38:21.5,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+You control target artifact until enchantment is discarded or game ends. If target artifact was tapped when stolen, it stays tapped until you can untap it. If destroyed, target artifact is put in its owner’s graveyard.",5.99,9.04,199.76,5.99,96.95,Normal,
+97325,Stone Giant (IE),Stone Giant IE,https://tcgplayer-cdn.tcgplayer.com/product/97325_200w.jpg,1,1527,https://cpt.tcgcsv.com/wXN,2017-04-21T19:38:30.173,1,U,Creature Giant,3,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to make one of your own creatures a flying creature until end of turn. Target creature, which must have toughness less than Stone Giant’s power, is destroyed at end of turn.",3.0,4.32,23.58,3.12,3.99,Normal,
+97326,Stone Rain (IE),Stone Rain IE,https://tcgplayer-cdn.tcgplayer.com/product/97326_200w.jpg,1,1527,https://cpt.tcgcsv.com/xXN,2017-04-21T19:38:39.51,1,C,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Destroys any one land.",8.91,9.99,74.65,,12.99,Normal,
+97327,Stream of Life (IE),Stream of Life IE,https://tcgplayer-cdn.tcgplayer.com/product/97327_200w.jpg,1,1527,https://cpt.tcgcsv.com/zXN,2017-04-21T19:38:48.223,1,C,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target player gains X life.",3.0,3.99,20.64,3.5,3.99,Normal,
+97328,Sunglasses of Urza (IE),Sunglasses of Urza IE,https://tcgplayer-cdn.tcgplayer.com/product/97328_200w.jpg,1,1527,https://cpt.tcgcsv.com/BXN,2017-04-21T19:38:59.51,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+White mana in your mana pool can be used as either white or red mana.",10.0,31.24,116.65,1.22,19.99,Normal,
+97329,Swords to Plowshares (IE),Swords to Plowshares IE,https://tcgplayer-cdn.tcgplayer.com/product/97329_200w.jpg,1,1527,https://cpt.tcgcsv.com/CXN,2017-04-21T19:39:08.64,1,U,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature is removed from game entirely; return to owner’s deck only when game is over. Creature’s controller gains life points equal to creature’s power.",82.71,87.99,90.0,87.99,87.99,Normal,
+97330,Taiga (IE),Taiga IE,https://tcgplayer-cdn.tcgplayer.com/product/97330_200w.jpg,1,1527,https://cpt.tcgcsv.com/DXN,2017-04-21T19:39:18.543,1,R,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counts as both forest and mountains and is affected by spells that affect either. Tap to add either G or R to your mana pool.",287.97,287.97,287.97,219.99,,Normal,
+97331,Terror (IE),Terror IE,https://tcgplayer-cdn.tcgplayer.com/product/97331_200w.jpg,1,1527,https://cpt.tcgcsv.com/FXN,2017-04-21T19:39:30.55,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Destroys target creature without possibility of regeneration. Does not affect black creatures and artifact creatures.",7.69,8.99,99.69,7.95,,Normal,
+97332,The Hive (IE),The Hive IE,https://tcgplayer-cdn.tcgplayer.com/product/97332_200w.jpg,1,1527,https://cpt.tcgcsv.com/GXN,2017-04-21T19:39:39.767,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+5: Creates one Giant Wasp, a 1/1 flying creature. Represent Wasps with tokens, making sure to indicate when each Wasp is tapped. Wasps can’t attack during the turn created. Treat Wasps like artifact creatures in every way, except that they are removed from the game entirely if they ever leave play. If the Hive is destroyed, the Wasps must still be killed individually.",10.33,10.84,62.46,10.4,10.33,Normal,
+97333,Thicket Basilisk (IE),Thicket Basilisk IE,https://tcgplayer-cdn.tcgplayer.com/product/97333_200w.jpg,1,1527,https://cpt.tcgcsv.com/HXN,2023-08-26T09:59:21.463,1,U,Creature Basilisk,2,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Any non-wall creature blocking Basilisk is destroyed, as is any creature blocked by Basilisk. Creatures destroyed this way deal their damage before dying.",2.13,3.49,19.93,3.28,3.49,Normal,
+97334,Thoughtlace (IE),Thoughtlace IE,https://tcgplayer-cdn.tcgplayer.com/product/97334_200w.jpg,1,1527,https://cpt.tcgcsv.com/JXN,2017-04-21T19:39:56.837,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Changes the color of one card either being played or already in play to blue. Cost to cast, tap, maintain, or use a special ability of target card remains entirely unchanged.",8.5,9.99,56.48,9.99,9.99,Normal,
+97335,Throne of Bone (IE),Throne of Bone IE,https://tcgplayer-cdn.tcgplayer.com/product/97335_200w.jpg,1,1527,https://cpt.tcgcsv.com/KXN,2017-04-21T19:40:05.46,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Any black spell cast by any player gives you 1 life.",2.7,3.88,7.99,2.7,,Normal,
+97336,Timber Wolves (IE),Timber Wolves IE,https://tcgplayer-cdn.tcgplayer.com/product/97336_200w.jpg,1,1527,https://cpt.tcgcsv.com/LXN,2017-04-21T19:40:15.933,1,R,Creature Wolves,1,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Bands",6.1,6.49,33.21,3.89,6.1,Normal,
+97337,Time Vault (IE),Time Vault IE,https://tcgplayer-cdn.tcgplayer.com/product/97337_200w.jpg,1,1527,https://cpt.tcgcsv.com/MXN,2017-04-21T19:40:24.65,1,R,Mono Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to gain an additional turn after the current one. Time Vault doesn’t untap normally during untap phase; to untap it, you must skip a turn. Time Vault begins tapped.",306.0,348.99,969.69,300.0,,Normal,
+97338,Time Walk (IE),Time Walk IE,https://tcgplayer-cdn.tcgplayer.com/product/97338_200w.jpg,1,1527,https://cpt.tcgcsv.com/NXN,2017-04-21T19:40:34.743,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Take an extra turn after this one.",969.1,1200.0,1399.99,649.99,,Normal,
+97339,Timetwister (IE),Timetwister IE,https://tcgplayer-cdn.tcgplayer.com/product/97339_200w.jpg,1,1527,https://cpt.tcgcsv.com/PXN,2017-04-21T19:40:45.693,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Set Timetwister aside in a new graveyard pile. Shuffle your hand, library, and graveyard together into a new library and draw a new hand of seven cards, leaving all cards in play where they are; opponent must do the same.",1180.0,1400.0,1586.64,,,Normal,
+97340,Tranquility (IE),Tranquility IE,https://tcgplayer-cdn.tcgplayer.com/product/97340_200w.jpg,1,1527,https://cpt.tcgcsv.com/QXN,2017-04-21T19:40:54.22,1,C,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All enchantments in play must be discarded.",4.22,4.94,26.57,3.83,4.22,Normal,
+97341,Tropical Island (IE),Tropical Island IE,https://tcgplayer-cdn.tcgplayer.com/product/97341_200w.jpg,1,1527,https://cpt.tcgcsv.com/RXN,2015-04-15T18:18:30.727,2,R,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counts as both forest and islands and is affected by spells that affect either. Tap to add either G or U to your mana pool.",400.0,700.0,999.99,250.0,,Normal,
+97342,Tsunami (IE),Tsunami IE,https://tcgplayer-cdn.tcgplayer.com/product/97342_200w.jpg,1,1527,https://cpt.tcgcsv.com/SXN,2017-04-24T11:04:04.357,1,U,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All islands in play are destroyed.",7.64,96.95,114.53,7.64,,Normal,
+97343,Tundra (IE),Tundra IE,https://tcgplayer-cdn.tcgplayer.com/product/97343_200w.jpg,1,1527,https://cpt.tcgcsv.com/TXN,2017-04-21T19:41:16.137,1,R,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counts as both islands and plains and is affected by spells that affect either. Tap to add either U or W to your mana pool.",450.0,450.0,450.0,375.0,,Normal,
+97344,Tunnel (IE),Tunnel IE,https://tcgplayer-cdn.tcgplayer.com/product/97344_200w.jpg,1,1527,https://cpt.tcgcsv.com/VXN,2022-07-10T04:35:14.04,1,U,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Destroys 1 wall. Target wall cannot be regenerated.",2.0,3.88,4.99,3.53,,Normal,
+97345,Twiddle (IE),Twiddle IE,https://tcgplayer-cdn.tcgplayer.com/product/97345_200w.jpg,1,1527,https://cpt.tcgcsv.com/WXN,2017-04-21T19:41:35.69,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Caster may tap or untap any one land, creature, or artifact in play. No effects are generated by the target card.",9.7,14.09,16.77,,,Normal,
+97346,Two-Headed Giant of Foriys (IE),Two Headed Giant of Foriys IE,https://tcgplayer-cdn.tcgplayer.com/product/97346_200w.jpg,1,1527,https://cpt.tcgcsv.com/XXN,2017-04-21T19:41:44.827,1,R,Creature Giant,4,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Trample
+<br>May block two attacking creatures; divide damage between them however controller likes.",23.65,33.75,194.41,,26.44,Normal,
+97347,Underground Sea (IE),Underground Sea IE,https://tcgplayer-cdn.tcgplayer.com/product/97347_200w.jpg,1,1527,https://cpt.tcgcsv.com/ZXN,2017-04-21T19:41:54.61,1,R,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counts as both swamp and islands and is affected by spells that affect either. Tap to add either B or U to your mana pool.",,,,,,,
+97348,Unholy Strength (IE),Unholy Strength IE,https://tcgplayer-cdn.tcgplayer.com/product/97348_200w.jpg,1,1527,https://cpt.tcgcsv.com/-XN,2017-04-21T19:42:04.047,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains +2/+1.",12.49,16.24,27.73,9.23,12.49,Normal,
+97349,Unsummon (IE),Unsummon IE,https://tcgplayer-cdn.tcgplayer.com/product/97349_200w.jpg,1,1527,https://cpt.tcgcsv.com/_XN,2017-04-21T19:42:14.86,1,C,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Return creature to owner’s hand; enchantments on creature are discarded. Unsummon cannot be played during the damage-dealing phase of an attack.",6.01,6.39,8.12,5.2,,Normal,
+97350,Uthden Troll (IE),Uthden Troll IE,https://tcgplayer-cdn.tcgplayer.com/product/97350_200w.jpg,1,1527,https://cpt.tcgcsv.com/0ZN,2023-05-19T12:20:08.857,1,U,Creature Troll,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+R: Regenerates",2.66,4.22,5.78,5.78,,Normal,
+97351,Verduran Enchantress (IE),Verduran Enchantress IE,https://tcgplayer-cdn.tcgplayer.com/product/97351_200w.jpg,1,1527,https://cpt.tcgcsv.com/2ZN,2017-04-21T19:42:35.21,1,R,Creature Enchantress,0,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+While Enchantress is in play, you may immediately draw a card from your library each time you cast an enchantment.",14.54,27.29,399.51,19.99,,Normal,
+97352,Vesuvan Doppelganger (IE),Vesuvan Doppelganger IE,https://tcgplayer-cdn.tcgplayer.com/product/97352_200w.jpg,1,1527,https://cpt.tcgcsv.com/3ZN,2017-11-28T11:45:49.583,1,R,Summon Doppelganger,*,*,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Upon summoning, Doppelganger acquires all normal characteristics (except color) of any one creature in play on either side; any enchantments on the original creature are not copied. During controller’s upkeep, Doppelganger may take on the characteristics of a different creature in play instead. Doppleganger may continue to copy a creature even after that creature leaves play, but if it switches it won’t be able to switch back.",39.9,51.69,326.65,,54.99,Normal,
+97353,Veteran Bodyguard (IE),Veteran Bodyguard IE,https://tcgplayer-cdn.tcgplayer.com/product/97353_200w.jpg,1,1527,https://cpt.tcgcsv.com/5ZN,2017-04-21T19:42:57.32,1,R,Creature Bodyguard,2,5,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Unless Bodyguard is tapped, any damage done to you by unblocked creatures is done instead to Bodyguard. You may not take this damage yourself, though you can prevent it if possible.",2.72,5.16,29.65,1.81,2.72,Normal,
+97354,Volcanic Eruption (IE),Volcanic Eruption IE,https://tcgplayer-cdn.tcgplayer.com/product/97354_200w.jpg,1,1527,https://cpt.tcgcsv.com/6ZN,2017-04-21T19:43:07.87,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Destroys X mountains of your choice, and does X damage to each player and each creature in play.",5.0,9.62,976.76,1.87,,Normal,
+97355,Volcanic Island (IE),Volcanic Island IE,https://tcgplayer-cdn.tcgplayer.com/product/97355_200w.jpg,1,1527,https://cpt.tcgcsv.com/7ZN,2017-04-21T19:43:18.09,1,R,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Counts as both islands and mountains and is affected by spells that affect either. Tap to add either U or R to your mana pool.",600.0,600.0,600.0,520.0,,Normal,
+97356,Wall of Air (IE),Wall of Air IE,https://tcgplayer-cdn.tcgplayer.com/product/97356_200w.jpg,1,1527,https://cpt.tcgcsv.com/8ZN,2017-04-21T19:43:28.483,1,U,Creature Wall,1,5,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying",2.98,2.99,3.99,2.99,,Normal,
+97357,Wall of Bone (IE),Wall of Bone IE,https://tcgplayer-cdn.tcgplayer.com/product/97357_200w.jpg,1,1527,https://cpt.tcgcsv.com/9ZN,2017-04-21T19:43:37.403,1,U,Creature Wall,1,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+B: Regenerates",7.51,9.25,12.5,7.51,,Normal,
+97358,Wall of Brambles (IE),Wall of Brambles IE,https://tcgplayer-cdn.tcgplayer.com/product/97358_200w.jpg,1,1527,https://cpt.tcgcsv.com/bZN,2017-04-21T19:43:48.677,1,U,Creature Wall,2,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+G: Regenerates",1.99,3.61,5.49,1.26,,Normal,
+97359,Wall of Fire (IE),Wall of Fire IE,https://tcgplayer-cdn.tcgplayer.com/product/97359_200w.jpg,1,1527,https://cpt.tcgcsv.com/cZN,2017-04-21T19:47:26.693,1,U,Creature Wall,0,5,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+R: +1/+0 until end of turn.",2.99,5.24,97.76,1.61,3.14,Normal,
+97360,Wall of Ice (IE),Wall of Ice IE,https://tcgplayer-cdn.tcgplayer.com/product/97360_200w.jpg,1,1527,https://cpt.tcgcsv.com/dZN,2017-04-21T19:47:55.227,1,U,Creature Wall,0,7,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",5.0,6.99,24.99,5.99,,Normal,
+97361,Wall of Stone (IE),Wall of Stone IE,https://tcgplayer-cdn.tcgplayer.com/product/97361_200w.jpg,1,1527,https://cpt.tcgcsv.com/fZN,2017-04-21T19:47:46.74,1,U,Creature Wall,0,8,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",5.44,5.63,30.49,5.61,5.63,Normal,
+97362,Wall of Swords (IE),Wall of Swords IE,https://tcgplayer-cdn.tcgplayer.com/product/97362_200w.jpg,1,1527,https://cpt.tcgcsv.com/gZN,2017-04-21T19:48:03.373,1,U,Creature Wall,3,5,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying",1.7,2.49,2.99,1.7,,Normal,
+97363,Wall of Water (IE),Wall of Water IE,https://tcgplayer-cdn.tcgplayer.com/product/97363_200w.jpg,1,1527,https://cpt.tcgcsv.com/hZN,2017-04-21T19:48:12.983,1,U,Creature Wall,0,5,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+U: +1/+0 until end of turn.",5.45,6.08,8.9,0.84,,Normal,
+97364,Wall of Wood (IE),Wall of Wood IE,https://tcgplayer-cdn.tcgplayer.com/product/97364_200w.jpg,1,1527,https://cpt.tcgcsv.com/jZN,2023-04-27T11:47:51.863,1,C,Creature Wall,0,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",1.83,4.29,25.37,4.29,4.29,Normal,
+97365,Wanderlust (IE),Wanderlust IE,https://tcgplayer-cdn.tcgplayer.com/product/97365_200w.jpg,1,1527,https://cpt.tcgcsv.com/kZN,2022-07-03T05:07:57.69,1,U,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Wanderlust does 1 damage to target creature’s controller during upkeep.",9.99,29.76,182.77,1.98,29.76,Normal,
+97366,War Mammoth (IE),War Mammoth IE,https://tcgplayer-cdn.tcgplayer.com/product/97366_200w.jpg,1,1527,https://cpt.tcgcsv.com/lZN,2023-12-10T06:47:29.71,1,C,Creature Mammoth,3,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Trample",1.83,4.99,96.95,3.29,4.99,Normal,
+97367,Warp Artifact (IE),Warp Artifact IE,https://tcgplayer-cdn.tcgplayer.com/product/97367_200w.jpg,1,1527,https://cpt.tcgcsv.com/mZN,2017-04-21T19:49:08.9,1,R,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Warp Artifact does 1 damage to target artifact’s controller at start of each turn.",5.01,8.57,44.11,2.99,7.64,Normal,
+97368,Water Elemental (IE),Water Elemental IE,https://tcgplayer-cdn.tcgplayer.com/product/97368_200w.jpg,1,1527,https://cpt.tcgcsv.com/nZN,2017-04-21T19:49:18.867,1,U,Creature Elemental,5,4,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>",2.88,4.55,96.88,2.89,,Normal,
+97369,Weakness (IE),Weakness IE,https://tcgplayer-cdn.tcgplayer.com/product/97369_200w.jpg,1,1527,https://cpt.tcgcsv.com/pZN,2017-04-21T19:49:28.883,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature loses -2/-1; if this drops the creature’s toughness below 1, it is dead.",5.99,14.99,17.49,14.75,,Normal,
+97370,Web (IE),Web IE,https://tcgplayer-cdn.tcgplayer.com/product/97370_200w.jpg,1,1527,https://cpt.tcgcsv.com/qZN,2017-04-21T19:49:38.39,1,R,Enchant Creature,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains +0/+2 and can now block flying creatures, though it does not gain the power to fly.",2.11,4.78,8.29,2.19,,Normal,
+97371,Wheel of Fortune (IE),Wheel of Fortune IE,https://tcgplayer-cdn.tcgplayer.com/product/97371_200w.jpg,1,1527,https://cpt.tcgcsv.com/rZN,2017-04-21T19:49:48.593,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Both players must discard their hands and draw seven new cards.",294.0,334.5,589.69,,,Normal,
+97372,White Knight (IE),White Knight IE,https://tcgplayer-cdn.tcgplayer.com/product/97372_200w.jpg,1,1527,https://cpt.tcgcsv.com/sZN,2017-04-21T19:49:57.977,1,U,Creature Knight,2,2,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Protection from black, first strike",9.99,14.95,80.22,10.22,10.33,Normal,
+97373,White Ward (IE),White Ward IE,https://tcgplayer-cdn.tcgplayer.com/product/97373_200w.jpg,1,1527,https://cpt.tcgcsv.com/tZN,2017-04-21T19:50:07.07,1,U,Enchant Creature,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Target creature gains protection from white.",11.87,16.77,182.22,14.99,29.76,Normal,
+97374,Wild Growth (IE),Wild Growth IE,https://tcgplayer-cdn.tcgplayer.com/product/97374_200w.jpg,1,1527,https://cpt.tcgcsv.com/vZN,2017-04-21T19:50:25.223,1,C,Enchantment,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+When tapped, target land provides 1 green mana in addition to the mana it normally provides.",19.99,20.98,999.99,19.99,,Normal,
+97375,Will-o'-the-Wisp (IE),Will o the Wisp IE,https://tcgplayer-cdn.tcgplayer.com/product/97375_200w.jpg,1,1527,https://cpt.tcgcsv.com/wZN,2017-09-22T17:17:28.21,1,R,Creature Will—O’—The—Wisp,0,1,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Flying; B: Regenerates",11.67,16.44,72.91,11.67,17.49,Normal,
+97376,Winter Orb (IE),Winter Orb IE,https://tcgplayer-cdn.tcgplayer.com/product/97376_200w.jpg,1,1527,https://cpt.tcgcsv.com/xZN,2025-12-11T21:26:36.073,1,R,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Players can untap only one land each during untap phase. Creatures and artifacts are untapped as normal.",37.75,54.79,260.77,37.75,64.99,Normal,
+97377,Wooden Sphere (IE),Wooden Sphere IE,https://tcgplayer-cdn.tcgplayer.com/product/97377_200w.jpg,1,1527,https://cpt.tcgcsv.com/zZN,2017-04-21T19:51:28.757,1,U,Artifact,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+1: Any green spell cast by any player gives you 1 life.",1.99,2.49,2.99,2.99,,Normal,
+97378,Word of Command (IE),Word of Command IE,https://tcgplayer-cdn.tcgplayer.com/product/97378_200w.jpg,1,1527,https://cpt.tcgcsv.com/BZN,2017-04-21T19:51:38.34,1,R,Instant,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+You may look at opponent’s hand and choose any card opponent can legally play using mana from his or her mana pool or lands. Opponent must play this card immediately; you make all the decisions it calls for. This spell may not be countered after you have looked at opponent’s hand.",59.0,71.5,299.69,49.99,,Normal,
+97379,Wrath of God (IE),Wrath of God IE,https://tcgplayer-cdn.tcgplayer.com/product/97379_200w.jpg,1,1527,https://cpt.tcgcsv.com/CZN,2017-04-21T19:51:49.447,1,R,Sorcery,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All creatures in play are destroyed and cannot regenerate.",35.0,45.0,59.99,,,Normal,
+97380,Zombie Master (IE),Zombie Master IE,https://tcgplayer-cdn.tcgplayer.com/product/97380_200w.jpg,1,1527,https://cpt.tcgcsv.com/DZN,2017-04-21T19:52:06.72,1,R,Creature Lord,2,3,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+All zombies in play gain swampwalk and “B: Regenerates” for as long as this card remains in play.",7.53,19.29,199.69,7.92,19.29,Normal,
+97381,Forest (A) (IE),Forest A IE,https://tcgplayer-cdn.tcgplayer.com/product/97381_200w.jpg,1,1527,https://cpt.tcgcsv.com/FZN,2021-03-03T22:48:38.1,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add G to your mana pool.",3.99,5.14,10.0,3.35,,Normal,280
+97382,Forest (B) (IE),Forest B IE,https://tcgplayer-cdn.tcgplayer.com/product/97382_200w.jpg,1,1527,https://cpt.tcgcsv.com/GZN,2024-09-21T09:47:53.957,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add G to your mana pool.",2.72,6.2,10.0,2.75,4.13,Normal,281
+97383,Forest (C) (IE),Forest C IE,https://tcgplayer-cdn.tcgplayer.com/product/97383_200w.jpg,1,1527,https://cpt.tcgcsv.com/HZN,2026-04-23T22:48:56.443,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add G to your mana pool.",3.29,4.76,21.84,4.04,4.69,Normal,282
+97384,Mountain (C) (IE),Mountain C IE,https://tcgplayer-cdn.tcgplayer.com/product/97384_200w.jpg,1,1527,https://cpt.tcgcsv.com/JZN,2021-03-03T22:51:05.293,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add R to your mana pool.",5.95,6.49,7.49,5.96,,Normal,288
+97385,Mountain (B) (IE),Mountain B IE,https://tcgplayer-cdn.tcgplayer.com/product/97385_200w.jpg,1,1527,https://cpt.tcgcsv.com/KZN,2022-03-25T20:52:40.373,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add R to your mana pool.",4.95,5.44,5.99,4.95,,Normal,287
+97386,Mountain (A) (IE),Mountain A IE,https://tcgplayer-cdn.tcgplayer.com/product/97386_200w.jpg,1,1527,https://cpt.tcgcsv.com/LZN,2025-12-11T21:17:16.267,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add R to your mana pool.",4.75,5.49,20.7,4.95,5.16,Normal,286
+97387,Swamp (A) (IE),Swamp A IE,https://tcgplayer-cdn.tcgplayer.com/product/97387_200w.jpg,1,1527,https://cpt.tcgcsv.com/MZN,2026-10-05T15:32:19.427,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add B to your mana pool.",4.24,5.81,23.71,4.95,5.22,Normal,295
+97388,Swamp (B) (IE),Swamp B IE,https://tcgplayer-cdn.tcgplayer.com/product/97388_200w.jpg,1,1527,https://cpt.tcgcsv.com/NZN,2021-03-03T22:53:52.637,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add B to your mana pool.",3.52,5.34,24.95,4.49,3.52,Normal,296
+97389,Swamp (C) (IE),Swamp C IE,https://tcgplayer-cdn.tcgplayer.com/product/97389_200w.jpg,1,1527,https://cpt.tcgcsv.com/PZN,2021-03-03T22:53:17.053,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add B to your mana pool.",4.95,5.99,30.49,4.95,5.84,Normal,297
+97390,Island (A) (IE),Island A IE,https://tcgplayer-cdn.tcgplayer.com/product/97390_200w.jpg,1,1527,https://cpt.tcgcsv.com/QZN,2021-03-03T22:47:32.367,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add U to your mana pool.",5.85,6.88,20.0,6.47,6.99,Normal,283
+97391,Island (B) (IE),Island B IE,https://tcgplayer-cdn.tcgplayer.com/product/97391_200w.jpg,1,1527,https://cpt.tcgcsv.com/RZN,2026-08-27T18:15:07.87,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add U to your mana pool.",4.25,5.05,999.99,4.98,4.99,Normal,284
+97392,Island (C) (IE),Island C IE,https://tcgplayer-cdn.tcgplayer.com/product/97392_200w.jpg,1,1527,https://cpt.tcgcsv.com/SZN,2021-03-03T22:47:21.62,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add U to your mana pool.",6.5,7.73,15.0,6.95,8.69,Normal,285
+97393,Plains (A) (IE),Plains A IE,https://tcgplayer-cdn.tcgplayer.com/product/97393_200w.jpg,1,1527,https://cpt.tcgcsv.com/TZN,2022-03-28T07:24:57.72,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add W to your mana pool.",1.75,3.98,23.34,3.97,1.82,Normal,289
+97394,Plains (B) (IE),Plains B IE,https://tcgplayer-cdn.tcgplayer.com/product/97394_200w.jpg,1,1527,https://cpt.tcgcsv.com/VZN,2021-03-03T22:52:26.03,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add W to your mana pool.",4.5,8.13,96.95,4.95,7.43,Normal,290
+97395,Plains (C) (IE),Plains C IE,https://tcgplayer-cdn.tcgplayer.com/product/97395_200w.jpg,1,1527,https://cpt.tcgcsv.com/WZN,2021-03-03T22:51:59.893,1,L,Land,,,"<b><em>(This card has square corners and a gold bordered back. Not tournament legal.)</em></b>
+<br>
+Tap to add W to your mana pool.",3.26,3.99,13.64,3.76,3.99,Normal,291
+177865,International Edition Box,International Edition Box,https://tcgplayer-cdn.tcgplayer.com/product/177865_200w.jpg,1,1527,https://cpt.tcgcsv.com/k9r2,2018-10-10T13:24:40.847,1,,,,,"This special collectors' edition of Magic: The Gathering contains all 302 cards from the original Deckmaster series of playable trading cards. The complete set is augmented with duplicates of the many land cards, making a total of 363 cards. These cards are produced in a special collectors' format with square-cut corners and gold borders. So pick up the Magic: The Gathering Collectors' Edition and explore the whole world in one box.",,,,,,,

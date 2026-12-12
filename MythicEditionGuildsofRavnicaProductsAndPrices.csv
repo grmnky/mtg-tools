@@ -1,0 +1,46 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extP,extT
+175240,Guilds of Ravnica: Mythic Edition,Guilds of Ravnica Mythic Edition,https://tcgplayer-cdn.tcgplayer.com/product/175240_200w.jpg,1,2326,https://cpt.tcgcsv.com/Q6q2,2018-10-06T17:05:59.653,1,"Draft-sized (24 pack) box of Guilds of Ravnica, with the twist that eight packs (they'll be clearly marked) will each come with one of 8 different planeswalker cards inside the pack (plus the normal rare or mythic rare card). You will know which packs have these special planeswalkers, so this can make for an exciting Draft experience.",309.85,350.0,928.88,289.32,,Normal,,,,,
+175241,"Elspeth, Knight-Errant",Elspeth Knight Errant,https://tcgplayer-cdn.tcgplayer.com/product/175241_200w.jpg,1,2326,https://cpt.tcgcsv.com/R6q2,2026-10-26T20:35:40.867,1,"[+1]: Create a 1/1 white Soldier creature token. 
+<br>
+[+1]: Target creature gets +3/+3 and gains flying until end of turn. 
+<br>
+[-8]: You get an emblem with ""Artifacts, creatures, enchantments, and lands you control have indestructible.""",41.54,52.0,689.31,50.82,,Foil,M,GR1,Legendary Planeswalker — Elspeth,,
+175242,"Teferi, Hero of Dominaria",Teferi Hero of Dominaria,https://tcgplayer-cdn.tcgplayer.com/product/175242_200w.jpg,1,2326,https://cpt.tcgcsv.com/S6q2,2026-10-26T20:39:34.1,1,"[+1]: Draw a card. At the beginning of the next end step, untap two lands. 
+<br>
+[-3]: Put target nonland permanent into its owner's library third from the top. 
+<br>
+[-8]: You get an emblem with ""Whenever you draw a card, exile target permanent an opponent controls.""",53.02,61.96,690.38,60.24,,Foil,M,GR6,Legendary Planeswalker — Teferi,,
+175243,"Tezzeret, Agent of Bolas",Tezzeret Agent of Bolas,https://tcgplayer-cdn.tcgplayer.com/product/175243_200w.jpg,1,2326,https://cpt.tcgcsv.com/T6q2,2026-10-26T20:42:33.907,1,"[+1]: Look at the top five cards of your library. You may reveal an artifact card from among them and put it into your hand. Put the rest on the bottom of your library in any order.
+<br>
+[-1]: Target artifact becomes an artifact creature with base power and toughness 5/5.
+<br>
+[-4]: Target player loses X life and you gain X life, where X is twice the number of artifacts you control.",12.73,18.2,96.95,18.24,16.89,Foil,M,GR7,Legendary Planeswalker — Tezzeret,,
+175244,"Liliana, the Last Hope",Liliana the Last Hope,https://tcgplayer-cdn.tcgplayer.com/product/175244_200w.jpg,1,2326,https://cpt.tcgcsv.com/V6q2,2026-10-26T20:36:51.907,1,"[+1]: Up to one target creature gets -2/-1 until your next turn. 
+<br>
+[-2]: Put the top two cards of your library into your graveyard, then you may return a creature card from your graveyard to your hand. 
+<br>
+[-7]: You get an emblem with ""At the beginning of your end step, create X 2/2 black Zombie creature tokens, where X is two plus the number of Zombies you control.""",16.82,20.99,249.99,17.52,,Foil,M,GR2,Legendary Planeswalker — Liliana,,
+175245,"Daretti, Ingenious Iconoclast",Daretti Ingenious Iconoclast,https://tcgplayer-cdn.tcgplayer.com/product/175245_200w.jpg,1,2326,https://cpt.tcgcsv.com/W6q2,2026-10-26T20:37:34.177,1,"[+1]: Create a 1/1 colorless Construct artifact creature token with defender. 
+<br>
+[-1]: You may sacrifice an artifact. If you do, destroy target artifact or creature. 
+<br>
+[-6]: Choose target artifact card in a graveyard or artifact on the battlefield. Create three tokens that are copies of it.",11.0,17.11,94.31,15.84,19.99,Foil,M,GR3,Legendary Planeswalker — Daretti,,
+175246,"Ral, Izzet Viceroy",Ral Izzet Viceroy,https://tcgplayer-cdn.tcgplayer.com/product/175246_200w.jpg,1,2326,https://cpt.tcgcsv.com/X6q2,2026-10-26T20:38:44.517,1,"[+1]: Look at the top two cards of your library. Put one of them into your hand and the other into your graveyard. 
+<br>
+[-3]: Ral, Izzet Viceroy deals damage to target creature equal to the total number of instant and sorcery cards you own in exile and in your graveyard.
+<br>
+[-8]: You get an emblem with ""Whenever you cast an instant or sorcery spell, this emblem deals 4 damage to any target and you draw two cards.""",5.37,7.38,49.44,6.47,,Foil,M,GR5,Legendary Planeswalker — Ral,,
+175247,"Nicol Bolas, Planeswalker",Nicol Bolas Planeswalker,https://tcgplayer-cdn.tcgplayer.com/product/175247_200w.jpg,1,2326,https://cpt.tcgcsv.com/Z6q2,2026-10-26T20:38:12.767,1,"[+3]: Destroy target noncreature permanent. 
+<br>[-2]: Gain control of target creature. 
+<br>[-9]: Nicol Bolas, Planeswalker deals 7 damage to target player. That player or that planeswalker's controller discards seven cards, then sacrifices seven permanents.",19.0,23.98,89.34,21.84,21.4,Foil,M,GR4,Legendary Planeswalker — Bolas,,
+176849,"Vraska, Golgari Queen",Vraska Golgari Queen,https://tcgplayer-cdn.tcgplayer.com/product/176849_200w.jpg,1,2326,https://cpt.tcgcsv.com/_Lq2,2026-10-26T20:43:18.74,1,"[+2]: You may sacrifice another permanent. If you do, gain 1 life and draw a card.
+<br>[-3]: Destroy target nonland permanent with converted mana cost 3 or less.
+<br>[-9]: You get an emblem with ""Whenever a creature you control deals combat damage to a player, that player loses the game.""",32.28,36.53,413.18,33.98,35.33,Foil,M,GR8,Legendary Planeswalker — Vraska,,
+177057,"Emblem - Ral, Izzet Viceroy",Emblem Ral Izzet Viceroy,https://tcgplayer-cdn.tcgplayer.com/product/177057_200w.jpg,1,2326,https://cpt.tcgcsv.com/9Rq2,2026-10-26T20:32:56.327,1,"Whenever you cast an instant or sorcery spell, this emblem deals 4 damage to any target and you draw two cards.",1.1,1.43,4.5,1.32,,Normal,T,6,Emblem — Ral,,
+177059,"Emblem - Elspeth, Knight-Errant",Emblem Elspeth Knight Errant,https://tcgplayer-cdn.tcgplayer.com/product/177059_200w.jpg,1,2326,https://cpt.tcgcsv.com/cRq2,2026-10-26T20:29:52.173,1,"Artifacts, creatures, enchantments and lands you control have indestructible.",16.0,18.74,38.61,18.09,,Normal,T,4,Emblem — Elspeth,,
+177060,"Emblem - Vraska, Golgari Queen",Emblem Vraska Golgari Queen,https://tcgplayer-cdn.tcgplayer.com/product/177060_200w.jpg,1,2326,https://cpt.tcgcsv.com/dRq2,2026-10-26T20:34:09.717,1,"Whenever a creature you control deals combat damage to a player, that player loses the game.",8.0,9.68,20.15,9.44,,Normal,T,8,Emblem — Vraska,,
+177061,"Emblem - Teferi, Hero of Dominaria",Emblem Teferi Hero of Dominaria,https://tcgplayer-cdn.tcgplayer.com/product/177061_200w.jpg,1,2326,https://cpt.tcgcsv.com/fRq2,2026-10-26T20:33:27.903,1,"Whenever you draw a card, exile target permanent an opponent controls.",8.49,12.0,24.7,11.58,,Normal,T,7,Emblem — Teferi,,
+177062,"Emblem - Liliana, the Last Hope",Emblem Liliana the Last Hope,https://tcgplayer-cdn.tcgplayer.com/product/177062_200w.jpg,1,2326,https://cpt.tcgcsv.com/gRq2,2026-10-26T20:31:01.84,1,"At the beginning of your end step, create X 2/2 black Zombie creature tokens, where X is two plus the number of Zombies you control.",8.0,9.9,19.54,9.92,,Normal,T,5,Emblem — Liliana,,
+177063,Construct Token (003),Construct Token 003,https://tcgplayer-cdn.tcgplayer.com/product/177063_200w.jpg,1,2326,https://cpt.tcgcsv.com/hRq2,2026-10-26T20:22:55.747,1,Defender,1.7,2.69,9.5,2.32,,Normal,T,3,Token Artifact Creature — Construct,1,1
+177064,Soldier Token,Soldier Token,https://tcgplayer-cdn.tcgplayer.com/product/177064_200w.jpg,1,2326,https://cpt.tcgcsv.com/jRq2,2026-10-26T20:16:43.587,1,,3.25,4.89,8.99,5.21,,Normal,T,1,Token Creature — Soldier,1,1
+177065,Zombie Token,Zombie Token,https://tcgplayer-cdn.tcgplayer.com/product/177065_200w.jpg,1,2326,https://cpt.tcgcsv.com/kRq2,2026-10-26T20:19:19.36,1,,0.83,1.25,3.19,0.75,,Normal,T,2,Token Creature — Zombie,2,2
