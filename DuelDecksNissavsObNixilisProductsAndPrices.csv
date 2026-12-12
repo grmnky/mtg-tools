@@ -1,0 +1,162 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extOracleText,extFlavorText,extP,extT
+122165,Duel Decks: Nissa Vs. Ob Nixilis - Box Set,Duel Decks Nissa Vs Ob Nixilis Box Set,https://tcgplayer-cdn.tcgplayer.com/product/122165_200w.jpg,1,1835,https://cpt.tcgcsv.com/kT-,2022-04-04T13:08:36.45,1,27.49,36.18,79.95,36.97,,Normal,,,,,,,
+122210,Abundance,Abundance,https://tcgplayer-cdn.tcgplayer.com/product/122210_200w.jpg,1,1835,https://cpt.tcgcsv.com/dV-,2024-01-21T20:23:50.303,1,0.75,1.19,7.88,1.08,,Normal,R,2,Enchantment,"If you would draw a card, you may instead choose land or nonland and reveal cards from the top of your library until you reveal a card of the chosen kind. Put that card into your hand and put all other cards revealed this way on the bottom of your library in any order.",,,
+122211,Altar's Reap,Altars Reap,https://tcgplayer-cdn.tcgplayer.com/product/122211_200w.jpg,1,1835,https://cpt.tcgcsv.com/fV-,2024-09-05T14:26:28.45,1,0.05,0.34,4.99,0.26,0.08,Normal,C,37,Instant,"As an additional cost to cast Altar's Reap, sacrifice a creature.
+<br>
+Draw two cards.","<em>""I will secure my revenge on Zendikar one soul at a time.""<br>—Ob Nixilis</em>",,
+122212,Ambition's Cost,Ambitions Cost,https://tcgplayer-cdn.tcgplayer.com/product/122212_200w.jpg,1,1835,https://cpt.tcgcsv.com/gV-,2024-09-05T14:31:15.623,1,0.1,0.3,9.99,0.3,0.25,Normal,U,38,Sorcery,You draw three cards and lose 3 life.,"<em>""Conquering your first world is the hardest, after all. My power grew as I moved from world to world, taking anything that would make the next taking easier.""<br>—Ob Nixilis</em>",,
+122213,Bala Ged Scorpion,Bala Ged Scorpion,https://tcgplayer-cdn.tcgplayer.com/product/122213_200w.jpg,1,1835,https://cpt.tcgcsv.com/hV-,2024-09-05T14:32:34.697,1,0.02,0.25,2.04,0.21,,Normal,C,39,Creature — Scorpion,"When Bala Ged Scorpion enters the battlefield, you may destroy target creature with power 1 or less.","<em>Fast and lethal, with a penchant for the weak and infirm.</em>",2,3
+122214,Blistergrub,Blistergrub,https://tcgplayer-cdn.tcgplayer.com/product/122214_200w.jpg,1,1835,https://cpt.tcgcsv.com/jV-,2024-09-05T14:33:10.273,1,0.01,0.27,7.17,0.29,0.1,Normal,C,40,Creature — Horror,"Swampwalk <em>(This creature can't be blocked as long as defending player controls a Swamp.)</em>
+<br>
+When Blistergrub dies, each opponent loses 2 life.","<em>""Avoid anything that scuttles, scrabbles, or shambles.""<br>—Opar, veteran guide</em>",2,2
+122215,Briarhorn,Briarhorn,https://tcgplayer-cdn.tcgplayer.com/product/122215_200w.jpg,1,1835,https://cpt.tcgcsv.com/kV-,2024-09-05T14:33:45.483,1,0.05,0.25,3.99,0.12,,Normal,U,3,Creature — Elemental,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+When Briarhorn enters the battlefield, target creature gets +3/+3 until end of turn.
+<br>
+Evoke 1G <em>(You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters the battlefield.)</em>",,3,3
+122216,Cadaver Imp,Cadaver Imp,https://tcgplayer-cdn.tcgplayer.com/product/122216_200w.jpg,1,1835,https://cpt.tcgcsv.com/lV-,2024-09-05T14:34:15.8,1,0.08,0.32,19.99,0.27,,Normal,C,41,Creature — Imp,"Flying
+<br>
+When Cadaver Imp enters the battlefield, you may return target creature card from your graveyard to your hand.",<em>The mouth must be pried open before rigor mortis sets in. Otherwise the returning soul can find no ingress.</em>,1,1
+122217,Carrier Thrall,Carrier Thrall,https://tcgplayer-cdn.tcgplayer.com/product/122217_200w.jpg,1,1835,https://cpt.tcgcsv.com/mV-,2024-09-05T14:34:45.98,1,0.01,0.25,3.0,0.17,,Normal,U,42,Creature — Vampire,"When Carrier Thrall dies, put a 1/1 colorless Eldrazi Scion creature token onto the battlefield. It has ""Sacrifice this creature: Add C to your mana pool.""","<em>""Later we will mourn those we have lost. First we must end their suffering.""<br>—Drana, Kalastria bloodchief</em>",2,1
+122218,Citanul Woodreaders,Citanul Woodreaders,https://tcgplayer-cdn.tcgplayer.com/product/122218_200w.jpg,1,1835,https://cpt.tcgcsv.com/nV-,2024-09-05T14:35:32.01,1,0.01,0.24,3.0,0.05,,Normal,C,4,Creature — Human Druid,"Kicker 2G <em>(You may pay an additional 2G as you cast this spell.)</em>
+<br>
+When Citanul Woodreaders enters the battlefield, if it was kicked, draw two cards.",<em>They seek out living trees to glean age-old secrets from sap and wood.</em>,1,4
+122219,Civic Wayfinder,Civic Wayfinder,https://tcgplayer-cdn.tcgplayer.com/product/122219_200w.jpg,1,1835,https://cpt.tcgcsv.com/pV-,2024-09-05T14:36:06.31,1,0.01,0.25,3.0,0.07,,Normal,C,5,Creature — Elf Warrior Druid,"When Civic Wayfinder enters the battlefield, you may search your library for a basic land card, reveal it, and put it into your hand. If you do, shuffle your library.","<em>""These alleys are not safe. Come, I can guide you back to the market square.""</em>",2,2
+122220,Cloudthresher,Cloudthresher,https://tcgplayer-cdn.tcgplayer.com/product/122220_200w.jpg,1,1835,https://cpt.tcgcsv.com/qV-,2024-09-05T14:36:51.317,1,0.05,0.4,7.3,0.18,,Normal,R,6,Creature — Elemental,"Flash
+<br>
+Reach
+<br>
+When Cloudthresher enters the battlefield, it deals 2 damage to each creature with flying and each player.
+<br>
+Evoke 2GG <em>(You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters the battlefield.)</em>",,7,7
+122221,Crop Rotation,Crop Rotation,https://tcgplayer-cdn.tcgplayer.com/product/122221_200w.jpg,1,1835,https://cpt.tcgcsv.com/rV-,2026-01-12T13:36:25.327,1,2.98,3.75,18.58,3.39,,Normal,C,7,Instant,"As an additional cost to cast Crop Rotation, sacrifice a land.
+<br>
+Search your library for a land card and put that card onto the battlefield. Then shuffle your library.",<em>Zendikar's elves have developed innovative methods to mitigate the effects of the Roil.</em>,,
+122222,Demon's Grasp,Demons Grasp,https://tcgplayer-cdn.tcgplayer.com/product/122222_200w.jpg,1,1835,https://cpt.tcgcsv.com/sV-,2024-09-05T14:40:32.583,1,0.01,0.2,3.0,0.11,,Normal,C,43,Sorcery,Target creature gets -5/-5 until end of turn.,"<em>""Take what solace you can in the knowledge that you will not be here to witness Zendikar's demise.""<br>—Ob Nixilis</em>",,
+122223,Desecration Demon,Desecration Demon,https://tcgplayer-cdn.tcgplayer.com/product/122223_200w.jpg,1,1835,https://cpt.tcgcsv.com/tV-,2024-09-05T18:55:04.963,1,0.19,0.43,50.0,0.38,,Normal,R,44,Creature — Demon,"Flying
+<br>
+At the beginning of each combat, any opponent may sacrifice a creature. If a player does, tap Desecration Demon and put a +1/+1 counter on it.",,6,6
+122224,Despoiler of Souls,Despoiler of Souls,https://tcgplayer-cdn.tcgplayer.com/product/122224_200w.jpg,1,1835,https://cpt.tcgcsv.com/vV-,2024-09-05T18:55:30.553,1,0.05,0.32,5.0,0.16,,Normal,R,45,Creature — Horror,"Despoiler of Souls can't block.
+<br>
+BB, Exile two other creature cards from your graveyard: Return Despoiler of Souls from your graveyard to the battlefield.",<em>Rats and vultures devour. It desecrates.</em>,3,1
+122225,Disfigure,Disfigure,https://tcgplayer-cdn.tcgplayer.com/product/122225_200w.jpg,1,1835,https://cpt.tcgcsv.com/wV-,2024-09-05T18:56:02.08,1,0.02,0.25,3.0,0.22,,Normal,C,46,Instant,Target creature gets -2/-2 until end of turn.,"<em>""Brave scar or unfortunate tale? It all depends on your pain threshold.""</em>",,
+122226,Doom Blade,Doom Blade,https://tcgplayer-cdn.tcgplayer.com/product/122226_200w.jpg,1,1835,https://cpt.tcgcsv.com/xV-,2024-09-05T18:56:31.173,1,0.1,0.34,7.2,0.32,,Normal,U,47,Instant,Destroy target nonblack creature.,"<em>""One little word was all it took. The world shook as I said it. The doom of Zendikar was here at last.""<br>—Ob Nixilis</em>",,
+122227,Elvish Visionary,Elvish Visionary,https://tcgplayer-cdn.tcgplayer.com/product/122227_200w.jpg,1,1835,https://cpt.tcgcsv.com/zV-,2024-09-05T18:57:09.13,1,0.05,0.25,3.0,0.07,,Normal,C,8,Creature — Elf Shaman,"When Elvish Visionary enters the battlefield, draw a card.","<em>""From a tiny sprout, the greatest trees grow and flourish. May the seeds of your mind be equally fruitful.""</em>",1,1
+122228,Fertile Thicket,Fertile Thicket,https://tcgplayer-cdn.tcgplayer.com/product/122228_200w.jpg,1,1835,https://cpt.tcgcsv.com/BV-,2024-09-05T18:57:39.003,1,0.01,0.25,2.04,0.19,0.1,Normal,C,27,Land,"Fertile Thicket enters the battlefield tapped.
+<br>
+When Fertile Thicket enters the battlefield, you may look at the top five cards of your library. If you do, reveal up to one basic land card from among them, then put that card on top of your library and the rest on the bottom in any order.
+<br>
+T: Add G to your mana pool.",,,
+122229,Fertilid,Fertilid,https://tcgplayer-cdn.tcgplayer.com/product/122229_200w.jpg,1,1835,https://cpt.tcgcsv.com/CV-,2024-09-05T18:59:33.23,1,0.01,0.25,2.99,0.16,,Normal,C,9,Creature — Elemental,"Fertilid enters the battlefield with two +1/+1 counters on it.
+<br>
+1G, Remove a +1/+1 counter from Fertilid: Target player searches his or her library for a basic land card and puts it onto the battlefield tapped. When that player shuffles his or her library.",,0,0
+122230,Fetid Imp,Fetid Imp,https://tcgplayer-cdn.tcgplayer.com/product/122230_200w.jpg,1,1835,https://cpt.tcgcsv.com/DV-,2024-09-05T19:00:02.093,1,0.01,0.25,3.0,0.23,,Normal,C,48,Creature — Imp,"Flying
+<br>
+B: Fetid Imp gains deathtouch until end of turn. <em>(Any amount of damage it deals to a creature is enough to destroy it.)</em>",,1,2
+122231,Forest (031),Forest 031,https://tcgplayer-cdn.tcgplayer.com/product/122231_200w.jpg,1,1835,https://cpt.tcgcsv.com/FV-,2024-01-21T20:44:41.247,1,0.06,0.24,7.17,0.2,0.1,Normal,L,31,Basic Land — Forest,,,,
+122232,Forest (032),Forest 032,https://tcgplayer-cdn.tcgplayer.com/product/122232_200w.jpg,1,1835,https://cpt.tcgcsv.com/GV-,2026-11-10T14:30:48.297,1,0.04,0.25,7.17,0.24,0.1,Normal,L,32,Basic Land — Forest,,,,
+122233,Forest (033),Forest 033,https://tcgplayer-cdn.tcgplayer.com/product/122233_200w.jpg,1,1835,https://cpt.tcgcsv.com/HV-,2024-01-21T20:45:58.69,1,0.07,0.24,1.32,0.22,,Normal,L,33,Basic Land — Forest,,,,
+122234,Forest (034),Forest 034,https://tcgplayer-cdn.tcgplayer.com/product/122234_200w.jpg,1,1835,https://cpt.tcgcsv.com/JV-,2024-01-21T20:46:14.34,1,0.05,0.25,1.75,0.15,,Normal,L,34,Basic Land — Forest,,,,
+122235,Forest (035),Forest 035,https://tcgplayer-cdn.tcgplayer.com/product/122235_200w.jpg,1,1835,https://cpt.tcgcsv.com/KV-,2024-01-21T20:46:34.297,1,0.08,0.25,1.03,0.1,,Normal,L,35,Basic Land — Forest,,,,
+122236,Foul Imp,Foul Imp,https://tcgplayer-cdn.tcgplayer.com/product/122236_200w.jpg,1,1835,https://cpt.tcgcsv.com/LV-,2024-09-05T19:00:32.44,1,0.01,0.21,3.02,0.07,,Normal,C,49,Creature — Imp,"Flying
+<br>
+When Foul Imp enters the battlefield, you lose 2 life.","<em>The imp, unaware of its own odor, paused to catch its breath . . . and promptly died.</em>",2,2
+122237,Gaea's Blessing,Gaeas Blessing,https://tcgplayer-cdn.tcgplayer.com/product/122237_200w.jpg,1,1835,https://cpt.tcgcsv.com/MV-,2024-09-05T19:06:18.26,1,0.17,0.45,3.0,0.47,,Normal,U,10,Sorcery,"Target player shuffles up to three target cards from his or her graveyard into his or her library.
+<br>
+Draw a card.
+<br>
+When Gaea's Blessing is put into your graveyard from your library, shuffle your graveyard into your library.",,,
+122238,Giant Scorpion,Giant Scorpion,https://tcgplayer-cdn.tcgplayer.com/product/122238_200w.jpg,1,1835,https://cpt.tcgcsv.com/NV-,2024-09-05T19:10:13.843,1,0.02,0.24,3.0,0.15,,Normal,C,50,Creature — Scorpion,Deathtouch <em>(Any amount of damage this deals to a creature is enough to destroy it.)</em>,"<em>Its sting hurts, but death is strangely painless.</em>",1,3
+122239,Gilt-Leaf Seer,Gilt Leaf Seer,https://tcgplayer-cdn.tcgplayer.com/product/122239_200w.jpg,1,1835,https://cpt.tcgcsv.com/PV-,2024-09-05T19:10:50.417,1,0.01,0.2,3.0,0.07,,Normal,C,11,Creature — Elf Shaman,"G, T: Look at the top two cards of your library, then put them back in any order.",<em>Desmera blinded her seers so that her beauty would be the last image burned into their memories. The act only deepened their insight.</em>,2,2
+122240,Grim Discovery,Grim Discovery,https://tcgplayer-cdn.tcgplayer.com/product/122240_200w.jpg,1,1835,https://cpt.tcgcsv.com/QV-,2024-09-05T19:11:34.517,1,0.06,0.25,3.0,0.22,0.2,Normal,C,51,Sorcery,"Choose one or both —
+<br>
+• Return target creature card from your graveyard to your hand.
+<br>
+• Return target land card from your graveyard to your hand.",<em>Few among the living understand just how much of their world is shaped by the ruins of the dead.</em>,,
+122241,Hideous End,Hideous End,https://tcgplayer-cdn.tcgplayer.com/product/122241_200w.jpg,1,1835,https://cpt.tcgcsv.com/RV-,2024-09-05T19:11:56.95,1,0.04,0.25,3.0,0.12,,Normal,C,52,Instant,Destroy target nonblack creature. Its controller loses 2 life.,"<em>""A little dark magic won't stop me. The worse the curse, the better the prize.""<br>—Radavi, Joraga relic hunter, last words</em>",,
+122242,Indulgent Tormentor,Indulgent Tormentor,https://tcgplayer-cdn.tcgplayer.com/product/122242_200w.jpg,1,1835,https://cpt.tcgcsv.com/SV-,2024-09-05T19:12:18.907,1,0.35,0.57,19.99,0.57,,Normal,R,53,Creature — Demon,"Flying
+<br>
+At the beginning of your upkeep, draw a card unless target opponent sacrifices a creature or pays pays 3 life.",<em>The promise of anguish is payment enough for services rendered.</em>,5,3
+122243,Innocent Blood,Innocent Blood,https://tcgplayer-cdn.tcgplayer.com/product/122243_200w.jpg,1,1835,https://cpt.tcgcsv.com/TV-,2024-09-05T19:12:42.053,1,0.34,0.52,19.99,0.52,,Normal,C,54,Sorcery,Each player sacrifices a creature.,<em>Zombies mourn for the living and celebrate those who will soon be given the gift of death.</em>,,
+122244,Jaddi Lifestrider,Jaddi Lifestrider,https://tcgplayer-cdn.tcgplayer.com/product/122244_200w.jpg,1,1835,https://cpt.tcgcsv.com/VV-,2024-09-05T19:13:12.38,1,0.02,0.25,4.99,0.11,,Normal,U,12,Creature — Elemental,"When Jaddi Lifestrider enters the battlefield, you may tap any number of untapped creatures you control. You gain 2 life for each creature tapped this way.",<em>Nature's arms encircle all who are willing to draw close.</em>,2,8
+122245,Khalni Garden,Khalni Garden,https://tcgplayer-cdn.tcgplayer.com/product/122245_200w.jpg,1,1835,https://cpt.tcgcsv.com/WV-,2025-12-03T04:19:21.253,1,0.75,1.94,7.17,1.94,2.44,Normal,C,28,Land,"Khalni Garden enters the battlefield tapped.
+<br>
+When Khalni Garden enters the battlefield, put a 0/1 green Plant creature token onto the battlefield.
+<br>
+T: Add G to your mana pool.",,,
+122246,Leechridden Swamp,Leechridden Swamp,https://tcgplayer-cdn.tcgplayer.com/product/122246_200w.jpg,1,1835,https://cpt.tcgcsv.com/XV-,2025-12-03T04:20:19.493,1,0.4,0.96,29.99,0.94,,Normal,U,65,Land — Swamp,"<em>(T: Add B to your mana pool.)</em>
+<br>
+Leechridden Swamp enters the battlefield tapped.
+<br>
+B, T: Each opponent loses 1 life. Activate this ability only if you control two or more black permanents.",,,
+122247,Mire's Toll,Mires Toll,https://tcgplayer-cdn.tcgplayer.com/product/122247_200w.jpg,1,1835,https://cpt.tcgcsv.com/ZV-,2024-09-05T19:14:21.733,1,0.05,0.25,7.17,0.24,0.25,Normal,C,55,Sorcery,Target player reveals a number of cards from his or her hand equal to the number of Swamps you control. You choose one of them. That player discards that card.,"<em>As the bridge snapped, Berko was sure he heard the swamp laughing at him.</em>",,
+122248,Mosswort Bridge,Mosswort Bridge,https://tcgplayer-cdn.tcgplayer.com/product/122248_200w.jpg,1,1835,https://cpt.tcgcsv.com/-V-,2024-09-05T19:17:02.793,1,0.2,0.49,20.0,0.28,,Normal,R,29,Land,"Hideaway <em>(This land enters the battlefield tapped. When it does, look at the top four cards of your library, exile one face down, then put the rest on the bottom of your library.)</em>
+<br>
+T: Add G to your mana pool.
+<br>
+G, T: You may play the exiled card without paying its mana cost if creatures you control have total power 10 or greater.",,,
+122249,Natural Connection,Natural Connection,https://tcgplayer-cdn.tcgplayer.com/product/122249_200w.jpg,1,1835,https://cpt.tcgcsv.com/_V-,2024-09-05T19:17:23.853,1,0.02,0.2,1.51,0.13,,Normal,C,13,Instant,"Search your library for a basic land card, put it onto the battlefield tapped, then shuffle your library.","<em>""Zendikar will not surrender, and neither can we.""</em>",,
+122250,Nissa's Chosen,Nissas Chosen,https://tcgplayer-cdn.tcgplayer.com/product/122250_200w.jpg,1,1835,https://cpt.tcgcsv.com/0W-,2025-11-21T03:09:49.37,1,0.06,0.3,7.17,0.24,0.24,Normal,C,14,Creature — Elf Warrior,"If Nissa's Chosen would die, put it on the bottom of its owner's library instead.","<em>Once, Nissa selected worthy fighters to defend the Joraga. Now, she gathers forces to defend all of Zendikar.</em>",2,3
+122251,Oakgnarl Warrior,Oakgnarl Warrior,https://tcgplayer-cdn.tcgplayer.com/product/122251_200w.jpg,1,1835,https://cpt.tcgcsv.com/2W-,2024-09-05T19:19:37.257,1,0.01,0.24,3.0,0.16,,Normal,C,15,Creature — Treefolk Warrior,"Vigilance, trample","<em>""Roam as you will, your roots remain in the strong earth of your Rising.""</em>",5,7
+122252,"Nissa, Voice of Zendikar",Nissa Voice of Zendikar,https://tcgplayer-cdn.tcgplayer.com/product/122252_200w.jpg,1,1835,https://cpt.tcgcsv.com/3W-,2026-08-06T03:07:30.867,1,0.83,3.03,29.99,3.54,7.67,Foil,M,1,Planeswalker — Nissa,"[+1]: Put a 0/1 green Plant creature token onto the battlefield.
+<br>[-2]: Put a +1/+1 counter on each creature you control.
+<br>[-7]: You gain X life and draw X cards, where X is the number of lands you control.",,,
+122253,Ob Nixilis Reignited,Ob Nixilis Reignited,https://tcgplayer-cdn.tcgplayer.com/product/122253_200w.jpg,1,1835,https://cpt.tcgcsv.com/5W-,2025-12-06T02:46:34.19,1,0.24,0.64,20.0,0.63,,Foil,M,36,Planeswalker — Nixilis,"[+1]: You draw a card and you lose 1 life.
+<br>
+[-3]: Destroy target creature.
+<br>
+[-8]: Target opponent gains an emblem with ""Whenever a player draws a card, you lose 2 life.""",,,
+122254,Oran-Rief Hydra,Oran Rief Hydra,https://tcgplayer-cdn.tcgplayer.com/product/122254_200w.jpg,1,1835,https://cpt.tcgcsv.com/6W-,2024-09-05T19:21:27.21,1,0.25,0.5,5.0,0.48,,Normal,R,16,Creature — Hydra,"Trample
+<br>
+<em>Landfall</em> — Whenever a land enters the battlefield under your control, put a +1/+1 counter on Oran-Rief Hydra. If that land is a Forest, put two +1/+1 counters on Oran-Rief Hydra instead.",,5,5
+122255,Oran-Rief Invoker,Oran Rief Invoker,https://tcgplayer-cdn.tcgplayer.com/product/122255_200w.jpg,1,1835,https://cpt.tcgcsv.com/7W-,2024-09-05T19:21:58.42,1,0.01,0.23,3.0,0.09,,Normal,C,17,Creature — Human Shaman,8: Oran-Rief Invoker gets +5/+5 and gains trample until end of turn.,"<em>""The world was not hostile to us—we were beneath its notice, and presented no danger.""</em><br>—The Invokers' Tales",2,2
+122256,Pestilence Demon,Pestilence Demon,https://tcgplayer-cdn.tcgplayer.com/product/122256_200w.jpg,1,1835,https://cpt.tcgcsv.com/8W-,2025-03-15T05:54:40.657,1,0.4,0.62,9.99,0.53,,Normal,R,56,Creature — Demon,"Flying
+<br>
+B: Pestilence Demon deals 1 damage to each creature and each player.","<em>""I have schemed too long to be supplanted by dead gods. If I cannot have this world, no one can.""</em>",7,6
+122257,Priest of the Blood Rite,Priest of the Blood Rite,https://tcgplayer-cdn.tcgplayer.com/product/122257_200w.jpg,1,1835,https://cpt.tcgcsv.com/9W-,2024-09-05T19:22:50.793,1,0.05,0.35,7.17,0.3,0.15,Normal,R,57,Creature — Human Cleric,"When Priest of the Blood Rite enters the battlefield, put a 5/5 black Demon creature token with flying onto the battlefield. 
+<br>
+At the beginning of your upkeep, you lose 2 life.",<em>Some will sacrifice everything for but a taste of power.</em>,2,2
+122258,Quest for the Gravelord,Quest for the Gravelord,https://tcgplayer-cdn.tcgplayer.com/product/122258_200w.jpg,1,1835,https://cpt.tcgcsv.com/bW-,2024-09-05T19:23:17.95,1,0.01,0.25,79.99,0.12,,Normal,U,58,Enchantment,"Whenever a creature dies, you may put a quest counter on Quest for the Gravelord.
+<br>
+Remove three quest counters from Quest for the Gravelord and sacrifice it: Put a 5/5 black Zombie Giant creature token onto the battlefield.",,,
+122259,Renegade Demon,Renegade Demon,https://tcgplayer-cdn.tcgplayer.com/product/122259_200w.jpg,1,1835,https://cpt.tcgcsv.com/cW-,2024-09-05T19:23:46.013,1,0.01,0.24,3.0,0.15,,Normal,C,59,Creature — Demon,,"<em>Confront it at your own peril, for it will confront you for its own amusement.</em>",5,3
+122260,Saddleback Lagac,Saddleback Lagac,https://tcgplayer-cdn.tcgplayer.com/product/122260_200w.jpg,1,1835,https://cpt.tcgcsv.com/dW-,2026-03-16T11:54:16.347,1,0.02,0.25,7.17,0.03,0.02,Normal,C,18,Creature — Lizard,"When Saddleback Lagac enters the battlefield, support 2. <em>(Put a +1/+1 counter on each of up to two other target creatures.)</em>","<em>""A good lagac will carry you through thick and thin. A bad one . .  . well, it's a tasty dinner.""<br>—Raff Slugeater, goblin shortcutter</em>",3,1
+122261,Scythe Leopard,Scythe Leopard,https://tcgplayer-cdn.tcgplayer.com/product/122261_200w.jpg,1,1835,https://cpt.tcgcsv.com/fW-,2024-09-05T19:24:29.873,1,0.01,0.25,2.51,0.06,,Normal,U,19,Creature — Cat,"<em>Landfall</em> — Whenever a land enters the battlefield under your control, Scythe Leopard gets +1/+1 until end of turn.","<em>Eldrazi are not the leopard's preferred prey, but they are better than no prey at all.</em>",1,1
+122262,Seek the Horizon,Seek the Horizon,https://tcgplayer-cdn.tcgplayer.com/product/122262_200w.jpg,1,1835,https://cpt.tcgcsv.com/gW-,2024-09-05T19:25:00.23,1,0.05,0.3,7.3,0.32,,Normal,U,20,Sorcery,"Search your library for up to three basic land cards, reveal them, and put them into your hand. Then shuffle your library.","<em>""The horizon is the perpetual ideal, the constant promise of hope.""<br>—Nissa Revane</em>",,
+122263,Shadows of the Past,Shadows of the Past,https://tcgplayer-cdn.tcgplayer.com/product/122263_200w.jpg,1,1835,https://cpt.tcgcsv.com/hW-,2024-09-05T19:29:41.603,1,0.11,0.35,20.0,0.35,,Normal,U,60,Enchantment,"Whenever a creature dies, scry 1. <em>(Look at the top card of your library. You may put that card on the bottom of your library.)</em>
+<br>
+4B: Each opponent loses 2 life and you gain 2 life. Activate this ability only if there are four or more creature cards in your graveyard.",,,
+122264,Smallpox,Smallpox,https://tcgplayer-cdn.tcgplayer.com/product/122264_200w.jpg,1,1835,https://cpt.tcgcsv.com/jW-,2026-07-21T15:09:14.96,1,0.1,0.4,7.17,0.35,0.24,Normal,U,61,Sorcery,"Each player loses 1 life, discards a card, sacrifices a creature, then sacrifices a land.","<em>Take away a few things, and a rebellion may ensue. Take away everything, and the oppression will be accepted as fate.</em>",,
+122265,Squelching Leeches,Squelching Leeches,https://tcgplayer-cdn.tcgplayer.com/product/122265_200w.jpg,1,1835,https://cpt.tcgcsv.com/kW-,2024-09-05T19:30:56.283,1,0.03,0.25,3.0,0.12,,Normal,U,62,Creature — Leech,Squelching Leeches's power and toughness are each equal to the number of Swamps you control.,<em>Setting foot in their muck is an open invitation.</em>,*,*
+122266,Swamp (066),Swamp 066,https://tcgplayer-cdn.tcgplayer.com/product/122266_200w.jpg,1,1835,https://cpt.tcgcsv.com/lW-,2024-01-21T21:12:40.897,1,0.08,0.2,1.55,0.13,,Normal,L,66,Basic Land — Swamp,,,,
+122267,Swamp (067),Swamp 067,https://tcgplayer-cdn.tcgplayer.com/product/122267_200w.jpg,1,1835,https://cpt.tcgcsv.com/mW-,2024-01-21T21:12:55.62,1,0.08,0.22,0.99,0.16,,Normal,L,67,Basic Land — Swamp,,,,
+122268,Swamp (068),Swamp 068,https://tcgplayer-cdn.tcgplayer.com/product/122268_200w.jpg,1,1835,https://cpt.tcgcsv.com/nW-,2024-07-26T17:48:19.483,1,0.09,0.25,1.53,0.18,,Normal,L,68,Basic Land — Swamp,,,,
+122269,Swamp (069),Swamp 069,https://tcgplayer-cdn.tcgplayer.com/product/122269_200w.jpg,1,1835,https://cpt.tcgcsv.com/pW-,2024-01-21T21:13:26.08,1,0.06,0.24,7.17,0.13,0.06,Normal,L,69,Basic Land — Swamp,,,,
+122270,Swamp (070),Swamp 070,https://tcgplayer-cdn.tcgplayer.com/product/122270_200w.jpg,1,1835,https://cpt.tcgcsv.com/qW-,2024-01-21T21:15:07.547,1,0.04,0.23,1.5,0.12,,Normal,L,70,Basic Land — Swamp,,,,
+122271,Tendrils of Corruption,Tendrils of Corruption,https://tcgplayer-cdn.tcgplayer.com/product/122271_200w.jpg,1,1835,https://cpt.tcgcsv.com/rW-,2026-04-27T23:50:28.02,1,0.1,0.26,9.99,0.25,0.1,Normal,C,63,Instant,"Tendrils of Corruption deals X damage to target creature and you gain X life, where X is the number of Swamps you control.",<em>Darkness doesn't always send its minions to do its dirty work.</em>,,
+122272,Thicket Elemental,Thicket Elemental,https://tcgplayer-cdn.tcgplayer.com/product/122272_200w.jpg,1,1835,https://cpt.tcgcsv.com/sW-,2024-09-05T19:31:56.563,1,0.01,0.4,4.99,0.17,,Normal,R,21,Creature — Elemental,"Kicker 1G <em>(You may pay an additional 1G as you cast this spell.)</em>
+<br>
+When Thicket Elemental enters the battlefield, if it was kicked, you may reveal cards from the top of your library until you reveal a creature card. If you do, put that card onto the battlefield and shuffle all other cards revealed this way into your library.",,4,4
+122273,Thornweald Archer,Thornweald Archer,https://tcgplayer-cdn.tcgplayer.com/product/122273_200w.jpg,1,1835,https://cpt.tcgcsv.com/tW-,2024-09-05T19:32:24.707,1,0.01,0.26,9.99,0.24,,Normal,C,22,Creature — Elf Archer,"Reach <em>(This creature can block creatures with flying.)</em>
+<br>
+Deathtouch <em>(Any amount of damage this deals to a creature is enough to destroy it.)</em>",<em>Their arrows are tipped with basilisk eyes and fletched with cockatrice feathers.</em>,2,1
+122274,Treetop Village,Treetop Village,https://tcgplayer-cdn.tcgplayer.com/product/122274_200w.jpg,1,1835,https://cpt.tcgcsv.com/vW-,2024-09-05T19:33:08.903,1,0.1,0.41,3.0,0.34,,Normal,U,30,Land,"Treetop Village enters the battlefield tapped.
+<br>
+T: Add G to your mana pool.
+<br>
+1G: Treetop Village becomes a 3/3 green Ape creature with trample until end of turn. It's still a land.",,,
+122275,Unhallowed Pact,Unhallowed Pact,https://tcgplayer-cdn.tcgplayer.com/product/122275_200w.jpg,1,1835,https://cpt.tcgcsv.com/wW-,2024-09-05T19:33:55.53,1,0.01,0.25,3.0,0.27,,Normal,C,64,Enchantment — Aura,"Enchant creature
+<br>
+When enchanted creature dies, return that card to the battlefield under your control.",<em>Agreements with demons seldom end at the grave.</em>,,
+122276,Vines of the Recluse,Vines of the Recluse,https://tcgplayer-cdn.tcgplayer.com/product/122276_200w.jpg,1,1835,https://cpt.tcgcsv.com/xW-,2024-09-05T14:51:33.767,1,0.01,0.25,3.0,0.15,0.04,Normal,C,23,Instant,Target creature gets +1/+2 and gains reach until end of turn. Untap it. <em>(A creature with reach can block creatures with flying.)</em>,"<em>""The most elegant solutions are found in nature. You just have to know where to look.""</em>",,
+122277,Walker of the Grove,Walker of the Grove,https://tcgplayer-cdn.tcgplayer.com/product/122277_200w.jpg,1,1835,https://cpt.tcgcsv.com/zW-,2024-09-05T14:53:12.143,1,0.01,0.25,4.99,0.11,,Normal,U,24,Creature — Elemental,"When Walker of the Grove leaves the battlefield, put a 4/4 green Elemental creature token onto the battlefield.
+<br>
+Evoke 4G <em>(You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters the battlefield.)</em>",,7,7
+122278,Woodborn Behemoth,Woodborn Behemoth,https://tcgplayer-cdn.tcgplayer.com/product/122278_200w.jpg,1,1835,https://cpt.tcgcsv.com/BW-,2024-09-05T14:57:03.07,1,0.01,0.25,3.0,0.2,,Normal,U,26,Creature — Elemental,"As long as you control eight or more lands, Woodburn Behemoth gets +4/+4 and has trample.",<em>It carries the hopes of Zendikar's embattled wields on its might boughs.</em>,4,4
+122279,Wood Elves,Wood Elves,https://tcgplayer-cdn.tcgplayer.com/product/122279_200w.jpg,1,1835,https://cpt.tcgcsv.com/CW-,2024-09-05T14:55:08.78,1,0.2,0.4,7.17,0.36,0.2,Normal,C,25,Creature — Elf Scout,"When Wood Elves enters the battlefield, search your library for a Forest card and put that card onto the battlefield. Then shuffle your library.","<em>Through the waves of Eldrazi attacks, the Murasan jungles seemed to regrow as soon as they were destroyed.</em>",1,1
+122280,Demon Token,Demon Token,https://tcgplayer-cdn.tcgplayer.com/product/122280_200w.jpg,1,1835,https://cpt.tcgcsv.com/DW-,2025-12-02T21:47:45.853,1,0.15,0.37,7.3,0.35,,Normal,T,72,Token Creature — Demon,Flying,,5,5
+122281,Eldrazi Scion Token,Eldrazi Scion Token,https://tcgplayer-cdn.tcgplayer.com/product/122281_200w.jpg,1,1835,https://cpt.tcgcsv.com/FW-,2024-01-21T20:41:18.6,1,0.16,0.37,9.99,0.31,,Normal,T,71,Token Creature — Eldrazi Scion,Sacrifice this creature: Add C to your mana pool.,,1,1
+122282,Elemental Token,Elemental Token,https://tcgplayer-cdn.tcgplayer.com/product/122282_200w.jpg,1,1835,https://cpt.tcgcsv.com/GW-,2024-07-26T17:48:19.53,1,0.08,0.25,2.1,0.21,,Normal,T,74,Token Creature — Elemental,,,4,4
+122283,Plant Token,Plant Token,https://tcgplayer-cdn.tcgplayer.com/product/122283_200w.jpg,1,1835,https://cpt.tcgcsv.com/HW-,2026-03-17T19:37:00.777,1,0.2,0.4,2.99,0.38,,Normal,T,75,Token Creature — Plant,,,0,1
+122284,Zombie Giant Token,Zombie Giant Token,https://tcgplayer-cdn.tcgplayer.com/product/122284_200w.jpg,1,1835,https://cpt.tcgcsv.com/JW-,2024-01-21T21:20:28.84,1,0.07,0.26,2.07,0.26,,Normal,T,73,Token Creature — Zombie Giant,,,5,5
+129382,Emblem - Ob Nixilis Reignited,Emblem Ob Nixilis Reignited,https://tcgplayer-cdn.tcgplayer.com/product/129382_200w.jpg,1,1835,https://cpt.tcgcsv.com/GM22,2024-01-21T20:43:08.96,1,0.15,1.85,9.99,2.15,2.11,Normal,T,76,Emblem — Nixilis,"Whenever a player draws a card, you lose 2 life.",,,

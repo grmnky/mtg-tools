@@ -1,0 +1,964 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extOracleText,extFlavorText,extP,extT,extUPC
+57580,Dark Ascension - Fat Pack,Dark Ascension Fat Pack,https://tcgplayer-cdn.tcgplayer.com/product/57580_200w.jpg,1,125,https://cpt.tcgcsv.com/D2t,2013-05-09T12:13:41.653,1,135.92,150.42,199.99,105.19,,Normal,,,,,,,,
+57582,Dark Ascension - Intro Pack [Set of 5],Dark Ascension Intro Pack Set of 5,https://tcgplayer-cdn.tcgplayer.com/product/57582_200w.jpg,1,125,https://cpt.tcgcsv.com/G2t,2021-08-05T14:18:47.213,1,145.75,145.82,145.89,,,Normal,,,,,,,,
+57583,Dark Ascension - Booster Pack,Dark Ascension Booster Pack,https://tcgplayer-cdn.tcgplayer.com/product/57583_200w.jpg,1,125,https://cpt.tcgcsv.com/H2t,2021-05-28T18:19:24.363,1,10.0,14.14,18.38,12.53,,Normal,,,,,,,,
+57584,Dark Ascension - Booster Box,Dark Ascension Booster Box,https://tcgplayer-cdn.tcgplayer.com/product/57584_200w.jpg,1,125,https://cpt.tcgcsv.com/J2t,2013-05-09T12:13:41.653,1,299.99,395.5,1000.0,258.0,,Normal,,,,,,,,
+57585,Dark Ascension - Booster Box Case (6 boxes),Dark Ascension Booster Box Case 6 boxes,https://tcgplayer-cdn.tcgplayer.com/product/57585_200w.jpg,1,125,https://cpt.tcgcsv.com/K2t,2015-09-02T12:34:14.363,1,,,,,,,,,,,,,,
+57594,Faithless Looting,Faithless Looting,https://tcgplayer-cdn.tcgplayer.com/product/57594_200w.jpg,1,125,https://cpt.tcgcsv.com/V2t,2025-10-22T22:48:58.983,1,0.29,0.62,999.99,0.43,,Normal,C,87,Sorcery,"Draw two cards, then discard two cards.
+<br>
+Flashback 2R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>""Acacyn has abandoned us! We have nothing left except what we can take!""</em>",,,
+57594,Faithless Looting,Faithless Looting,https://tcgplayer-cdn.tcgplayer.com/product/57594_200w.jpg,1,125,https://cpt.tcgcsv.com/V2t,2025-10-22T22:48:58.983,1,7.0,10.19,54.98,9.36,,Foil,C,87,Sorcery,"Draw two cards, then discard two cards.
+<br>
+Flashback 2R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>""Acacyn has abandoned us! We have nothing left except what we can take!""</em>",,,
+57595,Gather the Townsfolk,Gather the Townsfolk,https://tcgplayer-cdn.tcgplayer.com/product/57595_200w.jpg,1,125,https://cpt.tcgcsv.com/W2t,2026-01-31T03:43:59.96,1,0.01,0.23,7.17,0.18,0.02,Normal,C,8,Sorcery,"Put two 1/1 white Human creature tokens onto the battlefield.
+<br>
+<em>Fateful hour</em> — If you have 5 or less life, put five of those tokens onto the battlefield instead.",<em>In the memories of those they lost lies the strength needed to defend their city.</em>,,,
+57595,Gather the Townsfolk,Gather the Townsfolk,https://tcgplayer-cdn.tcgplayer.com/product/57595_200w.jpg,1,125,https://cpt.tcgcsv.com/W2t,2026-01-31T03:43:59.96,1,0.15,0.51,54.0,0.45,,Foil,C,8,Sorcery,"Put two 1/1 white Human creature tokens onto the battlefield.
+<br>
+<em>Fateful hour</em> — If you have 5 or less life, put five of those tokens onto the battlefield instead.",<em>In the memories of those they lost lies the strength needed to defend their city.</em>,,,
+57596,Ray of Revelation,Ray of Revelation,https://tcgplayer-cdn.tcgplayer.com/product/57596_200w.jpg,1,125,https://cpt.tcgcsv.com/X2t,2024-03-14T13:22:33.367,1,0.03,0.24,3.03,0.13,,Normal,C,17,Instant,"Destry target enchantment.
+<br>
+Flashback G <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>""May angels carry him into the Blessed Sleep with dreams of sunlit days and moonless nights.""<br>—Tomb inscription of Saint Raban</em>",,,
+57596,Ray of Revelation,Ray of Revelation,https://tcgplayer-cdn.tcgplayer.com/product/57596_200w.jpg,1,125,https://cpt.tcgcsv.com/X2t,2024-03-14T13:22:33.367,1,0.34,1.05,3.0,1.7,,Foil,C,17,Instant,"Destry target enchantment.
+<br>
+Flashback G <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>""May angels carry him into the Blessed Sleep with dreams of sunlit days and moonless nights.""<br>—Tomb inscription of Saint Raban</em>",,,
+57597,Thraben Doomsayer,Thraben Doomsayer,https://tcgplayer-cdn.tcgplayer.com/product/57597_200w.jpg,1,125,https://cpt.tcgcsv.com/Z2t,2024-03-14T13:57:02.73,1,0.19,0.4,18.99,0.29,,Normal,R,25,Creature — Human Cleric,"T: Put a 1/1 white Human creature token onto the battlefield.
+<br>
+<em>Fateful hour</em> — As long as you have 5 or less life, other creatures you control get +2/+2.","<em>""Swarms of the unhallowed claw at Thraben's gates! Do you still deny the end approaches?""</em>",2,2,
+57597,Thraben Doomsayer,Thraben Doomsayer,https://tcgplayer-cdn.tcgplayer.com/product/57597_200w.jpg,1,125,https://cpt.tcgcsv.com/Z2t,2024-03-14T13:57:02.73,1,0.54,1.05,54.0,1.05,,Foil,R,25,Creature — Human Cleric,"T: Put a 1/1 white Human creature token onto the battlefield.
+<br>
+<em>Fateful hour</em> — As long as you have 5 or less life, other creatures you control get +2/+2.","<em>""Swarms of the unhallowed claw at Thraben's gates! Do you still deny the end approaches?""</em>",2,2,
+57598,Increasing Confusion,Increasing Confusion,https://tcgplayer-cdn.tcgplayer.com/product/57598_200w.jpg,1,125,https://cpt.tcgcsv.com/-2t,2026-03-16T14:40:43.59,1,0.6,1.0,54.0,0.85,,Normal,R,41,Sorcery,"Target player puts the top X cards of his or her library into his or her graveyard. If Increasing Confusion was cast from a graveyard, that player puts twice that many cards into his or her graveyard instead.
+<br>
+Flashback XU <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57598,Increasing Confusion,Increasing Confusion,https://tcgplayer-cdn.tcgplayer.com/product/57598_200w.jpg,1,125,https://cpt.tcgcsv.com/-2t,2026-03-16T14:40:43.59,1,2.0,4.07,15.34,7.94,13.89,Foil,R,41,Sorcery,"Target player puts the top X cards of his or her library into his or her graveyard. If Increasing Confusion was cast from a graveyard, that player puts twice that many cards into his or her graveyard instead.
+<br>
+Flashback XU <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57599,Curse of Thirst,Curse of Thirst,https://tcgplayer-cdn.tcgplayer.com/product/57599_200w.jpg,1,125,https://cpt.tcgcsv.com/_2t,2026-04-04T03:57:07.693,1,0.05,0.33,20.0,0.22,,Normal,U,57,Enchantment — Aura Curse,"Enchant player
+<br>
+At the beginning of enchanted player's upkeep, Curse of Thirst deals damage to that player equal to the number of Curses attached to him or her.","<em>""May you drink until you drown but never be sated.""<br>—Odila, witch of Morkrut</em>",,,
+57599,Curse of Thirst,Curse of Thirst,https://tcgplayer-cdn.tcgplayer.com/product/57599_200w.jpg,1,125,https://cpt.tcgcsv.com/_2t,2026-04-04T03:57:07.693,1,0.69,1.62,9.99,1.36,,Foil,U,57,Enchantment — Aura Curse,"Enchant player
+<br>
+At the beginning of enchanted player's upkeep, Curse of Thirst deals damage to that player equal to the number of Curses attached to him or her.","<em>""May you drink until you drown but never be sated.""<br>—Odila, witch of Morkrut</em>",,,
+57600,Gravecrawler,Gravecrawler,https://tcgplayer-cdn.tcgplayer.com/product/57600_200w.jpg,1,125,https://cpt.tcgcsv.com/03t,2026-03-25T19:20:08.903,1,1.0,1.89,32.99,1.88,1.0,Normal,R,64,Creature — Zombie,"Gravecrawler can't block.
+<br>
+You may cast Gravecrawler from your graveyard as long as you control a Zombie.","<em>""Innistrad's ghoulcallers are talented enough, but let me show you what someone with real power can create.""<br>—Liliana Vess</em>",2,1,
+57600,Gravecrawler,Gravecrawler,https://tcgplayer-cdn.tcgplayer.com/product/57600_200w.jpg,1,125,https://cpt.tcgcsv.com/03t,2026-03-25T19:20:08.903,1,4.54,8.46,119.99,8.06,8.46,Foil,R,64,Creature — Zombie,"Gravecrawler can't block.
+<br>
+You may cast Gravecrawler from your graveyard as long as you control a Zombie.","<em>""Innistrad's ghoulcallers are talented enough, but let me show you what someone with real power can create.""<br>—Liliana Vess</em>",2,1,
+57601,Ravenous Demon,Ravenous Demon,https://tcgplayer-cdn.tcgplayer.com/product/57601_200w.jpg,1,125,https://cpt.tcgcsv.com/23t,2026-02-03T02:42:06.89,2,0.07,0.35,18.99,0.19,,Normal,R,71,Creature — Demon // Creature — Demon,"Sacrifice a Human: Transform Ravenous Demon. Activate this ability only any time you could cast a sorcery.
+<br>//<br>
+<strong>Archdemon of Greed</strong>
+<br>
+Flying, trample
+<br>
+At the beginning of your upkeep, sacrifice a Human. If you can't, tap Archdemon of Greed and it deals 9 damage to you.","<em>His twisted words entice the weak.</em><br>//<br>""The price is paid. The power is mine!""</em>",4/9,4/9,
+57601,Ravenous Demon,Ravenous Demon,https://tcgplayer-cdn.tcgplayer.com/product/57601_200w.jpg,1,125,https://cpt.tcgcsv.com/23t,2026-02-03T02:42:06.89,2,0.26,0.75,7.17,0.73,0.39,Foil,R,71,Creature — Demon // Creature — Demon,"Sacrifice a Human: Transform Ravenous Demon. Activate this ability only any time you could cast a sorcery.
+<br>//<br>
+<strong>Archdemon of Greed</strong>
+<br>
+Flying, trample
+<br>
+At the beginning of your upkeep, sacrifice a Human. If you can't, tap Archdemon of Greed and it deals 9 damage to you.","<em>His twisted words entice the weak.</em><br>//<br>""The price is paid. The power is mine!""</em>",4/9,4/9,
+57602,Zombie Apocalypse,Zombie Apocalypse,https://tcgplayer-cdn.tcgplayer.com/product/57602_200w.jpg,1,125,https://cpt.tcgcsv.com/33t,2026-06-09T04:12:46.563,1,0.68,1.18,15.0,1.17,,Normal,R,80,Sorcery,"Return all Zombie creature cards from your graveyard to the battlefield tapped, then destroy all Humans.","<em>""There will come a day so dark you will pray for your death. On that day your prayers will be answered.""<br>—Minaldra, the Vizag Atum</em>",,,
+57602,Zombie Apocalypse,Zombie Apocalypse,https://tcgplayer-cdn.tcgplayer.com/product/57602_200w.jpg,1,125,https://cpt.tcgcsv.com/33t,2026-06-09T04:12:46.563,1,3.99,5.82,12.32,7.66,8.77,Foil,R,80,Sorcery,"Return all Zombie creature cards from your graveyard to the battlefield tapped, then destroy all Humans.","<em>""There will come a day so dark you will pray for your death. On that day your prayers will be answered.""<br>—Minaldra, the Vizag Atum</em>",,,
+57603,Mondronen Shaman,Mondronen Shaman,https://tcgplayer-cdn.tcgplayer.com/product/57603_200w.jpg,1,125,https://cpt.tcgcsv.com/53t,2026-05-06T19:55:57.097,2,0.25,0.57,20.0,0.54,0.4,Normal,R,98,Creature — Human Werewolf Shaman // Creature — Werewolf,"At the beginning of each upkeep, if no spells were cast last turn, transform Mondronen Shaman.
+<br>//<br>
+<strong>Tovolar's Magehunter</strong>
+<br>
+Whenever an opponent casts a spell, Tovolar's Magehunter deals 2 damage to that player.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Tovolar's Magehunter.","<em>""Tovolar, my master. Gather the howlpack, for the Hunter's Moon is nigh and Thraben's walls grow weak.""</em>",3/5,2/5,
+57603,Mondronen Shaman,Mondronen Shaman,https://tcgplayer-cdn.tcgplayer.com/product/57603_200w.jpg,1,125,https://cpt.tcgcsv.com/53t,2026-05-06T19:55:57.097,2,0.48,1.81,10.75,2.03,,Foil,R,98,Creature — Human Werewolf Shaman // Creature — Werewolf,"At the beginning of each upkeep, if no spells were cast last turn, transform Mondronen Shaman.
+<br>//<br>
+<strong>Tovolar's Magehunter</strong>
+<br>
+Whenever an opponent casts a spell, Tovolar's Magehunter deals 2 damage to that player.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Tovolar's Magehunter.","<em>""Tovolar, my master. Gather the howlpack, for the Hunter's Moon is nigh and Thraben's walls grow weak.""</em>",3/5,2/5,
+57604,Nearheath Stalker,Nearheath Stalker,https://tcgplayer-cdn.tcgplayer.com/product/57604_200w.jpg,1,125,https://cpt.tcgcsv.com/63t,2026-01-31T05:50:04.777,1,0.01,0.2,7.17,0.11,0.02,Normal,C,100,Creature — Vampire Rogue,"Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>","<em>""Do not speak of this to the elders. They look unfavorably upon my indulgences.""</em>",4,1,
+57604,Nearheath Stalker,Nearheath Stalker,https://tcgplayer-cdn.tcgplayer.com/product/57604_200w.jpg,1,125,https://cpt.tcgcsv.com/63t,2026-01-31T05:50:04.777,1,0.14,0.36,35.0,0.28,,Foil,C,100,Creature — Vampire Rogue,"Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>","<em>""Do not speak of this to the elders. They look unfavorably upon my indulgences.""</em>",4,1,
+57605,Hunger of the Howlpack,Hunger of the Howlpack,https://tcgplayer-cdn.tcgplayer.com/product/57605_200w.jpg,1,125,https://cpt.tcgcsv.com/73t,2026-01-31T04:54:09.387,1,0.02,0.24,20.0,0.13,,Normal,C,119,Instant,"Put a +1/+1 counter on target creature.
+<br>
+<em>Morbid</em> — Put three +1/+1 counters on that creature instead if a creature died this turn.","<em>""Werewolves are an unholy mix of a predator's instinct and a human's hatred.""<br>—Alena, trapper of Kessig</em>",,,
+57605,Hunger of the Howlpack,Hunger of the Howlpack,https://tcgplayer-cdn.tcgplayer.com/product/57605_200w.jpg,1,125,https://cpt.tcgcsv.com/73t,2026-01-31T04:54:09.387,1,0.35,0.5,5.99,0.39,0.39,Foil,C,119,Instant,"Put a +1/+1 counter on target creature.
+<br>
+<em>Morbid</em> — Put three +1/+1 counters on that creature instead if a creature died this turn.","<em>""Werewolves are an unholy mix of a predator's instinct and a human's hatred.""<br>—Alena, trapper of Kessig</em>",,,
+57606,Strangleroot Geist,Strangleroot Geist,https://tcgplayer-cdn.tcgplayer.com/product/57606_200w.jpg,1,125,https://cpt.tcgcsv.com/83t,2026-05-05T17:14:52.873,1,0.02,0.32,18.99,0.28,0.09,Normal,U,127,Creature — Spirit,"Haste
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield with a +1/+1 counter on it.)</em>",<em>Geists of the hanged often haunt the tree on which they died.</em>,2,1,
+57606,Strangleroot Geist,Strangleroot Geist,https://tcgplayer-cdn.tcgplayer.com/product/57606_200w.jpg,1,125,https://cpt.tcgcsv.com/83t,2026-05-05T17:14:52.873,1,2.73,4.07,9.95,3.63,2.74,Foil,U,127,Creature — Spirit,"Haste
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield with a +1/+1 counter on it.)</em>",<em>Geists of the hanged often haunt the tree on which they died.</em>,2,1,
+57607,Chalice of Life,Chalice of Life,https://tcgplayer-cdn.tcgplayer.com/product/57607_200w.jpg,1,125,https://cpt.tcgcsv.com/93t,2024-03-13T19:50:21.48,2,0.1,0.34,20.0,0.27,,Normal,U,146,Artifact,"T: You gain 1 life. Then if you have at least 10 life more than your starting life total, transform Chalice of Life.
+<br>//<br>
+<strong>Chalice of Death</strong>
+<br>
+T: Target player loses 5 life.",<em>The sweet taste of hope's promise.<br>//<br>The bitter taste of life's only certainty.</em>,,,
+57607,Chalice of Life,Chalice of Life,https://tcgplayer-cdn.tcgplayer.com/product/57607_200w.jpg,1,125,https://cpt.tcgcsv.com/93t,2024-03-13T19:50:21.48,2,0.65,1.67,7.99,1.67,,Foil,U,146,Artifact,"T: You gain 1 life. Then if you have at least 10 life more than your starting life total, transform Chalice of Life.
+<br>//<br>
+<strong>Chalice of Death</strong>
+<br>
+T: Target player loses 5 life.",<em>The sweet taste of hope's promise.<br>//<br>The bitter taste of life's only certainty.</em>,,,
+57608,Soul Seizer,Soul Seizer,https://tcgplayer-cdn.tcgplayer.com/product/57608_200w.jpg,1,125,https://cpt.tcgcsv.com/b3t,2024-03-14T13:47:49.923,2,0.01,0.25,9.99,0.14,0.02,Normal,U,50,Creature — Spirit // Enchantment — Aura,"Flying
+<br>
+Whenever Soul Seizer deals combat damage to a player, you may transform it. If you do, attach it to target creature that player controls.
+<br>//<br>
+<strong>Ghastly Haunting</strong>
+<br>
+Enchant creature
+<br>
+You control enchanted creature.",<em>The body often twists and flails spasmodically as the spirit explores its new home.</em>,1,3,
+57608,Soul Seizer,Soul Seizer,https://tcgplayer-cdn.tcgplayer.com/product/57608_200w.jpg,1,125,https://cpt.tcgcsv.com/b3t,2024-03-14T13:47:49.923,2,0.19,0.4,2.25,0.43,,Foil,U,50,Creature — Spirit // Enchantment — Aura,"Flying
+<br>
+Whenever Soul Seizer deals combat damage to a player, you may transform it. If you do, attach it to target creature that player controls.
+<br>//<br>
+<strong>Ghastly Haunting</strong>
+<br>
+Enchant creature
+<br>
+You control enchanted creature.",<em>The body often twists and flails spasmodically as the spirit explores its new home.</em>,1,3,
+57609,Increasing Devotion,Increasing Devotion,https://tcgplayer-cdn.tcgplayer.com/product/57609_200w.jpg,1,125,https://cpt.tcgcsv.com/c3t,2026-02-16T13:04:22.04,1,0.06,0.35,20.0,0.21,,Normal,R,11,Sorcery,"Put five 1/1 white Human creature tokens onto the battlefield. If Increasing Devotion was cast from a graveyard, put ten of those tokens onto the battlefield instead.
+<br>
+Flashback 7WW <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57609,Increasing Devotion,Increasing Devotion,https://tcgplayer-cdn.tcgplayer.com/product/57609_200w.jpg,1,125,https://cpt.tcgcsv.com/c3t,2026-02-16T13:04:22.04,1,1.25,4.59,12.48,5.25,,Foil,R,11,Sorcery,"Put five 1/1 white Human creature tokens onto the battlefield. If Increasing Devotion was cast from a graveyard, put ten of those tokens onto the battlefield instead.
+<br>
+Flashback 7WW <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57610,Altar of the Lost,Altar of the Lost,https://tcgplayer-cdn.tcgplayer.com/product/57610_200w.jpg,1,125,https://cpt.tcgcsv.com/d3t,2024-03-13T19:34:21.383,1,0.01,0.25,3.0,0.05,,Normal,U,144,Artifact,"Altar of the Lost enters the battlefield tapped.
+<br>
+T: Add two mana in any combination of colors to your mana pool. Spend this mana only to cast spells with flashback from a graveyard.",,,,
+57610,Altar of the Lost,Altar of the Lost,https://tcgplayer-cdn.tcgplayer.com/product/57610_200w.jpg,1,125,https://cpt.tcgcsv.com/d3t,2024-03-13T19:34:21.383,1,0.23,0.53,10.0,0.44,0.23,Foil,U,144,Artifact,"Altar of the Lost enters the battlefield tapped.
+<br>
+T: Add two mana in any combination of colors to your mana pool. Spend this mana only to cast spells with flashback from a graveyard.",,,,
+57611,Drogskol Reaver,Drogskol Reaver,https://tcgplayer-cdn.tcgplayer.com/product/57611_200w.jpg,1,125,https://cpt.tcgcsv.com/f3t,2026-02-03T00:00:06.083,1,0.59,2.0,25.0,2.32,0.75,Normal,M,137,Creature — Spirit,"Flying, doublestrike, lifelink
+<br>
+Whenever you gain life, draw a card.","<em>Wracked and warped with anguish, it obsessively seeks out other souls to horde within its eternal prison.</em>",3,5,
+57611,Drogskol Reaver,Drogskol Reaver,https://tcgplayer-cdn.tcgplayer.com/product/57611_200w.jpg,1,125,https://cpt.tcgcsv.com/f3t,2026-02-03T00:00:06.083,1,5.74,16.25,89.32,16.25,,Foil,M,137,Creature — Spirit,"Flying, doublestrike, lifelink
+<br>
+Whenever you gain life, draw a card.","<em>Wracked and warped with anguish, it obsessively seeks out other souls to horde within its eternal prison.</em>",3,5,
+57612,Jar of Eyeballs,Jar of Eyeballs,https://tcgplayer-cdn.tcgplayer.com/product/57612_200w.jpg,1,125,https://cpt.tcgcsv.com/g3t,2024-03-14T12:58:11.927,1,0.09,0.35,9.99,0.22,,Normal,R,152,Artifact,"Whenever a creature you control dies, put two eyeball counters on Jar of Eyeballs.
+<br>
+3, T, Remove all eyeball counters from Jar of Eyeballs: Look at the top X cards of your library, where X is the number of eyeball counters removed this way. Put one of them into your hand and the rest on the bottom of your library in any order.",,,,
+57612,Jar of Eyeballs,Jar of Eyeballs,https://tcgplayer-cdn.tcgplayer.com/product/57612_200w.jpg,1,125,https://cpt.tcgcsv.com/g3t,2024-03-14T12:58:11.927,1,0.29,0.66,2.5,0.51,,Foil,R,152,Artifact,"Whenever a creature you control dies, put two eyeball counters on Jar of Eyeballs.
+<br>
+3, T, Remove all eyeball counters from Jar of Eyeballs: Look at the top X cards of your library, where X is the number of eyeball counters removed this way. Put one of them into your hand and the rest on the bottom of your library in any order.",,,,
+57613,Ghoultree,Ghoultree,https://tcgplayer-cdn.tcgplayer.com/product/57613_200w.jpg,1,125,https://cpt.tcgcsv.com/h3t,2026-02-03T01:48:13.577,1,0.18,0.46,4.99,0.41,0.39,Normal,R,115,Creature — Zombie Treefolk,Ghoultree costs 1 less to cast for each creature card in your graveyard.,<em>It uproots entire fengrafs to add to its twisted frame.</em>,10,10,
+57613,Ghoultree,Ghoultree,https://tcgplayer-cdn.tcgplayer.com/product/57613_200w.jpg,1,125,https://cpt.tcgcsv.com/h3t,2026-02-03T01:48:13.577,1,0.35,0.61,54.0,0.59,,Foil,R,115,Creature — Zombie Treefolk,Ghoultree costs 1 less to cast for each creature card in your graveyard.,<em>It uproots entire fengrafs to add to its twisted frame.</em>,10,10,
+57614,Loyal Cathar,Loyal Cathar,https://tcgplayer-cdn.tcgplayer.com/product/57614_200w.jpg,1,125,https://cpt.tcgcsv.com/j3t,2024-03-14T13:03:34.42,2,0.01,0.2,3.0,0.05,,Normal,C,13,Creature — Human Soldier // Creature — Zombie Soldier,"Vigilance
+<br>
+When Loyal Cathar dies, return it to the battlefield transformed under your control at the beginning of the next end step.
+<br>//<br>
+<strong>Unhallowed Cathar</strong>
+<br>
+Unhallowed Cathar can't block.","<em>""I trust myself to do my duty, even unto death. It's what comes after that I'm afraid of.""<br>—Constable Visil, to Thalia<br>//<br>""Just fight without fear. Your soul is protected by the hand of Avacyn and will never submit to evil.""<br>—Thalia, to Constable Visil</em>",2/2,2/1,
+57614,Loyal Cathar,Loyal Cathar,https://tcgplayer-cdn.tcgplayer.com/product/57614_200w.jpg,1,125,https://cpt.tcgcsv.com/j3t,2024-03-14T13:03:34.42,2,0.07,0.34,4.99,0.29,,Foil,C,13,Creature — Human Soldier // Creature — Zombie Soldier,"Vigilance
+<br>
+When Loyal Cathar dies, return it to the battlefield transformed under your control at the beginning of the next end step.
+<br>//<br>
+<strong>Unhallowed Cathar</strong>
+<br>
+Unhallowed Cathar can't block.","<em>""I trust myself to do my duty, even unto death. It's what comes after that I'm afraid of.""<br>—Constable Visil, to Thalia<br>//<br>""Just fight without fear. Your soul is protected by the hand of Avacyn and will never submit to evil.""<br>—Thalia, to Constable Visil</em>",2/2,2/1,
+57615,Secrets of the Dead,Secrets of the Dead,https://tcgplayer-cdn.tcgplayer.com/product/57615_200w.jpg,1,125,https://cpt.tcgcsv.com/k3t,2026-06-25T05:01:28.873,1,0.14,0.49,18.99,0.46,,Normal,U,48,Enchantment,"Whenever you cast a spell from your graveyard, draw a card.","<em>""The veil between the living and the dead is so very thin that the whispers of the ancients can finally be heard.""<br>—Amalric of Midvast Hall</em>",,,
+57615,Secrets of the Dead,Secrets of the Dead,https://tcgplayer-cdn.tcgplayer.com/product/57615_200w.jpg,1,125,https://cpt.tcgcsv.com/k3t,2026-06-25T05:01:28.873,1,4.3,7.8,64.03,7.58,,Foil,U,48,Enchantment,"Whenever you cast a spell from your graveyard, draw a card.","<em>""The veil between the living and the dead is so very thin that the whispers of the ancients can finally be heard.""<br>—Amalric of Midvast Hall</em>",,,
+57616,Moonveil Dragon,Moonveil Dragon,https://tcgplayer-cdn.tcgplayer.com/product/57616_200w.jpg,1,125,https://cpt.tcgcsv.com/l3t,2026-01-05T20:31:00.197,1,0.68,1.27,13.59,1.09,,Normal,M,99,Creature — Dragon,"Flying
+<br>
+R: Each creature you control gets +1/+0 until end of turn.","<em>""Their hearts beat, their lungs draw breath, and they have one true form. I count them as allies of the living.""<br>—Thalia, Knight-Cathar</em>",5,5,
+57616,Moonveil Dragon,Moonveil Dragon,https://tcgplayer-cdn.tcgplayer.com/product/57616_200w.jpg,1,125,https://cpt.tcgcsv.com/l3t,2026-01-05T20:31:00.197,1,7.45,15.41,95.71,15.84,,Foil,M,99,Creature — Dragon,"Flying
+<br>
+R: Each creature you control gets +1/+0 until end of turn.","<em>""Their hearts beat, their lungs draw breath, and they have one true form. I count them as allies of the living.""<br>—Thalia, Knight-Cathar</em>",5,5,
+57617,Scorned Villager,Scorned Villager,https://tcgplayer-cdn.tcgplayer.com/product/57617_200w.jpg,1,125,https://cpt.tcgcsv.com/m3t,2026-06-24T22:48:11.197,2,0.03,0.26,20.0,0.17,0.1,Normal,C,125,Creature — Human Werewolf // Creature — Werewolf,"T: Add G to your mana pool.
+<br>At the beginning of each upkeep, if no spells were cast last turn, transform Scorned Villager.
+<br>//<br>
+<strong>Moonscarred Werewolf</strong>
+<br>
+Vigilance
+<br>
+T: Add GG to your mana pool.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Moonscarred Werewolf.","<em>""My village's fear drove me into the wild . . .""<br>//<br>"". . . and I will bring the fury of the wild back to my village.""</em>",1/2,1/2,
+57617,Scorned Villager,Scorned Villager,https://tcgplayer-cdn.tcgplayer.com/product/57617_200w.jpg,1,125,https://cpt.tcgcsv.com/m3t,2026-06-24T22:48:11.197,2,0.23,0.64,54.0,0.64,,Foil,C,125,Creature — Human Werewolf // Creature — Werewolf,"T: Add G to your mana pool.
+<br>At the beginning of each upkeep, if no spells were cast last turn, transform Scorned Villager.
+<br>//<br>
+<strong>Moonscarred Werewolf</strong>
+<br>
+Vigilance
+<br>
+T: Add GG to your mana pool.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Moonscarred Werewolf.","<em>""My village's fear drove me into the wild . . .""<br>//<br>"". . . and I will bring the fury of the wild back to my village.""</em>",1/2,1/2,
+57618,Falkenrath Aristocrat,Falkenrath Aristocrat,https://tcgplayer-cdn.tcgplayer.com/product/57618_200w.jpg,1,125,https://cpt.tcgcsv.com/n3t,2024-03-13T20:28:38.813,1,0.25,0.54,8.17,0.38,,Normal,M,138,Creature — Vampire,"Flying, haste
+<br>
+Sacrifice a creature: Falkenrath Aristocrat is indestructible this turn. If the sacrificed creature was a Human, put a +1/+1 counter on Falkenrath Aristocrat.","<em>""Your blood is quite pleasing. A pity there's not enough for both of us.""</em>",4,1,
+57618,Falkenrath Aristocrat,Falkenrath Aristocrat,https://tcgplayer-cdn.tcgplayer.com/product/57618_200w.jpg,1,125,https://cpt.tcgcsv.com/n3t,2024-03-13T20:28:38.813,1,6.41,10.17,96.95,7.9,,Foil,M,138,Creature — Vampire,"Flying, haste
+<br>
+Sacrifice a creature: Falkenrath Aristocrat is indestructible this turn. If the sacrificed creature was a Human, put a +1/+1 counter on Falkenrath Aristocrat.","<em>""Your blood is quite pleasing. A pity there's not enough for both of us.""</em>",4,1,
+57619,"Sorin, Lord of Innistrad",Sorin Lord of Innistrad,https://tcgplayer-cdn.tcgplayer.com/product/57619_200w.jpg,1,125,https://cpt.tcgcsv.com/p3t,2025-10-28T13:56:55.023,1,0.79,1.35,19.52,1.31,,Normal,M,142,Planeswalker — Sorin,"[+1:] Put a 1/1 black Vampire creature token with lifelink onto the battlefield.
+<br>
+[-2]: You get an emblem with ""Creatures you control get +1/+0.""
+<br>
+[-6]: Destroy up to 3 target creatures and/or other planeswalkers. Return each card put into a graveyard this way to the battlefield under your control.",,,,
+57619,"Sorin, Lord of Innistrad",Sorin Lord of Innistrad,https://tcgplayer-cdn.tcgplayer.com/product/57619_200w.jpg,1,125,https://cpt.tcgcsv.com/p3t,2025-10-28T13:56:55.023,1,9.6,51.96,94.31,13.43,,Foil,M,142,Planeswalker — Sorin,"[+1:] Put a 1/1 black Vampire creature token with lifelink onto the battlefield.
+<br>
+[-2]: You get an emblem with ""Creatures you control get +1/+0.""
+<br>
+[-6]: Destroy up to 3 target creatures and/or other planeswalkers. Return each card put into a graveyard this way to the battlefield under your control.",,,,
+57620,Seance,Seance,https://tcgplayer-cdn.tcgplayer.com/product/57620_200w.jpg,1,125,https://cpt.tcgcsv.com/q3t,2024-03-14T13:38:26.933,1,0.1,0.4,10.54,0.32,0.31,Normal,R,20,Enchantment,"At the beginning of each upkeep, you may exile target creature card from your graveyard. If you do, put a token onto the batttlefield that's a copy of that card except it's a Spirit in addition to its other types. Exile it at the beginning of the next end step.",,,,
+57620,Seance,Seance,https://tcgplayer-cdn.tcgplayer.com/product/57620_200w.jpg,1,125,https://cpt.tcgcsv.com/q3t,2024-03-14T13:38:26.933,1,0.31,1.99,9.99,2.62,,Foil,R,20,Enchantment,"At the beginning of each upkeep, you may exile target creature card from your graveyard. If you do, put a token onto the batttlefield that's a copy of that card except it's a Spirit in addition to its other types. Exile it at the beginning of the next end step.",,,,
+57621,"Thalia, Guardian of Thraben",Thalia Guardian of Thraben,https://tcgplayer-cdn.tcgplayer.com/product/57621_200w.jpg,1,125,https://cpt.tcgcsv.com/r3t,2026-05-07T02:12:57.903,1,0.25,0.81,21.69,0.74,0.62,Normal,R,24,Legendary Creature — Human Soldier,"First strike
+<br>
+Noncreature spells cost 1 more to cast.","<em>""Thraben is our home and I will not see it fall to this unhallowed horde.""</em>",2,1,
+57621,"Thalia, Guardian of Thraben",Thalia Guardian of Thraben,https://tcgplayer-cdn.tcgplayer.com/product/57621_200w.jpg,1,125,https://cpt.tcgcsv.com/r3t,2026-05-07T02:12:57.903,1,7.4,8.99,35.42,10.01,7.11,Foil,R,24,Legendary Creature — Human Soldier,"First strike
+<br>
+Noncreature spells cost 1 more to cast.","<em>""Thraben is our home and I will not see it fall to this unhallowed horde.""</em>",2,1,
+57622,Havengul Lich,Havengul Lich,https://tcgplayer-cdn.tcgplayer.com/product/57622_200w.jpg,1,125,https://cpt.tcgcsv.com/s3t,2026-02-03T02:07:40.917,1,0.8,2.7,18.08,2.85,,Normal,M,139,Creature — Zombie Wizard,"1: You many cast target creature card from a graveyard this turn. When you cast that card this turn, Havengul Lich gains all activated abilities of that card until end of turn.",<em>Fusing intelligence with the power of undeath requires inspiration of the darkest kind.</em>,4,4,
+57622,Havengul Lich,Havengul Lich,https://tcgplayer-cdn.tcgplayer.com/product/57622_200w.jpg,1,125,https://cpt.tcgcsv.com/s3t,2026-02-03T02:07:40.917,1,9.95,14.52,94.31,14.42,14.93,Foil,M,139,Creature — Zombie Wizard,"1: You many cast target creature card from a graveyard this turn. When you cast that card this turn, Havengul Lich gains all activated abilities of that card until end of turn.",<em>Fusing intelligence with the power of undeath requires inspiration of the darkest kind.</em>,4,4,
+57623,Lambholt Elder,Lambholt Elder,https://tcgplayer-cdn.tcgplayer.com/product/57623_200w.jpg,1,125,https://cpt.tcgcsv.com/t3t,2024-03-14T13:00:01.067,2,0.04,0.25,20.0,0.19,0.04,Normal,U,122,Creature — Human Werewolf // Creature — Werewolf,"At the beginning of each upkeep, if no spells were cast last turn, transform Lambholt Elder.
+<br>//<br>
+<strong>Silverpelt Werewolf</strong>
+<br>
+Whenever Silverpelt Werewolf deals combat damage to a player, draw a card.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Silverpelt Werewolf.",,1/4,2/5,
+57623,Lambholt Elder,Lambholt Elder,https://tcgplayer-cdn.tcgplayer.com/product/57623_200w.jpg,1,125,https://cpt.tcgcsv.com/t3t,2024-03-14T13:00:01.067,2,0.28,0.91,2.99,1.07,,Foil,U,122,Creature — Human Werewolf // Creature — Werewolf,"At the beginning of each upkeep, if no spells were cast last turn, transform Lambholt Elder.
+<br>//<br>
+<strong>Silverpelt Werewolf</strong>
+<br>
+Whenever Silverpelt Werewolf deals combat damage to a player, draw a card.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Silverpelt Werewolf.",,1/4,2/5,
+57624,Beguiler of Wills,Beguiler of Wills,https://tcgplayer-cdn.tcgplayer.com/product/57624_200w.jpg,1,125,https://cpt.tcgcsv.com/v3t,2026-01-31T01:37:29.453,1,1.77,2.31,19.52,2.1,,Normal,M,28,Creature — Human Wizard,T: Gain control of target creature with power less than or equal to the number of creatures you control.,"<em>""Come, let me free you of the tyranny of thought.""</em>",1,1,
+57624,Beguiler of Wills,Beguiler of Wills,https://tcgplayer-cdn.tcgplayer.com/product/57624_200w.jpg,1,125,https://cpt.tcgcsv.com/v3t,2026-01-31T01:37:29.453,1,10.7,11.94,94.31,11.89,,Foil,M,28,Creature — Human Wizard,T: Gain control of target creature with power less than or equal to the number of creatures you control.,"<em>""Come, let me free you of the tyranny of thought.""</em>",1,1,
+57625,Dark Ascension - Intro Pack - Swift Justice,Dark Ascension Intro Pack Swift Justice,https://tcgplayer-cdn.tcgplayer.com/product/57625_200w.jpg,1,125,https://cpt.tcgcsv.com/w3t,2013-05-09T12:13:41.653,1,20.0,24.98,30.0,24.98,,Normal,,,,,,,,653569695363
+57626,Dark Ascension - Intro Pack - Relentless Dead,Dark Ascension Intro Pack Relentless Dead,https://tcgplayer-cdn.tcgplayer.com/product/57626_200w.jpg,1,125,https://cpt.tcgcsv.com/x3t,2013-05-09T12:13:41.653,1,36.48,90.45,129.99,,,Normal,,,,,,,,653569695363
+57627,Dark Ascension - Intro Pack - Dark Sacrifice,Dark Ascension Intro Pack Dark Sacrifice,https://tcgplayer-cdn.tcgplayer.com/product/57627_200w.jpg,1,125,https://cpt.tcgcsv.com/z3t,2013-05-09T12:13:41.653,1,29.99,39.99,49.99,31.57,,Normal,,,,,,,,653569695363
+57628,Dark Ascension - Intro Pack - Monstrous Surprise,Dark Ascension Intro Pack Monstrous Surprise,https://tcgplayer-cdn.tcgplayer.com/product/57628_200w.jpg,1,125,https://cpt.tcgcsv.com/B3t,2013-05-09T12:13:41.653,1,21.74,28.2,30.0,26.72,,Normal,,,,,,,,653569695363
+57629,Dark Ascension - Intro Pack - Grave Power,Dark Ascension Intro Pack Grave Power,https://tcgplayer-cdn.tcgplayer.com/product/57629_200w.jpg,1,125,https://cpt.tcgcsv.com/C3t,2013-05-09T12:13:41.653,1,,,,,,,,,,,,,,653569695363
+57630,Immerwolf,Immerwolf,https://tcgplayer-cdn.tcgplayer.com/product/57630_200w.jpg,1,125,https://cpt.tcgcsv.com/D3t,2026-05-30T00:40:42.843,1,0.24,0.65,99.0,0.66,,Normal,U,141,Creature — Wolf,"Intimidate <em>(This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)</em>
+<br>
+Other Wolf and Werewolf creatures you control get +1/+1.
+<br>
+Non-Human Werewolves you control can't transform.",,2,2,
+57630,Immerwolf,Immerwolf,https://tcgplayer-cdn.tcgplayer.com/product/57630_200w.jpg,1,125,https://cpt.tcgcsv.com/D3t,2026-05-30T00:40:42.843,1,2.5,5.99,21.0,6.15,,Foil,U,141,Creature — Wolf,"Intimidate <em>(This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)</em>
+<br>
+Other Wolf and Werewolf creatures you control get +1/+1.
+<br>
+Non-Human Werewolves you control can't transform.",,2,2,
+57631,Wolfbitten Captive,Wolfbitten Captive,https://tcgplayer-cdn.tcgplayer.com/product/57631_200w.jpg,1,125,https://cpt.tcgcsv.com/F3t,2026-05-06T19:56:33.487,2,0.18,0.4,50.0,0.34,,Normal,R,133,Creature — Human Werewolf // Creature — Werewolf,"1G: Wolfbitten Captive gets +2/+2 until end of turn. Activate this ability only once each turn.
+<br>
+At the beginning of each upkeep, if no spells were cast last turn, transform Wolfbitten Captive.
+<br>//<br>
+<strong>Krallenhorde Killer</strong>
+<br>
+3G: Krallenhorde Killer gets +4/+4 until end of turn. Activate this ability only once each turn.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Krallenhorde Killer.",,1/2,1/2,
+57631,Wolfbitten Captive,Wolfbitten Captive,https://tcgplayer-cdn.tcgplayer.com/product/57631_200w.jpg,1,125,https://cpt.tcgcsv.com/F3t,2026-05-06T19:56:33.487,2,1.16,2.2,4.94,2.26,,Foil,R,133,Creature — Human Werewolf // Creature — Werewolf,"1G: Wolfbitten Captive gets +2/+2 until end of turn. Activate this ability only once each turn.
+<br>
+At the beginning of each upkeep, if no spells were cast last turn, transform Wolfbitten Captive.
+<br>//<br>
+<strong>Krallenhorde Killer</strong>
+<br>
+3G: Krallenhorde Killer gets +4/+4 until end of turn. Activate this ability only once each turn.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Krallenhorde Killer.",,1/2,1/2,
+57632,Afflicted Deserter,Afflicted Deserter,https://tcgplayer-cdn.tcgplayer.com/product/57632_200w.jpg,1,125,https://cpt.tcgcsv.com/G3t,2026-02-02T22:53:48.267,2,0.04,0.31,7.17,0.3,0.04,Normal,U,81,Creature — Human Warrior Werewolf // Creature — Werewolf,"At the beginning of each upkeep, if no spells were cast last turn, transform Afflicted Deserter.
+<br>//<br>
+<strong>Werewolf Ransacker</strong>
+<br>
+Whenever this creature transforms into Werewolf Ransacker, you may destroy target artifact. If that artifact is put into a graveyard this way, Werewolf Ransacker deals 3 damage to that artifact's controller.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Werewolf Ransacker.",<em>The rising of the first full moon eliminated any doubt as to the horrible truth lurking within.</em>,3/5,2/4,
+57632,Afflicted Deserter,Afflicted Deserter,https://tcgplayer-cdn.tcgplayer.com/product/57632_200w.jpg,1,125,https://cpt.tcgcsv.com/G3t,2026-02-02T22:53:48.267,2,0.49,1.4,16.64,1.26,0.51,Foil,U,81,Creature — Human Warrior Werewolf // Creature — Werewolf,"At the beginning of each upkeep, if no spells were cast last turn, transform Afflicted Deserter.
+<br>//<br>
+<strong>Werewolf Ransacker</strong>
+<br>
+Whenever this creature transforms into Werewolf Ransacker, you may destroy target artifact. If that artifact is put into a graveyard this way, Werewolf Ransacker deals 3 damage to that artifact's controller.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Werewolf Ransacker.",<em>The rising of the first full moon eliminated any doubt as to the horrible truth lurking within.</em>,3/5,2/4,
+57633,Huntmaster of the Fells,Huntmaster of the Fells,https://tcgplayer-cdn.tcgplayer.com/product/57633_200w.jpg,1,125,https://cpt.tcgcsv.com/H3t,2026-05-28T06:57:22.503,2,0.46,1.27,49.99,1.27,0.75,Normal,M,140,Creature — Human Werewolf // Creature — Werewolf,"Whenever this creature enters the battlefield or transforms into Huntmaster of the Fells, put a 2/2 green wolf token onto the battlefield and you gain 2 life.
+<br>
+At the beginning of each upkeep, if no spells were cast last turn, transform Huntmaster of the Fells.
+<br>//<br>
+<strong>Ravager of the Fells</strong>
+<br>
+Whenever this creature transforms into Ravager of the Fells, it deals 2 damage to target opponent and 2 damage to up to one target creature that opponent controls.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Ravager of the Fells.",,2/4,2/4,
+57633,Huntmaster of the Fells,Huntmaster of the Fells,https://tcgplayer-cdn.tcgplayer.com/product/57633_200w.jpg,1,125,https://cpt.tcgcsv.com/H3t,2026-05-28T06:57:22.503,2,2.0,7.34,89.97,5.15,4.71,Foil,M,140,Creature — Human Werewolf // Creature — Werewolf,"Whenever this creature enters the battlefield or transforms into Huntmaster of the Fells, put a 2/2 green wolf token onto the battlefield and you gain 2 life.
+<br>
+At the beginning of each upkeep, if no spells were cast last turn, transform Huntmaster of the Fells.
+<br>//<br>
+<strong>Ravager of the Fells</strong>
+<br>
+Whenever this creature transforms into Ravager of the Fells, it deals 2 damage to target opponent and 2 damage to up to one target creature that opponent controls.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Ravager of the Fells.",,2/4,2/4,
+57634,Fiend of the Shadows,Fiend of the Shadows,https://tcgplayer-cdn.tcgplayer.com/product/57634_200w.jpg,1,125,https://cpt.tcgcsv.com/J3t,2026-02-03T01:15:18.983,1,0.08,0.33,20.0,0.23,,Normal,R,62,Creature — Vampire Wizard,"Flying
+<br>
+Whenever Fiend of the Shadows deals combat damage to a player, that player exiles a card from his or her hand. You may play that card for as long as it remains exiled.
+<br>
+Sacrifice a Human: Regenerate Fiend of the Shadows.",,3,3,
+57634,Fiend of the Shadows,Fiend of the Shadows,https://tcgplayer-cdn.tcgplayer.com/product/57634_200w.jpg,1,125,https://cpt.tcgcsv.com/J3t,2026-02-03T01:15:18.983,1,0.19,0.47,7.81,0.43,0.45,Foil,R,62,Creature — Vampire Wizard,"Flying
+<br>
+Whenever Fiend of the Shadows deals combat damage to a player, that player exiles a card from his or her hand. You may play that card for as long as it remains exiled.
+<br>
+Sacrifice a Human: Regenerate Fiend of the Shadows.",,3,3,
+57635,Pyreheart Wolf,Pyreheart Wolf,https://tcgplayer-cdn.tcgplayer.com/product/57635_200w.jpg,1,125,https://cpt.tcgcsv.com/K3t,2026-03-23T22:13:46.977,1,0.09,0.36,9.99,0.28,0.15,Normal,U,101,Creature — Wolf,"Whenever Pyreheart Wolf attacks, each creature you control can't be blocked this turn except by two or more creatures.
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",,1,1,
+57635,Pyreheart Wolf,Pyreheart Wolf,https://tcgplayer-cdn.tcgplayer.com/product/57635_200w.jpg,1,125,https://cpt.tcgcsv.com/K3t,2026-03-23T22:13:46.977,1,2.28,3.92,19.97,4.12,,Foil,U,101,Creature — Wolf,"Whenever Pyreheart Wolf attacks, each creature you control can't be blocked this turn except by two or more creatures.
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",,1,1,
+57665,Vorapede,Vorapede,https://tcgplayer-cdn.tcgplayer.com/product/57665_200w.jpg,1,125,https://cpt.tcgcsv.com/k5t,2024-03-14T14:17:14.493,1,0.24,0.56,50.0,0.48,,Normal,M,131,Creature — Insect,"Vigilance, trample
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield with a +1/+1 counter on it.)</em>","<em>""If you think you've killed one, guess again.""<br>—Thalia, Knight-Cathar</em>",5,4,
+57665,Vorapede,Vorapede,https://tcgplayer-cdn.tcgplayer.com/product/57665_200w.jpg,1,125,https://cpt.tcgcsv.com/k5t,2024-03-14T14:17:14.493,1,2.36,3.2,19.52,2.9,,Foil,M,131,Creature — Insect,"Vigilance, trample
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield with a +1/+1 counter on it.)</em>","<em>""If you think you've killed one, guess again.""<br>—Thalia, Knight-Cathar</em>",5,4,
+57666,"Mikaeus, the Unhallowed",Mikaeus the Unhallowed,https://tcgplayer-cdn.tcgplayer.com/product/57666_200w.jpg,1,125,https://cpt.tcgcsv.com/l5t,2026-09-18T02:08:15.137,1,18.57,22.33,176.21,21.87,19.99,Normal,M,70,Legendary Creature — Zombie Cleric,"Intimidate
+<br>
+Whenever a Human deals damage to you, destroy it.
+<br>
+Other non-Human creatures you control get +1/+1 and have undying. <em>(When a creature with undying dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",,5,5,
+57666,"Mikaeus, the Unhallowed",Mikaeus the Unhallowed,https://tcgplayer-cdn.tcgplayer.com/product/57666_200w.jpg,1,125,https://cpt.tcgcsv.com/l5t,2026-09-18T02:08:15.137,1,38.21,65.38,1211.79,57.54,67.36,Foil,M,70,Legendary Creature — Zombie Cleric,"Intimidate
+<br>
+Whenever a Human deals damage to you, destroy it.
+<br>
+Other non-Human creatures you control get +1/+1 and have undying. <em>(When a creature with undying dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",,5,5,
+57667,Flayer of the Hatebound,Flayer of the Hatebound,https://tcgplayer-cdn.tcgplayer.com/product/57667_200w.jpg,1,125,https://cpt.tcgcsv.com/m5t,2026-02-03T01:21:47.82,1,0.09,0.37,20.0,0.31,,Normal,R,89,Creature — Devil,"Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>
+<br>
+Whenever Flayer of the Hatebound or another creature enters the battlefield from your graveyard, that creature deals damage equal to its power to target creature or player.",,4,2,
+57667,Flayer of the Hatebound,Flayer of the Hatebound,https://tcgplayer-cdn.tcgplayer.com/product/57667_200w.jpg,1,125,https://cpt.tcgcsv.com/m5t,2026-02-03T01:21:47.82,1,0.4,0.75,9.0,0.75,,Foil,R,89,Creature — Devil,"Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>
+<br>
+Whenever Flayer of the Hatebound or another creature enters the battlefield from your graveyard, that creature deals damage equal to its power to target creature or player.",,4,2,
+57668,Vault of the Archangel,Vault of the Archangel,https://tcgplayer-cdn.tcgplayer.com/product/57668_200w.jpg,1,125,https://cpt.tcgcsv.com/n5t,2024-03-14T14:13:20.697,1,0.99,2.46,16.99,1.67,,Normal,R,158,Land,"T: Add 1 to your mana pool.
+<br>
+2WB, T: Creatures you control gain deathtouch and lifelink until end of turn.","<em>""For centuries my creation kept this world in balance. Now only her shadow remains.""<br>—Sorin Markov</em>",,,
+57668,Vault of the Archangel,Vault of the Archangel,https://tcgplayer-cdn.tcgplayer.com/product/57668_200w.jpg,1,125,https://cpt.tcgcsv.com/n5t,2024-03-14T14:13:20.697,1,12.31,19.99,59.99,18.6,,Foil,R,158,Land,"T: Add 1 to your mana pool.
+<br>
+2WB, T: Creatures you control gain deathtouch and lifelink until end of turn.","<em>""For centuries my creation kept this world in balance. Now only her shadow remains.""<br>—Sorin Markov</em>",,,
+57669,Predator Ooze,Predator Ooze,https://tcgplayer-cdn.tcgplayer.com/product/57669_200w.jpg,1,125,https://cpt.tcgcsv.com/p5t,2026-01-31T05:54:49.91,1,0.15,0.69,5.99,0.68,,Normal,R,124,Creature — Ooze,"Predator Ooze is indestructible.
+<br>
+Whenever Predator Ooze attacks, put a +1/+1 counter on it.
+<br>
+Whenever a creature dealt damage by Predator Ooze this turn dies, put a +1/+1 counter on Predator Ooze.",,1,1,
+57669,Predator Ooze,Predator Ooze,https://tcgplayer-cdn.tcgplayer.com/product/57669_200w.jpg,1,125,https://cpt.tcgcsv.com/p5t,2026-01-31T05:54:49.91,1,2.51,4.66,7.69,6.15,,Foil,R,124,Creature — Ooze,"Predator Ooze is indestructible.
+<br>
+Whenever Predator Ooze attacks, put a +1/+1 counter on it.
+<br>
+Whenever a creature dealt damage by Predator Ooze this turn dies, put a +1/+1 counter on Predator Ooze.",,1,1,
+57670,Deadly Allure,Deadly Allure,https://tcgplayer-cdn.tcgplayer.com/product/57670_200w.jpg,1,125,https://cpt.tcgcsv.com/q5t,2026-02-02T23:51:19.557,1,0.01,0.25,7.17,0.24,0.03,Normal,U,58,Sorcery,"Target creature gains deathtouch until end of turn and must be blocked this turn if able.
+<br>
+Flashback G <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",<em>What could be more irresistible than death?</em>,,,
+57670,Deadly Allure,Deadly Allure,https://tcgplayer-cdn.tcgplayer.com/product/57670_200w.jpg,1,125,https://cpt.tcgcsv.com/q5t,2026-02-02T23:51:19.557,1,0.25,1.13,8.58,1.19,,Foil,U,58,Sorcery,"Target creature gains deathtouch until end of turn and must be blocked this turn if able.
+<br>
+Flashback G <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",<em>What could be more irresistible than death?</em>,,,
+57671,Hellrider,Hellrider,https://tcgplayer-cdn.tcgplayer.com/product/57671_200w.jpg,1,125,https://cpt.tcgcsv.com/r5t,2024-03-14T12:40:04.993,1,0.45,0.7,9.9,0.59,,Normal,R,93,Creature — Devil,"Haste
+<br>
+Whenever a creature you control attacks, Hellrider deals 1 damage to defending player.","<em>""Behind every devil's mayhem lurks a demon's scheme.""<br>—Rem Karolus, Blade of the Inquisitors</em>",3,3,
+57671,Hellrider,Hellrider,https://tcgplayer-cdn.tcgplayer.com/product/57671_200w.jpg,1,125,https://cpt.tcgcsv.com/r5t,2024-03-14T12:40:04.993,1,2.98,4.71,10.53,4.9,,Foil,R,93,Creature — Devil,"Haste
+<br>
+Whenever a creature you control attacks, Hellrider deals 1 damage to defending player.","<em>""Behind every devil's mayhem lurks a demon's scheme.""<br>—Rem Karolus, Blade of the Inquisitors</em>",3,3,
+57672,Feed the Pack,Feed the Pack,https://tcgplayer-cdn.tcgplayer.com/product/57672_200w.jpg,1,125,https://cpt.tcgcsv.com/s5t,2026-02-03T01:05:09.587,1,0.29,0.5,5.99,0.35,,Normal,R,114,Enchantment,"At the beginning of your end step, you may sacrifice a nontoken creature. If you do, put X 2/2 green Wolf creature tokens onto the battlefield where X is the sacrificed creature's toughness.",,,,
+57672,Feed the Pack,Feed the Pack,https://tcgplayer-cdn.tcgplayer.com/product/57672_200w.jpg,1,125,https://cpt.tcgcsv.com/s5t,2026-02-03T01:05:09.587,1,0.99,1.9,4.99,1.88,,Foil,R,114,Enchantment,"At the beginning of your end step, you may sacrifice a nontoken creature. If you do, put X 2/2 green Wolf creature tokens onto the battlefield where X is the sacrificed creature's toughness.",,,,
+57673,Grafdigger's Cage,Grafdiggers Cage,https://tcgplayer-cdn.tcgplayer.com/product/57673_200w.jpg,1,125,https://cpt.tcgcsv.com/t5t,2026-01-31T04:34:11.423,1,1.49,3.04,64.02,3.04,4.99,Normal,R,149,Artifact,"Creature cards can't enter the battlefield from graveyards or libraries.
+<br>
+Players can't cast cards in graveyards or libraries.","<em>""If you wind up in one of mine, you can be sure as silver it will be your last.""<br>—Grafdigger Wulmer</em>",,,
+57673,Grafdigger's Cage,Grafdiggers Cage,https://tcgplayer-cdn.tcgplayer.com/product/57673_200w.jpg,1,125,https://cpt.tcgcsv.com/t5t,2026-01-31T04:34:11.423,1,15.9,19.47,99.99,19.17,,Foil,R,149,Artifact,"Creature cards can't enter the battlefield from graveyards or libraries.
+<br>
+Players can't cast cards in graveyards or libraries.","<em>""If you wind up in one of mine, you can be sure as silver it will be your last.""<br>—Grafdigger Wulmer</em>",,,
+57674,Warden of the Wall,Warden of the Wall,https://tcgplayer-cdn.tcgplayer.com/product/57674_200w.jpg,1,125,https://cpt.tcgcsv.com/v5t,2026-01-05T20:38:07.61,1,0.02,0.25,7.17,0.15,0.02,Normal,U,153,Artifact,"Warden of the Wall enters the battlefield tapped.
+<br>
+T: Add 1 to your mana pool.
+<br>
+As long as it's not your turn, Warden of the Wall is a 2/3 Gargoyle artifact creature with flying.",,,,
+57674,Warden of the Wall,Warden of the Wall,https://tcgplayer-cdn.tcgplayer.com/product/57674_200w.jpg,1,125,https://cpt.tcgcsv.com/v5t,2026-01-05T20:38:07.61,1,0.15,0.47,7.17,0.4,0.38,Foil,U,153,Artifact,"Warden of the Wall enters the battlefield tapped.
+<br>
+T: Add 1 to your mana pool.
+<br>
+As long as it's not your turn, Warden of the Wall is a 2/3 Gargoyle artifact creature with flying.",,,,
+57675,Chant of the Skifsang,Chant of the Skifsang,https://tcgplayer-cdn.tcgplayer.com/product/57675_200w.jpg,1,125,https://cpt.tcgcsv.com/w5t,2026-02-02T23:24:08.95,1,0.01,0.2,3.0,0.13,0.02,Normal,C,31,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets -13/-0.","<em>The skifsang, seafarers of Nephalia, craft spells like other sailors craft nets—making them strong enough to snare even the deadliest catch.</em>",,,
+57675,Chant of the Skifsang,Chant of the Skifsang,https://tcgplayer-cdn.tcgplayer.com/product/57675_200w.jpg,1,125,https://cpt.tcgcsv.com/w5t,2026-02-02T23:24:08.95,1,0.01,0.39,4.99,0.3,,Foil,C,31,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets -13/-0.","<em>The skifsang, seafarers of Nephalia, craft spells like other sailors craft nets—making them strong enough to snare even the deadliest catch.</em>",,,
+57676,Helvault,Helvault,https://tcgplayer-cdn.tcgplayer.com/product/57676_200w.jpg,1,125,https://cpt.tcgcsv.com/x5t,2026-01-31T04:49:24.297,1,0.1,0.49,7.17,0.33,0.25,Normal,M,151,Legendary Artifact,"1, T: Exile target creature you control.
+<br>
+7, T: Exile target creature you don't control.
+<br>
+When Helvault is put into a graveyard from the battlefield, return all cards exiled with it to the battlefield under their owners' control.",,,,
+57676,Helvault,Helvault,https://tcgplayer-cdn.tcgplayer.com/product/57676_200w.jpg,1,125,https://cpt.tcgcsv.com/x5t,2026-01-31T04:49:24.297,1,0.33,1.05,72.03,0.98,,Foil,M,151,Legendary Artifact,"1, T: Exile target creature you control.
+<br>
+7, T: Exile target creature you don't control.
+<br>
+When Helvault is put into a graveyard from the battlefield, return all cards exiled with it to the battlefield under their owners' control.",,,,
+57677,Lingering Souls,Lingering Souls,https://tcgplayer-cdn.tcgplayer.com/product/57677_200w.jpg,1,125,https://cpt.tcgcsv.com/z5t,2026-02-03T02:36:59.3,1,0.01,0.32,20.0,0.33,0.02,Normal,U,12,Sorcery,"Put two 1/1 white Spirit creature tokens with flying onto the battlefield.
+<br>
+Flashback 1B <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",<em>The murdered inhabitants of the Hollowhenge impart to the living the terror they felt in death.</em>,,,
+57677,Lingering Souls,Lingering Souls,https://tcgplayer-cdn.tcgplayer.com/product/57677_200w.jpg,1,125,https://cpt.tcgcsv.com/z5t,2026-02-03T02:36:59.3,1,0.5,1.8,9.7,1.66,1.98,Foil,U,12,Sorcery,"Put two 1/1 white Spirit creature tokens with flying onto the battlefield.
+<br>
+Flashback 1B <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",<em>The murdered inhabitants of the Hollowhenge impart to the living the terror they felt in death.</em>,,,
+57678,Thought Scour,Thought Scour,https://tcgplayer-cdn.tcgplayer.com/product/57678_200w.jpg,1,125,https://cpt.tcgcsv.com/B5t,2026-04-23T22:10:08.167,1,0.2,0.47,20.0,0.4,0.24,Normal,C,52,Instant,"Target player puts the top two cards of his or her library into his or her graveyard.
+<br>
+Draw a card.","<em>""As you inject the</em> viscus vitae <em>into the brain stem, don't let the spastic moaning bother you. It will soon become music to your ears.""<br>—Stitcher Geralf</em>",,,
+57678,Thought Scour,Thought Scour,https://tcgplayer-cdn.tcgplayer.com/product/57678_200w.jpg,1,125,https://cpt.tcgcsv.com/B5t,2026-04-23T22:10:08.167,1,2.6,8.84,13.9,8.79,,Foil,C,52,Instant,"Target player puts the top two cards of his or her library into his or her graveyard.
+<br>
+Draw a card.","<em>""As you inject the</em> viscus vitae <em>into the brain stem, don't let the spastic moaning bother you. It will soon become music to your ears.""<br>—Stitcher Geralf</em>",,,
+57679,Fling,Fling,https://tcgplayer-cdn.tcgplayer.com/product/57679_200w.jpg,1,125,https://cpt.tcgcsv.com/C5t,2026-01-31T03:40:34.157,1,0.03,0.25,33.0,0.23,,Normal,C,90,Instant,"As an additional cost to cast Fling, sacrifice a creature.
+<br>
+Fling deals damage equal to the sacrificed creature's power to target creature or player.",<em>Masters of the sword know the blade is not the only weapon at their disposal.</em>,,,
+57679,Fling,Fling,https://tcgplayer-cdn.tcgplayer.com/product/57679_200w.jpg,1,125,https://cpt.tcgcsv.com/C5t,2026-01-31T03:40:34.157,1,0.23,0.4,5.0,0.3,,Foil,C,90,Instant,"As an additional cost to cast Fling, sacrifice a creature.
+<br>
+Fling deals damage equal to the sacrificed creature's power to target creature or player.",<em>Masters of the sword know the blade is not the only weapon at their disposal.</em>,,,
+57680,Markov Blademaster,Markov Blademaster,https://tcgplayer-cdn.tcgplayer.com/product/57680_200w.jpg,1,125,https://cpt.tcgcsv.com/D5t,2026-01-05T20:29:23.823,1,0.17,0.4,4.99,0.33,,Normal,R,96,Creature — Vampire Warrior,"Double strike
+<br>
+Whenever Markov Blademaster deals combat damage to a player, put a +1/+1 counter on it.","<em>""Mortals practice swordplay for a few decades at best. How can they ever attain the exquisite mastery that eternity has to offer?""</em>",1,1,
+57680,Markov Blademaster,Markov Blademaster,https://tcgplayer-cdn.tcgplayer.com/product/57680_200w.jpg,1,125,https://cpt.tcgcsv.com/D5t,2026-01-05T20:29:23.823,1,0.55,1.17,5.99,1.15,,Foil,R,96,Creature — Vampire Warrior,"Double strike
+<br>
+Whenever Markov Blademaster deals combat damage to a player, put a +1/+1 counter on it.","<em>""Mortals practice swordplay for a few decades at best. How can they ever attain the exquisite mastery that eternity has to offer?""</em>",1,1,
+57681,Stromkirk Captain,Stromkirk Captain,https://tcgplayer-cdn.tcgplayer.com/product/57681_200w.jpg,1,125,https://cpt.tcgcsv.com/F5t,2026-02-03T03:48:18.82,1,0.25,0.49,20.0,0.34,,Normal,U,143,Creature — Vampire Soldier,"First strike
+<br>
+Other Vampire creatures you control get +1/+1 and have first strike.","<em>""No longer can we allow our human populations to be mindlessly slaughtered by ghouls. Slay all who trespass.""<br>—Runo Stormkirk</em>",2,2,
+57681,Stromkirk Captain,Stromkirk Captain,https://tcgplayer-cdn.tcgplayer.com/product/57681_200w.jpg,1,125,https://cpt.tcgcsv.com/F5t,2026-02-03T03:48:18.82,1,9.91,11.44,21.5,16.26,,Foil,U,143,Creature — Vampire Soldier,"First strike
+<br>
+Other Vampire creatures you control get +1/+1 and have first strike.","<em>""No longer can we allow our human populations to be mindlessly slaughtered by ghouls. Slay all who trespass.""<br>—Runo Stormkirk</em>",2,2,
+57682,Sudden Disappearance,Sudden Disappearance,https://tcgplayer-cdn.tcgplayer.com/product/57682_200w.jpg,1,125,https://cpt.tcgcsv.com/G5t,2026-02-03T03:53:07.103,1,0.08,0.35,15.0,0.28,,Normal,R,23,Sorcery,Exile all nonland permanents target player controls. Return the exiled cards to the battlefield under their owner's control at the beginning of the next end step.,,,,
+57682,Sudden Disappearance,Sudden Disappearance,https://tcgplayer-cdn.tcgplayer.com/product/57682_200w.jpg,1,125,https://cpt.tcgcsv.com/G5t,2026-02-03T03:53:07.103,1,0.39,0.72,1.87,0.79,,Foil,R,23,Sorcery,Exile all nonland permanents target player controls. Return the exiled cards to the battlefield under their owner's control at the beginning of the next end step.,,,,
+57683,Geralf's Messenger,Geralfs Messenger,https://tcgplayer-cdn.tcgplayer.com/product/57683_200w.jpg,1,125,https://cpt.tcgcsv.com/H5t,2026-02-19T15:31:19.467,1,0.9,2.41,49.87,2.41,2.61,Normal,R,63,Creature — Zombie,"Geralf's Messenger enters the battlefield tapped.
+<br>
+When Geralf's Messenger enters the battlefield, target opponent loses 2 life.
+<br>
+Undying <em>(When this creature dies, if it has no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",,3,2,
+57683,Geralf's Messenger,Geralfs Messenger,https://tcgplayer-cdn.tcgplayer.com/product/57683_200w.jpg,1,125,https://cpt.tcgcsv.com/H5t,2026-02-19T15:31:19.467,1,3.36,10.25,95.95,11.37,,Foil,R,63,Creature — Zombie,"Geralf's Messenger enters the battlefield tapped.
+<br>
+When Geralf's Messenger enters the battlefield, target opponent loses 2 life.
+<br>
+Undying <em>(When this creature dies, if it has no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",,3,2,
+57684,Briarpack Alpha,Briarpack Alpha,https://tcgplayer-cdn.tcgplayer.com/product/57684_200w.jpg,1,125,https://cpt.tcgcsv.com/J5t,2026-02-02T23:09:02.63,1,0.01,0.25,3.0,0.12,0.04,Normal,U,108,Creature — Wolf,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+When Briarpack Alpha enters the battlefield, target creature gets +2/+2 until end of turn.","<em>""The wolves turned on us and a chill swept over me. The pack had a new leader.""<br>—Alena, trapper of Kessig</em>",3,3,
+57684,Briarpack Alpha,Briarpack Alpha,https://tcgplayer-cdn.tcgplayer.com/product/57684_200w.jpg,1,125,https://cpt.tcgcsv.com/J5t,2026-02-02T23:09:02.63,1,0.28,0.48,2.0,0.33,,Foil,U,108,Creature — Wolf,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+When Briarpack Alpha enters the battlefield, target creature gets +2/+2 until end of turn.","<em>""The wolves turned on us and a chill swept over me. The pack had a new leader.""<br>—Alena, trapper of Kessig</em>",3,3,
+57685,Increasing Savagery,Increasing Savagery,https://tcgplayer-cdn.tcgplayer.com/product/57685_200w.jpg,1,125,https://cpt.tcgcsv.com/K5t,2024-10-20T15:30:54.927,1,0.25,0.49,20.0,0.39,,Normal,R,120,Sorcery,"Put five +1/+1 counters on target creature. If Increasing Savagery was cast from a graveyard, put ten +1/+1 counters on that creature instead.
+<br>
+Flashback 5GG <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57685,Increasing Savagery,Increasing Savagery,https://tcgplayer-cdn.tcgplayer.com/product/57685_200w.jpg,1,125,https://cpt.tcgcsv.com/K5t,2024-10-20T15:30:54.927,1,0.79,2.92,54.0,2.92,,Foil,R,120,Sorcery,"Put five +1/+1 counters on target creature. If Increasing Savagery was cast from a graveyard, put ten +1/+1 counters on that creature instead.
+<br>
+Flashback 5GG <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57686,Lost in the Woods,Lost in the Woods,https://tcgplayer-cdn.tcgplayer.com/product/57686_200w.jpg,1,125,https://cpt.tcgcsv.com/L5t,2026-01-05T20:28:30.447,1,0.1,0.36,50.0,0.34,0.25,Normal,R,123,Enchantment,"Whenever a creature attacks you or a planeswalker you control, reveal the top card of your library. If it's a Forest card, remove that creature from combat. Then put the revealed card on the bottom of your library.",,,,
+57686,Lost in the Woods,Lost in the Woods,https://tcgplayer-cdn.tcgplayer.com/product/57686_200w.jpg,1,125,https://cpt.tcgcsv.com/L5t,2026-01-05T20:28:30.447,1,0.3,0.75,2.27,0.62,,Foil,R,123,Enchantment,"Whenever a creature attacks you or a planeswalker you control, reveal the top card of your library. If it's a Forest card, remove that creature from combat. Then put the revealed card on the bottom of your library.",,,,
+57687,Gruesome Discovery,Gruesome Discovery,https://tcgplayer-cdn.tcgplayer.com/product/57687_200w.jpg,1,125,https://cpt.tcgcsv.com/M5t,2026-01-31T04:40:30.327,1,0.01,0.2,7.3,0.06,0.02,Normal,C,66,Sorcery,"Target player discards two cards.
+<br>
+<em>Morbid</em> — If a creature died this turn, instead that player reveals his or her hand, you choose two cards from it, then that player discards those cards.",,,,
+57687,Gruesome Discovery,Gruesome Discovery,https://tcgplayer-cdn.tcgplayer.com/product/57687_200w.jpg,1,125,https://cpt.tcgcsv.com/M5t,2026-01-31T04:40:30.327,1,0.09,0.44,54.0,0.49,,Foil,C,66,Sorcery,"Target player discards two cards.
+<br>
+<em>Morbid</em> — If a creature died this turn, instead that player reveals his or her hand, you choose two cards from it, then that player discards those cards.",,,,
+57688,Curse of Bloodletting,Curse of Bloodletting,https://tcgplayer-cdn.tcgplayer.com/product/57688_200w.jpg,1,125,https://cpt.tcgcsv.com/N5t,2026-11-23T12:56:54.367,1,1.09,2.03,6.99,2.06,,Normal,R,85,Enchantment — Aura Curse,"Enchant player
+<br>
+If a source would deal damage to enchanted player, it deals double that damage instead.","<em>It is the demon's mark, an infernal claim upon the flesh of the guilty.</em>",,,
+57688,Curse of Bloodletting,Curse of Bloodletting,https://tcgplayer-cdn.tcgplayer.com/product/57688_200w.jpg,1,125,https://cpt.tcgcsv.com/N5t,2026-11-23T12:56:54.367,1,3.31,6.51,96.95,20.79,44.33,Foil,R,85,Enchantment — Aura Curse,"Enchant player
+<br>
+If a source would deal damage to enchanted player, it deals double that damage instead.","<em>It is the demon's mark, an infernal claim upon the flesh of the guilty.</em>",,,
+57689,Skirsdag Flayer,Skirsdag Flayer,https://tcgplayer-cdn.tcgplayer.com/product/57689_200w.jpg,1,125,https://cpt.tcgcsv.com/P5t,2026-02-03T03:45:04.087,1,0.01,0.25,20.0,0.21,0.02,Normal,U,74,Creature — Human Cleric,"3B, T, Sacrifice a Human: Destroy target creature.","<em>Certain initiates into the Skirsdag cult take a vow of blindness, pledging obedience to none but demonkind.</em>",1,1,
+57689,Skirsdag Flayer,Skirsdag Flayer,https://tcgplayer-cdn.tcgplayer.com/product/57689_200w.jpg,1,125,https://cpt.tcgcsv.com/P5t,2026-02-03T03:45:04.087,1,0.16,0.47,7.29,0.38,,Foil,U,74,Creature — Human Cleric,"3B, T, Sacrifice a Human: Destroy target creature.","<em>Certain initiates into the Skirsdag cult take a vow of blindness, pledging obedience to none but demonkind.</em>",1,1,
+57801,Avacyn's Collar,Avacyns Collar,https://tcgplayer-cdn.tcgplayer.com/product/57801_200w.jpg,1,125,https://cpt.tcgcsv.com/28t,2026-02-02T22:58:53.373,1,0.01,0.27,7.17,0.28,0.02,Normal,U,145,Artifact — Equipment,"Equipped creature gets +1/+0 and has vigilance.
+<br>
+Whenever equipped creature dies, if it was a Human, put a 1/1 white Spirit creature token with flying onto the battlefield.
+<br>
+Equip 2",,,,
+57801,Avacyn's Collar,Avacyns Collar,https://tcgplayer-cdn.tcgplayer.com/product/57801_200w.jpg,1,125,https://cpt.tcgcsv.com/28t,2026-02-02T22:58:53.373,1,0.15,0.49,4.99,0.41,,Foil,U,145,Artifact — Equipment,"Equipped creature gets +1/+0 and has vigilance.
+<br>
+Whenever equipped creature dies, if it was a Human, put a 1/1 white Spirit creature token with flying onto the battlefield.
+<br>
+Equip 2",,,,
+57802,"Elbrus, the Binding Blade",Elbrus the Binding Blade,https://tcgplayer-cdn.tcgplayer.com/product/57802_200w.jpg,1,125,https://cpt.tcgcsv.com/38t,2026-02-03T00:05:59.623,2,2.49,6.27,47.34,6.6,2.74,Normal,M,147,Legendary Artifact — Equipment // Legendary Creature — Demon,"Equipped creature gets +1/+0.
+<br>
+Whenever equipped creature deals combat damage to a player, transform Elbrus, the Binding Blade.
+<br>
+Equip 1
+<br>//<br><strong>Withengar Unbound</strong>
+<br>
+Flying, intimidate, trample
+<br>
+Whenever a player loses the game, put thirteen +1/+1 counters on Withengar Unbound.",<em>Those who grasp its hilt soon hear the demon's call.<br>//<br>There are not enough lives on Innistrad to satisfy his thirst for retribution.</em>,13,13,
+57802,"Elbrus, the Binding Blade",Elbrus the Binding Blade,https://tcgplayer-cdn.tcgplayer.com/product/57802_200w.jpg,1,125,https://cpt.tcgcsv.com/38t,2026-02-03T00:05:59.623,2,11.04,16.99,94.31,14.5,,Foil,M,147,Legendary Artifact — Equipment // Legendary Creature — Demon,"Equipped creature gets +1/+0.
+<br>
+Whenever equipped creature deals combat damage to a player, transform Elbrus, the Binding Blade.
+<br>
+Equip 1
+<br>//<br><strong>Withengar Unbound</strong>
+<br>
+Flying, intimidate, trample
+<br>
+Whenever a player loses the game, put thirteen +1/+1 counters on Withengar Unbound.",<em>Those who grasp its hilt soon hear the demon's call.<br>//<br>There are not enough lives on Innistrad to satisfy his thirst for retribution.</em>,13,13,
+57803,Executioner's Hood,Executioners Hood,https://tcgplayer-cdn.tcgplayer.com/product/57803_200w.jpg,1,125,https://cpt.tcgcsv.com/58t,2026-01-31T03:01:37.503,1,0.01,0.24,7.3,0.22,0.03,Normal,C,148,Artifact — Equipment,"Equipped creature has intimidate. <em>(This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)</em>
+<br>
+Equip 2 <em>(2: Attach to target creature you control. Equip only as a sorcery.)</em>",,,,
+57803,Executioner's Hood,Executioners Hood,https://tcgplayer-cdn.tcgplayer.com/product/57803_200w.jpg,1,125,https://cpt.tcgcsv.com/58t,2026-01-31T03:01:37.503,1,0.24,0.5,4.99,0.58,,Foil,C,148,Artifact — Equipment,"Equipped creature has intimidate. <em>(This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)</em>
+<br>
+Equip 2 <em>(2: Attach to target creature you control. Equip only as a sorcery.)</em>",,,,
+57804,Heavy Mattock,Heavy Mattock,https://tcgplayer-cdn.tcgplayer.com/product/57804_200w.jpg,1,125,https://cpt.tcgcsv.com/68t,2026-01-05T20:24:19.417,1,0.01,0.2,20.0,0.14,0.02,Normal,C,150,Artifact — Equipment,"Equipped creature gets +1/+1.
+<br>
+As long as equipped creature is a Human, it gets an additional +1/+1.
+<br>
+Equip 2 <em>(2: Attach to target creature you control. Equip only as a sorcery.)</em>",,,,
+57804,Heavy Mattock,Heavy Mattock,https://tcgplayer-cdn.tcgplayer.com/product/57804_200w.jpg,1,125,https://cpt.tcgcsv.com/68t,2026-01-05T20:24:19.417,1,0.07,0.4,4.99,0.17,,Foil,C,150,Artifact — Equipment,"Equipped creature gets +1/+1.
+<br>
+As long as equipped creature is a Human, it gets an additional +1/+1.
+<br>
+Equip 2 <em>(2: Attach to target creature you control. Equip only as a sorcery.)</em>",,,,
+57805,Wolfhunter's Quiver,Wolfhunters Quiver,https://tcgplayer-cdn.tcgplayer.com/product/57805_200w.jpg,1,125,https://cpt.tcgcsv.com/78t,2026-01-05T20:39:41.51,1,0.04,0.25,3.0,0.25,,Normal,U,154,Artifact — Equipment,"Equipped creature has ""T: This creature deals 1 damage to target creature or player"" and ""T: This creature deals 3 damage to target Werewolf creature.""
+<br>
+Equip 5","<em>""Steel in the heart, silver in the bow.""<br>—Wolfhunter's creed</em>",,,
+57805,Wolfhunter's Quiver,Wolfhunters Quiver,https://tcgplayer-cdn.tcgplayer.com/product/57805_200w.jpg,1,125,https://cpt.tcgcsv.com/78t,2026-01-05T20:39:41.51,1,0.16,0.53,2.44,0.47,,Foil,U,154,Artifact — Equipment,"Equipped creature has ""T: This creature deals 1 damage to target creature or player"" and ""T: This creature deals 3 damage to target Werewolf creature.""
+<br>
+Equip 5","<em>""Steel in the heart, silver in the bow.""<br>—Wolfhunter's creed</em>",,,
+57806,Black Cat,Black Cat,https://tcgplayer-cdn.tcgplayer.com/product/57806_200w.jpg,1,125,https://cpt.tcgcsv.com/88t,2026-02-02T23:04:37.983,1,0.01,0.25,50.0,0.2,,Normal,C,54,Creature — Zombie Cat,"When Black Cat dies, target opponent discards a card at random.",<em>Its last life is spent tormenting your dreams.</em>,1,1,
+57806,Black Cat,Black Cat,https://tcgplayer-cdn.tcgplayer.com/product/57806_200w.jpg,1,125,https://cpt.tcgcsv.com/88t,2026-02-02T23:04:37.983,1,0.72,1.69,64.0,1.71,,Foil,C,54,Creature — Zombie Cat,"When Black Cat dies, target opponent discards a card at random.",<em>Its last life is spent tormenting your dreams.</em>,1,1,
+57807,Chosen of Markov,Chosen of Markov,https://tcgplayer-cdn.tcgplayer.com/product/57807_200w.jpg,1,125,https://cpt.tcgcsv.com/98t,2024-07-26T17:15:39.59,2,0.01,0.24,20.0,0.07,,Normal,C,55,Creature — Human // Creature — Vampire,"T, Tap an untapped Vampire you control: Transform Chosen of Markov.","<em>""I have been found worthy by this great house . . .""<br>//<br>"". . . and for that I shall be eternally grateful.""</em>",2/4,2/4,
+57807,Chosen of Markov,Chosen of Markov,https://tcgplayer-cdn.tcgplayer.com/product/57807_200w.jpg,1,125,https://cpt.tcgcsv.com/98t,2024-07-26T17:15:39.59,2,0.25,0.65,4.99,0.65,,Foil,C,55,Creature — Human // Creature — Vampire,"T, Tap an untapped Vampire you control: Transform Chosen of Markov.","<em>""I have been found worthy by this great house . . .""<br>//<br>"". . . and for that I shall be eternally grateful.""</em>",2/4,2/4,
+57808,Curse of Misfortunes,Curse of Misfortunes,https://tcgplayer-cdn.tcgplayer.com/product/57808_200w.jpg,1,125,https://cpt.tcgcsv.com/b8t,2026-02-02T23:44:56.743,1,0.49,0.77,5.99,0.6,,Normal,R,56,Enchantment — Aura Curse,"Enchant player
+<br>
+At the beginning of your upkeep, you may search your library for a Curse card that doesn't have the same name as a Curse attached to enchanted player, put it onto the battlefield attached to that player, then shuffle you library.",,,,
+57808,Curse of Misfortunes,Curse of Misfortunes,https://tcgplayer-cdn.tcgplayer.com/product/57808_200w.jpg,1,125,https://cpt.tcgcsv.com/b8t,2026-02-02T23:44:56.743,1,1.0,3.87,19.99,3.87,,Foil,R,56,Enchantment — Aura Curse,"Enchant player
+<br>
+At the beginning of your upkeep, you may search your library for a Curse card that doesn't have the same name as a Curse attached to enchanted player, put it onto the battlefield attached to that player, then shuffle you library.",,,,
+57809,Death's Caress,Deaths Caress,https://tcgplayer-cdn.tcgplayer.com/product/57809_200w.jpg,1,125,https://cpt.tcgcsv.com/c8t,2026-01-31T02:53:38.243,1,0.01,0.2,20.0,0.09,0.02,Normal,C,59,Sorcery,"Destroy target creature. If that creature was a Human, you gain life equal to its toughness.","<em>The faint smell of cloves, the rustling of the wind, and a paralyzing descent into an airless, fathomless tomb.</em>",,,
+57809,Death's Caress,Deaths Caress,https://tcgplayer-cdn.tcgplayer.com/product/57809_200w.jpg,1,125,https://cpt.tcgcsv.com/c8t,2026-01-31T02:53:38.243,1,0.1,0.4,7.3,0.45,,Foil,C,59,Sorcery,"Destroy target creature. If that creature was a Human, you gain life equal to its toughness.","<em>The faint smell of cloves, the rustling of the wind, and a paralyzing descent into an airless, fathomless tomb.</em>",,,
+57810,Falkenrath Torturer,Falkenrath Torturer,https://tcgplayer-cdn.tcgplayer.com/product/57810_200w.jpg,1,125,https://cpt.tcgcsv.com/d8t,2026-01-31T03:04:54.39,1,0.01,0.2,7.17,0.11,0.02,Normal,C,60,Creature — Vampire,"Sacrifice a creature: Falkenrath Torturer gains flying until end of turn. If the sacrificed creature was a Human, put a +1/+1 counter on Falkenrath Torturer.","<em>""There was a time when our cages rang with wailing. Now only a handful of these whimpering fools remain.""</em>",2,1,
+57810,Falkenrath Torturer,Falkenrath Torturer,https://tcgplayer-cdn.tcgplayer.com/product/57810_200w.jpg,1,125,https://cpt.tcgcsv.com/d8t,2026-01-31T03:04:54.39,1,0.05,0.4,4.99,0.1,,Foil,C,60,Creature — Vampire,"Sacrifice a creature: Falkenrath Torturer gains flying until end of turn. If the sacrificed creature was a Human, put a +1/+1 counter on Falkenrath Torturer.","<em>""There was a time when our cages rang with wailing. Now only a handful of these whimpering fools remain.""</em>",2,1,
+57811,Farbog Boneflinger,Farbog Boneflinger,https://tcgplayer-cdn.tcgplayer.com/product/57811_200w.jpg,1,125,https://cpt.tcgcsv.com/f8t,2026-01-31T03:06:28.71,1,0.01,0.23,7.17,0.06,0.02,Normal,U,61,Creature — Zombie,"When Farbog Boneflinger enters the battlefield, target creature gets -2/-2 until end of turn.","<em>""Here are some bones for you to choke on, dear brother!""<br>—Gisa, to Geralf</em>",2,2,
+57811,Farbog Boneflinger,Farbog Boneflinger,https://tcgplayer-cdn.tcgplayer.com/product/57811_200w.jpg,1,125,https://cpt.tcgcsv.com/f8t,2026-01-31T03:06:28.71,1,0.12,0.49,1.99,0.5,,Foil,U,61,Creature — Zombie,"When Farbog Boneflinger enters the battlefield, target creature gets -2/-2 until end of turn.","<em>""Here are some bones for you to choke on, dear brother!""<br>—Gisa, to Geralf</em>",2,2,
+57812,Gravepurge,Gravepurge,https://tcgplayer-cdn.tcgplayer.com/product/57812_200w.jpg,1,125,https://cpt.tcgcsv.com/g8t,2026-02-03T01:59:53.773,1,0.05,0.25,3.08,0.19,,Normal,C,65,Instant,"Put any number of target creature cards from your graveyard on top of your library.
+<br>
+Draw a card.","<em>""The Blessed Sleep? Ha! Wake up my lovelies, there's work to be done!""<br>—Gisa, ghoulcaller of Gavony</em>",,,
+57812,Gravepurge,Gravepurge,https://tcgplayer-cdn.tcgplayer.com/product/57812_200w.jpg,1,125,https://cpt.tcgcsv.com/g8t,2026-02-03T01:59:53.773,1,0.4,1.47,4.99,1.65,,Foil,C,65,Instant,"Put any number of target creature cards from your graveyard on top of your library.
+<br>
+Draw a card.","<em>""The Blessed Sleep? Ha! Wake up my lovelies, there's work to be done!""<br>—Gisa, ghoulcaller of Gavony</em>",,,
+57813,Harrowing Journey,Harrowing Journey,https://tcgplayer-cdn.tcgplayer.com/product/57813_200w.jpg,1,125,https://cpt.tcgcsv.com/h8t,2026-01-31T04:42:46.1,1,0.01,0.24,50.0,0.15,0.02,Normal,U,67,Sorcery,Target player draws three cards and loses 3 life.,"<em>""There are always fools who attempt to traverse Kruin Pass before sundown and every time they wind up in a race for their lives.""<br>—Old Rutstein</em>",,,
+57813,Harrowing Journey,Harrowing Journey,https://tcgplayer-cdn.tcgplayer.com/product/57813_200w.jpg,1,125,https://cpt.tcgcsv.com/h8t,2026-01-31T04:42:46.1,1,0.15,0.47,3.0,0.31,,Foil,U,67,Sorcery,Target player draws three cards and loses 3 life.,"<em>""There are always fools who attempt to traverse Kruin Pass before sundown and every time they wind up in a race for their lives.""<br>—Old Rutstein</em>",,,
+57814,Highborn Ghoul,Highborn Ghoul,https://tcgplayer-cdn.tcgplayer.com/product/57814_200w.jpg,1,125,https://cpt.tcgcsv.com/j8t,2026-01-31T04:50:45.777,1,0.01,0.2,20.0,0.12,0.02,Normal,C,68,Creature — Zombie,Intimidate <em>(This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)</em>,"<em>""All the dead sleep lightly here, no matter how refined their beds may be.""<br>—Grafdigger Wulmer</em>",2,1,
+57814,Highborn Ghoul,Highborn Ghoul,https://tcgplayer-cdn.tcgplayer.com/product/57814_200w.jpg,1,125,https://cpt.tcgcsv.com/j8t,2026-01-31T04:50:45.777,1,0.16,0.49,1.81,0.49,,Foil,C,68,Creature — Zombie,Intimidate <em>(This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)</em>,"<em>""All the dead sleep lightly here, no matter how refined their beds may be.""<br>—Grafdigger Wulmer</em>",2,1,
+57815,Increasing Ambition,Increasing Ambition,https://tcgplayer-cdn.tcgplayer.com/product/57815_200w.jpg,1,125,https://cpt.tcgcsv.com/k8t,2026-02-03T02:34:52.823,1,0.49,1.99,39.89,1.86,1.75,Normal,R,69,Sorcery,"Search your library for a card and put that card into your hand. If Increasing Ambition was cast from a graveyard, instead search your library for two cards and put them into your hand. Then shuffle your library.
+<br>
+Flashback 7B <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57815,Increasing Ambition,Increasing Ambition,https://tcgplayer-cdn.tcgplayer.com/product/57815_200w.jpg,1,125,https://cpt.tcgcsv.com/k8t,2026-02-03T02:34:52.823,1,6.0,12.33,19.5,7.56,,Foil,R,69,Sorcery,"Search your library for a card and put that card into your hand. If Increasing Ambition was cast from a graveyard, instead search your library for two cards and put them into your hand. Then shuffle your library.
+<br>
+Flashback 7B <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57816,Reap the Seagraf,Reap the Seagraf,https://tcgplayer-cdn.tcgplayer.com/product/57816_200w.jpg,1,125,https://cpt.tcgcsv.com/l8t,2026-01-31T05:57:07.67,1,0.01,0.2,7.3,0.13,0.02,Normal,C,72,Sorcery,"Put a 2/2 black Zombie creature token onto the battlefield.
+<br>
+Flashback 4U <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>The wreck hung on the jagged reef, each night disgorging more of its gruesome cargo.</em>",,,
+57816,Reap the Seagraf,Reap the Seagraf,https://tcgplayer-cdn.tcgplayer.com/product/57816_200w.jpg,1,125,https://cpt.tcgcsv.com/l8t,2026-01-31T05:57:07.67,1,0.09,0.42,4.99,0.47,,Foil,C,72,Sorcery,"Put a 2/2 black Zombie creature token onto the battlefield.
+<br>
+Flashback 4U <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>The wreck hung on the jagged reef, each night disgorging more of its gruesome cargo.</em>",,,
+57817,Sightless Ghoul,Sightless Ghoul,https://tcgplayer-cdn.tcgplayer.com/product/57817_200w.jpg,1,125,https://cpt.tcgcsv.com/m8t,2024-03-14T13:42:47.453,1,0.01,0.24,20.0,0.22,0.03,Normal,C,73,Creature — Zombie Soldier,"Sightless Ghoul can't block.
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>","<em>It blindly marches on Thraben's gates, guided by its master's direful will.</em>",2,2,
+57817,Sightless Ghoul,Sightless Ghoul,https://tcgplayer-cdn.tcgplayer.com/product/57817_200w.jpg,1,125,https://cpt.tcgcsv.com/m8t,2024-03-14T13:42:47.453,1,0.25,0.57,2.24,0.55,,Foil,C,73,Creature — Zombie Soldier,"Sightless Ghoul can't block.
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>","<em>It blindly marches on Thraben's gates, guided by its master's direful will.</em>",2,2,
+57818,Spiteful Shadows,Spiteful Shadows,https://tcgplayer-cdn.tcgplayer.com/product/57818_200w.jpg,1,125,https://cpt.tcgcsv.com/n8t,2024-07-26T17:15:39.763,1,0.01,0.21,7.17,0.17,0.02,Normal,C,75,Enchantment — Aura,"Enchant creature
+<br>
+Whenever enchanted creature is dealt damage, it deals that much damage to its controller.","<em>""Let us remind these human cattle why they fear the shadows of this world.""<br>—Aldreg, Skirsdag cultist</em>",,,
+57818,Spiteful Shadows,Spiteful Shadows,https://tcgplayer-cdn.tcgplayer.com/product/57818_200w.jpg,1,125,https://cpt.tcgcsv.com/n8t,2024-07-26T17:15:39.763,1,0.06,0.45,3.0,0.5,,Foil,C,75,Enchantment — Aura,"Enchant creature
+<br>
+Whenever enchanted creature is dealt damage, it deals that much damage to its controller.","<em>""Let us remind these human cattle why they fear the shadows of this world.""<br>—Aldreg, Skirsdag cultist</em>",,,
+57819,Tragic Slip,Tragic Slip,https://tcgplayer-cdn.tcgplayer.com/product/57819_200w.jpg,1,125,https://cpt.tcgcsv.com/p8t,2024-08-05T10:07:29.197,1,0.1,0.34,20.0,0.26,0.25,Normal,C,76,Instant,"Target creature gets -1/-1 until end of turn.
+<br>
+<em>Morbid</em> — That creature gets -13/-13 instead if a creature died this turn.",<em>Linger on death's door and risk being invited in.</em>,,,
+57819,Tragic Slip,Tragic Slip,https://tcgplayer-cdn.tcgplayer.com/product/57819_200w.jpg,1,125,https://cpt.tcgcsv.com/p8t,2024-08-05T10:07:29.197,1,0.67,1.86,9.95,1.95,,Foil,C,76,Instant,"Target creature gets -1/-1 until end of turn.
+<br>
+<em>Morbid</em> — That creature gets -13/-13 instead if a creature died this turn.",<em>Linger on death's door and risk being invited in.</em>,,,
+57820,Undying Evil,Undying Evil,https://tcgplayer-cdn.tcgplayer.com/product/57820_200w.jpg,1,125,https://cpt.tcgcsv.com/q8t,2026-09-18T02:09:17.943,1,0.25,0.42,9.62,0.35,,Normal,C,77,Instant,"Target creature gains undying until end of turn. <em>(When it dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>","<em>""Is it true the evil that people do follows them into death? Let's find out.""<br>—Liliana Vess</em>",,,
+57820,Undying Evil,Undying Evil,https://tcgplayer-cdn.tcgplayer.com/product/57820_200w.jpg,1,125,https://cpt.tcgcsv.com/q8t,2026-09-18T02:09:17.943,1,3.86,5.99,99.99,5.99,,Foil,C,77,Instant,"Target creature gains undying until end of turn. <em>(When it dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>","<em>""Is it true the evil that people do follows them into death? Let's find out.""<br>—Liliana Vess</em>",,,
+57821,Vengeful Vampire,Vengeful Vampire,https://tcgplayer-cdn.tcgplayer.com/product/57821_200w.jpg,1,125,https://cpt.tcgcsv.com/r8t,2026-01-05T20:37:19.25,1,0.01,0.25,7.17,0.24,0.02,Normal,U,78,Creature — Vampire,"Flying
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",<em>He wields the full power of wrath unfettered by the sympathies of a soul.</em>,3,2,
+57821,Vengeful Vampire,Vengeful Vampire,https://tcgplayer-cdn.tcgplayer.com/product/57821_200w.jpg,1,125,https://cpt.tcgcsv.com/r8t,2026-01-05T20:37:19.25,1,0.19,0.48,3.0,0.43,,Foil,U,78,Creature — Vampire,"Flying
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",<em>He wields the full power of wrath unfettered by the sympathies of a soul.</em>,3,2,
+57822,Wakedancer,Wakedancer,https://tcgplayer-cdn.tcgplayer.com/product/57822_200w.jpg,1,125,https://cpt.tcgcsv.com/s8t,2026-01-31T06:11:38.407,1,0.01,0.25,7.17,0.11,0.02,Normal,U,79,Creature — Human Shaman,"<em>Morbid</em> — When Wakedancer enters the battlefield, if a creature died this turn, put a 2/2 black Zombie creature token onto the battlefield.","<em>Hers is an ancient form of necromancy, steeped in shamanic trance and ritual that few skabaren or ghoulcallers comprehend.</em>",2,2,
+57822,Wakedancer,Wakedancer,https://tcgplayer-cdn.tcgplayer.com/product/57822_200w.jpg,1,125,https://cpt.tcgcsv.com/s8t,2026-01-31T06:11:38.407,1,0.25,0.8,7.17,0.8,0.59,Foil,U,79,Creature — Human Shaman,"<em>Morbid</em> — When Wakedancer enters the battlefield, if a creature died this turn, put a 2/2 black Zombie creature token onto the battlefield.","<em>Hers is an ancient form of necromancy, steeped in shamanic trance and ritual that few skabaren or ghoulcallers comprehend.</em>",2,2,
+57823,Alpha Brawl,Alpha Brawl,https://tcgplayer-cdn.tcgplayer.com/product/57823_200w.jpg,1,125,https://cpt.tcgcsv.com/t8t,2024-03-13T19:33:58.62,1,0.09,0.38,7.17,0.28,0.19,Normal,R,82,Sorcery,"Target creature an opponent controls deals damage equal to its power to each other creature that player controls, then each of those creatures deals damage equal to its power to that creature.",<em>Being an alpha means proving it every full moon.</em>,,,
+57823,Alpha Brawl,Alpha Brawl,https://tcgplayer-cdn.tcgplayer.com/product/57823_200w.jpg,1,125,https://cpt.tcgcsv.com/t8t,2024-03-13T19:33:58.62,1,0.4,0.92,7.17,0.88,0.65,Foil,R,82,Sorcery,"Target creature an opponent controls deals damage equal to its power to each other creature that player controls, then each of those creatures deals damage equal to its power to that creature.",<em>Being an alpha means proving it every full moon.</em>,,,
+57824,Burning Oil,Burning Oil,https://tcgplayer-cdn.tcgplayer.com/product/57824_200w.jpg,1,125,https://cpt.tcgcsv.com/v8t,2026-06-30T14:22:41.753,1,0.01,0.25,7.17,0.19,0.02,Normal,U,84,Instant,"Burning Oil deals 3 damage to target attacking or blocking creature.
+<br>
+Flashback 3W <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>Every now and then, a devil's prank can give you a good idea.</em>",,,
+57824,Burning Oil,Burning Oil,https://tcgplayer-cdn.tcgplayer.com/product/57824_200w.jpg,1,125,https://cpt.tcgcsv.com/v8t,2026-06-30T14:22:41.753,1,0.14,0.45,3.31,0.4,0.33,Foil,U,84,Instant,"Burning Oil deals 3 damage to target attacking or blocking creature.
+<br>
+Flashback 3W <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>Every now and then, a devil's prank can give you a good idea.</em>",,,
+57825,Blood Feud,Blood Feud,https://tcgplayer-cdn.tcgplayer.com/product/57825_200w.jpg,1,125,https://cpt.tcgcsv.com/w8t,2024-03-13T19:38:21.96,1,0.01,0.25,7.17,0.05,0.04,Normal,U,83,Sorcery,Target creature fights another target creature. <em>(Each deals damage equal to its power to the other.)</em>,"<em>Succession is a matter of blood, and by blood it is often decided.</em>",,,
+57825,Blood Feud,Blood Feud,https://tcgplayer-cdn.tcgplayer.com/product/57825_200w.jpg,1,125,https://cpt.tcgcsv.com/w8t,2024-03-13T19:38:21.96,1,0.12,0.4,4.99,0.26,,Foil,U,83,Sorcery,Target creature fights another target creature. <em>(Each deals damage equal to its power to the other.)</em>,"<em>Succession is a matter of blood, and by blood it is often decided.</em>",,,
+57826,Erdwal Ripper,Erdwal Ripper,https://tcgplayer-cdn.tcgplayer.com/product/57826_200w.jpg,1,125,https://cpt.tcgcsv.com/x8t,2024-07-26T17:15:39.893,1,0.01,0.2,7.17,0.15,0.02,Normal,C,86,Creature — Vampire,"Haste
+<br>
+Whenever Erdwal Ripper deals combat damage to a player, put a +1/+1 counter on it.",<em>Savage vampires lurk in the Erdwal's network of passageways where prey is plentiful and easy to catch.</em>,2,1,
+57826,Erdwal Ripper,Erdwal Ripper,https://tcgplayer-cdn.tcgplayer.com/product/57826_200w.jpg,1,125,https://cpt.tcgcsv.com/x8t,2024-07-26T17:15:39.893,1,0.09,0.35,3.0,0.26,,Foil,C,86,Creature — Vampire,"Haste
+<br>
+Whenever Erdwal Ripper deals combat damage to a player, put a +1/+1 counter on it.",<em>Savage vampires lurk in the Erdwal's network of passageways where prey is plentiful and easy to catch.</em>,2,1,
+57827,Fires of Undeath,Fires of Undeath,https://tcgplayer-cdn.tcgplayer.com/product/57827_200w.jpg,1,125,https://cpt.tcgcsv.com/z8t,2026-02-03T01:19:52.377,1,0.01,0.22,7.17,0.19,0.01,Normal,C,88,Instant,"Fires of Undeath deals 2 damage to target creature or player.
+<br>
+Flashback 5B <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>""I drink of those who are worthy of my palate. The rest I burn.""</em>",,,
+57827,Fires of Undeath,Fires of Undeath,https://tcgplayer-cdn.tcgplayer.com/product/57827_200w.jpg,1,125,https://cpt.tcgcsv.com/z8t,2026-02-03T01:19:52.377,1,0.05,0.4,1.82,0.35,,Foil,C,88,Instant,"Fires of Undeath deals 2 damage to target creature or player.
+<br>
+Flashback 5B <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>""I drink of those who are worthy of my palate. The rest I burn.""</em>",,,
+57828,Forge Devil,Forge Devil,https://tcgplayer-cdn.tcgplayer.com/product/57828_200w.jpg,1,125,https://cpt.tcgcsv.com/B8t,2026-01-31T03:41:35.263,1,0.01,0.25,20.0,0.25,0.02,Normal,C,91,Creature — Devil,"When Forge Devil enters the battlefield, it deals 1 damage to target creature and 1 damage to you.","<em>Devils infiltrated the lower levels of Thraben Cathedral, making cracks in load-bearing pillars and setting fire to precious archives.</em>",1,1,
+57828,Forge Devil,Forge Devil,https://tcgplayer-cdn.tcgplayer.com/product/57828_200w.jpg,1,125,https://cpt.tcgcsv.com/B8t,2026-01-31T03:41:35.263,1,0.05,0.47,3.0,0.47,,Foil,C,91,Creature — Devil,"When Forge Devil enters the battlefield, it deals 1 damage to target creature and 1 damage to you.","<em>Devils infiltrated the lower levels of Thraben Cathedral, making cracks in load-bearing pillars and setting fire to precious archives.</em>",1,1,
+57829,Heckling Fiends,Heckling Fiends,https://tcgplayer-cdn.tcgplayer.com/product/57829_200w.jpg,1,125,https://cpt.tcgcsv.com/C8t,2026-01-05T20:25:08.243,1,0.01,0.24,7.17,0.1,0.01,Normal,U,92,Creature — Devil,2R: Target creature attacks this turn if able.,"<em>Their language may be a cacophonous agglomeration of chittering snorts and mad barking, but the message they send is all too clear.</em>",2,2,
+57829,Heckling Fiends,Heckling Fiends,https://tcgplayer-cdn.tcgplayer.com/product/57829_200w.jpg,1,125,https://cpt.tcgcsv.com/C8t,2026-01-05T20:25:08.243,1,0.05,0.37,1.79,0.13,,Foil,U,92,Creature — Devil,2R: Target creature attacks this turn if able.,"<em>Their language may be a cacophonous agglomeration of chittering snorts and mad barking, but the message they send is all too clear.</em>",2,2,
+57830,Hinterland Hermit,Hinterland Hermit,https://tcgplayer-cdn.tcgplayer.com/product/57830_200w.jpg,1,125,https://cpt.tcgcsv.com/D8t,2024-03-14T12:43:52.663,2,0.02,0.2,10.59,0.06,,Normal,C,94,Creature — Human Werewolf // Creature — Werewolf,"At the beginning of each upkeep, if no spells were cast last turn, transform Hinterland Hermit.
+<br>//<br>
+<strong>Hinterland Scourge</strong>
+<br>
+Hinterland Scourge must be blocked if able.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Hinterland Scourge.",<em>He tried to live far from those he could hurt . . .<br>//<br>. . . but the monster within was a tireless hunter.</em>,2/3,1/2,
+57830,Hinterland Hermit,Hinterland Hermit,https://tcgplayer-cdn.tcgplayer.com/product/57830_200w.jpg,1,125,https://cpt.tcgcsv.com/D8t,2024-03-14T12:43:52.663,2,0.08,0.35,4.99,0.3,,Foil,C,94,Creature — Human Werewolf // Creature — Werewolf,"At the beginning of each upkeep, if no spells were cast last turn, transform Hinterland Hermit.
+<br>//<br>
+<strong>Hinterland Scourge</strong>
+<br>
+Hinterland Scourge must be blocked if able.
+<br>
+At the beginning of each upkeep, if a player cast two or more spells last turn, transform Hinterland Scourge.",<em>He tried to live far from those he could hurt . . .<br>//<br>. . . but the monster within was a tireless hunter.</em>,2/3,1/2,
+57831,Increasing Vengeance,Increasing Vengeance,https://tcgplayer-cdn.tcgplayer.com/product/57831_200w.jpg,1,125,https://cpt.tcgcsv.com/F8t,2024-03-14T12:56:39.503,1,0.39,0.99,14.0,0.79,,Normal,R,95,Instant,"Copy target instant or sorcery spell you control. If Increasing Vengeance was cast from a graveyard, copy that spell twice instead. You may choose new targets for the copies.
+<br>
+Flashback 3RR <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57831,Increasing Vengeance,Increasing Vengeance,https://tcgplayer-cdn.tcgplayer.com/product/57831_200w.jpg,1,125,https://cpt.tcgcsv.com/F8t,2024-03-14T12:56:39.503,1,2.55,3.48,54.03,3.43,,Foil,R,95,Instant,"Copy target instant or sorcery spell you control. If Increasing Vengeance was cast from a graveyard, copy that spell twice instead. You may choose new targets for the copies.
+<br>
+Flashback 3RR <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57832,Markov Warlord,Markov Warlord,https://tcgplayer-cdn.tcgplayer.com/product/57832_200w.jpg,1,125,https://cpt.tcgcsv.com/G8t,2026-01-31T05:26:57.007,1,0.01,0.25,7.17,0.16,0.02,Normal,U,97,Creature — Vampire Warrior,"Haste
+<br>
+When Markov Warlord enters the battlefield, up to two target creatures can't block this turn.","<em>""What use is a stake or a holy symbol in the hands of a coward?""</em>",4,4,
+57832,Markov Warlord,Markov Warlord,https://tcgplayer-cdn.tcgplayer.com/product/57832_200w.jpg,1,125,https://cpt.tcgcsv.com/G8t,2026-01-31T05:26:57.007,1,0.22,0.45,2.07,0.33,,Foil,U,97,Creature — Vampire Warrior,"Haste
+<br>
+When Markov Warlord enters the battlefield, up to two target creatures can't block this turn.","<em>""What use is a stake or a holy symbol in the hands of a coward?""</em>",4,4,
+57833,Russet Wolves,Russet Wolves,https://tcgplayer-cdn.tcgplayer.com/product/57833_200w.jpg,1,125,https://cpt.tcgcsv.com/H8t,2026-01-05T20:32:44.453,1,0.01,0.2,20.0,0.1,0.01,Normal,C,102,Creature — Wolf,,"<em>""The wolves of our valley are bred to detest the scent of ghouls. For centuries they have kept our estates clear of such carrion.""<br>—Olivia Voldaren</em>",3,3,
+57833,Russet Wolves,Russet Wolves,https://tcgplayer-cdn.tcgplayer.com/product/57833_200w.jpg,1,125,https://cpt.tcgcsv.com/H8t,2026-01-05T20:32:44.453,1,0.1,0.4,7.17,0.36,0.25,Foil,C,102,Creature — Wolf,,"<em>""The wolves of our valley are bred to detest the scent of ghouls. For centuries they have kept our estates clear of such carrion.""<br>—Olivia Voldaren</em>",3,3,
+57834,Scorch the Fields,Scorch the Fields,https://tcgplayer-cdn.tcgplayer.com/product/57834_200w.jpg,1,125,https://cpt.tcgcsv.com/J8t,2026-01-05T20:33:47.48,1,0.01,0.2,7.17,0.06,0.02,Normal,C,103,Sorcery,Destroy target land. Scorch the Fields deals 1 damage to each Human creature.,"<em>""Your fields will turn as black as a ghoul's tongue and fire shall be your only harvest.""<br>—Minaldra, the Vizag Atum</em>",,,
+57834,Scorch the Fields,Scorch the Fields,https://tcgplayer-cdn.tcgplayer.com/product/57834_200w.jpg,1,125,https://cpt.tcgcsv.com/J8t,2026-01-05T20:33:47.48,1,0.1,0.35,7.17,0.3,0.13,Foil,C,103,Sorcery,Destroy target land. Scorch the Fields deals 1 damage to each Human creature.,"<em>""Your fields will turn as black as a ghoul's tongue and fire shall be your only harvest.""<br>—Minaldra, the Vizag Atum</em>",,,
+57835,Shattered Perception,Shattered Perception,https://tcgplayer-cdn.tcgplayer.com/product/57835_200w.jpg,1,125,https://cpt.tcgcsv.com/K8t,2024-07-26T17:15:39.957,1,0.05,0.3,42.99,0.23,0.19,Normal,U,104,Sorcery,"Discard all the cards in your hand, then draw that many cards.
+<br>
+Flashback 5R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>""You must shatter the fetters of the past. Only then can you truly act.""<br>—Ren Karolus, Blade of the Inquisitors</em>",,,
+57835,Shattered Perception,Shattered Perception,https://tcgplayer-cdn.tcgplayer.com/product/57835_200w.jpg,1,125,https://cpt.tcgcsv.com/K8t,2024-07-26T17:15:39.957,1,0.76,1.15,2.52,1.1,,Foil,U,104,Sorcery,"Discard all the cards in your hand, then draw that many cards.
+<br>
+Flashback 5R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>""You must shatter the fetters of the past. Only then can you truly act.""<br>—Ren Karolus, Blade of the Inquisitors</em>",,,
+57836,Talons of Falkenrath,Talons of Falkenrath,https://tcgplayer-cdn.tcgplayer.com/product/57836_200w.jpg,1,125,https://cpt.tcgcsv.com/L8t,2024-03-14T13:55:10.083,1,0.01,0.2,20.0,0.09,0.02,Normal,C,105,Enchantment — Aura,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+Enchant creature
+<br>
+Enchanted creature has ""1R: This creature gets +2/+0 until end of turn.""",,,,
+57836,Talons of Falkenrath,Talons of Falkenrath,https://tcgplayer-cdn.tcgplayer.com/product/57836_200w.jpg,1,125,https://cpt.tcgcsv.com/L8t,2024-03-14T13:55:10.083,1,0.07,0.41,7.17,0.39,0.2,Foil,C,105,Enchantment — Aura,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+Enchant creature
+<br>
+Enchanted creature has ""1R: This creature gets +2/+0 until end of turn.""",,,,
+57837,Torch Fiend,Torch Fiend,https://tcgplayer-cdn.tcgplayer.com/product/57837_200w.jpg,1,125,https://cpt.tcgcsv.com/M8t,2026-02-03T03:56:18.447,1,0.01,0.22,20.0,0.2,0.01,Normal,C,106,Creature — Devil,"R, Sacrifice Torch Fiend: Destroy target artifact.",<em>Devils redecorate every room with fire.</em>,2,1,
+57837,Torch Fiend,Torch Fiend,https://tcgplayer-cdn.tcgplayer.com/product/57837_200w.jpg,1,125,https://cpt.tcgcsv.com/M8t,2026-02-03T03:56:18.447,1,0.15,0.41,2.02,0.35,,Foil,C,106,Creature — Devil,"R, Sacrifice Torch Fiend: Destroy target artifact.",<em>Devils redecorate every room with fire.</em>,2,1,
+57838,Wrack with Madness,Wrack with Madness,https://tcgplayer-cdn.tcgplayer.com/product/57838_200w.jpg,1,125,https://cpt.tcgcsv.com/N8t,2024-03-14T14:21:29.907,1,0.01,0.2,7.3,0.15,0.02,Normal,C,107,Sorcery,Target creature deals damage to itself equal to its power.,"<em>The skathul, spirits consumed by revenge, fester and seethe while looking for weak minds to assault.</em>",,,
+57838,Wrack with Madness,Wrack with Madness,https://tcgplayer-cdn.tcgplayer.com/product/57838_200w.jpg,1,125,https://cpt.tcgcsv.com/N8t,2024-03-14T14:21:29.907,1,0.05,0.35,4.99,0.23,,Foil,C,107,Sorcery,Target creature deals damage to itself equal to its power.,"<em>The skathul, spirits consumed by revenge, fester and seethe while looking for weak minds to assault.</em>",,,
+57839,Clinging Mists,Clinging Mists,https://tcgplayer-cdn.tcgplayer.com/product/57839_200w.jpg,1,125,https://cpt.tcgcsv.com/P8t,2026-02-02T23:29:43.067,1,0.01,0.24,3.02,0.19,,Normal,C,109,Instant,"Prevent all combat damage that would be dealt this turn.
+<br>
+<em>Fateful hour</em> — If you have 5 or less life, tap all attacking creatures. Those creatures don't untap during their controller's next untap step.",,,,
+57839,Clinging Mists,Clinging Mists,https://tcgplayer-cdn.tcgplayer.com/product/57839_200w.jpg,1,125,https://cpt.tcgcsv.com/P8t,2026-02-02T23:29:43.067,1,0.2,0.38,4.99,0.36,,Foil,C,109,Instant,"Prevent all combat damage that would be dealt this turn.
+<br>
+<em>Fateful hour</em> — If you have 5 or less life, tap all attacking creatures. Those creatures don't untap during their controller's next untap step.",,,,
+57840,Crushing Vines,Crushing Vines,https://tcgplayer-cdn.tcgplayer.com/product/57840_200w.jpg,1,125,https://cpt.tcgcsv.com/Q8t,2026-03-16T14:39:45.827,1,0.01,0.2,3.0,0.04,,Normal,C,110,Instant,Choose one — Destroy target creature with flying; or destroy target artifact.,"<em>""Your veil's curse won't stop me, deathmage. I have taken down countless night hunters and this dark plane is not big enough for you to hide.""<br>—Garruk Wildspeaker, to Liliana Vess</em>",,,
+57840,Crushing Vines,Crushing Vines,https://tcgplayer-cdn.tcgplayer.com/product/57840_200w.jpg,1,125,https://cpt.tcgcsv.com/Q8t,2026-03-16T14:39:45.827,1,0.12,0.39,7.17,0.35,0.12,Foil,C,110,Instant,Choose one — Destroy target creature with flying; or destroy target artifact.,"<em>""Your veil's curse won't stop me, deathmage. I have taken down countless night hunters and this dark plane is not big enough for you to hide.""<br>—Garruk Wildspeaker, to Liliana Vess</em>",,,
+57841,Dawntreader Elk,Dawntreader Elk,https://tcgplayer-cdn.tcgplayer.com/product/57841_200w.jpg,1,125,https://cpt.tcgcsv.com/R8t,2026-02-02T23:49:07.047,1,0.04,0.26,20.0,0.27,0.04,Normal,C,111,Creature — Elk,"G, Sacrifice Dawntrader Elk: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle your library.","<em>Silent as winter snow, it seeks wild places unspoiled by the walking dead.</em>",2,2,
+57841,Dawntreader Elk,Dawntreader Elk,https://tcgplayer-cdn.tcgplayer.com/product/57841_200w.jpg,1,125,https://cpt.tcgcsv.com/R8t,2026-02-02T23:49:07.047,1,0.55,1.01,3.0,0.92,,Foil,C,111,Creature — Elk,"G, Sacrifice Dawntrader Elk: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle your library.","<em>Silent as winter snow, it seeks wild places unspoiled by the walking dead.</em>",2,2,
+57842,Deranged Outcast,Deranged Outcast,https://tcgplayer-cdn.tcgplayer.com/product/57842_200w.jpg,1,125,https://cpt.tcgcsv.com/S8t,2026-01-05T20:19:25.527,1,0.05,0.31,18.99,0.18,0.09,Normal,R,112,Creature — Human Rouge,"1G, Sacrifice a Human: Put two +1/+1 counters on target creature.","<em>Cast out by his village, he now takes grim offense at refugees who seek shelter in his forest.</em>",2,1,
+57842,Deranged Outcast,Deranged Outcast,https://tcgplayer-cdn.tcgplayer.com/product/57842_200w.jpg,1,125,https://cpt.tcgcsv.com/S8t,2026-01-05T20:19:25.527,1,0.14,0.6,2.57,0.6,,Foil,R,112,Creature — Human Rouge,"1G, Sacrifice a Human: Put two +1/+1 counters on target creature.","<em>Cast out by his village, he now takes grim offense at refugees who seek shelter in his forest.</em>",2,1,
+57843,Favor of the Woods,Favor of the Woods,https://tcgplayer-cdn.tcgplayer.com/product/57843_200w.jpg,1,125,https://cpt.tcgcsv.com/T8t,2024-03-13T20:31:01.113,1,0.01,0.22,20.0,0.19,,Normal,C,113,Enchantment — Aura,"Enchant creature
+<br>
+Whenever enchanted creature blocks, you gain 3 life.","<em>Feeling abandoned by Avacyn, some Kessigers turned to the pagan rituals of their ancestors.</em>",,,
+57843,Favor of the Woods,Favor of the Woods,https://tcgplayer-cdn.tcgplayer.com/product/57843_200w.jpg,1,125,https://cpt.tcgcsv.com/T8t,2024-03-13T20:31:01.113,1,0.1,0.4,1.91,0.25,,Foil,C,113,Enchantment — Aura,"Enchant creature
+<br>
+Whenever enchanted creature blocks, you gain 3 life.","<em>Feeling abandoned by Avacyn, some Kessigers turned to the pagan rituals of their ancestors.</em>",,,
+57844,Gravetiller Wurm,Gravetiller Wurm,https://tcgplayer-cdn.tcgplayer.com/product/57844_200w.jpg,1,125,https://cpt.tcgcsv.com/V8t,2026-01-31T03:10:55.383,1,0.03,0.25,7.3,0.23,,Normal,U,116,Creature — Wurm,"Trample
+<br>
+<em>Morbid</em> — Gravetiller Wurm enters the battlefield with four +1/+1 counters on it if a creature died this turn.","<em>As the creatures of the night closed in on humanity, Innistrad's primeval forces stirred, as though waking to watch the slaughter.</em>",4,4,
+57844,Gravetiller Wurm,Gravetiller Wurm,https://tcgplayer-cdn.tcgplayer.com/product/57844_200w.jpg,1,125,https://cpt.tcgcsv.com/V8t,2026-01-31T03:10:55.383,1,0.15,0.4,1.99,0.28,,Foil,U,116,Creature — Wurm,"Trample
+<br>
+<em>Morbid</em> — Gravetiller Wurm enters the battlefield with four +1/+1 counters on it if a creature died this turn.","<em>As the creatures of the night closed in on humanity, Innistrad's primeval forces stirred, as though waking to watch the slaughter.</em>",4,4,
+57845,Grim Flowering,Grim Flowering,https://tcgplayer-cdn.tcgplayer.com/product/57845_200w.jpg,1,125,https://cpt.tcgcsv.com/W8t,2026-01-31T04:37:26.127,1,0.01,0.25,20.0,0.15,,Normal,U,117,Sorcery,Draw a card for each creature card in your graveyard.,"<em>""Nothing in nature goes to waste, not even the rotting corpse of a good-for-nothing, blood-sucking vampire.""<br>—Halana of Ulvenwald</em>",,,
+57845,Grim Flowering,Grim Flowering,https://tcgplayer-cdn.tcgplayer.com/product/57845_200w.jpg,1,125,https://cpt.tcgcsv.com/W8t,2026-01-31T04:37:26.127,1,0.1,0.49,2.09,0.42,,Foil,U,117,Sorcery,Draw a card for each creature card in your graveyard.,"<em>""Nothing in nature goes to waste, not even the rotting corpse of a good-for-nothing, blood-sucking vampire.""<br>—Halana of Ulvenwald</em>",,,
+57846,Hollowhenge Beast,Hollowhenge Beast,https://tcgplayer-cdn.tcgplayer.com/product/57846_200w.jpg,1,125,https://cpt.tcgcsv.com/X8t,2026-01-31T04:52:08.343,1,0.01,0.23,20.0,0.21,0.02,Normal,C,118,Creature — Beast,,"<em>In a world of monsters, it's the stuff of nightmares.</em>",5,5,
+57846,Hollowhenge Beast,Hollowhenge Beast,https://tcgplayer-cdn.tcgplayer.com/product/57846_200w.jpg,1,125,https://cpt.tcgcsv.com/X8t,2026-01-31T04:52:08.343,1,0.09,0.42,7.17,0.42,0.34,Foil,C,118,Creature — Beast,,"<em>In a world of monsters, it's the stuff of nightmares.</em>",5,5,
+57847,Kessig Recluse,Kessig Recluse,https://tcgplayer-cdn.tcgplayer.com/product/57847_200w.jpg,1,125,https://cpt.tcgcsv.com/Z8t,2025-11-11T15:19:35.953,1,0.01,0.25,7.21,0.12,0.01,Normal,C,121,Creature — Spider,"Reach <em>(This creature can block creatures with flying.)</em>
+<br>
+Deathtouch <em>(Any amount of damage this deals to a creature is enough to destroy it.)</em>","<em>Its silk is highly prized, but then again, so is your life.</em>",2,3,
+57847,Kessig Recluse,Kessig Recluse,https://tcgplayer-cdn.tcgplayer.com/product/57847_200w.jpg,1,125,https://cpt.tcgcsv.com/Z8t,2025-11-11T15:19:35.953,1,0.32,0.62,7.3,0.34,,Foil,C,121,Creature — Spider,"Reach <em>(This creature can block creatures with flying.)</em>
+<br>
+Deathtouch <em>(Any amount of damage this deals to a creature is enough to destroy it.)</em>","<em>Its silk is highly prized, but then again, so is your life.</em>",2,3,
+57848,Somberwald Dryad,Somberwald Dryad,https://tcgplayer-cdn.tcgplayer.com/product/57848_200w.jpg,1,125,https://cpt.tcgcsv.com/-8t,2024-03-14T13:46:04.13,1,0.01,0.2,7.3,0.11,,Normal,C,126,Creature — Dryad,Forestwalk <em>(This creature is unblockable as long as defending player controls a Forest.)</em>,"<em>The Somberwald is her domain, and she has yet to hear an acceptable excuse for trespassing.</em>",2,2,
+57848,Somberwald Dryad,Somberwald Dryad,https://tcgplayer-cdn.tcgplayer.com/product/57848_200w.jpg,1,125,https://cpt.tcgcsv.com/-8t,2024-03-14T13:46:04.13,1,0.2,0.68,2.36,0.69,,Foil,C,126,Creature — Dryad,Forestwalk <em>(This creature is unblockable as long as defending player controls a Forest.)</em>,"<em>The Somberwald is her domain, and she has yet to hear an acceptable excuse for trespassing.</em>",2,2,
+57849,Tracker's Instincts,Trackers Instincts,https://tcgplayer-cdn.tcgplayer.com/product/57849_200w.jpg,1,125,https://cpt.tcgcsv.com/_8t,2026-01-31T06:06:42.01,1,0.01,0.25,7.29,0.2,,Normal,U,128,Sorcery,"Reveal the top four cards of your library. Put a creature card from among them into your hand and the rest into your graveyard.
+<br>
+Flashback 2U <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57849,Tracker's Instincts,Trackers Instincts,https://tcgplayer-cdn.tcgplayer.com/product/57849_200w.jpg,1,125,https://cpt.tcgcsv.com/_8t,2026-01-31T06:06:42.01,1,0.19,0.63,2.99,0.2,,Foil,U,128,Sorcery,"Reveal the top four cards of your library. Put a creature card from among them into your hand and the rest into your graveyard.
+<br>
+Flashback 2U <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57850,Ulvenwald Bear,Ulvenwald Bear,https://tcgplayer-cdn.tcgplayer.com/product/57850_200w.jpg,1,125,https://cpt.tcgcsv.com/09t,2026-03-11T01:53:34.757,1,0.01,0.25,20.0,0.13,,Normal,C,129,Creature — Bear,"<em>Morbid</em> — When Ulvenwald Bear enters the battlefield, if a creature died this turn, put two +1/+1 counters on target creature.","<em>Out chasing bears<br>—Kessig expression meaning ""died in the woods""</em>",2,2,
+57850,Ulvenwald Bear,Ulvenwald Bear,https://tcgplayer-cdn.tcgplayer.com/product/57850_200w.jpg,1,125,https://cpt.tcgcsv.com/09t,2026-03-11T01:53:34.757,1,0.35,1.19,3.01,1.8,,Foil,C,129,Creature — Bear,"<em>Morbid</em> — When Ulvenwald Bear enters the battlefield, if a creature died this turn, put two +1/+1 counters on target creature.","<em>Out chasing bears<br>—Kessig expression meaning ""died in the woods""</em>",2,2,
+57851,Village Survivors,Village Survivors,https://tcgplayer-cdn.tcgplayer.com/product/57851_200w.jpg,1,125,https://cpt.tcgcsv.com/29t,2026-03-20T00:39:51.02,1,0.01,0.25,7.17,0.07,0.02,Normal,U,130,Creature — Human,"Vigilance
+<br>
+<em>Fateful hour</em> — As long as you have 5 or less life, other creatures you control have vigilance.","<em>As their villages fell to werewolves, fleeing refugees discovered they too had remarkable survival instincts.</em>",4,5,
+57851,Village Survivors,Village Survivors,https://tcgplayer-cdn.tcgplayer.com/product/57851_200w.jpg,1,125,https://cpt.tcgcsv.com/29t,2026-03-20T00:39:51.02,1,0.19,0.4,7.17,0.24,0.19,Foil,U,130,Creature — Human,"Vigilance
+<br>
+<em>Fateful hour</em> — As long as you have 5 or less life, other creatures you control have vigilance.","<em>As their villages fell to werewolves, fleeing refugees discovered they too had remarkable survival instincts.</em>",4,5,
+57852,Wild Hunger,Wild Hunger,https://tcgplayer-cdn.tcgplayer.com/product/57852_200w.jpg,1,125,https://cpt.tcgcsv.com/39t,2026-01-05T20:38:57.053,1,0.01,0.2,7.17,0.08,0.01,Normal,C,132,Instant,"Target creature gets +3/+1 and gains trample until end of turn.
+<br>
+Flashback 3R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",<em>Otto the Hunter was filled with many grand ambitions. The snake was filled only with Otto.</em>,,,
+57852,Wild Hunger,Wild Hunger,https://tcgplayer-cdn.tcgplayer.com/product/57852_200w.jpg,1,125,https://cpt.tcgcsv.com/39t,2026-01-05T20:38:57.053,1,0.1,0.37,2.53,0.25,,Foil,C,132,Instant,"Target creature gets +3/+1 and gains trample until end of turn.
+<br>
+Flashback 3R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",<em>Otto the Hunter was filled with many grand ambitions. The snake was filled only with Otto.</em>,,,
+57853,Young Wolf,Young Wolf,https://tcgplayer-cdn.tcgplayer.com/product/57853_200w.jpg,1,125,https://cpt.tcgcsv.com/59t,2024-03-14T14:22:06.67,1,0.04,0.26,7.23,0.24,0.15,Normal,C,134,Creature — Wolf,"Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",<em>The Ulvenwald makes no allowances for youth. Today's newborn is either tomorrow's hunter or tomorrow's lunch.</em>,1,1,
+57853,Young Wolf,Young Wolf,https://tcgplayer-cdn.tcgplayer.com/product/57853_200w.jpg,1,125,https://cpt.tcgcsv.com/59t,2024-03-14T14:22:06.67,1,0.28,1.66,54.0,1.53,,Foil,C,134,Creature — Wolf,"Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",<em>The Ulvenwald makes no allowances for youth. Today's newborn is either tomorrow's hunter or tomorrow's lunch.</em>,1,1,
+57854,Artful Dodge,Artful Dodge,https://tcgplayer-cdn.tcgplayer.com/product/57854_200w.jpg,1,125,https://cpt.tcgcsv.com/69t,2026-02-02T22:56:22.16,1,0.01,0.49,9.04,0.47,,Normal,C,27,Sorcery,"Target creature is unblockable this turn.
+<br>
+Flashback U <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",<em>Those who know the alleys and sewers of the Erdwal can disappear like smoke.</em>,,,
+57854,Artful Dodge,Artful Dodge,https://tcgplayer-cdn.tcgplayer.com/product/57854_200w.jpg,1,125,https://cpt.tcgcsv.com/69t,2026-02-02T22:56:22.16,1,3.98,6.0,7.22,6.06,,Foil,C,27,Sorcery,"Target creature is unblockable this turn.
+<br>
+Flashback U <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",<em>Those who know the alleys and sewers of the Erdwal can disappear like smoke.</em>,,,
+57855,Bone to Ash,Bone to Ash,https://tcgplayer-cdn.tcgplayer.com/product/57855_200w.jpg,1,125,https://cpt.tcgcsv.com/79t,2024-03-13T19:38:46.04,1,0.01,0.25,999.0,0.04,0.03,Normal,C,29,Instant,"Counter target creature spell.
+<br>
+Draw a card.","<em>""I can think of worse ways to go. On second thought, maybe not.""<br>—Ludevic, necro-alchemist</em>",,,
+57855,Bone to Ash,Bone to Ash,https://tcgplayer-cdn.tcgplayer.com/product/57855_200w.jpg,1,125,https://cpt.tcgcsv.com/79t,2024-03-13T19:38:46.04,1,0.14,0.35,4.99,0.24,,Foil,C,29,Instant,"Counter target creature spell.
+<br>
+Draw a card.","<em>""I can think of worse ways to go. On second thought, maybe not.""<br>—Ludevic, necro-alchemist</em>",,,
+57856,Call to the Kindred,Call to the Kindred,https://tcgplayer-cdn.tcgplayer.com/product/57856_200w.jpg,1,125,https://cpt.tcgcsv.com/89t,2026-05-07T21:31:22.11,1,0.18,0.98,7.17,0.95,0.98,Normal,R,30,Enchantment — Aura,"Enchant creature
+<br>
+At the beginning of your upkeep, you may look at the top five cards of your library. If you do, you may put a creature card that shares a creature type with enchanted creature from among them onto the battlefield, then you put the rest of those cards on the bottom of your library in any order.",,,,
+57856,Call to the Kindred,Call to the Kindred,https://tcgplayer-cdn.tcgplayer.com/product/57856_200w.jpg,1,125,https://cpt.tcgcsv.com/89t,2026-05-07T21:31:22.11,1,0.88,2.83,29.99,2.83,,Foil,R,30,Enchantment — Aura,"Enchant creature
+<br>
+At the beginning of your upkeep, you may look at the top five cards of your library. If you do, you may put a creature card that shares a creature type with enchanted creature from among them onto the battlefield, then you put the rest of those cards on the bottom of your library in any order.",,,,
+57857,Chill of Foreboding,Chill of Foreboding,https://tcgplayer-cdn.tcgplayer.com/product/57857_200w.jpg,1,125,https://cpt.tcgcsv.com/99t,2026-01-05T20:17:48.533,1,0.01,0.25,7.17,0.22,0.02,Normal,U,32,Sorcery,"Each player puts the top 5 cards of his or her library into his or her graveyard.
+<br>
+Flashback 7U <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>""Wait . . . did you fellows hear something?""</em>",,,
+57857,Chill of Foreboding,Chill of Foreboding,https://tcgplayer-cdn.tcgplayer.com/product/57857_200w.jpg,1,125,https://cpt.tcgcsv.com/99t,2026-01-05T20:17:48.533,1,0.18,0.51,1.96,0.66,,Foil,U,32,Sorcery,"Each player puts the top 5 cards of his or her library into his or her graveyard.
+<br>
+Flashback 7U <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>""Wait . . . did you fellows hear something?""</em>",,,
+57858,Counterlash,Counterlash,https://tcgplayer-cdn.tcgplayer.com/product/57858_200w.jpg,1,125,https://cpt.tcgcsv.com/b9t,2026-02-02T23:31:35.867,1,0.08,0.35,50.0,0.25,0.08,Normal,R,33,Instant,Counter target spell. You may cast a nonland card in your hand that shares a card type with that spell without paying its mana cost.,"<em>""Pathetic. Let me show you how it's done.""</em>",,,
+57858,Counterlash,Counterlash,https://tcgplayer-cdn.tcgplayer.com/product/57858_200w.jpg,1,125,https://cpt.tcgcsv.com/b9t,2026-02-02T23:31:35.867,1,0.18,0.8,2.8,0.99,,Foil,R,33,Instant,Counter target spell. You may cast a nonland card in your hand that shares a card type with that spell without paying its mana cost.,"<em>""Pathetic. Let me show you how it's done.""</em>",,,
+57859,Curse of Echoes,Curse of Echoes,https://tcgplayer-cdn.tcgplayer.com/product/57859_200w.jpg,1,125,https://cpt.tcgcsv.com/c9t,2026-02-02T23:39:37.503,1,0.25,0.54,18.99,0.43,,Normal,R,34,Enchantment — Aura Curse,"Enchant player
+<br>
+Whenever enchanted player casts an instant or sorcery spell, each other player may copy that spell and may choose new targets for the copy he or she controls.",,,,
+57859,Curse of Echoes,Curse of Echoes,https://tcgplayer-cdn.tcgplayer.com/product/57859_200w.jpg,1,125,https://cpt.tcgcsv.com/c9t,2026-02-02T23:39:37.503,1,0.87,1.67,27.99,1.74,,Foil,R,34,Enchantment — Aura Curse,"Enchant player
+<br>
+Whenever enchanted player casts an instant or sorcery spell, each other player may copy that spell and may choose new targets for the copy he or she controls.",,,,
+57860,Divination,Divination,https://tcgplayer-cdn.tcgplayer.com/product/57860_200w.jpg,1,125,https://cpt.tcgcsv.com/d9t,2026-01-31T02:55:00.283,1,0.01,0.2,7.75,0.08,0.02,Normal,C,35,Sorcery,Draw two cards.,"<em>Even the House of Galan, who takes the most scholarly approach to the mystic traditions, has resorted to exploring more primitive methods in Avacyn's absence.</em>",,,
+57860,Divination,Divination,https://tcgplayer-cdn.tcgplayer.com/product/57860_200w.jpg,1,125,https://cpt.tcgcsv.com/d9t,2026-01-31T02:55:00.283,1,0.17,0.4,7.17,0.35,0.17,Foil,C,35,Sorcery,Draw two cards.,"<em>Even the House of Galan, who takes the most scholarly approach to the mystic traditions, has resorted to exploring more primitive methods in Avacyn's absence.</em>",,,
+57861,Dungeon Geists,Dungeon Geists,https://tcgplayer-cdn.tcgplayer.com/product/57861_200w.jpg,1,125,https://cpt.tcgcsv.com/f9t,2024-03-13T20:18:40.567,1,0.01,0.35,50.0,0.25,0.1,Normal,R,36,Creature — Spirit,"Flying
+<br>
+When Dungeon Geists enters the battlefield, tap target creature an opponent controls. That creature doesn't untap for as long as you control Dungeon Geists.",,3,3,
+57861,Dungeon Geists,Dungeon Geists,https://tcgplayer-cdn.tcgplayer.com/product/57861_200w.jpg,1,125,https://cpt.tcgcsv.com/f9t,2024-03-13T20:18:40.567,1,0.25,0.66,2.39,0.41,,Foil,R,36,Creature — Spirit,"Flying
+<br>
+When Dungeon Geists enters the battlefield, tap target creature an opponent controls. That creature doesn't untap for as long as you control Dungeon Geists.",,3,3,
+57862,Geralf's Mindcrusher,Geralfs Mindcrusher,https://tcgplayer-cdn.tcgplayer.com/product/57862_200w.jpg,1,125,https://cpt.tcgcsv.com/g9t,2026-06-18T18:06:57.387,1,0.09,0.35,20.0,0.32,0.09,Normal,R,37,Creature — Zombie Horror,"When Geralf's Mindcrusher enters the battlefield, target player puts the top 5 cards of his or her library into his or her graveyard.
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",,5,5,
+57862,Geralf's Mindcrusher,Geralfs Mindcrusher,https://tcgplayer-cdn.tcgplayer.com/product/57862_200w.jpg,1,125,https://cpt.tcgcsv.com/g9t,2026-06-18T18:06:57.387,1,0.25,0.68,5.0,0.5,,Foil,R,37,Creature — Zombie Horror,"When Geralf's Mindcrusher enters the battlefield, target player puts the top 5 cards of his or her library into his or her graveyard.
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",,5,5,
+57863,Griptide,Griptide,https://tcgplayer-cdn.tcgplayer.com/product/57863_200w.jpg,1,125,https://cpt.tcgcsv.com/h9t,2026-01-31T04:36:47.403,1,0.01,0.2,7.17,0.1,0.02,Normal,C,38,Instant,Put target creature on top of its owner's library.,"<em>""Beware the seagrafs just off the shore. These waters are filled with hungry geists looking for an easy meal.""<br>—Captain Eberhart</em>",,,
+57863,Griptide,Griptide,https://tcgplayer-cdn.tcgplayer.com/product/57863_200w.jpg,1,125,https://cpt.tcgcsv.com/h9t,2026-01-31T04:36:47.403,1,0.1,0.35,4.99,0.23,,Foil,C,38,Instant,Put target creature on top of its owner's library.,"<em>""Beware the seagrafs just off the shore. These waters are filled with hungry geists looking for an easy meal.""<br>—Captain Eberhart</em>",,,
+57864,Havengul Runebinder,Havengul Runebinder,https://tcgplayer-cdn.tcgplayer.com/product/57864_200w.jpg,1,125,https://cpt.tcgcsv.com/j9t,2026-01-31T04:46:29.273,1,0.07,0.31,5.99,0.26,,Normal,R,39,Creature — Human Wizard,"2U, T, Exile a creature card from your graveyard: Put a 2/2 black Zombie creature token onto the battlefield, then put a +1/+1 counter on each Zombie creature you control.","<em>""So many corpses, so little time.""</em>",2,2,
+57864,Havengul Runebinder,Havengul Runebinder,https://tcgplayer-cdn.tcgplayer.com/product/57864_200w.jpg,1,125,https://cpt.tcgcsv.com/j9t,2026-01-31T04:46:29.273,1,0.1,0.41,20.0,0.28,0.31,Foil,R,39,Creature — Human Wizard,"2U, T, Exile a creature card from your graveyard: Put a 2/2 black Zombie creature token onto the battlefield, then put a +1/+1 counter on each Zombie creature you control.","<em>""So many corpses, so little time.""</em>",2,2,
+57865,Headless Skaab,Headless Skaab,https://tcgplayer-cdn.tcgplayer.com/product/57865_200w.jpg,1,125,https://cpt.tcgcsv.com/k9t,2026-01-31T04:47:46.533,1,0.01,0.2,7.17,0.12,0.01,Normal,C,40,Creature — Zombie,"As an additional cost to cast Headless Skaab, exile a creature card from your graveyard.
+<br>
+Headless Skaab enters the battlefield tapped.",<em>A head is a needless encumbrance when muscle is all that's required.</em>,3,6,
+57865,Headless Skaab,Headless Skaab,https://tcgplayer-cdn.tcgplayer.com/product/57865_200w.jpg,1,125,https://cpt.tcgcsv.com/k9t,2026-01-31T04:47:46.533,1,0.13,0.43,7.17,0.42,0.2,Foil,C,40,Creature — Zombie,"As an additional cost to cast Headless Skaab, exile a creature card from your graveyard.
+<br>
+Headless Skaab enters the battlefield tapped.",<em>A head is a needless encumbrance when muscle is all that's required.</em>,3,6,
+57866,Mystic Retrieval,Mystic Retrieval,https://tcgplayer-cdn.tcgplayer.com/product/57866_200w.jpg,1,125,https://cpt.tcgcsv.com/l9t,2025-11-21T22:00:06.243,1,0.1,0.3,10.0,0.22,0.15,Normal,U,42,Sorcery,"Return target instant or sorcery card from your graveyard to your hand.
+<br>
+Flashback 2R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57866,Mystic Retrieval,Mystic Retrieval,https://tcgplayer-cdn.tcgplayer.com/product/57866_200w.jpg,1,125,https://cpt.tcgcsv.com/l9t,2025-11-21T22:00:06.243,1,1.75,2.4,5.14,2.6,,Foil,U,42,Sorcery,"Return target instant or sorcery card from your graveyard to your hand.
+<br>
+Flashback 2R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",,,,
+57867,Nephalia Seakite,Nephalia Seakite,https://tcgplayer-cdn.tcgplayer.com/product/57867_200w.jpg,1,125,https://cpt.tcgcsv.com/m9t,2026-01-31T05:51:06.913,1,0.01,0.2,7.17,0.1,0.01,Normal,C,43,Creature — Bird,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+Flying","<em>""Keep one eye on the cliff road or you may fall to your death. Keep one eye on the sky or your death may fall on you.""<br>—Manfried Ulmach, Elgaud Master-at-Arms</em>",2,3,
+57867,Nephalia Seakite,Nephalia Seakite,https://tcgplayer-cdn.tcgplayer.com/product/57867_200w.jpg,1,125,https://cpt.tcgcsv.com/m9t,2026-01-31T05:51:06.913,1,0.05,0.3,4.99,0.19,,Foil,C,43,Creature — Bird,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+Flying","<em>""Keep one eye on the cliff road or you may fall to your death. Keep one eye on the sky or your death may fall on you.""<br>—Manfried Ulmach, Elgaud Master-at-Arms</em>",2,3,
+57868,Niblis of the Breath,Niblis of the Breath,https://tcgplayer-cdn.tcgplayer.com/product/57868_200w.jpg,1,125,https://cpt.tcgcsv.com/n9t,2026-02-12T21:22:34.37,1,0.01,0.25,20.0,0.27,0.02,Normal,U,44,Creature — Spirit,"Flying
+<br>
+U, T: You may tap or untap target creature.","<em>""Why do the dead remain among us? Where is Flight Alabaster to lead them home? Where is Avacyn?""<br>—Eruth of Lambholt</em>",2,1,
+57868,Niblis of the Breath,Niblis of the Breath,https://tcgplayer-cdn.tcgplayer.com/product/57868_200w.jpg,1,125,https://cpt.tcgcsv.com/n9t,2026-02-12T21:22:34.37,1,0.24,0.51,7.17,0.5,0.49,Foil,U,44,Creature — Spirit,"Flying
+<br>
+U, T: You may tap or untap target creature.","<em>""Why do the dead remain among us? Where is Flight Alabaster to lead them home? Where is Avacyn?""<br>—Eruth of Lambholt</em>",2,1,
+57869,Relentless Skaabs,Relentless Skaabs,https://tcgplayer-cdn.tcgplayer.com/product/57869_200w.jpg,1,125,https://cpt.tcgcsv.com/p9t,2026-04-23T21:56:48.247,1,0.01,0.25,20.0,0.11,0.02,Normal,U,45,Creature — Zombie,"As an additional cost to cast Relentless Skaabs, exile a creature card from your graveyard.
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",,4,4,
+57869,Relentless Skaabs,Relentless Skaabs,https://tcgplayer-cdn.tcgplayer.com/product/57869_200w.jpg,1,125,https://cpt.tcgcsv.com/p9t,2026-04-23T21:56:48.247,1,0.07,0.4,1.99,0.22,,Foil,U,45,Creature — Zombie,"As an additional cost to cast Relentless Skaabs, exile a creature card from your graveyard.
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",,4,4,
+57870,Saving Grasp,Saving Grasp,https://tcgplayer-cdn.tcgplayer.com/product/57870_200w.jpg,1,125,https://cpt.tcgcsv.com/q9t,2026-01-31T05:59:06.25,1,0.01,0.25,20.0,0.12,0.03,Normal,C,46,Instant,"Return target creature card you own to your hand.
+<br>
+Flashback W <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",<em>Nothing's more valuable than perfect timing.</em>,,,
+57870,Saving Grasp,Saving Grasp,https://tcgplayer-cdn.tcgplayer.com/product/57870_200w.jpg,1,125,https://cpt.tcgcsv.com/q9t,2026-01-31T05:59:06.25,1,0.08,0.4,44.0,0.34,,Foil,C,46,Instant,"Return target creature card you own to your hand.
+<br>
+Flashback W <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",<em>Nothing's more valuable than perfect timing.</em>,,,
+57871,Screeching Skaab,Screeching Skaab,https://tcgplayer-cdn.tcgplayer.com/product/57871_200w.jpg,1,125,https://cpt.tcgcsv.com/r9t,2026-01-31T06:00:50.013,1,0.01,0.2,20.0,0.16,0.01,Normal,C,47,Creature — Zombie,"When Screeching Skaab enters the battlefield, put the top two cards of your library into your graveyard.",<em>Its screeching is the sound of you losing your mind.</em>,2,1,
+57871,Screeching Skaab,Screeching Skaab,https://tcgplayer-cdn.tcgplayer.com/product/57871_200w.jpg,1,125,https://cpt.tcgcsv.com/r9t,2026-01-31T06:00:50.013,1,0.09,0.44,4.99,0.45,0.24,Foil,C,47,Creature — Zombie,"When Screeching Skaab enters the battlefield, put the top two cards of your library into your graveyard.",<em>Its screeching is the sound of you losing your mind.</em>,2,1,
+57872,Shriekgeist,Shriekgeist,https://tcgplayer-cdn.tcgplayer.com/product/57872_200w.jpg,1,125,https://cpt.tcgcsv.com/s9t,2026-01-31T06:03:05.84,1,0.01,0.2,20.0,0.16,0.02,Normal,C,49,Creature — Spirit,"Flying
+<br>
+Whenever Shriekgeist deals combat damage to a player, that player puts the top two cards of his or her library into his or her graveyard.",<em>Wounds of the flesh are easy to heal. Wounds of the mind may never be undone.</em>,1,1,
+57872,Shriekgeist,Shriekgeist,https://tcgplayer-cdn.tcgplayer.com/product/57872_200w.jpg,1,125,https://cpt.tcgcsv.com/s9t,2026-01-31T06:03:05.84,1,0.1,0.39,3.0,0.17,,Foil,C,49,Creature — Spirit,"Flying
+<br>
+Whenever Shriekgeist deals combat damage to a player, that player puts the top two cards of his or her library into his or her graveyard.",<em>Wounds of the flesh are easy to heal. Wounds of the mind may never be undone.</em>,1,1,
+57873,Tower Geist,Tower Geist,https://tcgplayer-cdn.tcgplayer.com/product/57873_200w.jpg,1,125,https://cpt.tcgcsv.com/t9t,2024-03-14T14:08:58.38,1,0.01,0.24,7.17,0.16,0.01,Normal,U,53,Creature — Spirit,"Flying
+<br>
+When Tower Geist enters the battlefield, look at the top two cards of your library. Put one of them into your hand and the other into your graveyard.",<em>Jenrik's tower is served by those who once sought to enter it uninvited.</em>,2,2,
+57873,Tower Geist,Tower Geist,https://tcgplayer-cdn.tcgplayer.com/product/57873_200w.jpg,1,125,https://cpt.tcgcsv.com/t9t,2024-03-14T14:08:58.38,1,0.09,0.39,4.99,0.34,,Foil,U,53,Creature — Spirit,"Flying
+<br>
+When Tower Geist enters the battlefield, look at the top two cards of your library. Put one of them into your hand and the other into your graveyard.",<em>Jenrik's tower is served by those who once sought to enter it uninvited.</em>,2,2,
+57874,Stormbound Geist,Stormbound Geist,https://tcgplayer-cdn.tcgplayer.com/product/57874_200w.jpg,1,125,https://cpt.tcgcsv.com/v9t,2024-03-14T13:50:37.597,1,0.01,0.25,20.0,0.13,0.02,Normal,C,51,Creature — Spirit,"Flying
+<br>
+Stormbound Geist can block only creatures with flying.
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",,2,2,
+57874,Stormbound Geist,Stormbound Geist,https://tcgplayer-cdn.tcgplayer.com/product/57874_200w.jpg,1,125,https://cpt.tcgcsv.com/v9t,2024-03-14T13:50:37.597,1,0.19,0.46,5.1,0.39,,Foil,C,51,Creature — Spirit,"Flying
+<br>
+Stormbound Geist can block only creatures with flying.
+<br>
+Undying <em>(When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)</em>",,2,2,
+57875,Archangel's Light,Archangels Light,https://tcgplayer-cdn.tcgplayer.com/product/57875_200w.jpg,1,125,https://cpt.tcgcsv.com/w9t,2024-03-13T19:34:51.337,1,0.3,0.67,10.59,0.51,,Normal,M,1,Sorcery,"You gain 2 life for each card in your graveyard, then shuffle your graveyard into your library.","<em>""This is the light of Avacyn. Even in her absence she offers us hope.""<br>—Radulf, priest of Avacyn</em>",,,
+57875,Archangel's Light,Archangels Light,https://tcgplayer-cdn.tcgplayer.com/product/57875_200w.jpg,1,125,https://cpt.tcgcsv.com/w9t,2024-03-13T19:34:51.337,1,2.5,3.47,49.44,5.62,,Foil,M,1,Sorcery,"You gain 2 life for each card in your graveyard, then shuffle your graveyard into your library.","<em>""This is the light of Avacyn. Even in her absence she offers us hope.""<br>—Radulf, priest of Avacyn</em>",,,
+57876,Bar the Door,Bar the Door,https://tcgplayer-cdn.tcgplayer.com/product/57876_200w.jpg,1,125,https://cpt.tcgcsv.com/x9t,2024-03-13T19:36:47.08,1,0.04,0.25,20.0,0.18,,Normal,C,2,Instant,Creatures you control get +0/+4 until end of turn.,"<em>""It may not look like much, but it's a good old door with strong wards. It'll hold.""<br>—Olgard of the Skiltfolk</em>",,,
+57876,Bar the Door,Bar the Door,https://tcgplayer-cdn.tcgplayer.com/product/57876_200w.jpg,1,125,https://cpt.tcgcsv.com/x9t,2024-03-13T19:36:47.08,1,0.84,1.0,2.49,1.32,,Foil,C,2,Instant,Creatures you control get +0/+4 until end of turn.,"<em>""It may not look like much, but it's a good old door with strong wards. It'll hold.""<br>—Olgard of the Skiltfolk</em>",,,
+57877,Break of Day,Break of Day,https://tcgplayer-cdn.tcgplayer.com/product/57877_200w.jpg,1,125,https://cpt.tcgcsv.com/z9t,2026-01-31T01:40:55.783,1,0.01,0.2,7.17,0.15,0.01,Normal,C,3,Instant,"Creatures you control get +1/+1 until end of turn.
+<br>
+<em>Fateful hour</em> — If you have 5 or less life, those creatures also are indestructible this turn. <em>(Lethal damage and effects that say ""destroy"" don't destroy them.)</em>",,,,
+57877,Break of Day,Break of Day,https://tcgplayer-cdn.tcgplayer.com/product/57877_200w.jpg,1,125,https://cpt.tcgcsv.com/z9t,2026-01-31T01:40:55.783,1,0.12,0.4,7.17,0.4,0.15,Foil,C,3,Instant,"Creatures you control get +1/+1 until end of turn.
+<br>
+<em>Fateful hour</em> — If you have 5 or less life, those creatures also are indestructible this turn. <em>(Lethal damage and effects that say ""destroy"" don't destroy them.)</em>",,,,
+57878,Burden of Guilt,Burden of Guilt,https://tcgplayer-cdn.tcgplayer.com/product/57878_200w.jpg,1,125,https://cpt.tcgcsv.com/B9t,2026-01-31T01:42:32.137,1,0.01,0.22,7.17,0.19,0.02,Normal,C,4,Enchantment — Aura,"Enchant creature
+<br>
+1: Tap enchanted creature.","<em>""Grab an axe and defend the gate! Your despair is an extravagance we can ill afford.""<br>—Thalia, Knight-Cathar</em>",,,
+57878,Burden of Guilt,Burden of Guilt,https://tcgplayer-cdn.tcgplayer.com/product/57878_200w.jpg,1,125,https://cpt.tcgcsv.com/B9t,2026-01-31T01:42:32.137,1,0.14,0.39,7.17,0.35,0.14,Foil,C,4,Enchantment — Aura,"Enchant creature
+<br>
+1: Tap enchanted creature.","<em>""Grab an axe and defend the gate! Your despair is an extravagance we can ill afford.""<br>—Thalia, Knight-Cathar</em>",,,
+57879,Curse of Exhaustion,Curse of Exhaustion,https://tcgplayer-cdn.tcgplayer.com/product/57879_200w.jpg,1,125,https://cpt.tcgcsv.com/C9t,2026-02-17T06:37:45.66,1,0.1,0.39,20.0,0.24,0.29,Normal,U,5,Enchantment — Aura Curse,"Enchant player
+<br>
+Enchanted player can't cast more than one spell each turn.","<em>""I do believe your heresy will prove more difficult now that you have more pressing concerns.""<br>—Bishop Argust</em>",,,
+57879,Curse of Exhaustion,Curse of Exhaustion,https://tcgplayer-cdn.tcgplayer.com/product/57879_200w.jpg,1,125,https://cpt.tcgcsv.com/C9t,2026-02-17T06:37:45.66,1,2.02,4.06,57.0,4.11,,Foil,U,5,Enchantment — Aura Curse,"Enchant player
+<br>
+Enchanted player can't cast more than one spell each turn.","<em>""I do believe your heresy will prove more difficult now that you have more pressing concerns.""<br>—Bishop Argust</em>",,,
+57880,Elgaud Inquisitor,Elgaud Inquisitor,https://tcgplayer-cdn.tcgplayer.com/product/57880_200w.jpg,1,125,https://cpt.tcgcsv.com/D9t,2026-02-03T00:10:48.893,1,0.01,0.2,20.0,0.1,,Normal,C,6,Creature — Human Cleric,"Lifelink <em>(Damage dealt by this creature also causes you to gain that much life.)</em>
+<br>
+When Elgaud Inquisitor dies, put a 1/1 white Spirit creature token with flying onto the battlefield.","<em>""It will take more than steel alone to purge this world of evil.""</em>",2,2,
+57880,Elgaud Inquisitor,Elgaud Inquisitor,https://tcgplayer-cdn.tcgplayer.com/product/57880_200w.jpg,1,125,https://cpt.tcgcsv.com/D9t,2026-02-03T00:10:48.893,1,0.05,0.4,3.0,0.25,,Foil,C,6,Creature — Human Cleric,"Lifelink <em>(Damage dealt by this creature also causes you to gain that much life.)</em>
+<br>
+When Elgaud Inquisitor dies, put a 1/1 white Spirit creature token with flying onto the battlefield.","<em>""It will take more than steel alone to purge this world of evil.""</em>",2,2,
+57881,Faith's Shield,Faiths Shield,https://tcgplayer-cdn.tcgplayer.com/product/57881_200w.jpg,1,125,https://cpt.tcgcsv.com/F9t,2024-07-26T17:15:40.167,1,0.07,0.25,7.3,0.22,,Normal,U,7,Instant,"Target permanent you control gains protection from the color of your choice until end of turn.
+<br>
+<em>Fateful hour</em> — If you have 5 or less life, instead you and each permanent you control gain protection from the color of your choice until end of turn.",,,,
+57881,Faith's Shield,Faiths Shield,https://tcgplayer-cdn.tcgplayer.com/product/57881_200w.jpg,1,125,https://cpt.tcgcsv.com/F9t,2024-07-26T17:15:40.167,1,0.83,1.85,48.0,1.85,,Foil,U,7,Instant,"Target permanent you control gains protection from the color of your choice until end of turn.
+<br>
+<em>Fateful hour</em> — If you have 5 or less life, instead you and each permanent you control gain protection from the color of your choice until end of turn.",,,,
+57882,Gavony Ironwright,Gavony Ironwright,https://tcgplayer-cdn.tcgplayer.com/product/57882_200w.jpg,1,125,https://cpt.tcgcsv.com/G9t,2026-01-31T03:45:27.283,1,0.01,0.25,7.17,0.15,0.02,Normal,U,9,Creature — Human Soldier,"<em>Fateful hour</em> — As long as you have 5 or less life, other creatures you control get +1/+4.","<em>""I wish my work could shelter everyone, yet I pray we are never so few that it does.""</em>",1,4,
+57882,Gavony Ironwright,Gavony Ironwright,https://tcgplayer-cdn.tcgplayer.com/product/57882_200w.jpg,1,125,https://cpt.tcgcsv.com/G9t,2026-01-31T03:45:27.283,1,0.1,0.36,1.99,0.1,,Foil,U,9,Creature — Human Soldier,"<em>Fateful hour</em> — As long as you have 5 or less life, other creatures you control get +1/+4.","<em>""I wish my work could shelter everyone, yet I pray we are never so few that it does.""</em>",1,4,
+57883,Hollowhenge Spirit,Hollowhenge Spirit,https://tcgplayer-cdn.tcgplayer.com/product/57883_200w.jpg,1,125,https://cpt.tcgcsv.com/H9t,2026-01-05T20:27:02.833,1,0.01,0.25,7.17,0.17,0.02,Normal,U,10,Creature — Spirit,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+Flying
+<br>
+When Hollowhenge Spirit enters the battlefield, remove target attacking or blocking creature from combat.",<em>Some spirits mourn. Others terrorize.</em>,2,2,
+57883,Hollowhenge Spirit,Hollowhenge Spirit,https://tcgplayer-cdn.tcgplayer.com/product/57883_200w.jpg,1,125,https://cpt.tcgcsv.com/H9t,2026-01-05T20:27:02.833,1,0.18,0.45,1.99,0.33,,Foil,U,10,Creature — Spirit,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+Flying
+<br>
+When Hollowhenge Spirit enters the battlefield, remove target attacking or blocking creature from combat.",<em>Some spirits mourn. Others terrorize.</em>,2,2,
+57884,Midnight Guard,Midnight Guard,https://tcgplayer-cdn.tcgplayer.com/product/57884_200w.jpg,1,125,https://cpt.tcgcsv.com/J9t,2026-01-31T05:27:55.357,1,0.04,0.25,3.03,0.25,0.04,Normal,C,14,Creature — Human Soldier,"Whenever another creature enters the battlefield, untap Midnight Guard.","<em>""When you're on watch, no noise is harmless and no shadow can be ignored.""<br>—Olgard of the Skiltfolk</em>",2,3,
+57884,Midnight Guard,Midnight Guard,https://tcgplayer-cdn.tcgplayer.com/product/57884_200w.jpg,1,125,https://cpt.tcgcsv.com/J9t,2026-01-31T05:27:55.357,1,0.25,0.9,1.9,1.18,,Foil,C,14,Creature — Human Soldier,"Whenever another creature enters the battlefield, untap Midnight Guard.","<em>""When you're on watch, no noise is harmless and no shadow can be ignored.""<br>—Olgard of the Skiltfolk</em>",2,3,
+57885,Niblis of the Mist,Niblis of the Mist,https://tcgplayer-cdn.tcgplayer.com/product/57885_200w.jpg,1,125,https://cpt.tcgcsv.com/K9t,2026-01-31T05:53:59.21,1,0.01,0.2,20.0,0.14,0.01,Normal,C,15,Creature — Spirit,"Flying
+<br>
+When Niblis of the Mist enters the battlefield, you may tap target creature.","<em>""Not even a roaring fire could thaw the chill it put in my heart.""<br>—Vonn, geist-trapper</em>",2,1,
+57885,Niblis of the Mist,Niblis of the Mist,https://tcgplayer-cdn.tcgplayer.com/product/57885_200w.jpg,1,125,https://cpt.tcgcsv.com/K9t,2026-01-31T05:53:59.21,1,0.11,0.4,4.99,0.31,0.15,Foil,C,15,Creature — Spirit,"Flying
+<br>
+When Niblis of the Mist enters the battlefield, you may tap target creature.","<em>""Not even a roaring fire could thaw the chill it put in my heart.""<br>—Vonn, geist-trapper</em>",2,1,
+57886,Niblis of the Urn,Niblis of the Urn,https://tcgplayer-cdn.tcgplayer.com/product/57886_200w.jpg,1,125,https://cpt.tcgcsv.com/L9t,2026-01-15T07:40:46.787,1,0.03,0.25,3.05,0.25,,Normal,U,16,Creature — Spirit,"Flying
+<br>
+Whenever Niblis of the Urn attacks, you may tap target creature.","<em>""I never had the nerve to open that bottle. I'll bet you're wishing right now you hadn't been so curious yourself.""<br>—Old Rutstein</em>",1,1,
+57886,Niblis of the Urn,Niblis of the Urn,https://tcgplayer-cdn.tcgplayer.com/product/57886_200w.jpg,1,125,https://cpt.tcgcsv.com/L9t,2026-01-15T07:40:46.787,1,0.14,0.63,48.0,0.63,,Foil,U,16,Creature — Spirit,"Flying
+<br>
+Whenever Niblis of the Urn attacks, you may tap target creature.","<em>""I never had the nerve to open that bottle. I'll bet you're wishing right now you hadn't been so curious yourself.""<br>—Old Rutstein</em>",1,1,
+57887,Requiem Angel,Requiem Angel,https://tcgplayer-cdn.tcgplayer.com/product/57887_200w.jpg,1,125,https://cpt.tcgcsv.com/M9t,2024-03-14T13:32:03.407,1,0.3,0.65,18.99,0.49,,Normal,R,18,Creature — Angel,"Flying
+<br>
+Whenever another non-Spirit creature you control dies, put a 1/1 white Spirit creature token with flying onto the battlefield.","<em>When angels despair, what hope can remain for mortals?</em>",5,5,
+57887,Requiem Angel,Requiem Angel,https://tcgplayer-cdn.tcgplayer.com/product/57887_200w.jpg,1,125,https://cpt.tcgcsv.com/M9t,2024-03-14T13:32:03.407,1,0.5,0.96,13.99,0.87,,Foil,R,18,Creature — Angel,"Flying
+<br>
+Whenever another non-Spirit creature you control dies, put a 1/1 white Spirit creature token with flying onto the battlefield.","<em>When angels despair, what hope can remain for mortals?</em>",5,5,
+57888,Sanctuary Cat,Sanctuary Cat,https://tcgplayer-cdn.tcgplayer.com/product/57888_200w.jpg,1,125,https://cpt.tcgcsv.com/N9t,2026-01-31T05:58:05.483,1,0.01,0.24,20.0,0.19,,Normal,C,19,Creature — Cat,,<em>Cats prowl the corridors of Avacyn's churches in search of devils or signs of their mischief.</em>,1,2,
+57888,Sanctuary Cat,Sanctuary Cat,https://tcgplayer-cdn.tcgplayer.com/product/57888_200w.jpg,1,125,https://cpt.tcgcsv.com/N9t,2026-01-31T05:58:05.483,1,0.56,0.72,54.03,0.63,,Foil,C,19,Creature — Cat,,<em>Cats prowl the corridors of Avacyn's churches in search of devils or signs of their mischief.</em>,1,2,
+57889,Silverclaw Griffin,Silverclaw Griffin,https://tcgplayer-cdn.tcgplayer.com/product/57889_200w.jpg,1,125,https://cpt.tcgcsv.com/P9t,2024-03-14T13:43:10.903,1,0.01,0.21,7.17,0.12,0.01,Normal,C,21,Creature — Griffin,"Flying, first strike","<em>It patrols the grafs for miles around Thraben, ensuring that the unhallowed do not wake for long.</em>",3,2,
+57889,Silverclaw Griffin,Silverclaw Griffin,https://tcgplayer-cdn.tcgplayer.com/product/57889_200w.jpg,1,125,https://cpt.tcgcsv.com/P9t,2024-03-14T13:43:10.903,1,0.01,0.4,4.99,0.42,,Foil,C,21,Creature — Griffin,"Flying, first strike","<em>It patrols the grafs for miles around Thraben, ensuring that the unhallowed do not wake for long.</em>",3,2,
+57890,Skillful Lunge,Skillful Lunge,https://tcgplayer-cdn.tcgplayer.com/product/57890_200w.jpg,1,125,https://cpt.tcgcsv.com/Q9t,2026-01-05T20:34:53.473,1,0.01,0.2,7.17,0.04,0.02,Normal,C,22,Instant,Target creature gets +2/+0 and gains first strike until end of turn.,"<em>""Valor is a currency of the living that serves us well.""<br>—Cosper Lowe of the Silbern Guard</em>",,,
+57890,Skillful Lunge,Skillful Lunge,https://tcgplayer-cdn.tcgplayer.com/product/57890_200w.jpg,1,125,https://cpt.tcgcsv.com/Q9t,2026-01-05T20:34:53.473,1,0.04,0.31,1.95,0.08,,Foil,C,22,Instant,Target creature gets +2/+0 and gains first strike until end of turn.,"<em>""Valor is a currency of the living that serves us well.""<br>—Cosper Lowe of the Silbern Guard</em>",,,
+57891,Diregraf Captain,Diregraf Captain,https://tcgplayer-cdn.tcgplayer.com/product/57891_200w.jpg,1,125,https://cpt.tcgcsv.com/R9t,2026-02-02T23:54:48.347,1,0.16,0.36,20.0,0.31,0.19,Normal,U,135,Creature — Zombie Soldier,"Deathtouch
+<br>
+Other Zombie creatures you control get +1/+1.
+<br>
+Whenever another Zombie you control dies, target opponent loses 1 life.","<em>Though its mind has long since rotted away, it wields a sword with deadly skill.</em>",2,2,
+57891,Diregraf Captain,Diregraf Captain,https://tcgplayer-cdn.tcgplayer.com/product/57891_200w.jpg,1,125,https://cpt.tcgcsv.com/R9t,2026-02-02T23:54:48.347,1,3.01,5.34,23.89,4.83,,Foil,U,135,Creature — Zombie Soldier,"Deathtouch
+<br>
+Other Zombie creatures you control get +1/+1.
+<br>
+Whenever another Zombie you control dies, target opponent loses 1 life.","<em>Though its mind has long since rotted away, it wields a sword with deadly skill.</em>",2,2,
+57892,Drogskol Captain,Drogskol Captain,https://tcgplayer-cdn.tcgplayer.com/product/57892_200w.jpg,1,125,https://cpt.tcgcsv.com/S9t,2026-03-24T22:48:40.747,1,0.02,0.31,18.99,0.24,,Normal,U,136,Creature — Spirit Soldier,"Flying
+<br>
+Other Spirit creatures you control get +1/+1 and have hexproof. <em>(They can't be the targets of spells or abilities your opponents control.)</em>","<em>Dead or alive, true leaders can inspire an entire army.</em>",2,2,
+57892,Drogskol Captain,Drogskol Captain,https://tcgplayer-cdn.tcgplayer.com/product/57892_200w.jpg,1,125,https://cpt.tcgcsv.com/S9t,2026-03-24T22:48:40.747,1,0.87,1.87,9.9,1.75,,Foil,U,136,Creature — Spirit Soldier,"Flying
+<br>
+Other Spirit creatures you control get +1/+1 and have hexproof. <em>(They can't be the targets of spells or abilities your opponents control.)</em>","<em>Dead or alive, true leaders can inspire an entire army.</em>",2,2,
+57893,Thraben Heretic,Thraben Heretic,https://tcgplayer-cdn.tcgplayer.com/product/57893_200w.jpg,1,125,https://cpt.tcgcsv.com/T9t,2026-01-05T20:35:53.373,1,0.01,0.25,20.0,0.1,0.02,Normal,U,26,Creature — Human Wizard,T: Exile target creature card from a graveyard.,"<em>""Let them decry me for burning the dead. I'm not giving those ghoulcallers any more fuel for their madness.""</em>",2,2,
+57893,Thraben Heretic,Thraben Heretic,https://tcgplayer-cdn.tcgplayer.com/product/57893_200w.jpg,1,125,https://cpt.tcgcsv.com/T9t,2026-01-05T20:35:53.373,1,0.12,0.4,1.8,0.35,,Foil,U,26,Creature — Human Wizard,T: Exile target creature card from a graveyard.,"<em>""Let them decry me for burning the dead. I'm not giving those ghoulcallers any more fuel for their madness.""</em>",2,2,
+57894,Evolving Wilds,Evolving Wilds,https://tcgplayer-cdn.tcgplayer.com/product/57894_200w.jpg,1,125,https://cpt.tcgcsv.com/V9t,2026-02-03T00:17:39.453,1,0.04,0.25,20.0,0.18,,Normal,C,155,Land,"T, Sacrifice Evolving Wilds: Search your library for a basic land card and put it onto the battlefield tapped. Then shuffle your library.","<em>""Our world is vast, but Thraben is its heart. The cathedral must stand even if the hinterlands are lost.""<br>—Thalia, Knight-Cathar</em>",,,
+57894,Evolving Wilds,Evolving Wilds,https://tcgplayer-cdn.tcgplayer.com/product/57894_200w.jpg,1,125,https://cpt.tcgcsv.com/V9t,2026-02-03T00:17:39.453,1,0.43,0.93,7.99,0.7,,Foil,C,155,Land,"T, Sacrifice Evolving Wilds: Search your library for a basic land card and put it onto the battlefield tapped. Then shuffle your library.","<em>""Our world is vast, but Thraben is its heart. The cathedral must stand even if the hinterlands are lost.""<br>—Thalia, Knight-Cathar</em>",,,
+57895,Grim Backwoods,Grim Backwoods,https://tcgplayer-cdn.tcgplayer.com/product/57895_200w.jpg,1,125,https://cpt.tcgcsv.com/W9t,2024-03-14T12:29:13.847,1,0.09,0.35,50.0,0.26,0.11,Normal,R,156,Land,"T: Add 1 to your mana pool.
+<br>
+2BG, T, Sacrifice a creature: Draw a card.","<em>""I love what they've done with the place.""<br>—Liliana Vess</em>",,,
+57895,Grim Backwoods,Grim Backwoods,https://tcgplayer-cdn.tcgplayer.com/product/57895_200w.jpg,1,125,https://cpt.tcgcsv.com/W9t,2024-03-14T12:29:13.847,1,0.85,1.1,2.91,1.03,,Foil,R,156,Land,"T: Add 1 to your mana pool.
+<br>
+2BG, T, Sacrifice a creature: Draw a card.","<em>""I love what they've done with the place.""<br>—Liliana Vess</em>",,,
+57896,Haunted Fengraf,Haunted Fengraf,https://tcgplayer-cdn.tcgplayer.com/product/57896_200w.jpg,1,125,https://cpt.tcgcsv.com/X9t,2026-02-03T02:05:44.113,1,0.01,0.33,7.66,0.28,,Normal,C,157,Land,"T: Add 1 to your mana pool.
+<br>
+3, T, Sacrifice Havengul Fengraf: Return a creature card at random from your graveyard to your hand.",<em>A ghoulcaller's playground.</em>,,,
+57896,Haunted Fengraf,Haunted Fengraf,https://tcgplayer-cdn.tcgplayer.com/product/57896_200w.jpg,1,125,https://cpt.tcgcsv.com/X9t,2026-02-03T02:05:44.113,1,1.2,1.6,4.05,1.36,,Foil,C,157,Land,"T: Add 1 to your mana pool.
+<br>
+3, T, Sacrifice Havengul Fengraf: Return a creature card at random from your graveyard to your hand.",<em>A ghoulcaller's playground.</em>,,,
+57898,Dark Ascension - Event Deck - Gleeful Flames,Dark Ascension Event Deck Gleeful Flames,https://tcgplayer-cdn.tcgplayer.com/product/57898_200w.jpg,1,125,https://cpt.tcgcsv.com/-9t,2019-10-20T22:31:00.053,1,89.95,134.97,179.99,,,Normal,,,,,,,,653569702139
+57899,Dark Ascension - Event Deck - Spiraling Doom,Dark Ascension Event Deck Spiraling Doom,https://tcgplayer-cdn.tcgplayer.com/product/57899_200w.jpg,1,125,https://cpt.tcgcsv.com/_9t,2019-10-20T22:31:09.82,1,49.99,69.1,109.99,,,Normal,,,,,,,,653569702139
+57900,Dark Ascension - Event Decks - Set of 2,Dark Ascension Event Decks Set of 2,https://tcgplayer-cdn.tcgplayer.com/product/57900_200w.jpg,1,125,https://cpt.tcgcsv.com/0bt,2019-10-20T22:31:17.583,1,,,,,,,,,,,,,,
+77319,Checklist Card - Dark Ascension,Checklist Card Dark Ascension,https://tcgplayer-cdn.tcgplayer.com/product/77319_200w.jpg,1,125,https://cpt.tcgcsv.com/pXD,2026-03-23T22:11:59.863,1,0.01,0.25,7.17,0.27,0.08,Normal,T,,,"You can mark this card to represent a double-faced card in your library or hand.
+<br>
+• Loyal Cathar WW
+<br>
+• Chosen of Markov 2B
+<br>
+• Afflicted Deserter 3R
+<br>
+• Mondronen Shaman 3R
+<br>
+• Scorned Villager 1G
+<br>
+• Huntmaster of the Fells 2RG
+<br>
+• Elbrus, the Binding Blade 7
+<br>
+• Soul Seizer 3UU
+<br>
+• Ravenous Demon 3BB
+<br>
+• Hinterland Hermit 1R
+<br>
+• Lambholt Elder 2G
+<br>
+• Wolfbitten Captive G
+<br>
+• Chalice of Life 3",,,,
+78390,"Emblem - Sorin, Lord of Innistrad",Emblem Sorin Lord of Innistrad,https://tcgplayer-cdn.tcgplayer.com/product/78390_200w.jpg,1,125,https://cpt.tcgcsv.com/QmF,2024-03-13T20:23:20.09,1,1.69,2.34,11.98,2.23,1.74,Normal,T,3,Emblem — Sorin,Creatures you control get +1/+0,,,,
+78435,Human Token,Human Token,https://tcgplayer-cdn.tcgplayer.com/product/78435_200w.jpg,1,125,https://cpt.tcgcsv.com/KnF,2024-03-14T12:48:39.463,1,0.1,0.25,2.1,0.18,,Normal,T,1,Creature — Human,,,1,1,
+78436,Vampire Token,Vampire Token,https://tcgplayer-cdn.tcgplayer.com/product/78436_200w.jpg,1,125,https://cpt.tcgcsv.com/LnF,2024-03-14T14:12:48.28,1,1.0,1.36,7.88,1.22,,Normal,T,2,Creature — Vampire,Lifelink,,1,1,

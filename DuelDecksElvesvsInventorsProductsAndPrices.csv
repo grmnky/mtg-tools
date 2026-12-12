@@ -1,0 +1,185 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extFlavorText,extP,extT
+162110,Duel Decks: Elves vs. Inventors - Box Set,Duel Decks Elves vs Inventors Box Set,https://tcgplayer-cdn.tcgplayer.com/product/162110_200w.jpg,1,2207,https://cpt.tcgcsv.com/dSj2,2018-03-23T15:49:06.723,1,"Elves vs. Inventors is the final release in the Duel Decks line.  The product includes two read-to-play 60-card decks that each carry a specific theme, and include a foil mythic rare card in each deck.  The package also contains 10 token cards, 2 spindown life counters, 2 deck boxes, a strategy insert, and a quick reference guide.",87.98,89.99,91.99,60.01,,Normal,,,,,,
+162797,Artificer's Epiphany,Artificers Epiphany,https://tcgplayer-cdn.tcgplayer.com/product/162797_200w.jpg,1,2207,https://cpt.tcgcsv.com/Z7k2,2025-01-27T12:53:34.96,1,"Draw two cards. If you control no artifacts, discard a card.",0.05,0.31,7.17,0.31,0.25,Normal,C,36,Instant,"<em>The artificers of Kaladesh strive ceaselessly for perfection, progress, and the ultimate expression of elegance.</em>",,
+162798,Etherium Sculptor,Etherium Sculptor,https://tcgplayer-cdn.tcgplayer.com/product/162798_200w.jpg,1,2207,https://cpt.tcgcsv.com/-7k2,2025-11-21T14:06:24.763,1,Artifact spells you cast cost 1 less to cast.,0.71,1.1,9.99,0.94,0.9,Normal,C,37,Artifact Creature — Vedalken Artificer,"<em>The greatest masters of the craft abandon tools altogether, shaping metal with hand and mind alone.</em>",1,2
+162799,Faerie Mechanist,Faerie Mechanist,https://tcgplayer-cdn.tcgplayer.com/product/162799_200w.jpg,1,2207,https://cpt.tcgcsv.com/_7k2,2025-01-27T13:02:48.523,1,"Flying
+<br>
+When Faerie Mechanist enters the battlefield, look at the top three cards of your library. You may reveal an artifact card from among them and put it into your hand. Put the rest on the bottom of your library in any order.",0.02,0.25,3.0,0.08,,Normal,C,38,Artifact Creature — Faerie Artificer,,2,2
+162800,Riddlesmith,Riddlesmith,https://tcgplayer-cdn.tcgplayer.com/product/162800_200w.jpg,1,2207,https://cpt.tcgcsv.com/08k2,2025-01-27T20:22:14.11,1,"Whenever you cast an artifact spell, you may draw a card. If you do, discard a card.",0.08,0.3,6.99,0.26,,Normal,U,39,Creature — Human Artificer,"<em>The Neurok see the artificer as an archaeologist, clearing away falsehoods to see the truth hidden beneath.</em>",2,1
+162801,Treasure Mage,Treasure Mage,https://tcgplayer-cdn.tcgplayer.com/product/162801_200w.jpg,1,2207,https://cpt.tcgcsv.com/28k2,2025-01-27T20:58:28.573,1,"When Treasure Mage enters the battlefield, you may search your library for an artifact card with converted mana cost 6 or greater, reveal it, put it into your hand, then shuffle your library.",0.13,0.3,3.0,0.23,,Normal,U,40,Creature — Human Wizard,,2,2
+162802,Trinket Mage,Trinket Mage,https://tcgplayer-cdn.tcgplayer.com/product/162802_200w.jpg,1,2207,https://cpt.tcgcsv.com/38k2,2025-12-03T01:00:16.753,1,"When Trinket Mage enters the battlefield, you may search your library for an artifact card with converted mana cost 1 or less, reveal it, put it into your hand, then shuffle your library.",0.2,0.5,9.99,0.59,,Normal,C,41,Creature — Human Wizard,,2,2
+162803,Trophy Mage,Trophy Mage,https://tcgplayer-cdn.tcgplayer.com/product/162803_200w.jpg,1,2207,https://cpt.tcgcsv.com/58k2,2025-01-27T21:01:41.62,1,"When Trophy Mage enters the battlefield, you may search your library for an artifact card with converted mana cost 3, reveal it, put it into your hand, then shuffle your library.",0.51,0.75,19.99,0.72,,Normal,U,42,Creature — Human Wizard,"<em>""The tools of the past will help us forge the future.""</em>",2,2
+162804,Whirler Rogue,Whirler Rogue,https://tcgplayer-cdn.tcgplayer.com/product/162804_200w.jpg,1,2207,https://cpt.tcgcsv.com/68k2,2025-12-03T01:01:07.437,1,"When Whirler Rogue enters the battlefield, create two 1/1 colorless Thopter artifact creature tokens with flying.
+<br>
+Tap two untapped artifacts you control: Target creature can't be blocked this turn.",0.06,0.25,9.99,0.21,,Normal,U,43,Creature — Human Rogue Artificer,,2,2
+162805,Goblin Welder,Goblin Welder,https://tcgplayer-cdn.tcgplayer.com/product/162805_200w.jpg,1,2207,https://cpt.tcgcsv.com/78k2,2026-03-17T00:12:26.747,1,"T: Choose target artifact a player controls and target artifact card in that player's graveyard. If both targets are still legal as this ability resolves, that player simultaneously sacrifices the artifact and returns the artifact card to the battlefield.",16.49,20.11,112.83,17.28,21.97,Foil,M,35,Creature — Goblin Artificer,,1,1
+162806,Barrage Ogre,Barrage Ogre,https://tcgplayer-cdn.tcgplayer.com/product/162806_200w.jpg,1,2207,https://cpt.tcgcsv.com/88k2,2025-01-27T12:54:01.113,1,"T, Sacrifice an artifact: Barrage Ogre deals 2 damage to any target.",0.01,0.25,7.17,0.23,0.03,Normal,U,44,Creature — Ogre Warrior,"<em>The elves had devised countless strategies to combat Memnarch's war machines, but they had no idea what to do when one was</em> thrown <em>at them.</em>",3,3
+162807,Galvanic Blast,Galvanic Blast,https://tcgplayer-cdn.tcgplayer.com/product/162807_200w.jpg,1,2207,https://cpt.tcgcsv.com/98k2,2025-01-27T13:06:20.53,1,"Galvanic Blast deals 2 damage to any target.
+<br>
+<em>Metalcraft</em> — Galvanic Blast deals 4 damage to that permanent or player instead if you control three or more artifacts.",1.07,2.25,17.33,2.29,3.27,Normal,C,45,Instant,,,
+162808,Ghirapur Gearcrafter,Ghirapur Gearcrafter,https://tcgplayer-cdn.tcgplayer.com/product/162808_200w.jpg,1,2207,https://cpt.tcgcsv.com/b8k2,2025-01-27T13:06:37.717,1,"When Ghirapur Gearcrafter enters the battlefield, create a 1/1 colorless Thopter artifact creature token with flying.",0.06,0.27,3.08,0.13,,Normal,C,46,Creature — Human Artificer,<em>The metal must be pure. The hand must be steady. The product must be perfect.</em>,2,1
+162809,Pia and Kiran Nalaar,Pia and Kiran Nalaar,https://tcgplayer-cdn.tcgplayer.com/product/162809_200w.jpg,1,2207,https://cpt.tcgcsv.com/c8k2,2025-01-27T20:09:20.29,1,"When Pia and Kiran Nalaar enters the battlefield, create two 1/1 colorless Thopter artifact creature tokens with flying.
+<br>
+2R, Sacrifice an artifact: Pia and Kiran Nalaar deals 2 damage to any target.",0.01,0.3,9.62,0.2,0.01,Normal,R,47,Legendary Creature — Human Artificer,,2,2
+162810,Shrapnel Blast,Shrapnel Blast,https://tcgplayer-cdn.tcgplayer.com/product/162810_200w.jpg,1,2207,https://cpt.tcgcsv.com/d8k2,2026-03-31T18:38:14.753,1,"As an additional cost to cast this spell, sacrifice an artifact.
+<br>
+Shrapnel Blast deals 5 damage to any target.",0.1,0.34,9.99,0.27,0.25,Normal,U,48,Instant,<em>From trinket to trauma.</em>,,
+162811,Welding Sparks,Welding Sparks,https://tcgplayer-cdn.tcgplayer.com/product/162811_200w.jpg,1,2207,https://cpt.tcgcsv.com/f8k2,2025-01-27T21:04:21.947,1,"Welding Sparks deals X damage to target creature, where X is 3 plus the number of artifacts you control.",0.02,0.25,9.99,0.15,,Normal,C,49,Instant,"<em>""The fires of invention burn in all of us. I fight for the freedom to unleash those flames.""
+<br>
+—Pia Nalaar</em>",,
+162812,"Ezuri, Renegade Leader",Ezuri Renegade Leader,https://tcgplayer-cdn.tcgplayer.com/product/162812_200w.jpg,1,2207,https://cpt.tcgcsv.com/g8k2,2026-01-29T02:41:08.35,1,"G: Regenerate another target Elf.
+<br>
+2GGG: Elf creatures you control get +3/+3 and gain trample until end of turn.",13.89,20.92,113.96,20.97,17.24,Foil,M,1,Legendary Creature — Elf Warrior,<em>Great hero or grand betrayer? The truth of Ezuri's legacy is clouded by the fog of legend.</em>,2,2
+162813,"Dwynen, Gilt-Leaf Daen",Dwynen Gilt Leaf Daen,https://tcgplayer-cdn.tcgplayer.com/product/162813_200w.jpg,1,2207,https://cpt.tcgcsv.com/h8k2,2025-01-27T12:58:06.03,1,"Reach
+<br>
+Other Elf creatures you control get +1/+1.
+<br>
+Whenever Dwynen, Gilt-Leaf Daen attacks, you gain 1 life for each attacking Elf you control.",0.25,0.5,7.5,0.44,0.31,Normal,R,2,Legendary Creature — Elf Warrior,"<em>""This is our land. We will not allow eyeblights to poison its beauty.""</em>",3,4
+162814,Dwynen's Elite,Dwynens Elite,https://tcgplayer-cdn.tcgplayer.com/product/162814_200w.jpg,1,2207,https://cpt.tcgcsv.com/j8k2,2025-01-27T12:58:30.333,1,"When Dwynen's Elite enters the battlefield, if you control another Elf, create a 1/1 green Elf Warrior creature token.",0.06,0.28,7.17,0.26,0.06,Normal,U,3,Creature — Elf Warrior,"<em>Call one, call them all.</em>",2,2
+162815,Elvish Aberration,Elvish Aberration,https://tcgplayer-cdn.tcgplayer.com/product/162815_200w.jpg,1,2207,https://cpt.tcgcsv.com/k8k2,2025-01-27T12:59:34.377,1,"T: Add GGG.
+<br>
+Forestcycling 2 <em>(2, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle your library.)</em>",0.06,0.25,3.0,0.12,,Normal,C,4,Creature — Elf Mutant,,4,5
+162817,Elvish Archdruid,Elvish Archdruid,https://tcgplayer-cdn.tcgplayer.com/product/162817_200w.jpg,1,2207,https://cpt.tcgcsv.com/m8k2,2025-01-27T12:59:52.697,1,"Other Elf creatures you control get +1/+1.
+<br>
+Add G for each Elf you control.",0.46,0.76,4.99,0.69,,Normal,R,5,Creature — Elf Druid,"<em>""The elves tend the forest, and the forest sustains the elves. My role is to ensure that the cycle continues.""</em>",2,2
+162819,Elvish Branchbender,Elvish Branchbender,https://tcgplayer-cdn.tcgplayer.com/product/162819_200w.jpg,1,2207,https://cpt.tcgcsv.com/p8k2,2026-02-17T12:17:02.757,1,"T: Until end of turn, target Forest becomes an X/X Treefolk creature in addition to its other types, where X is the number of Elves you control.",0.03,0.29,7.3,0.28,0.16,Normal,C,6,Creature — Elf Druid,"<em>""How do the vinebred feel? Fah! We do not ask the puppet how it feels when the puppeteer bids it dance.""</em>",2,2
+162820,Elvish Mystic,Elvish Mystic,https://tcgplayer-cdn.tcgplayer.com/product/162820_200w.jpg,1,2207,https://cpt.tcgcsv.com/q8k2,2025-01-27T13:00:55.557,1,T: Add G.,0.45,1.18,20.0,1.34,,Normal,C,7,Creature — Elf Druid,"<em>""Life grows everywhere. My kin merely find those places where it grows strongest.""
+<br>
+—Nissa Revane</em>",1,1
+162821,Elvish Vanguard,Elvish Vanguard,https://tcgplayer-cdn.tcgplayer.com/product/162821_200w.jpg,1,2207,https://cpt.tcgcsv.com/r8k2,2025-01-27T13:01:10.75,1,"Whenever another Elf enters the battlefield, put a +1/+1 counter on Elvish Vanguard.",0.33,0.82,4.99,0.85,,Normal,C,8,Creature — Elf Warrior,"<em>""Our lives are woven together like the trees' branches over our heads, forming a canopy that protects us all.""</em>",1,1
+162822,Ezuri's Archers,Ezuris Archers,https://tcgplayer-cdn.tcgplayer.com/product/162822_200w.jpg,1,2207,https://cpt.tcgcsv.com/s8k2,2025-01-27T13:02:29.767,1,"Reach
+<br>
+Whenever Ezuri's Archers blocks a creature with flying, Ezuri's Archers gets +3/+0 until end of turn.",0.05,0.25,3.0,0.16,,Normal,C,9,Creature — Elf Archer,<em>Eyes and arrows trained ever skyward.</em>,1,2
+162823,Fierce Empath,Fierce Empath,https://tcgplayer-cdn.tcgplayer.com/product/162823_200w.jpg,1,2207,https://cpt.tcgcsv.com/t8k2,2026-03-05T01:17:00.033,1,"When Fierce Empath enters the battlefield, you may search your library for a creature card with converted mana cost 6 or greater, reveal it, put it into your hand, then shuffle your library.",0.1,0.35,9.99,0.36,0.2,Normal,C,10,Creature — Elf,,1,1
+162824,Gladehart Cavalry,Gladehart Cavalry,https://tcgplayer-cdn.tcgplayer.com/product/162824_200w.jpg,1,2207,https://cpt.tcgcsv.com/v8k2,2025-01-27T13:07:21.327,1,"When Gladehart Cavalry enters the battlefield, support 6. <em>(Put a +1/+1 counter on each of up to six other target creatures.)</em>
+<br>
+Whenever a creature you control with a +1/+1 counter on it dies, you gain 2 life.",0.09,0.39,9.62,0.37,0.11,Normal,R,11,Creature — Elf Knight,,6,6
+162825,Ivy Lane Denizen,Ivy Lane Denizen,https://tcgplayer-cdn.tcgplayer.com/product/162825_200w.jpg,1,2207,https://cpt.tcgcsv.com/w8k2,2026-03-20T23:37:05.303,1,"Whenever another green creature enters the battlefield under your control, put a +1/+1 counter on target creature.",0.13,0.36,4.99,0.38,,Normal,C,12,Creature — Elf Warrior,"<em>""Skynight gear? Well, I have drake-skin gauntlets, supple and fireproof. Or a ceratok chestplate that'll stop a crossbow bolt.""</em>",2,3
+162826,Jagged-Scar Archers,Jagged Scar Archers,https://tcgplayer-cdn.tcgplayer.com/product/162826_200w.jpg,1,2207,https://cpt.tcgcsv.com/x8k2,2025-01-27T13:14:59.173,1,"Jagged-Scar Archers's power and toughness are each equal to the number of Elves you control.
+<br>
+T: Jagged-Scar Archers deal damage equal to its power to target creature with flying.",0.25,0.4,9.99,0.36,,Normal,U,13,Creature — Elf Archer,,*,*
+162827,Krosan Tusker,Krosan Tusker,https://tcgplayer-cdn.tcgplayer.com/product/162827_200w.jpg,1,2207,https://cpt.tcgcsv.com/z8k2,2025-01-27T13:18:18.143,1,"Cycling 2G <em>(2G, Discard this card: Draw a card.)</em>
+<br>
+When you cycle this card, you may search your library for a basic land card, reveal that card, put it into your hand, then shuffle your library.",0.05,0.25,3.0,0.16,,Normal,C,14,Creature — Boar Beast,,6,5
+162828,Kujar Seedsculptor,Kujar Seedsculptor,https://tcgplayer-cdn.tcgplayer.com/product/162828_200w.jpg,1,2207,https://cpt.tcgcsv.com/B8k2,2025-01-27T17:16:19.66,1,"When Kujar Seedsculptor enters the battlefield, put a +1/+1 counter on target creature you control.",0.04,0.25,7.17,0.25,0.14,Normal,C,15,Creature — Elf Druid,"<em>Every leaf, tree, and building in Kujar has been placed to achieve maximum harmony, in accordance with the elvish philosophy known as the Great Conduit.</em>",1,2
+162831,Lead the Stampede,Lead the Stampede,https://tcgplayer-cdn.tcgplayer.com/product/162831_200w.jpg,1,2207,https://cpt.tcgcsv.com/F8k2,2025-01-27T17:16:40.18,1,Look at the top five cards of your library. You may reveal any number of creature cards from among them and put the revealed cards into your hand. Put the rest on the bottom of your library in any order.,0.24,0.35,9.99,0.32,,Normal,C,16,Sorcery,,,
+162834,Leaf Gilder,Leaf Gilder,https://tcgplayer-cdn.tcgplayer.com/product/162834_200w.jpg,1,2207,https://cpt.tcgcsv.com/J8k2,2025-01-27T17:19:51.04,1,T: Add G.,0.05,0.25,3.0,0.21,,Normal,C,17,Creature — Elf Druid,"<em>Eidren, perfect of Lys Alana, ordered hundreds of trees uprooted and rearranged into a pattern he deemed beautiful. Thus the Gilt-Leaf Wood was born.</em>",2,1
+162835,Llanowar Empath,Llanowar Empath,https://tcgplayer-cdn.tcgplayer.com/product/162835_200w.jpg,1,2207,https://cpt.tcgcsv.com/K8k2,2025-01-27T17:20:26.58,1,"When Llanowar Empath enters the battlefield, scry 2, then reveal the top card of your library. If it's a creature card, put it into your hand. <em>(To scry 2, look at the top two cards of your library, then put any number of them on the bottom of your library and the rest on top in any order.)</em>",0.04,0.25,7.17,0.22,0.11,Normal,C,18,Creature — Elf Shaman,,2,2
+162840,Naturalize,Naturalize,https://tcgplayer-cdn.tcgplayer.com/product/162840_200w.jpg,1,2207,https://cpt.tcgcsv.com/Q8k2,2025-01-27T17:29:26.807,1,Destroy target artifact or enchantment.,0.04,0.25,3.0,0.17,,Normal,C,19,Instant,<em>The remains of ancient civilizations litter the run-down land.</em>,,
+162841,Nature's Way,Natures Way,https://tcgplayer-cdn.tcgplayer.com/product/162841_200w.jpg,1,2207,https://cpt.tcgcsv.com/R8k2,2025-01-27T19:26:02.253,1,Target creature you control gains vigilance and trample until end of turn. It deals damage equal to its power to target creature you don't control.,0.08,0.25,7.3,0.21,0.13,Normal,U,20,Sorcery,<em>Many elves incorporate the beauty of nature into their inventions. Very few capture its savagery.</em>,,
+162842,Nissa's Judgment,Nissas Judgment,https://tcgplayer-cdn.tcgplayer.com/product/162842_200w.jpg,1,2207,https://cpt.tcgcsv.com/S8k2,2026-03-12T10:53:30.307,1,"Support 2 <em>(Put a +1/+1 counter on each of up to two target creatures.)</em>
+<br>
+Choose up to one target creature an opponent controls. Each creature you control with a +1/+1 counter on it deals damage equal to its power to that creature.",0.01,0.3,7.3,0.18,0.14,Normal,U,21,Sorcery,,,
+162843,Regal Force,Regal Force,https://tcgplayer-cdn.tcgplayer.com/product/162843_200w.jpg,1,2207,https://cpt.tcgcsv.com/T8k2,2025-01-27T20:20:20.793,1,"When Regal Force enters the battlefield, draw a card for each green creature you control.",3.37,4.57,28.01,4.54,4.75,Normal,R,22,Creature — Elemental,"<em>It rarely moves, standing stock still in its clearing. When it does stir, ravens stop their cawing and crickets their chirping. All of nature watches in awed silence.</em>",5,5
+162844,Sylvan Advocate,Sylvan Advocate,https://tcgplayer-cdn.tcgplayer.com/product/162844_200w.jpg,1,2207,https://cpt.tcgcsv.com/V8k2,2026-05-22T20:08:34.593,1,"Vigilance
+<br>
+As long as you control six or more lands, Sylvan Advocate and land creatures you control get +2/+2.",0.05,0.4,7.5,0.35,,Normal,R,23,Creature — Elf Druid Ally,"<em>""The land gives of itself. Its abundance provides, even in times of chaos.""</em>",2,3
+162845,Talara's Battalion,Talaras Battalion,https://tcgplayer-cdn.tcgplayer.com/product/162845_200w.jpg,1,2207,https://cpt.tcgcsv.com/W8k2,2025-12-03T00:52:57.063,1,"Cast this spell only if you've cast another green spell this turn.
+<br>
+Trample",0.15,0.44,9.62,0.39,0.25,Normal,R,24,Creature — Elf Warrior,<em>The safewright Talara protects a delicate woodland waterfall. She has vowed to send wave after wave of warriors to slay any who would dare disturb its beauty.</em>,4,3
+162846,Viridian Shaman,Viridian Shaman,https://tcgplayer-cdn.tcgplayer.com/product/162846_200w.jpg,1,2207,https://cpt.tcgcsv.com/X8k2,2025-01-27T21:01:58.89,1,"When Viridian Shaman enters the battlefield, destroy target artifact.",0.05,0.25,9.99,0.19,,Normal,U,25,Creature — Elf Shaman,<em>She stands as a living symbol of the natural world and an enemy of the forces that threaten it.</em>,2,2
+162847,Wildheart Invoker,Wildheart Invoker,https://tcgplayer-cdn.tcgplayer.com/product/162847_200w.jpg,1,2207,https://cpt.tcgcsv.com/Z8k2,2025-01-27T21:23:15.277,1,8: Target creature gets +5/+5 and gains trample until end of turn.,0.05,0.3,3.0,0.3,,Normal,C,26,Creature — Elf Shaman,"<em>""Life as we know it dangles on the brink of extinction. We must show the strength they would steal from us.""</em>
+<br>—The Invokers' Tales",4,3
+162848,"Yeva, Nature's Herald",Yeva Natures Herald,https://tcgplayer-cdn.tcgplayer.com/product/162848_200w.jpg,1,2207,https://cpt.tcgcsv.com/-8k2,2025-01-27T21:25:18.063,1,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+You may cast green creature spells as though they had flash.",0.78,1.23,20.0,1.24,,Normal,R,27,Legendary Creature — Elf Shaman,"<em>""I can call an army to my side in the blink of an eye. Best not blink.""</em>",4,4
+162849,Maverick Thopterist,Maverick Thopterist,https://tcgplayer-cdn.tcgplayer.com/product/162849_200w.jpg,1,2207,https://cpt.tcgcsv.com/_8k2,2025-01-27T17:20:50.57,1,"Improvise <em>(Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for 1.)</em>
+<br>
+When Maverick Thopterist enters the battlefield, create two 1/1 colorless Thopter artifact creature tokens with flying.",0.05,0.25,9.99,0.11,,Normal,U,50,Creature — Human Artificer,,2,2
+162850,Reclusive Artificer,Reclusive Artificer,https://tcgplayer-cdn.tcgplayer.com/product/162850_200w.jpg,1,2207,https://cpt.tcgcsv.com/09k2,2026-02-16T23:23:32.007,1,"Haste
+<br>
+When Reclusive Artificer enters the battlefield, you may have it deal damage to target creature equal to the number of artifacts you control.",0.04,0.25,7.17,0.14,0.09,Normal,U,51,Creature — Human Artificer,<em>It's not wise to disturb an artist at work.</em>,2,3
+162851,Darksteel Plate,Darksteel Plate,https://tcgplayer-cdn.tcgplayer.com/product/162851_200w.jpg,1,2207,https://cpt.tcgcsv.com/29k2,2026-05-26T13:29:24.27,1,"Indestructible
+<br>
+Equipped creature has indestructible.
+<br>
+Equip 2",3.25,5.57,29.5,5.14,4.45,Normal,R,52,Artifact — Equipment,"<em>""If there can be no victory, then I will fight forever.""
+<br>
+—Koth of the Hammer</em>",,
+162852,Filigree Familiar,Filigree Familiar,https://tcgplayer-cdn.tcgplayer.com/product/162852_200w.jpg,1,2207,https://cpt.tcgcsv.com/39k2,2025-01-27T13:04:19.46,1,"When Filigree Familiar enters the battlefield, you gain 2 life.
+<br>
+When Filigree Familiar dies, draw a card.",0.08,0.26,3.06,0.17,0.1,Normal,U,53,Artifact Creature — Fox,"<em>""It's the must-have gift for everyone on your list. Get one for yourself, too!"" 
+<br>
+—Chammi, curio vendor</em>",2,2
+162853,Ichor Wellspring,Ichor Wellspring,https://tcgplayer-cdn.tcgplayer.com/product/162853_200w.jpg,1,2207,https://cpt.tcgcsv.com/59k2,2026-08-05T20:08:48.297,1,"When Ichor Wellspring enters the battlefield or is put into a graveyard from the battlefield, draw a card.",0.34,0.99,4.99,1.09,,Normal,C,54,Artifact,"<em>""Our glorious infection has taken hold.""
+<br>
+—Elesh Norn, Grand Cenobite</em>",,
+162854,Inventor's Goggles,Inventors Goggles,https://tcgplayer-cdn.tcgplayer.com/product/162854_200w.jpg,1,2207,https://cpt.tcgcsv.com/69k2,2025-03-25T13:58:52.507,1,"Equipped creature gets +1/+2.
+<br>
+Whenever an Artificer enters the battlefield under your control, you may attach Inventor's Goggles to it.
+<br>
+Equip 2 <em>(2: Attach to target creature you control. Equip only as a sorcery.)</em>",0.02,0.25,7.17,0.17,0.14,Normal,C,55,Artifact — Equipment,,,
+162869,Mycosynth Wellspring,Mycosynth Wellspring,https://tcgplayer-cdn.tcgplayer.com/product/162869_200w.jpg,1,2207,https://cpt.tcgcsv.com/p9k2,2025-12-03T00:34:58.637,1,"When Mycosynth Wellspring enters the battlefield or is put into a graveyard from the battlefield, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle your library.",0.17,0.4,7.3,0.38,,Normal,C,56,Artifact,<em>The oil created the mycosynth. The mycosynth created New Phyrexia.</em>,,
+162870,Myr Battlesphere,Myr Battlesphere,https://tcgplayer-cdn.tcgplayer.com/product/162870_200w.jpg,1,2207,https://cpt.tcgcsv.com/q9k2,2025-01-27T17:26:17.557,1,"When Myr Battlesphere enters the battlefield, create four 1/1 colorless Myr artifact creature tokens.
+<br>
+Whenever Myr Battlesphere attacks, you may tap X untapped Myr you control. If you do, Myr Battlesphere gets +X/+0 until end of turn and deals X damage to the player or planeswalker it's attacking.",0.2,0.4,7.5,0.25,,Normal,R,57,Artifact Creature — Myr Construct,,4,7
+162871,Myr Sire,Myr Sire,https://tcgplayer-cdn.tcgplayer.com/product/162871_200w.jpg,1,2207,https://cpt.tcgcsv.com/r9k2,2025-01-27T17:26:45.633,1,"When Myr Sire dies, create a 1/1 colorless Myr artifact creature token.",0.1,0.28,7.3,0.28,,Normal,C,58,Artifact Creature — Myr,"<em>For the Phyrexians, death is not an end, nor a one-time occurrence.</em>",1,1
+162872,Neurok Replica,Neurok Replica,https://tcgplayer-cdn.tcgplayer.com/product/162872_200w.jpg,1,2207,https://cpt.tcgcsv.com/s9k2,2025-01-27T19:26:26.103,1,"1U, Sacrifice Neurok Replica: Return target creature to its owner's hand.",0.05,0.25,2.99,0.09,,Normal,C,59,Artifact Creature — Wizard,<em>All the curiosity of the Neurok with only a trace of their duplicity.</em>,1,4
+162873,Pyrite Spellbomb,Pyrite Spellbomb,https://tcgplayer-cdn.tcgplayer.com/product/162873_200w.jpg,1,2207,https://cpt.tcgcsv.com/t9k2,2025-01-27T20:10:22.58,1,"R, Sacrifice Pyrite Spellbomb: It deals 2 damage to any target.
+<br>
+1, Sacrifice Pyrite Spellbomb: Draw a card.",0.08,0.28,3.99,0.15,,Normal,C,60,Artifact,"<em>""Melt that which was never frozen.""
+<br>
+—Spellbomb inscription</em>",,
+162874,Scuttling Doom Engine,Scuttling Doom Engine,https://tcgplayer-cdn.tcgplayer.com/product/162874_200w.jpg,1,2207,https://cpt.tcgcsv.com/v9k2,2025-01-27T20:22:39.27,1,"Scuttling Doom Engine can't be blocked by creatures with power 2 or less.
+<br>
+When Scuttling Doom Engine dies, it deals 6 damage to target opponent or planeswalker.",0.14,0.4,25.39,0.38,,Normal,R,61,Artifact Creature — Construct,"<em>A masterwork of spite, inspired by madness.</em>",6,6
+162875,Solemn Simulacrum,Solemn Simulacrum,https://tcgplayer-cdn.tcgplayer.com/product/162875_200w.jpg,1,2207,https://cpt.tcgcsv.com/w9k2,2025-01-27T20:47:39.087,1,"When Solemn Simulacrum enters the battlefield, you may search your library for a basic land card, put that card onto the battlefield tapped, then shuffle your library.
+<br>
+When Solemn Simulacrum dies, you may draw a card.",0.22,0.4,9.16,0.31,,Normal,R,62,Artifact Creature — Golem,,2,2
+162876,Thopter Assembly,Thopter Assembly,https://tcgplayer-cdn.tcgplayer.com/product/162876_200w.jpg,1,2207,https://cpt.tcgcsv.com/x9k2,2025-01-27T20:55:37.8,1,"Flying
+<br>
+At the beginning of your upkeep, if you control no Thopters other than Thopter Assembly, return Thopter Assembly to its owner's hand and create five 1/1 colorless Thopter artifact creature tokens with flying.",0.24,0.47,7.5,0.38,0.39,Normal,R,63,Artifact Creature — Thopter,,5,5
+162877,Voyager Staff,Voyager Staff,https://tcgplayer-cdn.tcgplayer.com/product/162877_200w.jpg,1,2207,https://cpt.tcgcsv.com/z9k2,2025-01-27T21:03:32.383,1,"2, Sacrifice Voyager Staff: Exile target creature. Return the exiled card to the battlefield under its owner's control at the beginning of the next end step.",0.18,0.43,19.99,0.56,0.44,Normal,U,64,Artifact,<em>Voyager staffs are sought by those hoping to find an escape from the sprawling glut of Ravnica.</em>,,
+162878,"Oran-Rief, the Vastwood",Oran Rief the Vastwood,https://tcgplayer-cdn.tcgplayer.com/product/162878_200w.jpg,1,2207,https://cpt.tcgcsv.com/B9k2,2025-01-27T19:29:07.697,1,"Oran-Rief, the Vastwood enters the battlefield tapped.
+<br>
+T: Add G.
+<br>
+T: Put a +1/+1 counter on each green creature that entered the battlefield this turn.",0.39,0.73,7.5,0.58,,Normal,R,28,Land,,,
+162879,Tranquil Thicket,Tranquil Thicket,https://tcgplayer-cdn.tcgplayer.com/product/162879_200w.jpg,1,2207,https://cpt.tcgcsv.com/C9k2,2025-12-03T00:57:44,1,"Tranquil Thicket enters the battlefield tapped.
+<br>
+T: Add G.
+<br>
+Cycling G <em>(G, Discard this card: Draw a card.)</em>",0.1,0.25,7.17,0.2,0.15,Normal,C,29,Land,,,
+162880,Treetop Village,Treetop Village,https://tcgplayer-cdn.tcgplayer.com/product/162880_200w.jpg,1,2207,https://cpt.tcgcsv.com/D9k2,2025-12-03T00:59:20.343,1,"Treetop Village enters the battlefield tapped.
+<br>
+T: Add G.
+<br>
+1G: Treetop Village becomes a 3/3 green Ape creature with trample until end of turn. It's still a land.",0.24,0.41,20.0,0.41,,Normal,U,30,Land,,,
+162881,Forest (031),Forest 031,https://tcgplayer-cdn.tcgplayer.com/product/162881_200w.jpg,1,2207,https://cpt.tcgcsv.com/F9k2,2025-01-27T13:04:32.873,1,,0.05,0.21,1.7,0.09,,Normal,L,31,Basic Land — Forest,,,
+162882,Forest (032),Forest 032,https://tcgplayer-cdn.tcgplayer.com/product/162882_200w.jpg,1,2207,https://cpt.tcgcsv.com/G9k2,2025-01-27T13:04:43.463,1,,0.08,0.21,3.0,0.11,,Normal,L,32,Basic Land — Forest,,,
+162883,Forest (033),Forest 033,https://tcgplayer-cdn.tcgplayer.com/product/162883_200w.jpg,1,2207,https://cpt.tcgcsv.com/H9k2,2025-01-27T13:04:56.007,1,,0.07,0.21,7.17,0.18,0.18,Normal,L,33,Basic Land — Forest,,,
+162884,Forest (034),Forest 034,https://tcgplayer-cdn.tcgplayer.com/product/162884_200w.jpg,1,2207,https://cpt.tcgcsv.com/J9k2,2025-01-27T13:05:08.033,1,,0.09,0.25,3.0,0.21,,Normal,L,34,Basic Land — Forest,,,
+162885,Darksteel Citadel,Darksteel Citadel,https://tcgplayer-cdn.tcgplayer.com/product/162885_200w.jpg,1,2207,https://cpt.tcgcsv.com/K9k2,2026-06-01T16:06:02.067,1,"Indestructible
+<br>
+T: Add C.",0.78,1.76,5.24,1.96,,Normal,U,65,Artifact Land,<em>Structures built from darksteel yield to neither assault nor age.</em>,,
+162886,Foundry of the Consuls,Foundry of the Consuls,https://tcgplayer-cdn.tcgplayer.com/product/162886_200w.jpg,1,2207,https://cpt.tcgcsv.com/L9k2,2025-01-27T13:05:54.063,1,"T: Add C.
+<br>
+5, T, Sacrifice Foundry of the Consuls: Create two 1/1 colorless Thopter artifact creature tokens with flying.",0.09,0.29,3.0,0.15,,Normal,U,66,Land,"<em>All around the foundry, automatons unhitched themselves from their mounts and pivoted to face Chandra.</em>",,
+162887,Great Furnace,Great Furnace,https://tcgplayer-cdn.tcgplayer.com/product/162887_200w.jpg,1,2207,https://cpt.tcgcsv.com/M9k2,2025-01-27T13:09:49.673,1,T: Add R.,1.99,2.81,20.0,2.51,2.18,Normal,C,67,Artifact Land,"<em>Kuldotha, wellspring of molten metal, temple of the goblin horde.</em>",,
+162888,Seat of the Synod,Seat of the Synod,https://tcgplayer-cdn.tcgplayer.com/product/162888_200w.jpg,1,2207,https://cpt.tcgcsv.com/N9k2,2025-01-27T20:24:36.34,1,T: Add U.,0.94,1.18,26.15,1.2,,Normal,C,69,Artifact Land,"<em>Lumengrid, site of the Knowledge Pool, source of vedalken arcana.</em>",,
+162889,Phyrexia's Core,Phyrexias Core,https://tcgplayer-cdn.tcgplayer.com/product/162889_200w.jpg,1,2207,https://cpt.tcgcsv.com/P9k2,2025-01-27T20:08:57.477,1,"T: Add C.
+<br>
+1, T, Sacrifice an artifact: You gain 1 life.",0.1,0.3,3.0,0.27,,Normal,U,68,Land,"<em>""So even the heart of our world has succumbed.""
+<br>
+—Koth of the Hammer</em>",,
+162890,Shivan Reef,Shivan Reef,https://tcgplayer-cdn.tcgplayer.com/product/162890_200w.jpg,1,2207,https://cpt.tcgcsv.com/Q9k2,2025-12-03T00:45:40.033,1,"T: Add C.
+<br>
+T: Add U or R. Shivan Reef deals 1 damage to you.",0.25,0.49,8.0,0.47,0.39,Normal,R,70,Land,,,
+162891,Swiftwater Cliffs,Swiftwater Cliffs,https://tcgplayer-cdn.tcgplayer.com/product/162891_200w.jpg,1,2207,https://cpt.tcgcsv.com/R9k2,2025-01-27T20:48:52.313,1,"Swiftwater Cliffs enters the battlefield tapped.
+<br>
+When Swiftwater Cliffs enters the battlefield, you gain 1 life.
+<br>
+T: Add U or R.",0.03,0.25,7.17,0.22,0.04,Normal,C,71,Land,,,
+162892,Temple of Epiphany,Temple of Epiphany,https://tcgplayer-cdn.tcgplayer.com/product/162892_200w.jpg,1,2207,https://cpt.tcgcsv.com/S9k2,2025-12-03T00:55:37.52,1,"Temple of Epiphany enters the battlefield tapped.
+<br>
+When Temple of Epiphany enters the battlefield, scry 1. <em>(Look at the top card of your library. You may put that card on the bottom of your library.)</em>
+<br>
+T: Add U or R.",0.15,0.4,7.5,0.3,0.39,Normal,R,72,Land,,,
+162893,Island (073),Island 073,https://tcgplayer-cdn.tcgplayer.com/product/162893_200w.jpg,1,2207,https://cpt.tcgcsv.com/T9k2,2025-01-27T13:12:45.72,1,,0.05,0.37,1.7,0.22,,Normal,L,73,Basic Land — Island,,,
+162894,Island (074),Island 074,https://tcgplayer-cdn.tcgplayer.com/product/162894_200w.jpg,1,2207,https://cpt.tcgcsv.com/V9k2,2025-01-27T13:12:58.923,1,,0.1,0.27,1.7,0.22,,Normal,L,74,Basic Land — Island,,,
+162895,Mountain (075),Mountain 075,https://tcgplayer-cdn.tcgplayer.com/product/162895_200w.jpg,1,2207,https://cpt.tcgcsv.com/W9k2,2025-01-27T17:22:42.673,1,,0.1,0.29,1.7,0.18,,Normal,L,75,Basic Land — Mountain,,,
+162896,Mountain (076),Mountain 076,https://tcgplayer-cdn.tcgplayer.com/product/162896_200w.jpg,1,2207,https://cpt.tcgcsv.com/X9k2,2025-01-27T17:22:53.627,1,,0.06,0.25,1.7,0.21,,Normal,L,76,Basic Land — Mountain,,,
+164391,Elf Warrior Token,Elf Warrior Token,https://tcgplayer-cdn.tcgplayer.com/product/164391_200w.jpg,1,2207,https://cpt.tcgcsv.com/RMk2,2025-01-27T12:59:10.4,1,,0.19,0.45,2.23,0.5,,Normal,T,1,Token Creature — Elf Warrior,,1,1
+164392,Myr Token,Myr Token,https://tcgplayer-cdn.tcgplayer.com/product/164392_200w.jpg,1,2207,https://cpt.tcgcsv.com/SMk2,2026-06-08T22:25:29.457,1,,0.25,0.67,7.3,0.78,,Normal,T,2,Token Artifact Creature — Myr,,1,1
+164393,Thopter Token (003),Thopter Token 003,https://tcgplayer-cdn.tcgplayer.com/product/164393_200w.jpg,1,2207,https://cpt.tcgcsv.com/TMk2,2025-01-27T20:56:57.22,1,Flying,0.05,0.25,2.08,0.1,,Normal,T,3,Token Artifact Creature — Thopter,,1,1
+164394,Thopter Token (004),Thopter Token 004,https://tcgplayer-cdn.tcgplayer.com/product/164394_200w.jpg,1,2207,https://cpt.tcgcsv.com/VMk2,2025-01-27T20:57:26.287,1,Flying,0.05,0.2,2.05,0.18,,Normal,T,4,Token Artifact Creature — Thopter,,1,1

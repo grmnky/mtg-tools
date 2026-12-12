@@ -1,0 +1,143 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extP,extT,extOracleText,extFlavorText
+32807,Duel Decks: Divine vs Demonic - Box Set,Duel Decks Divine vs Demonic Box Set,https://tcgplayer-cdn.tcgplayer.com/product/32807_200w.jpg,1,31,https://cpt.tcgcsv.com/98h,2023-12-14T18:09:47.14,1,349.99,349.99,349.99,180.0,,Normal,,,,,,,
+36786,Abyssal Gatekeeper,Abyssal Gatekeeper,https://tcgplayer-cdn.tcgplayer.com/product/36786_200w.jpg,1,31,https://cpt.tcgcsv.com/LKj,2025-11-12T08:07:08.093,1,0.41,0.83,7.17,0.81,0.87,Normal,C,31,Creature — Horror,1,1,"When Abyssal Gatekeeper is put into a graveyard from the battlefield, each player sacrifices a creature.","<em>""There are two ways for me to pass this gate. One involves you remaining conscious.""<br>—Gerrard of the</em> Weatherlight"
+36787,Abyssal Specter,Abyssal Specter,https://tcgplayer-cdn.tcgplayer.com/product/36787_200w.jpg,1,31,https://cpt.tcgcsv.com/MKj,2023-08-24T13:54:54.187,1,0.09,0.36,3.0,0.33,0.24,Normal,U,40,Creature — Specter,2,3,"Flying
+<br>
+Whenever Abyssal Specter deals damage to a player, that player discards a card.",<em>To gaze under its hood is to invite death.</em>
+36788,"Akroma, Angel of Wrath",Akroma Angel of Wrath,https://tcgplayer-cdn.tcgplayer.com/product/36788_200w.jpg,1,31,https://cpt.tcgcsv.com/NKj,2023-08-24T13:55:26.667,1,3.45,4.99,46.45,4.82,8.45,Foil,M,1,Legendary Creature — Angel,6,6,"Flying, first strike, vigilance, trample, haste, protection from black and from red","<em>""Wrath is no vice when inflicted upon the deserving.""</em>"
+36789,Angel of Mercy,Angel of Mercy,https://tcgplayer-cdn.tcgplayer.com/product/36789_200w.jpg,1,31,https://cpt.tcgcsv.com/PKj,2025-11-12T08:06:35.837,1,0.06,0.35,7.17,0.26,0.09,Normal,U,9,Creature — Angel,3,3,"Flying
+<br>
+When Angel of Mercy comes into play, you gain 3 life.",<em>Every tear shed is a drop of immortality.</em>
+36790,Angelic Benediction,Angelic Benediction,https://tcgplayer-cdn.tcgplayer.com/product/36790_200w.jpg,1,31,https://cpt.tcgcsv.com/QKj,2023-08-24T13:58:53.03,1,0.1,0.38,20.0,0.38,,Normal,U,19,Enchantment,,,"Exalted <em>(Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.)</em>
+<br>
+Whenever a creature you control attacks alone, you may tap target creature.","<em>""Even in single combat, I am never alone.""<br>—Rafiq of the Many</em>"
+36791,Angelic Page,Angelic Page,https://tcgplayer-cdn.tcgplayer.com/product/36791_200w.jpg,1,31,https://cpt.tcgcsv.com/RKj,2023-08-24T14:06:36.02,1,0.1,0.26,3.0,0.26,,Normal,C,3,Creature — Angel Spirit,1,1,"Flying
+<br>T: Target attacking or blocking creature gets +1/+1 until end of turn.",<em>If only every message were as perfect as its bearer.</em>
+36792,Angelic Protector,Angelic Protector,https://tcgplayer-cdn.tcgplayer.com/product/36792_200w.jpg,1,31,https://cpt.tcgcsv.com/SKj,2023-08-24T14:08:35,1,0.1,0.34,3.0,0.22,,Normal,U,6,Creature — Angel,2,2,"Flying
+<br>Whenever Angelic Protector becomes the target of a spell or ability, Angelic Protector gets +0/+3 until end of turn.","<em>""My family sheltered in her light, the dark was content to wait.""<br>—Crovax</em>"
+36793,Angel's Feather,Angels Feather,https://tcgplayer-cdn.tcgplayer.com/product/36793_200w.jpg,1,31,https://cpt.tcgcsv.com/TKj,2023-08-24T13:56:51.617,1,0.1,0.4,20.0,0.33,,Normal,U,23,Artifact,,,"Whenever a player plays a white spell, you may gain 1 life.","<em>If taken, it cuts the hand that clutches it. If given, it heals the hand that holds it.</em>"
+36794,Angelsong,Angelsong,https://tcgplayer-cdn.tcgplayer.com/product/36794_200w.jpg,1,31,https://cpt.tcgcsv.com/VKj,2026-06-15T13:22:01.307,1,0.28,0.74,7.17,1.29,1.96,Normal,C,15,Instant,,,"Prevent all combat damage that would be dealt this turn.
+<br>
+Cycling 2 <em>(2, Discard this card: Draw a card.)</em>",<em>Clash of sword and cry of beast fall mute when angels sound the call to prayer.</em>
+36795,Barren Moor,Barren Moor,https://tcgplayer-cdn.tcgplayer.com/product/36795_200w.jpg,1,31,https://cpt.tcgcsv.com/WKj,2023-08-24T14:21:35.017,1,0.05,0.3,3.0,0.31,,Normal,C,58,Land,,,"Barren Moor enters the battlefield tapped.
+<br>
+T: Add B to your mana pool.
+<br>
+Cycling B <em>(B, Discard this card: Draw a card.)</em>",
+36796,Barter in Blood,Barter in Blood,https://tcgplayer-cdn.tcgplayer.com/product/36796_200w.jpg,1,31,https://cpt.tcgcsv.com/XKj,2023-08-24T14:22:06.687,1,0.09,0.34,3.0,0.27,,Normal,U,52,Sorcery,,,Each player sacrifices two creatures.,"<em>""In the game of conquest, who cares about the pawns if the king yet reigns?""<br>—Geth, keeper of the Vault</em>"
+36797,Breeding Pit,Breeding Pit,https://tcgplayer-cdn.tcgplayer.com/product/36797_200w.jpg,1,31,https://cpt.tcgcsv.com/ZKj,2023-08-24T14:24:07.007,1,0.01,0.35,9.89,0.31,,Normal,U,53,Enchantment,,,"At the beginning of your upkeep, sacrifice Breeding Pit unless you pay BB.
+<br>
+At the end of your turn, put a 0/1 black Thrull creature token into play.","<em>The thrulls bred at a terrifying pace. In the end, they overwhelmed the Order of the Ebon Hand.</em>"
+36798,Cackling Imp,Cackling Imp,https://tcgplayer-cdn.tcgplayer.com/product/36798_200w.jpg,1,31,https://cpt.tcgcsv.com/-Kj,2024-07-26T17:35:35.203,1,0.01,0.25,3.0,0.25,,Normal,C,41,Creature — Imp,2,2,"Flying
+<br>
+T: Target player loses 1 life.",<em>Its laughter drives needles through your mind.</em>
+36799,Charging Paladin,Charging Paladin,https://tcgplayer-cdn.tcgplayer.com/product/36799_200w.jpg,1,31,https://cpt.tcgcsv.com/_Kj,2023-08-24T14:26:00.457,1,0.01,0.25,7.17,0.28,0.1,Normal,C,4,Creature — Human Knight,2,2,"Whenever Charging Paladin attacks, it gets +0/+3 until end of turn.","<em>""Hope shall be the blade that severs our bonds.""</em>"
+36800,Consume Spirit,Consume Spirit,https://tcgplayer-cdn.tcgplayer.com/product/36800_200w.jpg,1,31,https://cpt.tcgcsv.com/0Lj,2024-07-26T17:35:35.267,1,0.01,0.35,2.51,0.28,,Normal,U,56,Sorcery,,,"Spend only black mana on X.
+<br>
+Consume Spirit deals X damage to target creature or player and you gain X life.","<em>""Your blood, your marrow, your spirit—all are mine.""<br>—Mayvar, minion of Geth</em>"
+36801,Corrupt,Corrupt,https://tcgplayer-cdn.tcgplayer.com/product/36801_200w.jpg,1,31,https://cpt.tcgcsv.com/2Lj,2023-08-24T14:27:59.363,1,0.12,0.48,1.96,0.91,,Normal,U,55,Sorcery,,,Corrupt deals damage equal to the number of Swamps you control to target creature or player. You gain life equal to the damage dealt this way.,"<em>There are things beneath the murk for whom the bog is a stew, a thin broth in need of meat.</em>"
+36802,Cruel Edict,Cruel Edict,https://tcgplayer-cdn.tcgplayer.com/product/36802_200w.jpg,1,31,https://cpt.tcgcsv.com/3Lj,2023-08-24T14:28:28.653,1,0.1,0.35,9.89,0.28,,Normal,U,48,Sorcery,,,Target opponent sacrifices a creature.,"<em>""Choose your next words carefully. They will be your last.""<br>—Phage the Untouchable</em>"
+36803,Daggerclaw Imp,Daggerclaw Imp,https://tcgplayer-cdn.tcgplayer.com/product/36803_200w.jpg,1,31,https://cpt.tcgcsv.com/5Lj,2023-08-24T14:30:37.817,1,0.01,0.28,7.3,0.22,0.19,Normal,U,33,Creature — Imp,3,1,"Flying
+<br>
+Daggerclaw Imp can't block.","<em>The Simic use the claws as scalpels, while the Rakdos use them for tattooing and torture. The Gruul use them to pick their teeth after lunching on the rest of the carcass.</em>"
+36804,Dark Banishing,Dark Banishing,https://tcgplayer-cdn.tcgplayer.com/product/36804_200w.jpg,1,31,https://cpt.tcgcsv.com/6Lj,2023-08-24T14:32:36.583,1,0.05,0.25,3.0,0.14,,Normal,C,50,Instant,,,Destroy target nonblack creature. It can't be regenerated.,"<em>""Ha, banishment? Be merciful, say 'death,'<br>For exile hath more terror in his look,<br>Much more than death.""<br>—William Shakespeare,</em> Romeo and Juliet"
+36805,Dark Ritual,Dark Ritual,https://tcgplayer-cdn.tcgplayer.com/product/36805_200w.jpg,1,31,https://cpt.tcgcsv.com/7Lj,2025-10-22T21:55:10.5,1,2.7,4.85,9.0,4.62,,Normal,C,45,Instant,,,Add BBB to your mana pool.,"<em>""Leshrac, my liege, grant me the power I am due.""<br>—Lim-Dûl the Necromancer</em>"
+36807,Demonic Tutor,Demonic Tutor,https://tcgplayer-cdn.tcgplayer.com/product/36807_200w.jpg,1,31,https://cpt.tcgcsv.com/9Lj,2026-03-21T02:31:50.697,1,57.0,85.66,396.29,81.3,,Normal,U,49,Sorcery,,,Search your library for a card and put that card into your hand. Then shuffle your library.,"<em>Liliana learned the secrets she sought, but at a price that was etched on her fate.</em>"
+36808,Demon's Horn,Demons Horn,https://tcgplayer-cdn.tcgplayer.com/product/36808_200w.jpg,1,31,https://cpt.tcgcsv.com/bLj,2023-08-24T14:37:22.267,1,0.15,0.35,3.0,0.19,,Normal,U,57,Artifact,,,"Whenever a player plays a black spell, you may gain 1 life.",<em>Its curve mimics the twists of life and death.</em>
+36809,Demon's Jester,Demons Jester,https://tcgplayer-cdn.tcgplayer.com/product/36809_200w.jpg,1,31,https://cpt.tcgcsv.com/cLj,2024-07-26T17:35:35.33,1,0.01,0.25,3.12,0.25,,Normal,C,38,Creature — Imp,2,2,"Flying
+<br>
+Hellbent — Demon's Jester gets +2/+1 as long as you have no cards in hand.","<em>They knock 'em dead, with or without the punch line.</em>"
+36810,Duress,Duress,https://tcgplayer-cdn.tcgplayer.com/product/36810_200w.jpg,1,31,https://cpt.tcgcsv.com/dLj,2023-08-24T14:40:27.35,1,0.05,0.27,5.0,0.19,,Normal,C,46,Sorcery,,,"Target opponent reveals his or her hand. You choose a noncreature, nonland card from it. That player discards that card.","<em>""Don't worry. I'm not going to deprive you of all your secrets. Just your most precious one.""<br>—Liliana Vess</em>"
+36811,Dusk Imp,Dusk Imp,https://tcgplayer-cdn.tcgplayer.com/product/36811_200w.jpg,1,31,https://cpt.tcgcsv.com/fLj,2023-08-24T14:41:42.53,1,0.01,0.25,7.17,0.28,0.14,Normal,C,34,Creature — Imp,2,1,Flying,<em>Imps are just intelligent enough to have an understanding of cruelty.</em>
+36812,Faith's Fetters,Faiths Fetters,https://tcgplayer-cdn.tcgplayer.com/product/36812_200w.jpg,1,31,https://cpt.tcgcsv.com/gLj,2023-08-24T14:43:52.537,1,0.01,0.27,3.0,0.21,,Normal,C,20,Enchantment — Aura,,,"Enchant permanent
+<br>
+When Faith's Fetters comes into play, you gain 4 life.
+<br>
+Enchanted permanent's activated abilities can't be played unless they're mana abilities. If enchanted permanent is a creature, it can't attack or block.",
+36813,Fallen Angel,Fallen Angel,https://tcgplayer-cdn.tcgplayer.com/product/36813_200w.jpg,1,31,https://cpt.tcgcsv.com/hLj,2023-08-24T14:45:06.943,1,0.1,0.5,9.89,0.52,,Normal,R,42,Creature — Angel,3,3,"Flying
+<br>Sacrifice a creature: Fallen Angel gets +2/+1 until end of turn.","<em>""Why do you weep for the dead? I rejoice, for they have died for me.""</em>"
+36814,Foul Imp,Foul Imp,https://tcgplayer-cdn.tcgplayer.com/product/36814_200w.jpg,1,31,https://cpt.tcgcsv.com/jLj,2023-08-24T14:45:43.97,1,0.01,0.25,7.17,0.09,0.05,Normal,C,32,Creature — Imp,2,2,"Flying
+<br>
+When Foul Imp enters the battlefield, you lose 2 life.","<em>The imp, unaware of its own odor, paused to catch its breath . . . and promptly died.</em>"
+36815,Healing Salve,Healing Salve,https://tcgplayer-cdn.tcgplayer.com/product/36815_200w.jpg,1,31,https://cpt.tcgcsv.com/kLj,2023-08-24T14:46:15.153,1,0.07,0.32,7.17,0.26,0.07,Normal,C,14,Instant,,,Choose one — Target player gains 3 life; or prevent the next 3 damage that would be dealt to target creature or player this turn.,
+36816,Icatian Priest,Icatian Priest,https://tcgplayer-cdn.tcgplayer.com/product/36816_200w.jpg,1,31,https://cpt.tcgcsv.com/lLj,2023-08-24T14:47:06.137,1,0.01,0.28,7.17,0.28,0.05,Normal,U,2,Creature — Human Cleric,1,1,1WW: Target creature gets +1/+1 until end of turn.,"<em>Grelden knelt and felt the cool, dry hand of the priest on his brow. Hours later, when his wits returned, he was covered in his enemies' blood on the field of victory.</em>"
+36817,"Kuro, Pitlord",Kuro Pitlord,https://tcgplayer-cdn.tcgplayer.com/product/36817_200w.jpg,1,31,https://cpt.tcgcsv.com/mLj,2023-08-24T14:48:47.143,1,0.25,0.5,9.89,0.36,,Normal,R,44,Legendary Creature — Demon Spirit,9,9,"At the beginning of your upkeep, sacrifice Kuro, Pitlord unless you pay BBBB.
+<br>
+Pay 1 life: Target creature gets -1/-1 until end of turn.",
+36818,Lord of the Pit,Lord of the Pit,https://tcgplayer-cdn.tcgplayer.com/product/36818_200w.jpg,1,31,https://cpt.tcgcsv.com/nLj,2023-08-24T14:50:05.83,1,0.25,0.75,10.59,0.48,,Foil,M,30,Creature — Demon,7,7,"Flying, trample
+<br>
+At the beginning of your upkeep, sacrifice a creature other than Lord of the Pit. If you can't, Lord of the Pit deals 7 damage to you.","<em>""My summoning begins your debt, planeswalker.""</em>"
+36819,Luminous Angel,Luminous Angel,https://tcgplayer-cdn.tcgplayer.com/product/36819_200w.jpg,1,31,https://cpt.tcgcsv.com/pLj,2025-12-04T22:59:28.127,1,0.44,0.94,9.89,0.94,0.64,Normal,R,12,Creature — Angel,4,4,"Flying
+<br>
+At the beginning of your upkeep, you may put a 1/1 white Spirit creature token with flying into play.","<em>""The spread of evil's destruction shall always be matched by the rise of the noble fallen.""</em>"
+36820,Marble Diamond,Marble Diamond,https://tcgplayer-cdn.tcgplayer.com/product/36820_200w.jpg,1,31,https://cpt.tcgcsv.com/qLj,2024-02-07T19:41:22.747,1,0.2,0.4,9.89,0.33,,Normal,U,24,Artifact,,,"Marble Diamond comes into play tapped.
+<br>T: Add W to your mana pool.",
+36821,Oni Possession,Oni Possession,https://tcgplayer-cdn.tcgplayer.com/product/36821_200w.jpg,1,31,https://cpt.tcgcsv.com/rLj,2023-08-24T14:52:04.817,1,0.05,0.29,3.0,0.19,,Normal,U,51,Enchantment — Aura,,,"Enchant creature
+<br>
+At the beginning of your upkeep, sacrifice a creature.
+<br>
+Enchanted creature gets +3/+3 and has trample.
+<br>
+Enchanted creature is a Demon Spirit.",
+36822,Otherworldly Journey,Otherworldly Journey,https://tcgplayer-cdn.tcgplayer.com/product/36822_200w.jpg,1,31,https://cpt.tcgcsv.com/sLj,2023-08-24T14:54:24.373,1,0.16,0.4,9.89,0.34,,Normal,U,16,Instant — Arcane,,,"Remove target creature from the game. At end of turn, return that card to play under its owner's control with a +1/+1 counter on it.","<em>""The landscape shimmered and I felt a chill breeze. When my vision cleared, I found myself alone among the corpses of my fallen friends.""<br>—Journal found in Numai</em>"
+36823,Overeager Apprentice,Overeager Apprentice,https://tcgplayer-cdn.tcgplayer.com/product/36823_200w.jpg,1,31,https://cpt.tcgcsv.com/tLj,2023-08-24T14:55:39.087,1,0.15,0.28,3.0,0.19,,Normal,C,35,Creature — Human Minion,1,2,"Discard a card, Sacrifice Overeager Apprentice: Add BBB to your mana pool.","<em>Slow and steady may not always win the race, but at least it doesn't end up splattered on the walls.</em>"
+36824,Pacifism,Pacifism,https://tcgplayer-cdn.tcgplayer.com/product/36824_200w.jpg,1,31,https://cpt.tcgcsv.com/vLj,2023-08-24T14:56:15.787,1,0.2,0.4,3.0,0.37,,Normal,C,17,Enchantment — Aura,,,"Enchant creature
+<br>
+Enchanted creature can't attack or block.",<em>Even those born to battle could only lay their blades at Akroma's feet.</em>
+36825,Plains (29),Plains 29,https://tcgplayer-cdn.tcgplayer.com/product/36825_200w.jpg,1,31,https://cpt.tcgcsv.com/wLj,2023-08-24T14:57:58.657,1,0.05,0.3,0.79,0.2,,Normal,L,29,Basic Land — Plains,,,,
+36826,Promise of Power,Promise of Power,https://tcgplayer-cdn.tcgplayer.com/product/36826_200w.jpg,1,31,https://cpt.tcgcsv.com/xLj,2023-08-24T14:59:02.727,1,0.3,0.68,5.0,0.68,,Normal,R,54,Sorcery,,,"Choose one — You draw five cards and you lose 5 life; or put a black Demon creature token with flying into play with power and toughness each equal to the number of cards in your hand as the token comes into play.
+<br>
+Entwine 4 <em>(Choose both if you pay the entwine cost.)</em>",
+36827,Reiver Demon,Reiver Demon,https://tcgplayer-cdn.tcgplayer.com/product/36827_200w.jpg,1,31,https://cpt.tcgcsv.com/zLj,2023-08-24T15:00:03.923,1,0.8,1.19,5.0,1.23,,Normal,R,43,Creature — Demon,6,6,"Flying
+<br>
+When Reiver Demon enters the battlefield, if you cast it from your hand, destroy all nonartifact, nonblack creatures. They can't be regenerated.",
+36828,Reya Dawnbringer,Reya Dawnbringer,https://tcgplayer-cdn.tcgplayer.com/product/36828_200w.jpg,1,31,https://cpt.tcgcsv.com/BLj,2023-08-24T15:00:43.86,1,2.36,3.52,16.0,3.4,2.36,Normal,R,13,Legendary Creature — Angel,4,6,"Flying
+<br>
+At the beginning of your upkeep, you may return target creature card from your graveyard to play.","<em>""You have not died until I consent.""</em>"
+36829,Righteous Cause,Righteous Cause,https://tcgplayer-cdn.tcgplayer.com/product/36829_200w.jpg,1,31,https://cpt.tcgcsv.com/CLj,2023-08-24T14:20:38.057,1,0.34,0.6,9.89,0.59,,Normal,U,22,Enchantment,,,"Whenever a creature attacks, you gain 1 life.","<em>""Until the world unites in vengeful fury and Phage is destroyed, I will not stay my hand.""<br>—Akroma, angelic avenger</em>"
+36830,Secluded Steppe,Secluded Steppe,https://tcgplayer-cdn.tcgplayer.com/product/36830_200w.jpg,1,31,https://cpt.tcgcsv.com/DLj,2023-08-25T19:51:09.237,1,0.05,0.28,7.3,0.25,,Normal,C,25,Land,,,"Secluded Steppe enters the battlefield tapped.
+<br>
+T: Add W to your mana pool.
+<br>
+Cycling W <em>(W, Discard this card: Draw a card.)</em>",
+36831,Serra Advocate,Serra Advocate,https://tcgplayer-cdn.tcgplayer.com/product/36831_200w.jpg,1,31,https://cpt.tcgcsv.com/FLj,2023-08-25T19:51:50.517,1,0.1,0.35,3.0,0.34,,Normal,U,7,Creature — Angel,2,2,"Flying
+<br>
+T: Target attacking or blocking creature gets +2/+2 until end of turn.",<em>An angel's blessing prepares a soldier for war better than a thousand military drills.</em>
+36832,Serra Angel,Serra Angel,https://tcgplayer-cdn.tcgplayer.com/product/36832_200w.jpg,1,31,https://cpt.tcgcsv.com/GLj,2023-08-25T19:52:56.25,1,0.1,0.4,9.89,0.33,,Normal,R,10,Creature — Angel,4,4,"Flying, vigilance",<em>Her sword sings more beautifully than any choir.</em>
+36833,Serra's Boon,Serras Boon,https://tcgplayer-cdn.tcgplayer.com/product/36833_200w.jpg,1,31,https://cpt.tcgcsv.com/HLj,2026-02-17T21:02:20.967,1,0.01,0.39,7.17,0.21,0.05,Normal,U,18,Enchantment — Aura,,,"Enchant creature
+<br>
+Enchanted creature gets +1/+2 as long as it's white. Otherwise, it gets -2/-1.","<em>""The light of an angel's glance is warm, but her fixed stare blinds and burns.""<br>—Calexis, deacon of the New Order of Serra</em>"
+36834,Serra's Embrace,Serras Embrace,https://tcgplayer-cdn.tcgplayer.com/product/36834_200w.jpg,1,31,https://cpt.tcgcsv.com/JLj,2025-11-11T03:06:44.17,1,0.01,0.3,3.0,0.24,,Normal,U,21,Enchantment — Aura,,,"Enchant creature
+<br>
+Enchanted creature gets +2/+2 and has flying and vigilance.",<em>The touch of Serra's angels bears hopes aloft and empowers noble causes.</em>
+36835,Soot Imp,Soot Imp,https://tcgplayer-cdn.tcgplayer.com/product/36835_200w.jpg,1,31,https://cpt.tcgcsv.com/KLj,2024-11-06T20:48:17.93,1,0.78,1.13,3.9,1.14,,Normal,U,37,Creature — Imp,1,2,"Flying
+<br>
+Whenever a player plays a nonblack spell, that player loses 1 life.","<em>""If one gets in your chimney, you're going to need a long wick and a barrel of bangstuff to get it out.""<br>—Hob Heddil</em>"
+36836,Souldrinker,Souldrinker,https://tcgplayer-cdn.tcgplayer.com/product/36836_200w.jpg,1,31,https://cpt.tcgcsv.com/LLj,2025-11-12T22:51:38.813,1,0.14,0.4,7.3,0.4,0.15,Normal,U,39,Creature — Spirit,2,2,Pay 3 life: Put a +1/+1 counter on Souldrinker.,<em>Don't drink and thrive.</em>
+36838,Stinkweed Imp,Stinkweed Imp,https://tcgplayer-cdn.tcgplayer.com/product/36838_200w.jpg,1,31,https://cpt.tcgcsv.com/NLj,2026-03-31T19:10:18.407,1,0.79,1.12,18.99,1.13,,Normal,C,36,Creature — Imp,1,2,"Flying
+<br>
+Whenever Stinkweed Imp deals combat damage to a creature, destroy that creature.
+<br>
+Dredge 5 <em>(If you would draw a card, instead you may put exactly five cards from the top of your library into your graveyard. If you do, return this card from your graveyard to your hand. Otherwise, draw a card.)</em>",
+36839,Sustainer of the Realm,Sustainer of the Realm,https://tcgplayer-cdn.tcgplayer.com/product/36839_200w.jpg,1,31,https://cpt.tcgcsv.com/PLj,2023-08-25T19:59:41.993,1,0.01,0.33,7.17,0.29,0.2,Normal,U,8,Creature — Angel,2,3,"Flying
+<br>
+Whenever Sustainer of the Realm blocks, it gets +0/+2 until end of turn.","<em>You may break her shield, but you'll never break her spirit.</em>"
+36842,Twilight Shepherd,Twilight Shepherd,https://tcgplayer-cdn.tcgplayer.com/product/36842_200w.jpg,1,31,https://cpt.tcgcsv.com/SLj,2025-11-12T22:50:56.117,1,0.5,0.91,12.55,0.74,,Normal,R,11,Creature — Angel,5,5,"Flying, vigilance
+<br>
+When Twilight Shepherd enters the battlefield, return to your hand all cards in your graveyard that were put there from the battlefield this turn.
+<br>
+Persist <em>(When this creature is put into a graveyard from play, if it had no -1/-1 counters on it, return it to play under its owner's control with a -1/-1 counter on it.)</em>",
+36843,Unholy Strength,Unholy Strength,https://tcgplayer-cdn.tcgplayer.com/product/36843_200w.jpg,1,31,https://cpt.tcgcsv.com/TLj,2023-08-25T20:05:47.703,1,0.04,0.25,3.0,0.13,,Normal,C,47,Enchantment — Aura,,,"Enchant creature
+<br>
+Enchanted creature gets +2/+1.",<em>Such power grows the body as it shrinks the soul.</em>
+36844,Venerable Monk,Venerable Monk,https://tcgplayer-cdn.tcgplayer.com/product/36844_200w.jpg,1,31,https://cpt.tcgcsv.com/VLj,2024-01-08T14:53:23.523,1,0.01,0.25,7.17,0.24,0.05,Normal,C,5,Creature — Human Monk Cleric,2,2,"When Venerable Monk comes into play, you gain 2 life.",<em>Age wears the flesh but galvanizes the soul.</em>
+78550,Demon Token,Demon Token,https://tcgplayer-cdn.tcgplayer.com/product/78550_200w.jpg,1,31,https://cpt.tcgcsv.com/0rF,2025-12-04T22:55:44.58,1,0.35,0.75,3.99,0.78,,Normal,T,2,Creature — Demon,*,*,Flying,
+78551,Spirit Token,Spirit Token,https://tcgplayer-cdn.tcgplayer.com/product/78551_200w.jpg,1,31,https://cpt.tcgcsv.com/2rF,2023-08-25T19:58:13.477,1,0.31,0.76,2.19,0.64,,Normal,T,T1,Creature — Spirit,1,1,Flying,
+78552,Thrull Token,Thrull Token,https://tcgplayer-cdn.tcgplayer.com/product/78552_200w.jpg,1,31,https://cpt.tcgcsv.com/3rF,2023-08-25T20:04:25.253,1,1.85,3.03,13.63,1.99,,Normal,T,T3,Creature — Thrull,0,1,,
+81884,Plains (28),Plains 28,https://tcgplayer-cdn.tcgplayer.com/product/81884_200w.jpg,1,31,https://cpt.tcgcsv.com/JMG,2023-08-24T14:57:46.577,1,0.12,0.41,3.0,0.36,,Normal,L,28,Basic Land — Plains,,,,
+81885,Plains (27),Plains 27,https://tcgplayer-cdn.tcgplayer.com/product/81885_200w.jpg,1,31,https://cpt.tcgcsv.com/KMG,2023-08-24T14:57:27.547,1,0.05,0.35,7.17,0.33,0.25,Normal,L,27,Basic Land — Plains,,,,
+81886,Plains (26),Plains 26,https://tcgplayer-cdn.tcgplayer.com/product/81886_200w.jpg,1,31,https://cpt.tcgcsv.com/LMG,2023-08-24T14:56:54.01,1,0.05,0.4,2.0,0.28,,Normal,L,26,Basic Land — Plains,,,,
+83132,Swamp (59),Swamp 59,https://tcgplayer-cdn.tcgplayer.com/product/83132_200w.jpg,1,31,https://cpt.tcgcsv.com/GgH,2023-08-25T20:01:17.843,1,0.1,0.25,2.0,0.2,,Normal,L,59,Basic Land — Swamp,,,,
+83133,Swamp (60),Swamp 60,https://tcgplayer-cdn.tcgplayer.com/product/83133_200w.jpg,1,31,https://cpt.tcgcsv.com/HgH,2023-08-25T20:02:42.3,1,0.14,0.28,7.17,0.19,0.15,Normal,L,60,Basic Land — Swamp,,,,
+83134,Swamp (61),Swamp 61,https://tcgplayer-cdn.tcgplayer.com/product/83134_200w.jpg,1,31,https://cpt.tcgcsv.com/JgH,2023-08-25T20:02:57.227,1,0.1,0.25,2.85,0.2,,Normal,L,61,Basic Land — Swamp,,,,
+83135,Swamp (62),Swamp 62,https://tcgplayer-cdn.tcgplayer.com/product/83135_200w.jpg,1,31,https://cpt.tcgcsv.com/KgH,2024-12-27T13:40:53.383,1,0.13,0.4,2.85,0.2,,Normal,L,62,Basic Land — Swamp,,,,

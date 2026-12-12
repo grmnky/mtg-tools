@@ -1,0 +1,950 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extOracleText,extFlavorText,extP,extT,extUPC
+67750,Dragon's Maze - Booster Box Case (6 boxes),Dragons Maze Booster Box Case 6 boxes,https://tcgplayer-cdn.tcgplayer.com/product/67750_200w.jpg,1,570,https://cpt.tcgcsv.com/07z,2015-09-02T12:34:22.537,1,988.0,988.0,988.0,831.5,,Normal,,,,,,,,
+67751,Dragon's Maze - Booster Box,Dragons Maze Booster Box,https://tcgplayer-cdn.tcgplayer.com/product/67751_200w.jpg,1,570,https://cpt.tcgcsv.com/27z,2013-05-09T12:13:41.653,1,151.99,179.49,499.99,158.76,,Normal,,,,,,,,
+67752,Dragon's Maze - Booster Pack,Dragons Maze Booster Pack,https://tcgplayer-cdn.tcgplayer.com/product/67752_200w.jpg,1,570,https://cpt.tcgcsv.com/37z,2013-05-09T12:13:41.653,1,4.5,5.73,14.99,5.97,,Normal,,,,,,,,
+67753,Dragon's Maze - Intro Pack [Set of 5],Dragons Maze Intro Pack Set of 5,https://tcgplayer-cdn.tcgplayer.com/product/67753_200w.jpg,1,570,https://cpt.tcgcsv.com/57z,2021-08-05T14:19:45.58,1,160.0,160.0,160.0,142.5,,Normal,,,,,,,,
+67754,Dragon's Maze - Fat Pack,Dragons Maze Fat Pack,https://tcgplayer-cdn.tcgplayer.com/product/67754_200w.jpg,1,570,https://cpt.tcgcsv.com/67z,2014-07-19T18:25:42.723,1,41.33,49.99,83.94,42.33,,Normal,,,,,,,,
+67781,Azorius Guildgate,Azorius Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67781_200w.jpg,1,570,https://cpt.tcgcsv.com/F7z,2026-02-12T15:09:39.613,1,0.04,0.25,3.03,0.25,0.04,Normal,C,146,Land — Gate,"Azorius Guildgate enters the battlefield tapped.
+<br>
+T: Add W or U to your mana pool.","<em>The Azorius symbol stares down like a great eye, reminding visitors of the watchful presence of Isperia and her lawmages.</em>",,,
+67781,Azorius Guildgate,Azorius Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67781_200w.jpg,1,570,https://cpt.tcgcsv.com/F7z,2026-02-12T15:09:39.613,1,0.2,0.66,2.17,0.86,,Foil,C,146,Land — Gate,"Azorius Guildgate enters the battlefield tapped.
+<br>
+T: Add W or U to your mana pool.","<em>The Azorius symbol stares down like a great eye, reminding visitors of the watchful presence of Isperia and her lawmages.</em>",,,
+67782,Boros Guildgate,Boros Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67782_200w.jpg,1,570,https://cpt.tcgcsv.com/G7z,2026-03-12T11:06:30.883,1,0.04,0.25,3.0,0.19,,Normal,C,147,Land — Gate,"Boros Guildgate enters the battlefield tapped.
+<br>
+T: Add R or W to your mana pool.",<em>It promises protection to those in need and proclaims a warning to any who would threaten Ravnican law.</em>,,,
+67782,Boros Guildgate,Boros Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67782_200w.jpg,1,570,https://cpt.tcgcsv.com/G7z,2026-03-12T11:06:30.883,1,0.24,0.68,20.0,0.81,,Foil,C,147,Land — Gate,"Boros Guildgate enters the battlefield tapped.
+<br>
+T: Add R or W to your mana pool.",<em>It promises protection to those in need and proclaims a warning to any who would threaten Ravnican law.</em>,,,
+67783,Dimir Guildgate,Dimir Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67783_200w.jpg,1,570,https://cpt.tcgcsv.com/H7z,2026-02-17T17:35:33.95,1,0.05,0.25,3.0,0.19,,Normal,C,148,Land — Gate,"Dimir Guildgate enters the battlefield tapped.
+<br>
+T: Add U or B to your mana pool.","<em>In the cold corridors of the undercity, misinformation unfurls from Duskmantle like a spreading stain.</em>",,,
+67783,Dimir Guildgate,Dimir Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67783_200w.jpg,1,570,https://cpt.tcgcsv.com/H7z,2026-02-17T17:35:33.95,1,0.25,0.53,3.0,0.51,,Foil,C,148,Land — Gate,"Dimir Guildgate enters the battlefield tapped.
+<br>
+T: Add U or B to your mana pool.","<em>In the cold corridors of the undercity, misinformation unfurls from Duskmantle like a spreading stain.</em>",,,
+67784,Golgari Guildgate,Golgari Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67784_200w.jpg,1,570,https://cpt.tcgcsv.com/J7z,2026-03-24T22:21:45.217,1,0.05,0.26,8.35,0.28,,Normal,C,149,Land — Gate,"Golgari Guildgate enters the battlefield tapped.
+<br>
+T: Add B or G to your mana pool.",<em>Every part of the gate was reclaimed from forgotten ruins and imbued with new purpose by the Swarm.</em>,,,
+67784,Golgari Guildgate,Golgari Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67784_200w.jpg,1,570,https://cpt.tcgcsv.com/J7z,2026-03-24T22:21:45.217,1,0.25,0.6,3.0,0.52,,Foil,C,149,Land — Gate,"Golgari Guildgate enters the battlefield tapped.
+<br>
+T: Add B or G to your mana pool.",<em>Every part of the gate was reclaimed from forgotten ruins and imbued with new purpose by the Swarm.</em>,,,
+67785,Gruul Guildgate,Gruul Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67785_200w.jpg,1,570,https://cpt.tcgcsv.com/K7z,2026-11-28T20:43:29.337,1,0.05,0.27,7.21,0.3,0.1,Normal,C,150,Land — Gate,"Gruul Guildgate enters the battlefield tapped.
+<br>
+T: Add R or G to your mana pool.","<em>The scarred rubble around the gate is testament to past meetings of the Clans, summits that inevitably devolved into brawls.</em>",,,
+67785,Gruul Guildgate,Gruul Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67785_200w.jpg,1,570,https://cpt.tcgcsv.com/K7z,2026-11-28T20:43:29.337,1,0.25,0.69,7.17,0.69,0.35,Foil,C,150,Land — Gate,"Gruul Guildgate enters the battlefield tapped.
+<br>
+T: Add R or G to your mana pool.","<em>The scarred rubble around the gate is testament to past meetings of the Clans, summits that inevitably devolved into brawls.</em>",,,
+67786,Izzet Guildgate,Izzet Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67786_200w.jpg,1,570,https://cpt.tcgcsv.com/L7z,2026-05-05T17:19:03.49,1,0.05,0.25,3.07,0.13,0.09,Normal,C,151,Land — Gate,"Izzet Guildgate enters the battlefield tapped.
+<br>
+T: Add U or R to your mana pool.","<em>Beyond lies the culmination of all Izzet projects, a grand experiment led by the dragon Niv-Mizzet himself.</em>",,,
+67786,Izzet Guildgate,Izzet Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67786_200w.jpg,1,570,https://cpt.tcgcsv.com/L7z,2026-05-05T17:19:03.49,1,0.3,0.66,2.02,0.68,,Foil,C,151,Land — Gate,"Izzet Guildgate enters the battlefield tapped.
+<br>
+T: Add U or R to your mana pool.","<em>Beyond lies the culmination of all Izzet projects, a grand experiment led by the dragon Niv-Mizzet himself.</em>",,,
+67787,Orzhov Guildgate,Orzhov Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67787_200w.jpg,1,570,https://cpt.tcgcsv.com/M7z,2026-03-23T19:04:38.517,1,0.02,0.25,3.0,0.21,0.07,Normal,C,153,Land — Gate,"Orzhov Guildgate enters the battlefield tapped.
+<br>
+T: Add W or B to your mana pool.","<em>""We do not believe in hiding our wealth in the shadows. This is Orzhov, and this is how we reward greatness.""<br>—Teysa Karlov, Grand Envoy of Orzhov</em>",,,
+67787,Orzhov Guildgate,Orzhov Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67787_200w.jpg,1,570,https://cpt.tcgcsv.com/M7z,2026-03-23T19:04:38.517,1,0.2,0.49,2.8,0.4,,Foil,C,153,Land — Gate,"Orzhov Guildgate enters the battlefield tapped.
+<br>
+T: Add W or B to your mana pool.","<em>""We do not believe in hiding our wealth in the shadows. This is Orzhov, and this is how we reward greatness.""<br>—Teysa Karlov, Grand Envoy of Orzhov</em>",,,
+67788,Rakdos Guildgate,Rakdos Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67788_200w.jpg,1,570,https://cpt.tcgcsv.com/N7z,2026-02-16T14:58:40.437,1,0.05,0.26,3.07,0.26,,Normal,C,154,Land — Gate,"Rakdos Guildgate enters the battlefield tapped.
+<br>
+T: Add B or R to your mana pool.",<em>Maze-runners who pass through the Rakdos gate leave behind their scruples and a significant amount of skin.</em>,,,
+67788,Rakdos Guildgate,Rakdos Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67788_200w.jpg,1,570,https://cpt.tcgcsv.com/N7z,2026-02-16T14:58:40.437,1,0.2,0.55,2.5,0.62,,Foil,C,154,Land — Gate,"Rakdos Guildgate enters the battlefield tapped.
+<br>
+T: Add B or R to your mana pool.",<em>Maze-runners who pass through the Rakdos gate leave behind their scruples and a significant amount of skin.</em>,,,
+67789,Selesnya Guildgate,Selesnya Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67789_200w.jpg,1,570,https://cpt.tcgcsv.com/P7z,2024-10-29T12:10:37.183,1,0.05,0.25,7.3,0.22,,Normal,C,155,Land — Gate,"Selesyna Guildgate enters the battlefield tapped.
+<br>
+T: Add G or W to your mana pool.","<em>The Selesnya welcome all to help them heal the city's wounds. The price, however, is devotion to the guild and a selfless belief in Trostani.</em>",,,
+67789,Selesnya Guildgate,Selesnya Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67789_200w.jpg,1,570,https://cpt.tcgcsv.com/P7z,2024-10-29T12:10:37.183,1,0.25,0.52,2.57,0.47,,Foil,C,155,Land — Gate,"Selesyna Guildgate enters the battlefield tapped.
+<br>
+T: Add G or W to your mana pool.","<em>The Selesnya welcome all to help them heal the city's wounds. The price, however, is devotion to the guild and a selfless belief in Trostani.</em>",,,
+67790,Simic Guildgate,Simic Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67790_200w.jpg,1,570,https://cpt.tcgcsv.com/Q7z,2026-02-16T15:00:18.333,1,0.05,0.25,9.62,0.16,0.06,Normal,C,156,Land — Gate,"Simic Guildgate enters the battlefield tapped.
+<br>
+T: Add G or U to your mana pool.",<em>Simic biomancers don't concern themselves with guarding a gate. Their ever-present creations are enough to ward off trespassers.</em>,,,
+67790,Simic Guildgate,Simic Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/67790_200w.jpg,1,570,https://cpt.tcgcsv.com/Q7z,2026-02-16T15:00:18.333,1,0.23,0.63,4.0,0.63,,Foil,C,156,Land — Gate,"Simic Guildgate enters the battlefield tapped.
+<br>
+T: Add G or U to your mana pool.",<em>Simic biomancers don't concern themselves with guarding a gate. Their ever-present creations are enough to ward off trespassers.</em>,,,
+67791,Maze's End,Mazes End,https://tcgplayer-cdn.tcgplayer.com/product/67791_200w.jpg,1,570,https://cpt.tcgcsv.com/R7z,2024-10-10T13:39:12.43,1,0.74,1.43,19.99,1.41,,Normal,M,152,Land,"Maze's End enters the battlefield tapped.
+<br>
+T: Add 1 to your mana pool. 
+<br>
+3, T, Return Maze's End to its owner's hand: Search your library for a Gate card, put it onto the battlefield, then shuffle your library. If you control ten or more Gates with different names, you win the game.",,,,
+67791,Maze's End,Mazes End,https://tcgplayer-cdn.tcgplayer.com/product/67791_200w.jpg,1,570,https://cpt.tcgcsv.com/R7z,2024-10-10T13:39:12.43,1,3.28,7.13,94.31,8.51,,Foil,M,152,Land,"Maze's End enters the battlefield tapped.
+<br>
+T: Add 1 to your mana pool. 
+<br>
+3, T, Return Maze's End to its owner's hand: Search your library for a Gate card, put it onto the battlefield, then shuffle your library. If you control ten or more Gates with different names, you win the game.",,,,
+67792,"Ruric Thar, the Unbowed",Ruric Thar the Unbowed,https://tcgplayer-cdn.tcgplayer.com/product/67792_200w.jpg,1,570,https://cpt.tcgcsv.com/S7z,2026-02-06T12:07:05.903,1,0.25,0.5,10.59,0.37,,Normal,R,99,Legendary Creature — Ogre Warrior,"Vigilance, reach
+<br>
+Ruric Thar, the Unbowed attacks each combat if able.
+<br>
+Whenever a player casts a noncreature spell, Ruric Thar deals 6 damage to that player.",,6,6,
+67792,"Ruric Thar, the Unbowed",Ruric Thar the Unbowed,https://tcgplayer-cdn.tcgplayer.com/product/67792_200w.jpg,1,570,https://cpt.tcgcsv.com/S7z,2026-02-06T12:07:05.903,1,0.3,1.25,14.98,1.37,,Foil,R,99,Legendary Creature — Ogre Warrior,"Vigilance, reach
+<br>
+Ruric Thar, the Unbowed attacks each combat if able.
+<br>
+Whenever a player casts a noncreature spell, Ruric Thar deals 6 damage to that player.",,6,6,
+67875,Ral Zarek,Ral Zarek,https://tcgplayer-cdn.tcgplayer.com/product/67875_200w.jpg,1,570,https://cpt.tcgcsv.com/w9z,2023-11-15T19:42:12.657,1,0.45,0.89,99.0,0.59,,Normal,M,94,Planeswalker — Ral,"[+1]: Tap target permanent, then untap another target permanent.
+<br>
+[-2]: Ral Zarek deals 3 damage to any target
+<br>
+[-7]: Flip five coins. Take an extra turn after this one for each coin that comes up heads.",,,,
+67875,Ral Zarek,Ral Zarek,https://tcgplayer-cdn.tcgplayer.com/product/67875_200w.jpg,1,570,https://cpt.tcgcsv.com/w9z,2023-11-15T19:42:12.657,1,1.44,5.0,36.37,5.34,11.44,Foil,M,94,Planeswalker — Ral,"[+1]: Tap target permanent, then untap another target permanent.
+<br>
+[-2]: Ral Zarek deals 3 damage to any target
+<br>
+[-7]: Flip five coins. Take an extra turn after this one for each coin that comes up heads.",,,,
+67876,Beck // Call,Beck Call,https://tcgplayer-cdn.tcgplayer.com/product/67876_200w.jpg,1,570,https://cpt.tcgcsv.com/x9z,2023-11-15T16:40:38.747,1,0.04,0.39,20.0,0.31,0.14,Normal,R,123,Sorcery,"<strong>Beck</strong>
+<br>
+Whenever a creature enters the battlefield this turn, you may draw a card.
+<br>/<br>
+<strong>Call</strong>
+<br>
+Put four 1/1 white Bird creature tokens with flying onto the battlefield.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67876,Beck // Call,Beck Call,https://tcgplayer-cdn.tcgplayer.com/product/67876_200w.jpg,1,570,https://cpt.tcgcsv.com/x9z,2023-11-15T16:40:38.747,1,0.46,1.1,9.99,1.1,,Foil,R,123,Sorcery,"<strong>Beck</strong>
+<br>
+Whenever a creature enters the battlefield this turn, you may draw a card.
+<br>/<br>
+<strong>Call</strong>
+<br>
+Put four 1/1 white Bird creature tokens with flying onto the battlefield.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67877,Toil // Trouble,Toil Trouble,https://tcgplayer-cdn.tcgplayer.com/product/67877_200w.jpg,1,570,https://cpt.tcgcsv.com/z9z,2023-11-15T20:26:58.51,1,0.01,0.25,3.0,0.09,,Normal,U,133,Sorcery,"<strong>Toil</strong>
+<br>
+Target player draws two cards and loses 2 life.
+<br>/<br>
+<strong>Trouble</strong>
+<br>
+Trouble deals damage to target player equal to the number of cards in that player's hand.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67877,Toil // Trouble,Toil Trouble,https://tcgplayer-cdn.tcgplayer.com/product/67877_200w.jpg,1,570,https://cpt.tcgcsv.com/z9z,2023-11-15T20:26:58.51,1,0.2,0.5,3.0,0.31,,Foil,U,133,Sorcery,"<strong>Toil</strong>
+<br>
+Target player draws two cards and loses 2 life.
+<br>/<br>
+<strong>Trouble</strong>
+<br>
+Trouble deals damage to target player equal to the number of cards in that player's hand.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67878,Wear // Tear,Wear Tear,https://tcgplayer-cdn.tcgplayer.com/product/67878_200w.jpg,1,570,https://cpt.tcgcsv.com/B9z,2026-05-06T21:43:18.7,1,0.72,1.11,20.0,0.84,,Normal,U,135,Instant,"<strong>Wear</strong>
+<br>
+Destroy target artifact.
+<br>/<br>
+<strong>Tear</strong>
+<br>
+Destroy target enchantment.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67878,Wear // Tear,Wear Tear,https://tcgplayer-cdn.tcgplayer.com/product/67878_200w.jpg,1,570,https://cpt.tcgcsv.com/B9z,2026-05-06T21:43:18.7,1,7.75,10.46,50.91,9.51,10.44,Foil,U,135,Instant,"<strong>Wear</strong>
+<br>
+Destroy target artifact.
+<br>/<br>
+<strong>Tear</strong>
+<br>
+Destroy target enchantment.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67881,Advent of the Wurm,Advent of the Wurm,https://tcgplayer-cdn.tcgplayer.com/product/67881_200w.jpg,1,570,https://cpt.tcgcsv.com/F9z,2024-07-26T17:29:43.933,1,0.08,0.35,25.27,0.27,,Normal,R,51,Instant,Put a 5/5 green Wurm creature token with trample onto the battlefield.,<em>The consciousness of Mat'Selesnya does not always spread in peaceful ways.</em>,,,
+67881,Advent of the Wurm,Advent of the Wurm,https://tcgplayer-cdn.tcgplayer.com/product/67881_200w.jpg,1,570,https://cpt.tcgcsv.com/F9z,2024-07-26T17:29:43.933,1,0.3,0.85,2.5,0.77,,Foil,R,51,Instant,Put a 5/5 green Wurm creature token with trample onto the battlefield.,<em>The consciousness of Mat'Selesnya does not always spread in peaceful ways.</em>,,,
+67882,Master of Cruelties,Master of Cruelties,https://tcgplayer-cdn.tcgplayer.com/product/67882_200w.jpg,1,570,https://cpt.tcgcsv.com/G9z,2024-12-06T11:07:01.56,1,4.0,5.83,23.61,6.14,6.2,Normal,M,82,Creature — Demon,"First strike, deathtouch
+<br>
+Master of Cruelties can only attack alone.
+<br>
+Whenever Master of Cruelties attacks a player and isn't blocked, that player's life total becomes 1. Master of Cruelties assigns no combat damage this combat.",,1,4,
+67882,Master of Cruelties,Master of Cruelties,https://tcgplayer-cdn.tcgplayer.com/product/67882_200w.jpg,1,570,https://cpt.tcgcsv.com/G9z,2024-12-06T11:07:01.56,1,6.99,12.48,96.95,12.71,40.56,Foil,M,82,Creature — Demon,"First strike, deathtouch
+<br>
+Master of Cruelties can only attack alone.
+<br>
+Whenever Master of Cruelties attacks a player and isn't blocked, that player's life total becomes 1. Master of Cruelties assigns no combat damage this combat.",,1,4,
+67883,Render Silent,Render Silent,https://tcgplayer-cdn.tcgplayer.com/product/67883_200w.jpg,1,570,https://cpt.tcgcsv.com/H9z,2023-11-15T19:45:53.027,1,0.88,1.76,16.7,1.55,,Normal,R,96,Instant,Counter target spell. Its controller can't cast spells this turn.,"<em>""We have confiscated your spells as evidence. Once we conclude our investigation, you may petition to have them returned.""</em>",,,
+67883,Render Silent,Render Silent,https://tcgplayer-cdn.tcgplayer.com/product/67883_200w.jpg,1,570,https://cpt.tcgcsv.com/H9z,2023-11-15T19:45:53.027,1,5.66,17.06,60.02,26.56,,Foil,R,96,Instant,Counter target spell. Its controller can't cast spells this turn.,"<em>""We have confiscated your spells as evidence. Once we conclude our investigation, you may petition to have them returned.""</em>",,,
+67884,Sin Collector,Sin Collector,https://tcgplayer-cdn.tcgplayer.com/product/67884_200w.jpg,1,570,https://cpt.tcgcsv.com/J9z,2023-11-15T20:04:15.5,1,0.01,0.25,7.17,0.11,0.01,Normal,U,103,Creature — Human Cleric,"When Sin Collector enters the battlefield, target opponent reveals his or her hand. You choose an instant or sorcery card from it and exile that card.","<em>""That must weigh heavily on your soul. Let me purge it for you.""</em>",2,1,
+67884,Sin Collector,Sin Collector,https://tcgplayer-cdn.tcgplayer.com/product/67884_200w.jpg,1,570,https://cpt.tcgcsv.com/J9z,2023-11-15T20:04:15.5,1,0.2,0.49,3.0,0.43,,Foil,U,103,Creature — Human Cleric,"When Sin Collector enters the battlefield, target opponent reveals his or her hand. You choose an instant or sorcery card from it and exile that card.","<em>""That must weigh heavily on your soul. Let me purge it for you.""</em>",2,1,
+67885,Vorel of the Hull Clade,Vorel of the Hull Clade,https://tcgplayer-cdn.tcgplayer.com/product/67885_200w.jpg,1,570,https://cpt.tcgcsv.com/K9z,2023-11-15T20:34:04.67,1,0.22,0.47,50.0,0.33,,Normal,R,115,Legendary Creature — Human Merfolk,"GU, T: For each counter on target artifact, creature, or land, put another of those counters on that permanent.","<em>""I used to hurl rocks and eat scraps of meat burned over a fire. Look at what I've become and tell me Simic does not hold infinite possibility.""</em>",1,4,
+67885,Vorel of the Hull Clade,Vorel of the Hull Clade,https://tcgplayer-cdn.tcgplayer.com/product/67885_200w.jpg,1,570,https://cpt.tcgcsv.com/K9z,2023-11-15T20:34:04.67,1,0.42,1.0,14.0,1.03,,Foil,R,115,Legendary Creature — Human Merfolk,"GU, T: For each counter on target artifact, creature, or land, put another of those counters on that permanent.","<em>""I used to hurl rocks and eat scraps of meat burned over a fire. Look at what I've become and tell me Simic does not hold infinite possibility.""</em>",1,4,
+67886,Deputy of Acquittals,Deputy of Acquittals,https://tcgplayer-cdn.tcgplayer.com/product/67886_200w.jpg,1,570,https://cpt.tcgcsv.com/L9z,2023-11-15T18:01:02.053,1,0.01,0.2,7.17,0.04,0.05,Normal,C,65,Creature — Human Wizard,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+When Deputy of Acquittals enters the battlefield, you may return another target creature you control to its owner's hand.","<em>""Everyone deserves a day in court.""</em>",2,2,
+67886,Deputy of Acquittals,Deputy of Acquittals,https://tcgplayer-cdn.tcgplayer.com/product/67886_200w.jpg,1,570,https://cpt.tcgcsv.com/L9z,2023-11-15T18:01:02.053,1,0.15,0.4,25.0,0.25,0.2,Foil,C,65,Creature — Human Wizard,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+When Deputy of Acquittals enters the battlefield, you may return another target creature you control to its owner's hand.","<em>""Everyone deserves a day in court.""</em>",2,2,
+67887,"Melek, Izzet Paragon",Melek Izzet Paragon,https://tcgplayer-cdn.tcgplayer.com/product/67887_200w.jpg,1,570,https://cpt.tcgcsv.com/M9z,2026-03-25T19:23:46.293,1,0.09,0.35,15.0,0.25,0.2,Normal,R,84,Legendary Creature — Weird Wizard,"Play with the top card of your library revealed.
+<br>
+You may cast the top card of your library if it's an instant or sorcery card.
+<br>
+Whenever you cast an instant or sorcery spell from your library, copy it. You may choose new targets for the copy.",,2,4,
+67887,"Melek, Izzet Paragon",Melek Izzet Paragon,https://tcgplayer-cdn.tcgplayer.com/product/67887_200w.jpg,1,570,https://cpt.tcgcsv.com/M9z,2026-03-25T19:23:46.293,1,0.5,0.81,4.28,0.81,,Foil,R,84,Legendary Creature — Weird Wizard,"Play with the top card of your library revealed.
+<br>
+You may cast the top card of your library if it's an instant or sorcery card.
+<br>
+Whenever you cast an instant or sorcery spell from your library, copy it. You may choose new targets for the copy.",,2,4,
+67888,Renounce the Guilds,Renounce the Guilds,https://tcgplayer-cdn.tcgplayer.com/product/67888_200w.jpg,1,570,https://cpt.tcgcsv.com/N9z,2023-11-15T19:47:03.143,1,0.08,0.31,68.98,0.22,0.11,Normal,R,5,Instant,Each player sacrifices a multicolored permanent.,"<em>""Scores will die in the name of peace. That's what you call compromise?""<br>—Gideon Jura, to Aurelia</em>",,,
+67888,Renounce the Guilds,Renounce the Guilds,https://tcgplayer-cdn.tcgplayer.com/product/67888_200w.jpg,1,570,https://cpt.tcgcsv.com/N9z,2023-11-15T19:47:03.143,1,0.23,0.5,7.17,0.41,0.25,Foil,R,5,Instant,Each player sacrifices a multicolored permanent.,"<em>""Scores will die in the name of peace. That's what you call compromise?""<br>—Gideon Jura, to Aurelia</em>",,,
+67889,Sunspire Gatekeepers,Sunspire Gatekeepers,https://tcgplayer-cdn.tcgplayer.com/product/67889_200w.jpg,1,570,https://cpt.tcgcsv.com/P9z,2024-07-26T17:29:43.963,1,0.01,0.2,7.17,0.1,0.01,Normal,C,9,Creature — Human Soldier,"When Sunspire Gatekeepers enter the battlefield, if you control two or more Gates, put a 2/2 white Knight creature token with vigilance onto the battlefield.","<em>""You will pass with respect, or you will not pass at all.""</em>",2,4,
+67889,Sunspire Gatekeepers,Sunspire Gatekeepers,https://tcgplayer-cdn.tcgplayer.com/product/67889_200w.jpg,1,570,https://cpt.tcgcsv.com/P9z,2024-07-26T17:29:43.963,1,0.05,0.37,1.79,0.5,,Foil,C,9,Creature — Human Soldier,"When Sunspire Gatekeepers enter the battlefield, if you control two or more Gates, put a 2/2 white Knight creature token with vigilance onto the battlefield.","<em>""You will pass with respect, or you will not pass at all.""</em>",2,4,
+67890,Opal Lake Gatekeepers,Opal Lake Gatekeepers,https://tcgplayer-cdn.tcgplayer.com/product/67890_200w.jpg,1,570,https://cpt.tcgcsv.com/Q9z,2024-07-26T17:29:44.057,1,0.01,0.21,7.17,0.19,0.01,Normal,C,16,Creature — Vedalken Soldier,"When Opal Lake Gatekeepers enters the battlefield, if you control two or more Gates, you may draw a card.","<em>Sentries guard Ravnica's landmarks and outlying districts, unaware of these places' import to the maze.</em>",2,4,
+67890,Opal Lake Gatekeepers,Opal Lake Gatekeepers,https://tcgplayer-cdn.tcgplayer.com/product/67890_200w.jpg,1,570,https://cpt.tcgcsv.com/Q9z,2024-07-26T17:29:44.057,1,0.04,0.35,1.89,0.3,,Foil,C,16,Creature — Vedalken Soldier,"When Opal Lake Gatekeepers enters the battlefield, if you control two or more Gates, you may draw a card.","<em>Sentries guard Ravnica's landmarks and outlying districts, unaware of these places' import to the maze.</em>",2,4,
+67891,Ubul Sar Gatekeepers,Ubul Sar Gatekeepers,https://tcgplayer-cdn.tcgplayer.com/product/67891_200w.jpg,1,570,https://cpt.tcgcsv.com/R9z,2024-07-26T17:29:44.15,1,0.01,0.2,7.17,0.15,0.01,Normal,C,30,Creature — Zombie Soldier,"Whenever Ubul Sar Gatekeepers enters the battlefield, if you control two or more Gates, target creature an opponent controls gets -2/-2 until end of turn.","<em>There are many gates into the undercity, but few ways out.</em>",2,4,
+67891,Ubul Sar Gatekeepers,Ubul Sar Gatekeepers,https://tcgplayer-cdn.tcgplayer.com/product/67891_200w.jpg,1,570,https://cpt.tcgcsv.com/R9z,2024-07-26T17:29:44.15,1,0.07,0.4,1.73,0.43,0.07,Foil,C,30,Creature — Zombie Soldier,"Whenever Ubul Sar Gatekeepers enters the battlefield, if you control two or more Gates, target creature an opponent controls gets -2/-2 until end of turn.","<em>There are many gates into the undercity, but few ways out.</em>",2,4,
+67892,Smelt-Ward Gatekeepers,Smelt Ward Gatekeepers,https://tcgplayer-cdn.tcgplayer.com/product/67892_200w.jpg,1,570,https://cpt.tcgcsv.com/S9z,2024-07-26T17:29:44.197,1,0.01,0.2,7.17,0.12,0.02,Normal,C,39,Creature — Human Warrior,"When Smelt-Ward Gatekeepers enters the battlefield, if you control two or more Gates, gain control of target creature an opponent controls until end of turn. Untap that creature. It gains haste until end of turn.",,2,4,
+67892,Smelt-Ward Gatekeepers,Smelt Ward Gatekeepers,https://tcgplayer-cdn.tcgplayer.com/product/67892_200w.jpg,1,570,https://cpt.tcgcsv.com/S9z,2024-07-26T17:29:44.197,1,0.1,0.4,1.68,0.33,,Foil,C,39,Creature — Human Warrior,"When Smelt-Ward Gatekeepers enters the battlefield, if you control two or more Gates, gain control of target creature an opponent controls until end of turn. Untap that creature. It gains haste until end of turn.",,2,4,
+67893,Saruli Gatekeepers,Saruli Gatekeepers,https://tcgplayer-cdn.tcgplayer.com/product/67893_200w.jpg,1,570,https://cpt.tcgcsv.com/T9z,2024-07-26T17:29:44.25,1,0.01,0.21,99.99,0.21,,Normal,C,48,Creature — Elf Warrior,"When Saruli Gatekeepers enters the battlefield, if you control two or more Gates, you gain 7 life.","<em>In Ravnica's wilder districts, nature still stirs, and its protectors still mind their posts.</em>",2,4,
+67893,Saruli Gatekeepers,Saruli Gatekeepers,https://tcgplayer-cdn.tcgplayer.com/product/67893_200w.jpg,1,570,https://cpt.tcgcsv.com/T9z,2024-07-26T17:29:44.25,1,0.05,0.4,4.95,0.28,,Foil,C,48,Creature — Elf Warrior,"When Saruli Gatekeepers enters the battlefield, if you control two or more Gates, you gain 7 life.","<em>In Ravnica's wilder districts, nature still stirs, and its protectors still mind their posts.</em>",2,4,
+67894,"Exava, Rakdos Blood Witch",Exava Rakdos Blood Witch,https://tcgplayer-cdn.tcgplayer.com/product/67894_200w.jpg,1,570,https://cpt.tcgcsv.com/V9z,2023-11-15T18:15:21.057,1,0.05,0.49,5.0,0.58,,Normal,R,69,Legendary Creature — Human Cleric,"First strike, haste
+<br>
+Unleash <em>(You may have this creature enter the battlefield with a +1/+1 counter on it. It can't block as long as it has a +1/+1 counter on it.)</em>
+<br>
+Each other creature you control with a +1/+1 counter on it has haste.",,3,3,
+67894,"Exava, Rakdos Blood Witch",Exava Rakdos Blood Witch,https://tcgplayer-cdn.tcgplayer.com/product/67894_200w.jpg,1,570,https://cpt.tcgcsv.com/V9z,2023-11-15T18:15:21.057,1,0.25,0.56,2.99,0.56,,Foil,R,69,Legendary Creature — Human Cleric,"First strike, haste
+<br>
+Unleash <em>(You may have this creature enter the battlefield with a +1/+1 counter on it. It can't block as long as it has a +1/+1 counter on it.)</em>
+<br>
+Each other creature you control with a +1/+1 counter on it has haste.",,3,3,
+67895,"Teysa, Envoy of Ghosts",Teysa Envoy of Ghosts,https://tcgplayer-cdn.tcgplayer.com/product/67895_200w.jpg,1,570,https://cpt.tcgcsv.com/W9z,2026-02-16T15:01:17.11,1,0.25,0.65,7.63,0.62,,Normal,R,108,Legendary Creature — Human Advisor,"Vigilance, protection from creatures
+<br>
+Whenever a creature deals damage to you, destroy that creature. Put a 1/1 white and black Spirit token with flying onto the battlefield.",,4,4,
+67895,"Teysa, Envoy of Ghosts",Teysa Envoy of Ghosts,https://tcgplayer-cdn.tcgplayer.com/product/67895_200w.jpg,1,570,https://cpt.tcgcsv.com/W9z,2026-02-16T15:01:17.11,1,0.4,1.74,9.59,2.05,,Foil,R,108,Legendary Creature — Human Advisor,"Vigilance, protection from creatures
+<br>
+Whenever a creature deals damage to you, destroy that creature. Put a 1/1 white and black Spirit token with flying onto the battlefield.",,4,4,
+67896,Blood Scrivener,Blood Scrivener,https://tcgplayer-cdn.tcgplayer.com/product/67896_200w.jpg,1,570,https://cpt.tcgcsv.com/X9z,2024-01-31T10:55:55.217,1,0.01,0.36,7.29,0.33,0.25,Normal,R,22,Creature — Zombie Wizard,"If you would draw a card while you have no cards in hand, instead draw two cards and lose 1 life.",<em>Make sure you bleed the fine print.</em>,2,1,
+67896,Blood Scrivener,Blood Scrivener,https://tcgplayer-cdn.tcgplayer.com/product/67896_200w.jpg,1,570,https://cpt.tcgcsv.com/X9z,2024-01-31T10:55:55.217,1,0.35,0.67,9.62,0.55,0.5,Foil,R,22,Creature — Zombie Wizard,"If you would draw a card while you have no cards in hand, instead draw two cards and lose 1 life.",<em>Make sure you bleed the fine print.</em>,2,1,
+67897,Lavinia of the Tenth,Lavinia of the Tenth,https://tcgplayer-cdn.tcgplayer.com/product/67897_200w.jpg,1,570,https://cpt.tcgcsv.com/Z9z,2026-03-12T16:47:01.457,1,0.05,0.37,9.62,0.27,0.25,Normal,R,80,Legendary Creature — Human Soldier,"Protection from red
+<br>
+When Lavinia of the Tenth enters the battlefield, detain each nonland permanent your opponents control with converted mana cost 4 or less. <em>(Until your next turn, those permanents can't attack or block and their activated abilities can't be activated.)</em>",,4,4,
+67897,Lavinia of the Tenth,Lavinia of the Tenth,https://tcgplayer-cdn.tcgplayer.com/product/67897_200w.jpg,1,570,https://cpt.tcgcsv.com/Z9z,2026-03-12T16:47:01.457,1,0.23,0.48,15.0,0.41,0.25,Foil,R,80,Legendary Creature — Human Soldier,"Protection from red
+<br>
+When Lavinia of the Tenth enters the battlefield, detain each nonland permanent your opponents control with converted mana cost 4 or less. <em>(Until your next turn, those permanents can't attack or block and their activated abilities can't be activated.)</em>",,4,4,
+67898,Sire of Insanity,Sire of Insanity,https://tcgplayer-cdn.tcgplayer.com/product/67898_200w.jpg,1,570,https://cpt.tcgcsv.com/-9z,2024-07-26T17:29:44.3,1,0.25,0.55,50.0,0.46,,Normal,R,104,Creature — Demon,"At the beginning of each end step, each player discards his or her hand.","<em>Its victims become mindless lunatics. Conveniently, that's the first step in joining the Cult of Rakdos.</em>",6,4,
+67898,Sire of Insanity,Sire of Insanity,https://tcgplayer-cdn.tcgplayer.com/product/67898_200w.jpg,1,570,https://cpt.tcgcsv.com/-9z,2024-07-26T17:29:44.3,1,3.08,4.57,45.0,4.39,,Foil,R,104,Creature — Demon,"At the beginning of each end step, each player discards his or her hand.","<em>Its victims become mindless lunatics. Conveniently, that's the first step in joining the Cult of Rakdos.</em>",6,4,
+67899,Trostani's Summoner,Trostanis Summoner,https://tcgplayer-cdn.tcgplayer.com/product/67899_200w.jpg,1,570,https://cpt.tcgcsv.com/_9z,2026-02-17T15:15:12.863,1,0.01,0.25,3.0,0.19,,Normal,U,110,Creature — Elf Shaman,"When Trostani's Summoner enters the battlefield, put a 2/2 white Knight creature token with vigilance, a 3/3 green Centaur creature token, and a 4/4 green Rhino creature token with trample onto the battlefield.",,1,1,
+67899,Trostani's Summoner,Trostanis Summoner,https://tcgplayer-cdn.tcgplayer.com/product/67899_200w.jpg,1,570,https://cpt.tcgcsv.com/_9z,2026-02-17T15:15:12.863,1,0.24,0.5,4.5,0.41,,Foil,U,110,Creature — Elf Shaman,"When Trostani's Summoner enters the battlefield, put a 2/2 white Knight creature token with vigilance, a 3/3 green Centaur creature token, and a 4/4 green Rhino creature token with trample onto the battlefield.",,1,1,
+67900,"Varolz, the Scar-Striped",Varolz the Scar Striped,https://tcgplayer-cdn.tcgplayer.com/product/67900_200w.jpg,1,570,https://cpt.tcgcsv.com/0bz,2026-01-02T20:50:03.44,1,0.05,0.5,7.6,0.46,0.47,Normal,R,112,Legendary Creature — Troll Warrior,"Each creature card in your graveyard has scavenge. The scavenge cost is equal to its mana cost. <em>(Exile a creature card from your graveyard and pay its mana cost: Put a number of +1/+1 counters equal to that card's power on target creature. Scavenge only as a sorcery.)</em>
+<br>
+Sacrifice another creature: Regenerate Varolz, the Scar-Striped.",,2,2,
+67900,"Varolz, the Scar-Striped",Varolz the Scar Striped,https://tcgplayer-cdn.tcgplayer.com/product/67900_200w.jpg,1,570,https://cpt.tcgcsv.com/0bz,2026-01-02T20:50:03.44,1,2.46,5.69,33.0,5.99,,Foil,R,112,Legendary Creature — Troll Warrior,"Each creature card in your graveyard has scavenge. The scavenge cost is equal to its mana cost. <em>(Exile a creature card from your graveyard and pay its mana cost: Put a number of +1/+1 counters equal to that card's power on target creature. Scavenge only as a sorcery.)</em>
+<br>
+Sacrifice another creature: Regenerate Varolz, the Scar-Striped.",,2,2,
+67901,Zhur-Taa Ancient,Zhur Taa Ancient,https://tcgplayer-cdn.tcgplayer.com/product/67901_200w.jpg,1,570,https://cpt.tcgcsv.com/2bz,2023-11-15T20:41:53.263,1,0.25,0.49,50.0,0.4,,Normal,R,119,Creature — Beast,"Whenever a player taps a land for mana, that player adds one mana to his or her mana pool of any type that land produced.",<em>Many Ravnicans think of nature as orderly groves and elf-tended rot farms. They haven't seen the Gruul wilds.</em>,7,5,
+67901,Zhur-Taa Ancient,Zhur Taa Ancient,https://tcgplayer-cdn.tcgplayer.com/product/67901_200w.jpg,1,570,https://cpt.tcgcsv.com/2bz,2023-11-15T20:41:53.263,1,0.84,1.2,5.49,1.13,,Foil,R,119,Creature — Beast,"Whenever a player taps a land for mana, that player adds one mana to his or her mana pool of any type that land produced.",<em>Many Ravnicans think of nature as orderly groves and elf-tended rot farms. They haven't seen the Gruul wilds.</em>,7,5,
+67902,Armed // Dangerous,Armed Dangerous,https://tcgplayer-cdn.tcgplayer.com/product/67902_200w.jpg,1,570,https://cpt.tcgcsv.com/3bz,2026-03-25T19:22:58.507,1,0.01,0.25,99.99,0.21,,Normal,U,122,Sorcery,"<strong>Armed</strong>
+<br>
+Target creature gets +1/+1 and gains double strike until end of turn.
+<br>/<br>
+<strong>Dangerous</strong>
+<br>
+All creatures able to block target creature this turn do so.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67902,Armed // Dangerous,Armed Dangerous,https://tcgplayer-cdn.tcgplayer.com/product/67902_200w.jpg,1,570,https://cpt.tcgcsv.com/3bz,2026-03-25T19:22:58.507,1,0.25,0.6,1.99,0.56,,Foil,U,122,Sorcery,"<strong>Armed</strong>
+<br>
+Target creature gets +1/+1 and gains double strike until end of turn.
+<br>/<br>
+<strong>Dangerous</strong>
+<br>
+All creatures able to block target creature this turn do so.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67903,Breaking // Entering,Breaking Entering,https://tcgplayer-cdn.tcgplayer.com/product/67903_200w.jpg,1,570,https://cpt.tcgcsv.com/5bz,2023-11-15T17:34:36.033,1,0.1,0.37,25.32,0.32,0.14,Normal,R,124,Sorcery,"<strong>Breaking</strong>
+<br>
+Target player puts the top eight cards of his or her library into his or her graveyard.
+<br>/<br>
+<strong>Entering</strong>
+<br>
+Put a creature card from a graveyard onto the battlefield under your control. It gains haste until end of turn.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67903,Breaking // Entering,Breaking Entering,https://tcgplayer-cdn.tcgplayer.com/product/67903_200w.jpg,1,570,https://cpt.tcgcsv.com/5bz,2023-11-15T17:34:36.033,1,0.1,0.45,5.0,0.18,,Foil,R,124,Sorcery,"<strong>Breaking</strong>
+<br>
+Target player puts the top eight cards of his or her library into his or her graveyard.
+<br>/<br>
+<strong>Entering</strong>
+<br>
+Put a creature card from a graveyard onto the battlefield under your control. It gains haste until end of turn.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67904,Turn // Burn,Turn Burn,https://tcgplayer-cdn.tcgplayer.com/product/67904_200w.jpg,1,570,https://cpt.tcgcsv.com/6bz,2024-07-26T17:29:44.39,1,0.01,0.25,3.0,0.15,0.02,Normal,U,134,Instant,"<strong>Turn</strong>
+<br>
+Target creature loses all abilities and becomes a 0/1 red Weird until end of turn.
+<br>/<br>
+<strong>Burn</strong>
+<br>
+Burn deals 2 damage to target creature or player.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67904,Turn // Burn,Turn Burn,https://tcgplayer-cdn.tcgplayer.com/product/67904_200w.jpg,1,570,https://cpt.tcgcsv.com/6bz,2024-07-26T17:29:44.39,1,0.23,0.5,4.5,0.41,,Foil,U,134,Instant,"<strong>Turn</strong>
+<br>
+Target creature loses all abilities and becomes a 0/1 red Weird until end of turn.
+<br>/<br>
+<strong>Burn</strong>
+<br>
+Burn deals 2 damage to target creature or player.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67905,Renegade Krasis,Renegade Krasis,https://tcgplayer-cdn.tcgplayer.com/product/67905_200w.jpg,1,570,https://cpt.tcgcsv.com/7bz,2023-11-15T19:46:39.553,1,0.15,0.44,50.0,0.42,,Normal,R,47,Creature — Beast Mutant,"Evolve <em>(Whenever a creature enters the battlefield under your control, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)</em>
+<br>
+Whenever Renegade Krasis evolves, put a +1/+1 counter on each other creature you control with a +1/+1 counter on it.",,3,2,
+67905,Renegade Krasis,Renegade Krasis,https://tcgplayer-cdn.tcgplayer.com/product/67905_200w.jpg,1,570,https://cpt.tcgcsv.com/7bz,2023-11-15T19:46:39.553,1,0.19,1.17,10.69,1.26,2.73,Foil,R,47,Creature — Beast Mutant,"Evolve <em>(Whenever a creature enters the battlefield under your control, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)</em>
+<br>
+Whenever Renegade Krasis evolves, put a +1/+1 counter on each other creature you control with a +1/+1 counter on it.",,3,2,
+67906,Bred for the Hunt,Bred for the Hunt,https://tcgplayer-cdn.tcgplayer.com/product/67906_200w.jpg,1,570,https://cpt.tcgcsv.com/8bz,2023-11-15T17:35:18.603,1,0.05,0.25,6.69,0.16,,Normal,U,59,Enchantment,"Whenever a creature you control with a +1/+1 counter on it deals combat damage to a player, you may draw a card.",<em>Some see the world as a place of infinite wonder and knowledge. Some see it as an infinite dinner plate.</em>,,,
+67906,Bred for the Hunt,Bred for the Hunt,https://tcgplayer-cdn.tcgplayer.com/product/67906_200w.jpg,1,570,https://cpt.tcgcsv.com/8bz,2023-11-15T17:35:18.603,1,0.53,1.28,6.34,1.31,,Foil,U,59,Enchantment,"Whenever a creature you control with a +1/+1 counter on it deals combat damage to a player, you may draw a card.",<em>Some see the world as a place of infinite wonder and knowledge. Some see it as an infinite dinner plate.</em>,,,
+67907,Council of the Absolute,Council of the Absolute,https://tcgplayer-cdn.tcgplayer.com/product/67907_200w.jpg,1,570,https://cpt.tcgcsv.com/9bz,2023-11-15T17:45:03.283,1,0.09,0.48,50.0,0.3,0.18,Normal,M,62,Creature — Human Advisor,"As Council of the Absolute enters the battlefield, name a card other than a creature or land card.
+<br>
+Your opponents can't cast cards with the chosen name.
+<br>
+Spells with the chosen name you cast cost 2 less to cast.",,2,4,
+67907,Council of the Absolute,Council of the Absolute,https://tcgplayer-cdn.tcgplayer.com/product/67907_200w.jpg,1,570,https://cpt.tcgcsv.com/9bz,2023-11-15T17:45:03.283,1,0.48,1.25,10.59,1.25,,Foil,M,62,Creature — Human Advisor,"As Council of the Absolute enters the battlefield, name a card other than a creature or land card.
+<br>
+Your opponents can't cast cards with the chosen name.
+<br>
+Spells with the chosen name you cast cost 2 less to cast.",,2,4,
+67908,"Mirko Vosk, Mind Drinker",Mirko Vosk Mind Drinker,https://tcgplayer-cdn.tcgplayer.com/product/67908_200w.jpg,1,570,https://cpt.tcgcsv.com/bbz,2023-11-15T19:12:02.933,1,0.25,0.5,50.0,0.43,,Normal,R,85,Legendary Creature — Vampire,"Flying
+<br>
+Whenever Mirko Vosk, Mind Drinker deals combat damage to a player, that player reveals cards from the top of his or her library until he or she reveals four land cards, then puts those cards into his or her graveyard.",,2,4,
+67908,"Mirko Vosk, Mind Drinker",Mirko Vosk Mind Drinker,https://tcgplayer-cdn.tcgplayer.com/product/67908_200w.jpg,1,570,https://cpt.tcgcsv.com/bbz,2023-11-15T19:12:02.933,1,1.74,4.21,15.34,7.19,,Foil,R,85,Legendary Creature — Vampire,"Flying
+<br>
+Whenever Mirko Vosk, Mind Drinker deals combat damage to a player, that player reveals cards from the top of his or her library until he or she reveals four land cards, then puts those cards into his or her graveyard.",,2,4,
+67909,Obzedat's Aid,Obzedats Aid,https://tcgplayer-cdn.tcgplayer.com/product/67909_200w.jpg,1,570,https://cpt.tcgcsv.com/cbz,2023-11-15T19:19:17.86,1,0.06,0.32,20.0,0.29,0.21,Normal,R,89,Sorcery,Return target permanent card from your graveyard to the battlefield.,"<em>""The Obzedat have revived you with purpose. Don't squnader their blessing.""<br>—Teysa Karlov, Grand Envoy of Orzhov</em>",,,
+67909,Obzedat's Aid,Obzedats Aid,https://tcgplayer-cdn.tcgplayer.com/product/67909_200w.jpg,1,570,https://cpt.tcgcsv.com/cbz,2023-11-15T19:19:17.86,1,0.32,0.75,20.0,0.47,0.5,Foil,R,89,Sorcery,Return target permanent card from your graveyard to the battlefield.,"<em>""The Obzedat have revived you with purpose. Don't squnader their blessing.""<br>—Teysa Karlov, Grand Envoy of Orzhov</em>",,,
+67910,Putrefy,Putrefy,https://tcgplayer-cdn.tcgplayer.com/product/67910_200w.jpg,1,570,https://cpt.tcgcsv.com/dbz,2023-11-15T19:33:58.623,1,0.05,0.25,50.0,0.2,,Normal,U,93,Instant,Destroy target artifact or creature. It can't be regenerated.,"<em>""We are all decaying, always in a state of near-death. One moment without breath and we begin to break down.""<br>—Cevraya, Golgari shaman</em>",,,
+67910,Putrefy,Putrefy,https://tcgplayer-cdn.tcgplayer.com/product/67910_200w.jpg,1,570,https://cpt.tcgcsv.com/dbz,2023-11-15T19:33:58.623,1,0.41,1.0,5.0,1.07,,Foil,U,93,Instant,Destroy target artifact or creature. It can't be regenerated.,"<em>""We are all decaying, always in a state of near-death. One moment without breath and we begin to break down.""<br>—Cevraya, Golgari shaman</em>",,,
+67911,Rot Farm Skeleton,Rot Farm Skeleton,https://tcgplayer-cdn.tcgplayer.com/product/67911_200w.jpg,1,570,https://cpt.tcgcsv.com/fbz,2026-02-16T14:59:25.167,1,0.01,0.25,7.3,0.19,0.09,Normal,U,98,Creature — Plant Skeleton,"Rot Farm Skeleton can't block.
+<br>
+2BG, Put the top four cards of your library into your graveyard: Return Rot Farm Skeleton from your graveyard to the battlefield. Activate this ability only any time you could cast a sorcery.",,4,1,
+67911,Rot Farm Skeleton,Rot Farm Skeleton,https://tcgplayer-cdn.tcgplayer.com/product/67911_200w.jpg,1,570,https://cpt.tcgcsv.com/fbz,2026-02-16T14:59:25.167,1,0.2,0.5,7.3,0.42,0.43,Foil,U,98,Creature — Plant Skeleton,"Rot Farm Skeleton can't block.
+<br>
+2BG, Put the top four cards of your library into your graveyard: Return Rot Farm Skeleton from your graveyard to the battlefield. Activate this ability only any time you could cast a sorcery.",,4,1,
+67912,Showstopper,Showstopper,https://tcgplayer-cdn.tcgplayer.com/product/67912_200w.jpg,1,570,https://cpt.tcgcsv.com/gbz,2026-02-12T15:13:34.103,1,0.01,0.25,7.17,0.16,0.02,Normal,U,102,Instant,"Until end of turn, creatures you control gain ""When this creature dies, it deals 2 damage to target creature an opponent controls.""","<em>The audience quickly realized a few things: it wasn't a magic trick, there wasn't candy in there, and they'd need new clothes.</em>",,,
+67912,Showstopper,Showstopper,https://tcgplayer-cdn.tcgplayer.com/product/67912_200w.jpg,1,570,https://cpt.tcgcsv.com/gbz,2026-02-12T15:13:34.103,1,0.1,0.45,1.91,0.41,,Foil,U,102,Instant,"Until end of turn, creatures you control gain ""When this creature dies, it deals 2 damage to target creature an opponent controls.""","<em>The audience quickly realized a few things: it wasn't a magic trick, there wasn't candy in there, and they'd need new clothes.</em>",,,
+67913,Voice of Resurgence,Voice of Resurgence,https://tcgplayer-cdn.tcgplayer.com/product/67913_200w.jpg,1,570,https://cpt.tcgcsv.com/hbz,2026-05-11T13:37:13.943,1,0.75,1.54,30.92,1.51,1.89,Normal,M,114,Creature — Elemental,"Whenever an opponent casts a spell during your turn or when Voice of Resurgence dies, put a green and white Elemental creature token onto the battlefield with ""This creature's power and toughness are each equal to the number of creatures you control.""",,2,2,
+67913,Voice of Resurgence,Voice of Resurgence,https://tcgplayer-cdn.tcgplayer.com/product/67913_200w.jpg,1,570,https://cpt.tcgcsv.com/hbz,2026-05-11T13:37:13.943,1,14.24,20.05,170.25,19.08,14.24,Foil,M,114,Creature — Elemental,"Whenever an opponent casts a spell during your turn or when Voice of Resurgence dies, put a green and white Elemental creature token onto the battlefield with ""This creature's power and toughness are each equal to the number of creatures you control.""",,2,2,
+67914,Far // Away,Far Away,https://tcgplayer-cdn.tcgplayer.com/product/67914_200w.jpg,1,570,https://cpt.tcgcsv.com/jbz,2025-11-28T12:28:40.043,1,0.04,0.25,7.17,0.18,0.1,Normal,U,127,Instant,"<strong>Far</strong>
+<br>
+Return target creature to its owner's hand.
+<br>/<br>
+<strong>Away</strong>
+<br>
+Target player sacrifices a creature.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67914,Far // Away,Far Away,https://tcgplayer-cdn.tcgplayer.com/product/67914_200w.jpg,1,570,https://cpt.tcgcsv.com/jbz,2025-11-28T12:28:40.043,1,0.26,0.5,3.22,0.33,,Foil,U,127,Instant,"<strong>Far</strong>
+<br>
+Return target creature to its owner's hand.
+<br>/<br>
+<strong>Away</strong>
+<br>
+Target player sacrifices a creature.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67915,Possibility Storm,Possibility Storm,https://tcgplayer-cdn.tcgplayer.com/product/67915_200w.jpg,1,570,https://cpt.tcgcsv.com/kbz,2026-09-09T14:58:58.55,1,0.66,1.49,89.99,1.08,1.04,Normal,R,34,Enchantment,"Whenever a player casts a spell from his or her hand, that player exiles it, then exiles cards from the top of his or her library until he or she exiles a card that shares a card type with it. That player may cast that card without paying its mana cost. Then he or she puts all cards exiled with Possibility Storm on the bottom of his or her library in a random order.",,,,
+67915,Possibility Storm,Possibility Storm,https://tcgplayer-cdn.tcgplayer.com/product/67915_200w.jpg,1,570,https://cpt.tcgcsv.com/kbz,2026-09-09T14:58:58.55,1,5.74,10.67,39.76,10.91,,Foil,R,34,Enchantment,"Whenever a player casts a spell from his or her hand, that player exiles it, then exiles cards from the top of his or her library until he or she exiles a card that shares a card type with it. That player may cast that card without paying its mana cost. Then he or she puts all cards exiled with Possibility Storm on the bottom of his or her library in a random order.",,,,
+67916,Goblin Test Pilot,Goblin Test Pilot,https://tcgplayer-cdn.tcgplayer.com/product/67916_200w.jpg,1,570,https://cpt.tcgcsv.com/lbz,2023-11-15T18:31:17.803,1,0.01,0.24,20.0,0.05,,Normal,U,74,Creature — Goblin Wizard,"Flying
+<br>
+T: Goblin Test Pilot deals 2 damage to target creature or player chosen at random.","<em>""All pilots and prototypes destroyed. Extensive collateral damage inflicted. Conclusion: flawless design.""</em><br>—Manual of Melek",0,2,
+67916,Goblin Test Pilot,Goblin Test Pilot,https://tcgplayer-cdn.tcgplayer.com/product/67916_200w.jpg,1,570,https://cpt.tcgcsv.com/lbz,2023-11-15T18:31:17.803,1,0.22,0.4,1.79,0.24,,Foil,U,74,Creature — Goblin Wizard,"Flying
+<br>
+T: Goblin Test Pilot deals 2 damage to target creature or player chosen at random.","<em>""All pilots and prototypes destroyed. Extensive collateral damage inflicted. Conclusion: flawless design.""</em><br>—Manual of Melek",0,2,
+67917,Progenitor Mimic,Progenitor Mimic,https://tcgplayer-cdn.tcgplayer.com/product/67917_200w.jpg,1,570,https://cpt.tcgcsv.com/mbz,2024-04-18T13:27:23.837,1,0.67,1.29,9.81,1.13,,Normal,M,92,Creature — Shapeshifter,"You may have Progenitor Mimic enter the battlefield as a copy of any creature on the battlefield except it gains “At the beginning of your upkeep, if this creature isn’t a token, put a token onto the battlefield that’s a copy of this creature.”",,0,0,
+67917,Progenitor Mimic,Progenitor Mimic,https://tcgplayer-cdn.tcgplayer.com/product/67917_200w.jpg,1,570,https://cpt.tcgcsv.com/mbz,2024-04-18T13:27:23.837,1,17.21,49.93,85.39,22.82,48.61,Foil,M,92,Creature — Shapeshifter,"You may have Progenitor Mimic enter the battlefield as a copy of any creature on the battlefield except it gains “At the beginning of your upkeep, if this creature isn’t a token, put a token onto the battlefield that’s a copy of this creature.”",,0,0,
+67918,"Tajic, Blade of the Legion",Tajic Blade of the Legion,https://tcgplayer-cdn.tcgplayer.com/product/67918_200w.jpg,1,570,https://cpt.tcgcsv.com/nbz,2026-02-17T15:04:38.487,1,0.14,0.4,20.0,0.3,,Normal,R,107,Legendary Creature — Human Soldier,"Tajic, Blade of the Legion is indestructible.
+<br>
+<em>Battalion</em> — Whenever Tajic attacks and at least two other creatures attack, Tajic gets +5/+5 until end of turn.","<em>""I run the maze alone, but I fight with the full might of the Legion.""</em>",2,2,
+67918,"Tajic, Blade of the Legion",Tajic Blade of the Legion,https://tcgplayer-cdn.tcgplayer.com/product/67918_200w.jpg,1,570,https://cpt.tcgcsv.com/nbz,2026-02-17T15:04:38.487,1,1.31,2.41,20.0,2.33,,Foil,R,107,Legendary Creature — Human Soldier,"Tajic, Blade of the Legion is indestructible.
+<br>
+<em>Battalion</em> — Whenever Tajic attacks and at least two other creatures attack, Tajic gets +5/+5 until end of turn.","<em>""I run the maze alone, but I fight with the full might of the Legion.""</em>",2,2,
+67919,Flesh // Blood,Flesh Blood,https://tcgplayer-cdn.tcgplayer.com/product/67919_200w.jpg,1,570,https://cpt.tcgcsv.com/pbz,2026-02-16T14:56:20.353,1,0.09,0.35,7.3,0.31,0.24,Normal,R,128,Sorcery,"<strong>Flesh</strong>
+<br>
+Exile target creature card from a graveyard. Put X +1/+1 counters on target creature, where X is the power of the card you exiled.
+<br>/<br>
+<strong>Blood</strong>
+<br>
+Target creature you control deals damage equal to its power to target creature or player.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67919,Flesh // Blood,Flesh Blood,https://tcgplayer-cdn.tcgplayer.com/product/67919_200w.jpg,1,570,https://cpt.tcgcsv.com/pbz,2026-02-16T14:56:20.353,1,0.22,0.5,84.0,0.41,,Foil,R,128,Sorcery,"<strong>Flesh</strong>
+<br>
+Exile target creature card from a graveyard. Put X +1/+1 counters on target creature, where X is the power of the card you exiled.
+<br>/<br>
+<strong>Blood</strong>
+<br>
+Target creature you control deals damage equal to its power to target creature or player.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67920,Give // Take,Give Take,https://tcgplayer-cdn.tcgplayer.com/product/67920_200w.jpg,1,570,https://cpt.tcgcsv.com/qbz,2026-02-16T14:57:38.657,1,0.04,0.25,3.0,0.25,,Normal,U,129,Sorcery,"<strong>Give</strong>
+<br>
+Put three +1/+1 counters on target creature.
+<br>/<br>
+<strong>Take</strong>
+<br>
+Remove all +1/+1 counters from target creature you control. Draw that many cards.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67920,Give // Take,Give Take,https://tcgplayer-cdn.tcgplayer.com/product/67920_200w.jpg,1,570,https://cpt.tcgcsv.com/qbz,2026-02-16T14:57:38.657,1,0.27,0.65,4.0,0.68,,Foil,U,129,Sorcery,"<strong>Give</strong>
+<br>
+Put three +1/+1 counters on target creature.
+<br>/<br>
+<strong>Take</strong>
+<br>
+Remove all +1/+1 counters from target creature you control. Draw that many cards.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67921,Azorius Cluestone,Azorius Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67921_200w.jpg,1,570,https://cpt.tcgcsv.com/rbz,2025-10-31T18:09:48.517,1,0.02,0.25,20.0,0.13,,Normal,C,136,Artifact,"T: Add W or U to your mana pool.
+<br>
+WU, T, Sacrifice Azorius Cluestone: Draw a card.","<em>Its three sides represent the Sova, judges and arbitrators; the Jelenn, scribes and elocutors; and the Lyev, lawmages and enforcers.</em>",,,
+67921,Azorius Cluestone,Azorius Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67921_200w.jpg,1,570,https://cpt.tcgcsv.com/rbz,2025-10-31T18:09:48.517,1,0.01,0.46,4.99,0.44,,Foil,C,136,Artifact,"T: Add W or U to your mana pool.
+<br>
+WU, T, Sacrifice Azorius Cluestone: Draw a card.","<em>Its three sides represent the Sova, judges and arbitrators; the Jelenn, scribes and elocutors; and the Lyev, lawmages and enforcers.</em>",,,
+67922,Boros Cluestone,Boros Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67922_200w.jpg,1,570,https://cpt.tcgcsv.com/sbz,2025-10-31T18:09:48.647,1,0.02,0.24,20.0,0.17,,Normal,C,137,Artifact,"T: Add R or W to your mana pool.
+<br>
+RW, T, Sacrifice Boros Cluestone: Draw a card.","<em>""In case of fire, treachery, citywide riot, political upheaval, or worldwide societal collapse, break glass.""<br>—Cluestone inscription</em>",,,
+67922,Boros Cluestone,Boros Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67922_200w.jpg,1,570,https://cpt.tcgcsv.com/sbz,2025-10-31T18:09:48.647,1,0.2,0.49,4.99,0.5,,Foil,C,137,Artifact,"T: Add R or W to your mana pool.
+<br>
+RW, T, Sacrifice Boros Cluestone: Draw a card.","<em>""In case of fire, treachery, citywide riot, political upheaval, or worldwide societal collapse, break glass.""<br>—Cluestone inscription</em>",,,
+67923,Dimir Cluestone,Dimir Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67923_200w.jpg,1,570,https://cpt.tcgcsv.com/tbz,2025-10-31T18:09:48.83,1,0.03,0.25,7.3,0.16,,Normal,C,138,Artifact,"T: Add U or B to your mana pool.
+<br>
+UB, T, Sacrifice Dimir Cluestone: Draw a card.","<em>It waits in the chill of the undercity, holding nameless secrets for those who dare to touch it.</em>",,,
+67923,Dimir Cluestone,Dimir Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67923_200w.jpg,1,570,https://cpt.tcgcsv.com/tbz,2025-10-31T18:09:48.83,1,0.25,0.48,1.75,0.47,,Foil,C,138,Artifact,"T: Add U or B to your mana pool.
+<br>
+UB, T, Sacrifice Dimir Cluestone: Draw a card.","<em>It waits in the chill of the undercity, holding nameless secrets for those who dare to touch it.</em>",,,
+67924,Golgari Cluestone,Golgari Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67924_200w.jpg,1,570,https://cpt.tcgcsv.com/vbz,2024-08-25T13:33:39.113,1,0.01,0.25,7.17,0.27,0.03,Normal,C,139,Artifact,"T: Add B or G to your mana pool.
+<br>
+BG, T, Sacrifice Golgari Cluestone: Draw a card.","<em>Golgari mold collects whispers, intelligence that is later harvested by Jarad and his high chancellors.</em>",,,
+67924,Golgari Cluestone,Golgari Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67924_200w.jpg,1,570,https://cpt.tcgcsv.com/vbz,2024-08-25T13:33:39.113,1,0.01,0.35,1.99,0.29,,Foil,C,139,Artifact,"T: Add B or G to your mana pool.
+<br>
+BG, T, Sacrifice Golgari Cluestone: Draw a card.","<em>Golgari mold collects whispers, intelligence that is later harvested by Jarad and his high chancellors.</em>",,,
+67925,Gruul Cluestone,Gruul Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67925_200w.jpg,1,570,https://cpt.tcgcsv.com/wbz,2023-11-15T18:35:30.703,1,0.01,0.25,7.17,0.28,0.03,Normal,C,140,Artifact,"T: Add R or G to your mana pool.
+<br>
+RG, T, Sacrifice Gruul Cluestone: Draw a card.","<em>Forgotten under rocks and vines, Gruul symbols mark the sites of primitive rituals where shamans once chanted to the wild.</em>",,,
+67925,Gruul Cluestone,Gruul Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67925_200w.jpg,1,570,https://cpt.tcgcsv.com/wbz,2023-11-15T18:35:30.703,1,0.15,0.4,6.99,0.29,,Foil,C,140,Artifact,"T: Add R or G to your mana pool.
+<br>
+RG, T, Sacrifice Gruul Cluestone: Draw a card.","<em>Forgotten under rocks and vines, Gruul symbols mark the sites of primitive rituals where shamans once chanted to the wild.</em>",,,
+67926,Izzet Cluestone,Izzet Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67926_200w.jpg,1,570,https://cpt.tcgcsv.com/xbz,2025-10-31T18:09:48.58,1,0.01,0.25,7.5,0.21,,Normal,C,141,Artifact,"T: Add U or R to your mana pool.
+<br>
+UR, T, Sacrifice Izzet Cluestone: Draw a card.",<em>It holds within it an unsolvable riddle. A creative answer yields an invitation to the guild.</em>,,,
+67926,Izzet Cluestone,Izzet Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67926_200w.jpg,1,570,https://cpt.tcgcsv.com/xbz,2025-10-31T18:09:48.58,1,0.22,0.43,1.73,0.38,,Foil,C,141,Artifact,"T: Add U or R to your mana pool.
+<br>
+UR, T, Sacrifice Izzet Cluestone: Draw a card.",<em>It holds within it an unsolvable riddle. A creative answer yields an invitation to the guild.</em>,,,
+67927,Orzhov Cluestone,Orzhov Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67927_200w.jpg,1,570,https://cpt.tcgcsv.com/zbz,2025-10-31T18:09:48.77,1,0.01,0.25,20.0,0.21,0.04,Normal,C,142,Artifact,"T: Add W or B to your mana pool.
+<br>
+WB, T, Sacrifice Orzhov Cluestone: Draw a card.","<em>A symbol of power and wealth, the only commodities that matter to the Orzhov.</em>",,,
+67927,Orzhov Cluestone,Orzhov Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67927_200w.jpg,1,570,https://cpt.tcgcsv.com/zbz,2025-10-31T18:09:48.77,1,0.25,0.48,1.99,0.45,,Foil,C,142,Artifact,"T: Add W or B to your mana pool.
+<br>
+WB, T, Sacrifice Orzhov Cluestone: Draw a card.","<em>A symbol of power and wealth, the only commodities that matter to the Orzhov.</em>",,,
+67928,Rakdos Cluestone,Rakdos Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67928_200w.jpg,1,570,https://cpt.tcgcsv.com/Bbz,2025-10-31T18:09:48.91,1,0.04,0.25,2.08,0.22,,Normal,C,143,Artifact,"T: Add B or R to your mana pool.
+<br>
+BR, T, Sacrifice Rakdos Cluestone: Draw a card.","<em>""Burn. Bleed. Enjoy.""<br>—Cluestone inscription</em>",,,
+67928,Rakdos Cluestone,Rakdos Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67928_200w.jpg,1,570,https://cpt.tcgcsv.com/Bbz,2025-10-31T18:09:48.91,1,0.21,0.57,1.74,0.42,,Foil,C,143,Artifact,"T: Add B or R to your mana pool.
+<br>
+BR, T, Sacrifice Rakdos Cluestone: Draw a card.","<em>""Burn. Bleed. Enjoy.""<br>—Cluestone inscription</em>",,,
+67929,Selesnya Cluestone,Selesnya Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67929_200w.jpg,1,570,https://cpt.tcgcsv.com/Cbz,2024-07-26T17:29:45.213,1,0.01,0.25,7.2,0.3,0.01,Normal,C,144,Artifact,"T: Add G or W to your mana pool.
+<br>
+GW, T, Sacrifice Selesnya Cluestone: Draw a card.","<em>""Break it if you must. The loss of one relic is nothing next to the value of enriching us all.""<br>—Suniel the Woodwise</em>",,,
+67929,Selesnya Cluestone,Selesnya Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67929_200w.jpg,1,570,https://cpt.tcgcsv.com/Cbz,2024-07-26T17:29:45.213,1,0.1,0.42,7.3,0.37,,Foil,C,144,Artifact,"T: Add G or W to your mana pool.
+<br>
+GW, T, Sacrifice Selesnya Cluestone: Draw a card.","<em>""Break it if you must. The loss of one relic is nothing next to the value of enriching us all.""<br>—Suniel the Woodwise</em>",,,
+67930,Simic Cluestone,Simic Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67930_200w.jpg,1,570,https://cpt.tcgcsv.com/Dbz,2023-11-15T20:01:57.617,1,0.01,0.24,3.0,0.22,0.06,Normal,C,145,Artifact,"T: Add G or U to your mana pool.
+<br>
+GU, T, Sacrifice Simic Cluestone: Draw a card.","<em>Simic symbols are among the most intricate and fragile, yet few vandalize them for fear of the strange lifeforms that might be released.</em>",,,
+67930,Simic Cluestone,Simic Cluestone,https://tcgplayer-cdn.tcgplayer.com/product/67930_200w.jpg,1,570,https://cpt.tcgcsv.com/Dbz,2023-11-15T20:01:57.617,1,0.1,0.41,2.42,0.24,,Foil,C,145,Artifact,"T: Add G or U to your mana pool.
+<br>
+GU, T, Sacrifice Simic Cluestone: Draw a card.","<em>Simic symbols are among the most intricate and fragile, yet few vandalize them for fear of the strange lifeforms that might be released.</em>",,,
+67932,Legion's Initiative,Legions Initiative,https://tcgplayer-cdn.tcgplayer.com/product/67932_200w.jpg,1,570,https://cpt.tcgcsv.com/Gbz,2023-11-15T18:58:40.367,1,0.65,0.98,18.88,0.76,,Normal,M,81,Enchantment,"Red creatures you control get +1/+0.
+<br>
+White creatures you control get +0/+1.
+<br>
+RW, Exile Legion's Initiative: Exile all creatures you control. At the beginning of the next combat, return those cards to the battlefield under their owner's control and those creatures gain haste until end of turn.",,,,
+67932,Legion's Initiative,Legions Initiative,https://tcgplayer-cdn.tcgplayer.com/product/67932_200w.jpg,1,570,https://cpt.tcgcsv.com/Gbz,2023-11-15T18:58:40.367,1,2.5,9.22,96.95,4.15,6.23,Foil,M,81,Enchantment,"Red creatures you control get +1/+0.
+<br>
+White creatures you control get +0/+1.
+<br>
+RW, Exile Legion's Initiative: Exile all creatures you control. At the beginning of the next combat, return those cards to the battlefield under their owner's control and those creatures gain haste until end of turn.",,,,
+67933,Blood Baron of Vizkopa,Blood Baron of Vizkopa,https://tcgplayer-cdn.tcgplayer.com/product/67933_200w.jpg,1,570,https://cpt.tcgcsv.com/Hbz,2023-11-15T16:49:25.503,1,0.25,0.59,20.0,0.55,0.35,Normal,M,57,Creature — Vampire,"Lifelink, protection from white and from black
+<br>
+As long as you have 30 or more life and an opponent has 10 or less life, Blood Baron of Vizkopa gets +6/+6 and has flying.",,4,4,
+67933,Blood Baron of Vizkopa,Blood Baron of Vizkopa,https://tcgplayer-cdn.tcgplayer.com/product/67933_200w.jpg,1,570,https://cpt.tcgcsv.com/Hbz,2023-11-15T16:49:25.503,1,5.81,13.16,79.6,13.03,27.53,Foil,M,57,Creature — Vampire,"Lifelink, protection from white and from black
+<br>
+As long as you have 30 or more life and an opponent has 10 or less life, Blood Baron of Vizkopa gets +6/+6 and has flying.",,4,4,
+67934,Deadbridge Chant,Deadbridge Chant,https://tcgplayer-cdn.tcgplayer.com/product/67934_200w.jpg,1,570,https://cpt.tcgcsv.com/Jbz,2023-11-15T17:57:34.963,1,0.19,0.5,10.59,0.47,,Normal,M,63,Enchantment,"When Deadbridge Chant enters the battlefield, put the top ten cards of your library into your graveyard.
+<br>
+At the beginning of your upkeep, choose a card at random in your graveyard. If it's a creature card, put it onto the battlefield. Otherwise, put it into your hand.",,,,
+67934,Deadbridge Chant,Deadbridge Chant,https://tcgplayer-cdn.tcgplayer.com/product/67934_200w.jpg,1,570,https://cpt.tcgcsv.com/Jbz,2023-11-15T17:57:34.963,1,2.0,5.86,49.44,6.21,,Foil,M,63,Enchantment,"When Deadbridge Chant enters the battlefield, put the top ten cards of your library into your graveyard.
+<br>
+At the beginning of your upkeep, choose a card at random in your graveyard. If it's a creature card, put it onto the battlefield. Otherwise, put it into your hand.",,,,
+67935,Nivix Cyclops,Nivix Cyclops,https://tcgplayer-cdn.tcgplayer.com/product/67935_200w.jpg,1,570,https://cpt.tcgcsv.com/Kbz,2023-11-15T19:16:45.46,1,0.01,0.2,7.17,0.1,0.01,Normal,C,87,Creature — Cyclops,"Defender
+<br>
+Whenever you cast an instant or sorcery spell, Nivix Cyclops gets +3/+0 until end of turn and can attack this turn as though it didn't have defender.",,1,4,
+67935,Nivix Cyclops,Nivix Cyclops,https://tcgplayer-cdn.tcgplayer.com/product/67935_200w.jpg,1,570,https://cpt.tcgcsv.com/Kbz,2023-11-15T19:16:45.46,1,0.25,0.52,10.59,0.52,,Foil,C,87,Creature — Cyclops,"Defender
+<br>
+Whenever you cast an instant or sorcery spell, Nivix Cyclops gets +3/+0 until end of turn and can attack this turn as though it didn't have defender.",,1,4,
+67936,Savageborn Hydra,Savageborn Hydra,https://tcgplayer-cdn.tcgplayer.com/product/67936_200w.jpg,1,570,https://cpt.tcgcsv.com/Lbz,2023-11-15T19:56:10.583,1,0.25,0.54,10.59,0.52,,Normal,M,100,Creature — Hydra,"Double strike
+<br>
+Savageborn Hydra enters the battlefield with X +1/+1 counters on it.
+<br>
+1(R/G): Put a +1/+1 counter on Savageborn Hydra. Activate this ability only any time you could cast a sorcery.",,0,0,
+67936,Savageborn Hydra,Savageborn Hydra,https://tcgplayer-cdn.tcgplayer.com/product/67936_200w.jpg,1,570,https://cpt.tcgcsv.com/Lbz,2023-11-15T19:56:10.583,1,0.7,1.7,19.52,1.7,,Foil,M,100,Creature — Hydra,"Double strike
+<br>
+Savageborn Hydra enters the battlefield with X +1/+1 counters on it.
+<br>
+1(R/G): Put a +1/+1 counter on Savageborn Hydra. Activate this ability only any time you could cast a sorcery.",,0,0,
+67937,Warped Physique,Warped Physique,https://tcgplayer-cdn.tcgplayer.com/product/67937_200w.jpg,1,570,https://cpt.tcgcsv.com/Mbz,2023-11-15T20:36:32.6,1,0.01,0.25,7.17,0.07,0.01,Normal,U,117,Instant,"Target creature gets +X/-X until end of turn, where X is the number of cards in your hand.",<em>The Gruul seek unbounded strength. The Dimir deliver cruel irony.</em>,,,
+67937,Warped Physique,Warped Physique,https://tcgplayer-cdn.tcgplayer.com/product/67937_200w.jpg,1,570,https://cpt.tcgcsv.com/Mbz,2023-11-15T20:36:32.6,1,0.1,0.4,2.85,0.1,,Foil,U,117,Instant,"Target creature gets +X/-X until end of turn, where X is the number of cards in your hand.",<em>The Gruul seek unbounded strength. The Dimir deliver cruel irony.</em>,,,
+67938,Maze Sentinel,Maze Sentinel,https://tcgplayer-cdn.tcgplayer.com/product/67938_200w.jpg,1,570,https://cpt.tcgcsv.com/Nbz,2024-07-26T17:29:45.427,1,0.01,0.2,7.17,0.14,0.01,Normal,C,4,Creature — Elemental,"Vigilance
+<br>
+Multicolored creatures you control have vigilance.","<em>The route has been known for millennia, but only by those with no means to tell it.</em>",3,6,
+67938,Maze Sentinel,Maze Sentinel,https://tcgplayer-cdn.tcgplayer.com/product/67938_200w.jpg,1,570,https://cpt.tcgcsv.com/Nbz,2024-07-26T17:29:45.427,1,0.05,0.32,1.99,0.1,,Foil,C,4,Creature — Elemental,"Vigilance
+<br>
+Multicolored creatures you control have vigilance.","<em>The route has been known for millennia, but only by those with no means to tell it.</em>",3,6,
+67939,Maze Glider,Maze Glider,https://tcgplayer-cdn.tcgplayer.com/product/67939_200w.jpg,1,570,https://cpt.tcgcsv.com/Pbz,2024-07-26T17:29:45.503,1,0.01,0.2,2.51,0.04,,Normal,C,13,Creature — Elemental,"Flying
+<br>
+Multicolored creatures you control have flying.",<em>The pattern of the Implicit Maze extends in more than two dimensions.</em>,3,5,
+67939,Maze Glider,Maze Glider,https://tcgplayer-cdn.tcgplayer.com/product/67939_200w.jpg,1,570,https://cpt.tcgcsv.com/Pbz,2024-07-26T17:29:45.503,1,0.1,0.39,7.3,0.18,,Foil,C,13,Creature — Elemental,"Flying
+<br>
+Multicolored creatures you control have flying.",<em>The pattern of the Implicit Maze extends in more than two dimensions.</em>,3,5,
+67940,Uncovered Clues,Uncovered Clues,https://tcgplayer-cdn.tcgplayer.com/product/67940_200w.jpg,1,570,https://cpt.tcgcsv.com/Qbz,2024-07-26T17:29:45.583,1,0.01,0.2,2.99,0.07,,Normal,C,19,Sorcery,Look at the top four cards of your library. You may reveal up to two instant and/or sorcery cards from among them and put the revealed cards into your hand. Put the rest on the bottom of your library in any order.,"<em>The Implicit Maze winds through Ravnica, connecting arcane landmarks of all ten guilds.</em>",,,
+67940,Uncovered Clues,Uncovered Clues,https://tcgplayer-cdn.tcgplayer.com/product/67940_200w.jpg,1,570,https://cpt.tcgcsv.com/Qbz,2024-07-26T17:29:45.583,1,0.1,0.4,7.42,0.25,,Foil,C,19,Sorcery,Look at the top four cards of your library. You may reveal up to two instant and/or sorcery cards from among them and put the revealed cards into your hand. Put the rest on the bottom of your library in any order.,"<em>The Implicit Maze winds through Ravnica, connecting arcane landmarks of all ten guilds.</em>",,,
+67941,Maze Abomination,Maze Abomination,https://tcgplayer-cdn.tcgplayer.com/product/67941_200w.jpg,1,570,https://cpt.tcgcsv.com/Rbz,2023-11-15T19:01:53.837,1,0.01,0.21,7.17,0.08,0.01,Normal,C,26,Creature — Elemental,"Deathtouch <em>(Any amount of damage this deals to a creature is enough to destroy it.)</em>
+<br>
+Multicolored creatures you control have deathtouch.",,4,5,
+67941,Maze Abomination,Maze Abomination,https://tcgplayer-cdn.tcgplayer.com/product/67941_200w.jpg,1,570,https://cpt.tcgcsv.com/Rbz,2023-11-15T19:01:53.837,1,0.07,0.35,2.15,0.21,,Foil,C,26,Creature — Elemental,"Deathtouch <em>(Any amount of damage this deals to a creature is enough to destroy it.)</em>
+<br>
+Multicolored creatures you control have deathtouch.",,4,5,
+67942,Maze Rusher,Maze Rusher,https://tcgplayer-cdn.tcgplayer.com/product/67942_200w.jpg,1,570,https://cpt.tcgcsv.com/Sbz,2023-11-15T19:04:22.027,1,0.01,0.21,7.17,0.2,0.02,Normal,C,33,Creature — Elemental,"Haste
+<br>
+Multicolored creatures you control have haste.","<em>""The maze seems to fight us at every turn, resisting our efforts to solve it.""<br>—Niv-Mizzet</em>",6,3,
+67942,Maze Rusher,Maze Rusher,https://tcgplayer-cdn.tcgplayer.com/product/67942_200w.jpg,1,570,https://cpt.tcgcsv.com/Sbz,2023-11-15T19:04:22.027,1,0.09,0.35,1.89,0.13,,Foil,C,33,Creature — Elemental,"Haste
+<br>
+Multicolored creatures you control have haste.","<em>""The maze seems to fight us at every turn, resisting our efforts to solve it.""<br>—Niv-Mizzet</em>",6,3,
+67943,Maze Behemoth,Maze Behemoth,https://tcgplayer-cdn.tcgplayer.com/product/67943_200w.jpg,1,570,https://cpt.tcgcsv.com/Tbz,2023-11-15T19:02:52.793,1,0.01,0.2,2.51,0.06,,Normal,C,43,Creature — Elemental,"Trample
+<br>
+Multicolored creatures you control have trample.","<em>It returned to the leylines as quickly as it had appeared, leaving only broken bodies to mark its passage.</em>",5,4,
+67943,Maze Behemoth,Maze Behemoth,https://tcgplayer-cdn.tcgplayer.com/product/67943_200w.jpg,1,570,https://cpt.tcgcsv.com/Tbz,2023-11-15T19:02:52.793,1,0.07,0.35,2.85,0.26,,Foil,C,43,Creature — Elemental,"Trample
+<br>
+Multicolored creatures you control have trample.","<em>It returned to the leylines as quickly as it had appeared, leaving only broken bodies to mark its passage.</em>",5,4,
+67944,Notion Thief,Notion Thief,https://tcgplayer-cdn.tcgplayer.com/product/67944_200w.jpg,1,570,https://cpt.tcgcsv.com/Vbz,2025-10-15T03:56:23.573,1,1.25,1.78,9.97,1.62,,Normal,R,88,Creature — Human Rogue,"Flash
+<br>
+If an opponent would draw a card except the first one he or she draws in each of his or her draw steps, instead that player skips that draw and you draw a card.",,3,1,
+67944,Notion Thief,Notion Thief,https://tcgplayer-cdn.tcgplayer.com/product/67944_200w.jpg,1,570,https://cpt.tcgcsv.com/Vbz,2025-10-15T03:56:23.573,1,5.0,7.69,88.99,7.03,,Foil,R,88,Creature — Human Rogue,"Flash
+<br>
+If an opponent would draw a card except the first one he or she draws in each of his or her draw steps, instead that player skips that draw and you draw a card.",,3,1,
+67945,Viashino Firstblade,Viashino Firstblade,https://tcgplayer-cdn.tcgplayer.com/product/67945_200w.jpg,1,570,https://cpt.tcgcsv.com/Wbz,2024-07-26T17:29:45.69,1,0.01,0.2,7.17,0.14,0.01,Normal,C,113,Creature — Viashino Soldier,"Haste
+<br>
+When Viashino Firstblade enters the battlefield, it gets +2/+2 until end of turn.","<em>""All that steel doesn't make them slower. It makes them bolder.""<br>—Tajic, Blade of the Legion</em>",2,2,
+67945,Viashino Firstblade,Viashino Firstblade,https://tcgplayer-cdn.tcgplayer.com/product/67945_200w.jpg,1,570,https://cpt.tcgcsv.com/Wbz,2024-07-26T17:29:45.69,1,0.1,0.4,1.99,0.3,,Foil,C,113,Creature — Viashino Soldier,"Haste
+<br>
+When Viashino Firstblade enters the battlefield, it gets +2/+2 until end of turn.","<em>""All that steel doesn't make them slower. It makes them bolder.""<br>—Tajic, Blade of the Legion</em>",2,2,
+67946,Alive // Well,Alive Well,https://tcgplayer-cdn.tcgplayer.com/product/67946_200w.jpg,1,570,https://cpt.tcgcsv.com/Xbz,2026-03-27T00:38:30.757,1,0.01,0.25,2.51,0.11,,Normal,U,121,Sorcery,"<strong>Alive</strong>
+<br>
+Put a 3/3 green Centaur creature token onto the battlefield.
+<br>/<br>
+<strong>Well</strong>
+<br>
+You gain 2 life for each creature you control.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67946,Alive // Well,Alive Well,https://tcgplayer-cdn.tcgplayer.com/product/67946_200w.jpg,1,570,https://cpt.tcgcsv.com/Xbz,2026-03-27T00:38:30.757,1,0.15,0.47,4.5,0.44,0.56,Foil,U,121,Sorcery,"<strong>Alive</strong>
+<br>
+Put a 3/3 green Centaur creature token onto the battlefield.
+<br>/<br>
+<strong>Well</strong>
+<br>
+You gain 2 life for each creature you control.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67947,Catch // Release,Catch Release,https://tcgplayer-cdn.tcgplayer.com/product/67947_200w.jpg,1,570,https://cpt.tcgcsv.com/Zbz,2026-01-06T15:18:04.833,1,0.07,0.31,7.17,0.19,0.1,Normal,R,125,Sorcery,"<strong>Catch</strong>
+<br>
+Gain control of target permanent until end of turn. Untap it. It gains haste until end of turn.
+<br>/<br>
+<strong>Release</strong>
+<br>
+Each player sacrifices an artifact, a creature, an enchantment, a land, and a planeswalker.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67947,Catch // Release,Catch Release,https://tcgplayer-cdn.tcgplayer.com/product/67947_200w.jpg,1,570,https://cpt.tcgcsv.com/Zbz,2026-01-06T15:18:04.833,1,0.25,0.69,4.0,0.66,,Foil,R,125,Sorcery,"<strong>Catch</strong>
+<br>
+Gain control of target permanent until end of turn. Untap it. It gains haste until end of turn.
+<br>/<br>
+<strong>Release</strong>
+<br>
+Each player sacrifices an artifact, a creature, an enchantment, a land, and a planeswalker.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67948,Wake the Reflections,Wake the Reflections,https://tcgplayer-cdn.tcgplayer.com/product/67948_200w.jpg,1,570,https://cpt.tcgcsv.com/-bz,2026-02-17T15:16:22.697,1,0.01,0.23,3.02,0.17,0.02,Normal,C,10,Sorcery,Populate <em>(Put a token onto the battlefield that's a copy of a creature token you control.)</em>,"<em>""You see a bird, an oak, a packbeast. I see the potential for an army.""<br>—Lalia, Selesnya dryad</em>",,,
+67948,Wake the Reflections,Wake the Reflections,https://tcgplayer-cdn.tcgplayer.com/product/67948_200w.jpg,1,570,https://cpt.tcgcsv.com/-bz,2026-02-17T15:16:22.697,1,0.2,0.46,4.99,0.4,,Foil,C,10,Sorcery,Populate <em>(Put a token onto the battlefield that's a copy of a creature token you control.)</em>,"<em>""You see a bird, an oak, a packbeast. I see the potential for an army.""<br>—Lalia, Selesnya dryad</em>",,,
+67949,Pyrewild Shaman,Pyrewild Shaman,https://tcgplayer-cdn.tcgplayer.com/product/67949_200w.jpg,1,570,https://cpt.tcgcsv.com/_bz,2026-05-21T20:09:13.297,1,0.01,0.3,9.62,0.14,0.08,Normal,R,36,Creature — Goblin Shaman,"<em>Bloodrush</em> — 1R, Discard Pyrewild Shaman: Target attacking creature gets +3/+1 until end of turn.
+<br>
+Whenever one or more creatures you control deal combat damage to a player, if Pyrewild Shaman is in your graveyard, you may pay 3. If you do, return Pyrewild Shaman to your hand.",,3,1,
+67949,Pyrewild Shaman,Pyrewild Shaman,https://tcgplayer-cdn.tcgplayer.com/product/67949_200w.jpg,1,570,https://cpt.tcgcsv.com/_bz,2026-05-21T20:09:13.297,1,0.14,0.62,3.0,0.53,,Foil,R,36,Creature — Goblin Shaman,"<em>Bloodrush</em> — 1R, Discard Pyrewild Shaman: Target attacking creature gets +3/+1 until end of turn.
+<br>
+Whenever one or more creatures you control deal combat damage to a player, if Pyrewild Shaman is in your graveyard, you may pay 3. If you do, return Pyrewild Shaman to your hand.",,3,1,
+67950,Emmara Tandris,Emmara Tandris,https://tcgplayer-cdn.tcgplayer.com/product/67950_200w.jpg,1,570,https://cpt.tcgcsv.com/0cz,2023-11-15T18:14:29.223,1,0.12,0.36,20.0,0.27,,Normal,R,68,Legendary Creature — Elf Shaman,Prevent all damage that would be dealt to creature tokens you control.,"<em>When Selesnya needed a champion, Emmara put the ranks of her guild before herself—making her the perfect choice.</em>",5,7,
+67950,Emmara Tandris,Emmara Tandris,https://tcgplayer-cdn.tcgplayer.com/product/67950_200w.jpg,1,570,https://cpt.tcgcsv.com/0cz,2023-11-15T18:14:29.223,1,0.36,1.2,9.95,1.29,,Foil,R,68,Legendary Creature — Elf Shaman,Prevent all damage that would be dealt to creature tokens you control.,"<em>When Selesnya needed a champion, Emmara put the ranks of her guild before herself—making her the perfect choice.</em>",5,7,
+67951,Warleader's Helix,Warleaders Helix,https://tcgplayer-cdn.tcgplayer.com/product/67951_200w.jpg,1,570,https://cpt.tcgcsv.com/2cz,2026-07-22T12:15:44.297,1,0.01,0.25,99.99,0.23,,Normal,U,116,Instant,Warleader's Helix deals 4 damage to target creature or player and you gain 4 life.,"<em>""There is no time to remedy our enemies' ignorance. Blast it out of them.""<br>—Aurelia</em>",,,
+67951,Warleader's Helix,Warleaders Helix,https://tcgplayer-cdn.tcgplayer.com/product/67951_200w.jpg,1,570,https://cpt.tcgcsv.com/2cz,2026-07-22T12:15:44.297,1,0.25,0.74,7.17,0.75,0.25,Foil,U,116,Instant,Warleader's Helix deals 4 damage to target creature or player and you gain 4 life.,"<em>""There is no time to remedy our enemies' ignorance. Blast it out of them.""<br>—Aurelia</em>",,,
+67952,Aetherling,Aetherling,https://tcgplayer-cdn.tcgplayer.com/product/67952_200w.jpg,1,570,https://cpt.tcgcsv.com/3cz,2024-07-26T17:29:45.84,1,0.1,0.35,7.3,0.29,,Normal,R,11,Creature — Shapeshifter,"U: Exile Aetherling. Return it to the battlefield under its owner's control at the beginning of the next end step.
+<br>
+U: Aetherling is unblockable this turn.
+<br>
+1: Aetherling gets +1-1 until end of turn.
+<br>
+1: Aetherling gets -1/+1 until end of turn.",,4,5,
+67952,Aetherling,Aetherling,https://tcgplayer-cdn.tcgplayer.com/product/67952_200w.jpg,1,570,https://cpt.tcgcsv.com/3cz,2024-07-26T17:29:45.84,1,0.44,0.8,10.83,0.74,0.83,Foil,R,11,Creature — Shapeshifter,"U: Exile Aetherling. Return it to the battlefield under its owner's control at the beginning of the next end step.
+<br>
+U: Aetherling is unblockable this turn.
+<br>
+1: Aetherling gets +1-1 until end of turn.
+<br>
+1: Aetherling gets -1/+1 until end of turn.",,4,5,
+67953,Blast of Genius,Blast of Genius,https://tcgplayer-cdn.tcgplayer.com/product/67953_200w.jpg,1,570,https://cpt.tcgcsv.com/5cz,2023-11-15T16:45:40.883,1,0.01,0.23,2.02,0.14,,Normal,U,55,Sorcery,"Choose target creature or player. Draw three cards, then discard a card. Blast of Genius deals damage equal to the discarded card's converted mana cost to that creature or player.",<em>Ral Zarek's brainstorms bring actual thunder and lightning.</em>,,,
+67953,Blast of Genius,Blast of Genius,https://tcgplayer-cdn.tcgplayer.com/product/67953_200w.jpg,1,570,https://cpt.tcgcsv.com/5cz,2023-11-15T16:45:40.883,1,0.21,0.48,15.0,0.41,,Foil,U,55,Sorcery,"Choose target creature or player. Draw three cards, then discard a card. Blast of Genius deals damage equal to the discarded card's converted mana cost to that creature or player.",<em>Ral Zarek's brainstorms bring actual thunder and lightning.</em>,,,
+67954,Dragonshift,Dragonshift,https://tcgplayer-cdn.tcgplayer.com/product/67954_200w.jpg,1,570,https://cpt.tcgcsv.com/6cz,2024-07-26T17:29:45.963,1,0.07,0.31,25.21,0.16,,Normal,R,66,Instant,"Until end of turn, target creature you control becomes a 4/4 blue and red Dragon, loses all abilities, and gains flying.
+<br>
+Overload 3UURR <em>(You may cast this spell for its overload cost. If you do, change its text by replacing all instances of ""target"" with ""each."")</em>",,,,
+67954,Dragonshift,Dragonshift,https://tcgplayer-cdn.tcgplayer.com/product/67954_200w.jpg,1,570,https://cpt.tcgcsv.com/6cz,2024-07-26T17:29:45.963,1,0.35,0.7,74.0,0.38,,Foil,R,66,Instant,"Until end of turn, target creature you control becomes a 4/4 blue and red Dragon, loses all abilities, and gains flying.
+<br>
+Overload 3UURR <em>(You may cast this spell for its overload cost. If you do, change its text by replacing all instances of ""target"" with ""each."")</em>",,,,
+67955,Korozda Gorgon,Korozda Gorgon,https://tcgplayer-cdn.tcgplayer.com/product/67955_200w.jpg,1,570,https://cpt.tcgcsv.com/7cz,2023-11-15T18:53:55.18,1,0.01,0.24,3.0,0.09,,Normal,U,78,Creature — Gorgon,"Deathtouch
+<br>
+2, Remove a +1/+1 counter from a creature you control: Target creature gets -1/-1 until end of turn.","<em>""Welcome to my collection.""</em>",2,5,
+67955,Korozda Gorgon,Korozda Gorgon,https://tcgplayer-cdn.tcgplayer.com/product/67955_200w.jpg,1,570,https://cpt.tcgcsv.com/7cz,2023-11-15T18:53:55.18,1,0.25,0.5,1.74,0.5,,Foil,U,78,Creature — Gorgon,"Deathtouch
+<br>
+2, Remove a +1/+1 counter from a creature you control: Target creature gets -1/-1 until end of turn.","<em>""Welcome to my collection.""</em>",2,5,
+67956,Unflinching Courage,Unflinching Courage,https://tcgplayer-cdn.tcgplayer.com/product/67956_200w.jpg,1,570,https://cpt.tcgcsv.com/8cz,2023-11-15T20:30:13.327,1,0.05,0.25,2.51,0.15,0.1,Normal,U,111,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets +2/+2 and has trample and lifelink.","<em>As Trostani's influence grew, vitality spread through the Conclave—much to the other guilds' dismay.</em>",,,
+67956,Unflinching Courage,Unflinching Courage,https://tcgplayer-cdn.tcgplayer.com/product/67956_200w.jpg,1,570,https://cpt.tcgcsv.com/8cz,2023-11-15T20:30:13.327,1,0.38,1.0,3.34,1.12,,Foil,U,111,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets +2/+2 and has trample and lifelink.","<em>As Trostani's influence grew, vitality spread through the Conclave—much to the other guilds' dismay.</em>",,,
+67957,Boros Mastiff,Boros Mastiff,https://tcgplayer-cdn.tcgplayer.com/product/67957_200w.jpg,1,570,https://cpt.tcgcsv.com/9cz,2023-11-15T16:54:44.487,1,0.01,0.2,3.0,0.13,0.01,Normal,C,1,Creature — Hound,"<em>Battalion</em> — Whenever Boros Mastiff and at least two other creatures attack, Boros Mastiff gains lifelink until end of turn. <em>(Damage dealt by a creature with lifelink also causes its controller to gain that much life.)</em>",,2,2,
+67957,Boros Mastiff,Boros Mastiff,https://tcgplayer-cdn.tcgplayer.com/product/67957_200w.jpg,1,570,https://cpt.tcgcsv.com/9cz,2023-11-15T16:54:44.487,1,0.11,0.34,7.17,0.26,0.29,Foil,C,1,Creature — Hound,"<em>Battalion</em> — Whenever Boros Mastiff and at least two other creatures attack, Boros Mastiff gains lifelink until end of turn. <em>(Damage dealt by a creature with lifelink also causes its controller to gain that much life.)</em>",,2,2,
+67958,Haazda Snare Squad,Haazda Snare Squad,https://tcgplayer-cdn.tcgplayer.com/product/67958_200w.jpg,1,570,https://cpt.tcgcsv.com/bcz,2024-07-26T17:29:46.167,1,0.01,0.2,7.17,0.15,0.01,Normal,C,2,Creature — Human Soldier,"Whenever Haazda Snare Squad attacks you may pay W. If you do, tap target creature an opponent controls.","<em>They've been probation officers, army grunts, bounty hunters—anything to make their district safer.</em>",1,4,
+67958,Haazda Snare Squad,Haazda Snare Squad,https://tcgplayer-cdn.tcgplayer.com/product/67958_200w.jpg,1,570,https://cpt.tcgcsv.com/bcz,2024-07-26T17:29:46.167,1,0.05,0.3,2.05,0.15,,Foil,C,2,Creature — Human Soldier,"Whenever Haazda Snare Squad attacks you may pay W. If you do, tap target creature an opponent controls.","<em>They've been probation officers, army grunts, bounty hunters—anything to make their district safer.</em>",1,4,
+67959,Lyev Decree,Lyev Decree,https://tcgplayer-cdn.tcgplayer.com/product/67959_200w.jpg,1,570,https://cpt.tcgcsv.com/ccz,2023-11-15T18:59:26.467,1,0.01,0.2,3.0,0.08,,Normal,C,3,Sorcery,"Detain up to two target creatures your opponents control. <em>(Until your next turn, those creatures can't attack or block and their activated abilities can't be activated.)</em>",<em>The Azorius have so many codes and statutes that you're always in violation of one of them.</em>,,,
+67959,Lyev Decree,Lyev Decree,https://tcgplayer-cdn.tcgplayer.com/product/67959_200w.jpg,1,570,https://cpt.tcgcsv.com/ccz,2023-11-15T18:59:26.467,1,0.07,0.38,1.99,0.13,,Foil,C,3,Sorcery,"Detain up to two target creatures your opponents control. <em>(Until your next turn, those creatures can't attack or block and their activated abilities can't be activated.)</em>",<em>The Azorius have so many codes and statutes that you're always in violation of one of them.</em>,,,
+67960,Riot Control,Riot Control,https://tcgplayer-cdn.tcgplayer.com/product/67960_200w.jpg,1,570,https://cpt.tcgcsv.com/dcz,2025-10-31T18:09:48.707,1,0.12,0.33,20.0,0.31,,Normal,C,6,Instant,Gain 1 life for each creature your opponents control. Prevent all damage that would be dealt to you this turn.,"<em>""Ravnicans need order. If they don't have it, we shall bring it to them.""<br>—Isperia</em>",,,
+67960,Riot Control,Riot Control,https://tcgplayer-cdn.tcgplayer.com/product/67960_200w.jpg,1,570,https://cpt.tcgcsv.com/dcz,2025-10-31T18:09:48.707,1,1.97,3.0,6.0,2.76,,Foil,C,6,Instant,Gain 1 life for each creature your opponents control. Prevent all damage that would be dealt to you this turn.,"<em>""Ravnicans need order. If they don't have it, we shall bring it to them.""<br>—Isperia</em>",,,
+67961,Scion of Vitu-Ghazi,Scion of Vitu Ghazi,https://tcgplayer-cdn.tcgplayer.com/product/67961_200w.jpg,1,570,https://cpt.tcgcsv.com/fcz,2023-11-15T19:58:09.873,1,0.05,0.3,3.99,0.19,,Normal,R,7,Creature — Elemental,"When Scion of Vitu-Ghazi enters the battlefield, if you cast it from your hand, put a 1/1 white Bird creature token with flying onto the battlefield, then populate. <em>(Put a token onto the battlefield that's a copy of a creature token you control.)</em>",,4,4,
+67961,Scion of Vitu-Ghazi,Scion of Vitu Ghazi,https://tcgplayer-cdn.tcgplayer.com/product/67961_200w.jpg,1,570,https://cpt.tcgcsv.com/fcz,2023-11-15T19:58:09.873,1,0.18,0.62,2.21,0.29,,Foil,R,7,Creature — Elemental,"When Scion of Vitu-Ghazi enters the battlefield, if you cast it from your hand, put a 1/1 white Bird creature token with flying onto the battlefield, then populate. <em>(Put a token onto the battlefield that's a copy of a creature token you control.)</em>",,4,4,
+67962,Steeple Roc,Steeple Roc,https://tcgplayer-cdn.tcgplayer.com/product/67962_200w.jpg,1,570,https://cpt.tcgcsv.com/gcz,2023-11-15T20:14:46.407,1,0.01,0.2,10.59,0.04,,Normal,C,8,Creature — Bird,"Flying, first strike","<em>""Sometimes it forgets to loosen its grip before taking flight. I lost my roof that way.""<br>—Ecaban, Boros scout</em>",3,1,
+67962,Steeple Roc,Steeple Roc,https://tcgplayer-cdn.tcgplayer.com/product/67962_200w.jpg,1,570,https://cpt.tcgcsv.com/gcz,2023-11-15T20:14:46.407,1,0.01,0.35,4.99,0.3,,Foil,C,8,Creature — Bird,"Flying, first strike","<em>""Sometimes it forgets to loosen its grip before taking flight. I lost my roof that way.""<br>—Ecaban, Boros scout</em>",3,1,
+67963,Hidden Strings,Hidden Strings,https://tcgplayer-cdn.tcgplayer.com/product/67963_200w.jpg,1,570,https://cpt.tcgcsv.com/hcz,2026-03-24T04:16:35.51,1,0.09,0.35,20.0,0.29,,Normal,C,12,Sorcery,"You may tap or untap target permanent, then you may tap or untap another target permanent.
+<br>
+Cipher <em>(Then you may exile this spell card encoded on a creature you control. Whenever that creature deals combat damage to a player, its controller may cast a copy of the encoded card without paying its mana cost.)</em>",,,,
+67963,Hidden Strings,Hidden Strings,https://tcgplayer-cdn.tcgplayer.com/product/67963_200w.jpg,1,570,https://cpt.tcgcsv.com/hcz,2026-03-24T04:16:35.51,1,29.99,34.64,78.26,36.72,,Foil,C,12,Sorcery,"You may tap or untap target permanent, then you may tap or untap another target permanent.
+<br>
+Cipher <em>(Then you may exile this spell card encoded on a creature you control. Whenever that creature deals combat damage to a player, its controller may cast a copy of the encoded card without paying its mana cost.)</em>",,,,
+67964,Mindstatic,Mindstatic,https://tcgplayer-cdn.tcgplayer.com/product/67964_200w.jpg,1,570,https://cpt.tcgcsv.com/jcz,2023-11-15T19:09:49.26,1,0.01,0.2,7.17,0.1,0.01,Normal,C,14,Instant,Counter target spell unless its controller pays 6.,"<em>""It's always satisfying to stymie the best efforts of a rival, but the reactions of the Gruul are particularly amusing.""<br>—Bori Andon, Izzet blastseeker</em>",,,
+67964,Mindstatic,Mindstatic,https://tcgplayer-cdn.tcgplayer.com/product/67964_200w.jpg,1,570,https://cpt.tcgcsv.com/jcz,2023-11-15T19:09:49.26,1,0.09,0.38,7.17,0.28,0.13,Foil,C,14,Instant,Counter target spell unless its controller pays 6.,"<em>""It's always satisfying to stymie the best efforts of a rival, but the reactions of the Gruul are particularly amusing.""<br>—Bori Andon, Izzet blastseeker</em>",,,
+67965,Murmuring Phantasm,Murmuring Phantasm,https://tcgplayer-cdn.tcgplayer.com/product/67965_200w.jpg,1,570,https://cpt.tcgcsv.com/kcz,2023-11-15T19:13:52.29,1,0.01,0.2,7.3,0.11,,Normal,C,15,Creature — Spirit,Defender,"<em>""The most insidious thing in the world is nonsense that sounds just plausible enough to listen to.""<br>—Lazav</em>",,,
+67965,Murmuring Phantasm,Murmuring Phantasm,https://tcgplayer-cdn.tcgplayer.com/product/67965_200w.jpg,1,570,https://cpt.tcgcsv.com/kcz,2023-11-15T19:13:52.29,1,0.19,0.35,1.99,0.24,,Foil,C,15,Creature — Spirit,Defender,"<em>""The most insidious thing in the world is nonsense that sounds just plausible enough to listen to.""<br>—Lazav</em>",,,
+67966,Runner's Bane,Runners Bane,https://tcgplayer-cdn.tcgplayer.com/product/67966_200w.jpg,1,570,https://cpt.tcgcsv.com/lcz,2023-11-15T19:54:02.703,1,0.01,0.2,3.0,0.06,,Normal,C,17,Enchantment — Aura,"Enchant creature with power 3 or less
+<br>
+When Runner's Bane enters the battlefield, tap enchanted creature.
+<br>
+Enchanted creature doesn't untap during its controller's untap step.",,,,
+67966,Runner's Bane,Runners Bane,https://tcgplayer-cdn.tcgplayer.com/product/67966_200w.jpg,1,570,https://cpt.tcgcsv.com/lcz,2023-11-15T19:54:02.703,1,0.1,0.35,7.17,0.2,0.19,Foil,C,17,Enchantment — Aura,"Enchant creature with power 3 or less
+<br>
+When Runner's Bane enters the battlefield, tap enchanted creature.
+<br>
+Enchanted creature doesn't untap during its controller's untap step.",,,,
+67967,Trait Doctoring,Trait Doctoring,https://tcgplayer-cdn.tcgplayer.com/product/67967_200w.jpg,1,570,https://cpt.tcgcsv.com/mcz,2026-02-17T15:13:57.907,1,0.15,0.36,50.0,0.26,,Normal,R,18,Sorcery,"Change the text of target permanent by replacing all instances of one color word with another or one basic land type with another until end of turn.
+<br>
+Cipher <em>(Then you may exile this spell card encoded on a creature you control. Whenever that creature deals combat damage to a player, its controller may cast a copy of the encoded card without paying its mana cost.)</em>",,,,
+67967,Trait Doctoring,Trait Doctoring,https://tcgplayer-cdn.tcgplayer.com/product/67967_200w.jpg,1,570,https://cpt.tcgcsv.com/mcz,2026-02-17T15:13:57.907,1,0.4,1.0,1.99,1.02,,Foil,R,18,Sorcery,"Change the text of target permanent by replacing all instances of one color word with another or one basic land type with another until end of turn.
+<br>
+Cipher <em>(Then you may exile this spell card encoded on a creature you control. Whenever that creature deals combat damage to a player, its controller may cast a copy of the encoded card without paying its mana cost.)</em>",,,,
+67968,Wind Drake,Wind Drake,https://tcgplayer-cdn.tcgplayer.com/product/67968_200w.jpg,1,570,https://cpt.tcgcsv.com/ncz,2023-11-15T20:40:28.27,1,0.01,0.2,7.3,0.07,,Normal,C,20,Creature — Drake,Flying,"<em>Air currents whip through the city corridors, creating wind tunnels that accelerate urban drakes towards their prey.</em>",2,2,
+67968,Wind Drake,Wind Drake,https://tcgplayer-cdn.tcgplayer.com/product/67968_200w.jpg,1,570,https://cpt.tcgcsv.com/ncz,2023-11-15T20:40:28.27,1,0.04,0.31,7.17,0.14,0.05,Foil,C,20,Creature — Drake,Flying,"<em>Air currents whip through the city corridors, creating wind tunnels that accelerate urban drakes towards their prey.</em>",2,2,
+67969,Bane Alley Blackguard,Bane Alley Blackguard,https://tcgplayer-cdn.tcgplayer.com/product/67969_200w.jpg,1,570,https://cpt.tcgcsv.com/pcz,2023-11-15T16:37:49.56,1,0.01,0.2,3.0,0.04,,Normal,C,21,Creature — Human Rogue,,"<em>""I'm in the field of procurement, and business is good. The guilds want all kinds of maps and relics these days, though what they want them for I""m not quite sure.""</em>",1,3,
+67969,Bane Alley Blackguard,Bane Alley Blackguard,https://tcgplayer-cdn.tcgplayer.com/product/67969_200w.jpg,1,570,https://cpt.tcgcsv.com/pcz,2023-11-15T16:37:49.56,1,0.04,0.3,1.99,0.24,,Foil,C,21,Creature — Human Rogue,,"<em>""I'm in the field of procurement, and business is good. The guilds want all kinds of maps and relics these days, though what they want them for I""m not quite sure.""</em>",1,3,
+67970,Crypt Incursion,Crypt Incursion,https://tcgplayer-cdn.tcgplayer.com/product/67970_200w.jpg,1,570,https://cpt.tcgcsv.com/qcz,2026-05-11T13:36:32.797,1,0.18,0.34,20.0,0.36,,Normal,C,23,Instant,Exile all creature cards from target player's graveyard. You gain 3 life for each card exiled this way.,"<em>The Golgari maze-runner Varolz hungers to prove his fortitude in battle, and his trail of victims feeds other hungers.</em>",,,
+67970,Crypt Incursion,Crypt Incursion,https://tcgplayer-cdn.tcgplayer.com/product/67970_200w.jpg,1,570,https://cpt.tcgcsv.com/qcz,2026-05-11T13:36:32.797,1,3.5,4.7,7.78,4.61,,Foil,C,23,Instant,Exile all creature cards from target player's graveyard. You gain 3 life for each card exiled this way.,"<em>The Golgari maze-runner Varolz hungers to prove his fortitude in battle, and his trail of victims feeds other hungers.</em>",,,
+67971,Fatal Fumes,Fatal Fumes,https://tcgplayer-cdn.tcgplayer.com/product/67971_200w.jpg,1,570,https://cpt.tcgcsv.com/rcz,2023-11-15T18:18:00.11,1,0.01,0.2,7.17,0.07,0.01,Normal,C,24,Instant,Target creature gets -4/-2 until end of turn.,"<em>Travelers in the undercity dread the horrors and assassins of the Dimir, but nearly as many die from more mundane hazards.</em>",,,
+67971,Fatal Fumes,Fatal Fumes,https://tcgplayer-cdn.tcgplayer.com/product/67971_200w.jpg,1,570,https://cpt.tcgcsv.com/rcz,2023-11-15T18:18:00.11,1,0.02,0.35,7.17,0.15,0.15,Foil,C,24,Instant,Target creature gets -4/-2 until end of turn.,"<em>Travelers in the undercity dread the horrors and assassins of the Dimir, but nearly as many die from more mundane hazards.</em>",,,
+67972,Hired Torturer,Hired Torturer,https://tcgplayer-cdn.tcgplayer.com/product/67972_200w.jpg,1,570,https://cpt.tcgcsv.com/scz,2023-11-15T18:41:00.873,1,0.01,0.2,2.99,0.05,,Normal,C,25,Creature — Human Rogue,"Defender
+<br>
+3B, T: Target opponent loses 2 life, then reveals a card at random from his or her hand.","<em>""Follow your passion, I always say. Might as well get paid to do what you love.""</em>",2,3,
+67972,Hired Torturer,Hired Torturer,https://tcgplayer-cdn.tcgplayer.com/product/67972_200w.jpg,1,570,https://cpt.tcgcsv.com/scz,2023-11-15T18:41:00.873,1,0.09,0.32,1.74,0.18,,Foil,C,25,Creature — Human Rogue,"Defender
+<br>
+3B, T: Target opponent loses 2 life, then reveals a card at random from his or her hand.","<em>""Follow your passion, I always say. Might as well get paid to do what you love.""</em>",2,3,
+67973,Pontiff of Blight,Pontiff of Blight,https://tcgplayer-cdn.tcgplayer.com/product/67973_200w.jpg,1,570,https://cpt.tcgcsv.com/tcz,2024-07-26T17:29:46.457,1,0.2,0.4,50.0,0.31,,Normal,R,27,Creature — Zombie Cleric,"Extort <em>(Whenever you cast a spell, you may pay (W/B). If you do, each opponent loses 1 life and you gain that much life.)</em>
+<br>
+Other creatures you control have extort. <em>(If a creature has multiple instances of extort, each triggers separately.)</em>",,2,7,
+67973,Pontiff of Blight,Pontiff of Blight,https://tcgplayer-cdn.tcgplayer.com/product/67973_200w.jpg,1,570,https://cpt.tcgcsv.com/tcz,2024-07-26T17:29:46.457,1,1.55,3.3,12.0,3.34,,Foil,R,27,Creature — Zombie Cleric,"Extort <em>(Whenever you cast a spell, you may pay (W/B). If you do, each opponent loses 1 life and you gain that much life.)</em>
+<br>
+Other creatures you control have extort. <em>(If a creature has multiple instances of extort, each triggers separately.)</em>",,2,7,
+67974,Rakdos Drake,Rakdos Drake,https://tcgplayer-cdn.tcgplayer.com/product/67974_200w.jpg,1,570,https://cpt.tcgcsv.com/vcz,2023-11-15T19:37:01.15,1,0.01,0.2,1.86,0.04,,Normal,C,28,Creature — Drake,"Flying
+<br>
+Unleash <em>(You may have this creature enter the battlefield with a +1/+1 counter on it. It can't block as long as it has a +1/+1 counter on it.)</em>",<em>Rakdos rioters paint their faces to resemble the drakes' bloodied muzzles.</em>,1,2,
+67974,Rakdos Drake,Rakdos Drake,https://tcgplayer-cdn.tcgplayer.com/product/67974_200w.jpg,1,570,https://cpt.tcgcsv.com/vcz,2023-11-15T19:37:01.15,1,0.09,0.31,1.9,0.26,,Foil,C,28,Creature — Drake,"Flying
+<br>
+Unleash <em>(You may have this creature enter the battlefield with a +1/+1 counter on it. It can't block as long as it has a +1/+1 counter on it.)</em>",<em>Rakdos rioters paint their faces to resemble the drakes' bloodied muzzles.</em>,1,2,
+67975,Sinister Possession,Sinister Possession,https://tcgplayer-cdn.tcgplayer.com/product/67975_200w.jpg,1,570,https://cpt.tcgcsv.com/wcz,2023-11-15T20:04:55.297,1,0.01,0.2,1.79,0.07,,Normal,C,29,Enchantment — Aura,"Enchant creature
+<br>
+Whenever enchanted creature attacks or blocks, it's controller loses 2 life.","<em>""You caught something on a cold night's stroll? No, I'd say something caught you.""<br>—Mezim Magrah, civic healer</em>",,,
+67975,Sinister Possession,Sinister Possession,https://tcgplayer-cdn.tcgplayer.com/product/67975_200w.jpg,1,570,https://cpt.tcgcsv.com/wcz,2023-11-15T20:04:55.297,1,0.1,0.4,1.39,0.26,,Foil,C,29,Enchantment — Aura,"Enchant creature
+<br>
+Whenever enchanted creature attacks or blocks, it's controller loses 2 life.","<em>""You caught something on a cold night's stroll? No, I'd say something caught you.""<br>—Mezim Magrah, civic healer</em>",,,
+67976,Awe for the Guilds,Awe for the Guilds,https://tcgplayer-cdn.tcgplayer.com/product/67976_200w.jpg,1,570,https://cpt.tcgcsv.com/xcz,2023-11-15T16:33:29.37,1,0.01,0.2,7.17,0.11,0.01,Normal,C,31,Sorcery,Monocolored creatures can't block this turn.,"<em>When the guilds cooperate, the guildless celebrate their peaceful society. When the guilds clash, the guildless just try to keep out of the way.</em>",,,
+67976,Awe for the Guilds,Awe for the Guilds,https://tcgplayer-cdn.tcgplayer.com/product/67976_200w.jpg,1,570,https://cpt.tcgcsv.com/xcz,2023-11-15T16:33:29.37,1,0.01,0.3,3.08,0.1,,Foil,C,31,Sorcery,Monocolored creatures can't block this turn.,"<em>When the guilds cooperate, the guildless celebrate their peaceful society. When the guilds clash, the guildless just try to keep out of the way.</em>",,,
+67977,Clear a Path,Clear a Path,https://tcgplayer-cdn.tcgplayer.com/product/67977_200w.jpg,1,570,https://cpt.tcgcsv.com/zcz,2024-07-26T17:29:46.533,1,0.01,0.2,7.17,0.06,0.01,Normal,C,32,Sorcery,Destroy target creature with defender.,"<em>""Why do guards always look surprised when we bash them?"" asked Ruric.<br>""I think they expect a bribe,"" said Thar.""</em>",,,
+67977,Clear a Path,Clear a Path,https://tcgplayer-cdn.tcgplayer.com/product/67977_200w.jpg,1,570,https://cpt.tcgcsv.com/zcz,2024-07-26T17:29:46.533,1,0.1,0.3,1.99,0.1,,Foil,C,32,Sorcery,Destroy target creature with defender.,"<em>""Why do guards always look surprised when we bash them?"" asked Ruric.<br>""I think they expect a bribe,"" said Thar.""</em>",,,
+67978,Punish the Enemy,Punish the Enemy,https://tcgplayer-cdn.tcgplayer.com/product/67978_200w.jpg,1,570,https://cpt.tcgcsv.com/Bcz,2026-05-16T04:50:22.733,1,0.01,0.2,7.0,0.04,,Normal,C,35,Instant,Punish the Enemy deals 3 damage to target player and 3 damage to target creature.,"<em>""When justice descends, the servant will burn with the master.""<br>—Aurelia</em>",,,
+67978,Punish the Enemy,Punish the Enemy,https://tcgplayer-cdn.tcgplayer.com/product/67978_200w.jpg,1,570,https://cpt.tcgcsv.com/Bcz,2026-05-16T04:50:22.733,1,0.03,0.4,3.99,0.43,0.2,Foil,C,35,Instant,Punish the Enemy deals 3 damage to target player and 3 damage to target creature.,"<em>""When justice descends, the servant will burn with the master.""<br>—Aurelia</em>",,,
+67979,Riot Piker,Riot Piker,https://tcgplayer-cdn.tcgplayer.com/product/67979_200w.jpg,1,570,https://cpt.tcgcsv.com/Ccz,2024-12-08T15:51:33.83,1,0.01,0.2,7.17,0.05,0.02,Normal,C,37,Creature — Goblin Berserker,"First strike
+<br>
+Riot Piker attacks each turn if able.",<em>He doesn't care whether he's rioting about trade rights or just having a drunken brawl. He wakes up every morning eager to smash some heads.</em>,2,1,
+67979,Riot Piker,Riot Piker,https://tcgplayer-cdn.tcgplayer.com/product/67979_200w.jpg,1,570,https://cpt.tcgcsv.com/Ccz,2024-12-08T15:51:33.83,1,0.01,0.3,4.99,0.01,,Foil,C,37,Creature — Goblin Berserker,"First strike
+<br>
+Riot Piker attacks each turn if able.",<em>He doesn't care whether he's rioting about trade rights or just having a drunken brawl. He wakes up every morning eager to smash some heads.</em>,2,1,
+67980,Rubblebelt Maaka,Rubblebelt Maaka,https://tcgplayer-cdn.tcgplayer.com/product/67980_200w.jpg,1,570,https://cpt.tcgcsv.com/Dcz,2023-11-15T19:52:29.043,1,0.01,0.2,7.17,0.1,0.02,Normal,C,38,Creature — Cat,"<em>Bloodrush</em> — R, Discard Rubblebelt Maaka: Target attacking creature gets +3/+3 until end of turn.","<em>""The maaka remain loyal to us in this time of strife. We don't even have to feed them—our enemies do.""<br>—Nedja, Gruul shaman</em>",3,3,
+67980,Rubblebelt Maaka,Rubblebelt Maaka,https://tcgplayer-cdn.tcgplayer.com/product/67980_200w.jpg,1,570,https://cpt.tcgcsv.com/Dcz,2023-11-15T19:52:29.043,1,0.18,0.35,7.17,0.29,0.21,Foil,C,38,Creature — Cat,"<em>Bloodrush</em> — R, Discard Rubblebelt Maaka: Target attacking creature gets +3/+3 until end of turn.","<em>""The maaka remain loyal to us in this time of strife. We don't even have to feed them—our enemies do.""<br>—Nedja, Gruul shaman</em>",3,3,
+67981,Weapon Surge,Weapon Surge,https://tcgplayer-cdn.tcgplayer.com/product/67981_200w.jpg,1,570,https://cpt.tcgcsv.com/Fcz,2023-11-15T20:37:52.357,1,0.01,0.2,3.01,0.08,,Normal,C,40,Instant,"Target creature you control gets +1/+0 and gains first strike until end of turn.
+<br>
+Overload 1R <em>(You may cast this spell for its overload cost. If you do, change its text by replacing all instances of ""target"" with ""each."")</em>",,,,
+67981,Weapon Surge,Weapon Surge,https://tcgplayer-cdn.tcgplayer.com/product/67981_200w.jpg,1,570,https://cpt.tcgcsv.com/Fcz,2023-11-15T20:37:52.357,1,0.05,0.4,1.64,0.33,0.05,Foil,C,40,Instant,"Target creature you control gets +1/+0 and gains first strike until end of turn.
+<br>
+Overload 1R <em>(You may cast this spell for its overload cost. If you do, change its text by replacing all instances of ""target"" with ""each."")</em>",,,,
+67982,Battering Krasis,Battering Krasis,https://tcgplayer-cdn.tcgplayer.com/product/67982_200w.jpg,1,570,https://cpt.tcgcsv.com/Gcz,2023-11-15T16:39:09.523,1,0.01,0.2,2.42,0.07,,Normal,C,41,Creature — Fish Beast,"Trample
+<br>
+Evolve <em>(Whenever a creature enters the battlefield under your control, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)</em>",,2,1,
+67982,Battering Krasis,Battering Krasis,https://tcgplayer-cdn.tcgplayer.com/product/67982_200w.jpg,1,570,https://cpt.tcgcsv.com/Gcz,2023-11-15T16:39:09.523,1,0.1,0.36,1.98,0.18,,Foil,C,41,Creature — Fish Beast,"Trample
+<br>
+Evolve <em>(Whenever a creature enters the battlefield under your control, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)</em>",,2,1,
+67983,Kraul Warrior,Kraul Warrior,https://tcgplayer-cdn.tcgplayer.com/product/67983_200w.jpg,1,570,https://cpt.tcgcsv.com/Hcz,2023-11-15T18:56:31.583,1,0.01,0.2,2.85,0.05,,Normal,C,42,Creature — Insect Warrior,5G: Kraul Warrior gets +3/+3 until end of turn.,"<em>The insectile kraul lurk in the tunnels below street level. Many are loyal to the Golgari Swarm, but others follow their own esoteric caste system.</em>",2,2,
+67983,Kraul Warrior,Kraul Warrior,https://tcgplayer-cdn.tcgplayer.com/product/67983_200w.jpg,1,570,https://cpt.tcgcsv.com/Hcz,2023-11-15T18:56:31.583,1,0.1,0.4,7.17,0.11,0.2,Foil,C,42,Creature — Insect Warrior,5G: Kraul Warrior gets +3/+3 until end of turn.,"<em>The insectile kraul lurk in the tunnels below street level. Many are loyal to the Golgari Swarm, but others follow their own esoteric caste system.</em>",2,2,
+67984,Mending Touch,Mending Touch,https://tcgplayer-cdn.tcgplayer.com/product/67984_200w.jpg,1,570,https://cpt.tcgcsv.com/Jcz,2026-05-27T17:08:15.467,1,0.01,0.2,20.0,0.16,0.02,Normal,C,44,Instant,Regenerate target creature.,"<em>""The gift of life must be freely given. Anything less would diminish us all.""<br>—Arin, Selesnya healer</em>",,,
+67984,Mending Touch,Mending Touch,https://tcgplayer-cdn.tcgplayer.com/product/67984_200w.jpg,1,570,https://cpt.tcgcsv.com/Jcz,2026-05-27T17:08:15.467,1,0.11,0.7,9.62,1.23,1.23,Foil,C,44,Instant,Regenerate target creature.,"<em>""The gift of life must be freely given. Anything less would diminish us all.""<br>—Arin, Selesnya healer</em>",,,
+67985,Mutant's Prey,Mutants Prey,https://tcgplayer-cdn.tcgplayer.com/product/67985_200w.jpg,1,570,https://cpt.tcgcsv.com/Kcz,2026-02-18T01:31:06.307,1,0.03,0.21,2.42,0.14,0.04,Normal,C,45,Instant,Target creature you control with a +1/+1 counter on it fights target creature an opponent controls. <em>(Each deals damage equal to its power to the other.)</em>,"<em>Every street corner is a hunting ground, every citizen potential prey.</em>",,,
+67985,Mutant's Prey,Mutants Prey,https://tcgplayer-cdn.tcgplayer.com/product/67985_200w.jpg,1,570,https://cpt.tcgcsv.com/Kcz,2026-02-18T01:31:06.307,1,0.24,0.45,2.85,0.38,,Foil,C,45,Instant,Target creature you control with a +1/+1 counter on it fights target creature an opponent controls. <em>(Each deals damage equal to its power to the other.)</em>,"<em>Every street corner is a hunting ground, every citizen potential prey.</em>",,,
+67986,Phytoburst,Phytoburst,https://tcgplayer-cdn.tcgplayer.com/product/67986_200w.jpg,1,570,https://cpt.tcgcsv.com/Lcz,2023-11-15T19:22:37.42,1,0.05,0.25,7.3,0.2,,Normal,C,46,Sorcery,Target creature gets +5/+5 until end of turn.,"<em>Phytohydras are banned as houseplants in many residential spires. If left unfed, they find their own exit—usually at the cost of extensive property damage.</em>",,,
+67986,Phytoburst,Phytoburst,https://tcgplayer-cdn.tcgplayer.com/product/67986_200w.jpg,1,570,https://cpt.tcgcsv.com/Lcz,2023-11-15T19:22:37.42,1,0.4,0.67,2.54,0.67,,Foil,C,46,Sorcery,Target creature gets +5/+5 until end of turn.,"<em>Phytohydras are banned as houseplants in many residential spires. If left unfed, they find their own exit—usually at the cost of extensive property damage.</em>",,,
+67987,Skylasher,Skylasher,https://tcgplayer-cdn.tcgplayer.com/product/67987_200w.jpg,1,570,https://cpt.tcgcsv.com/Mcz,2025-10-23T21:25:38.167,1,0.1,0.35,4.99,0.19,0.14,Normal,R,49,Creature — Insect,"Flash
+<br>
+Skylasher can't be countered.
+<br>
+Reach, protection from blue","<em>""It preys on those who would spy on our lands, so we never prey on it.""<br>—Kroshkar, Gruul shaman</em>",2,2,
+67987,Skylasher,Skylasher,https://tcgplayer-cdn.tcgplayer.com/product/67987_200w.jpg,1,570,https://cpt.tcgcsv.com/Mcz,2025-10-23T21:25:38.167,1,0.25,0.7,9.99,0.58,,Foil,R,49,Creature — Insect,"Flash
+<br>
+Skylasher can't be countered.
+<br>
+Reach, protection from blue","<em>""It preys on those who would spy on our lands, so we never prey on it.""<br>—Kroshkar, Gruul shaman</em>",2,2,
+67988,Thrashing Mossdog,Thrashing Mossdog,https://tcgplayer-cdn.tcgplayer.com/product/67988_200w.jpg,1,570,https://cpt.tcgcsv.com/Ncz,2024-07-26T17:29:46.7,1,0.01,0.2,3.0,0.05,,Normal,C,50,Creature — Plant Hound,"Reach <em>(This creature can block creatures with flying.)</em>
+<br>
+Scavenge 4GG <em>(4GG, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.)</em>",,3,3,
+67988,Thrashing Mossdog,Thrashing Mossdog,https://tcgplayer-cdn.tcgplayer.com/product/67988_200w.jpg,1,570,https://cpt.tcgcsv.com/Ncz,2024-07-26T17:29:46.7,1,0.09,0.35,1.99,0.14,,Foil,C,50,Creature — Plant Hound,"Reach <em>(This creature can block creatures with flying.)</em>
+<br>
+Scavenge 4GG <em>(4GG, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.)</em>",,3,3,
+67989,Down // Dirty,Down Dirty,https://tcgplayer-cdn.tcgplayer.com/product/67989_200w.jpg,1,570,https://cpt.tcgcsv.com/Pcz,2023-11-15T18:03:07.147,1,0.01,0.25,3.02,0.13,,Normal,U,126,Sorcery,"<strong>Down</strong>
+<br>
+Target player discards two cards.
+<br>/<br>
+<strong>Dirty</strong>
+<br>
+Return target card from your graveyard to your hand.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67989,Down // Dirty,Down Dirty,https://tcgplayer-cdn.tcgplayer.com/product/67989_200w.jpg,1,570,https://cpt.tcgcsv.com/Pcz,2023-11-15T18:03:07.147,1,0.09,0.4,1.74,0.19,,Foil,U,126,Sorcery,"<strong>Down</strong>
+<br>
+Target player discards two cards.
+<br>/<br>
+<strong>Dirty</strong>
+<br>
+Return target card from your graveyard to your hand.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67990,Profit // Loss,Profit Loss,https://tcgplayer-cdn.tcgplayer.com/product/67990_200w.jpg,1,570,https://cpt.tcgcsv.com/Qcz,2023-11-15T19:29:24.297,1,0.01,0.25,7.17,0.19,0.01,Normal,U,130,Instant,"<strong>Profit</strong>
+<br>
+Creatures you control get +1/+1 until end of turn.
+<br>/<br>
+<strong>Loss</strong>
+<br>
+Creatures your opponents control get -1/-1 until end of turn.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67990,Profit // Loss,Profit Loss,https://tcgplayer-cdn.tcgplayer.com/product/67990_200w.jpg,1,570,https://cpt.tcgcsv.com/Qcz,2023-11-15T19:29:24.297,1,0.15,0.5,2.03,0.57,,Foil,U,130,Instant,"<strong>Profit</strong>
+<br>
+Creatures you control get +1/+1 until end of turn.
+<br>/<br>
+<strong>Loss</strong>
+<br>
+Creatures your opponents control get -1/-1 until end of turn.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67991,Protect // Serve,Protect Serve,https://tcgplayer-cdn.tcgplayer.com/product/67991_200w.jpg,1,570,https://cpt.tcgcsv.com/Rcz,2026-02-12T15:12:58.247,1,0.01,0.25,20.0,0.07,0.01,Normal,U,131,Instant,"<strong>Protect</strong>
+<br>
+Target creature gets +2/+4 until end of turn.
+<br>/<br>
+<strong>Serve</strong>
+<br>
+Target creature gets -6/-0 until end of turn.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67991,Protect // Serve,Protect Serve,https://tcgplayer-cdn.tcgplayer.com/product/67991_200w.jpg,1,570,https://cpt.tcgcsv.com/Rcz,2026-02-12T15:12:58.247,1,0.1,0.37,7.17,0.23,0.17,Foil,U,131,Instant,"<strong>Protect</strong>
+<br>
+Target creature gets +2/+4 until end of turn.
+<br>/<br>
+<strong>Serve</strong>
+<br>
+Target creature gets -6/-0 until end of turn.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67992,Ready // Willing,Ready Willing,https://tcgplayer-cdn.tcgplayer.com/product/67992_200w.jpg,1,570,https://cpt.tcgcsv.com/Scz,2023-11-15T19:44:16.643,1,0.1,0.38,25.25,0.25,,Normal,R,132,Instant,"<strong>Ready</strong>
+<br>
+Creatures you control are indestructible this turn. Untap each creature you control.
+<br>/<br>
+<strong>Willing</strong>
+<br>
+Creatures you control gain deathtouch and lifelink until end of turn.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67992,Ready // Willing,Ready Willing,https://tcgplayer-cdn.tcgplayer.com/product/67992_200w.jpg,1,570,https://cpt.tcgcsv.com/Scz,2023-11-15T19:44:16.643,1,0.5,0.96,2.4,0.69,,Foil,R,132,Instant,"<strong>Ready</strong>
+<br>
+Creatures you control are indestructible this turn. Untap each creature you control.
+<br>/<br>
+<strong>Willing</strong>
+<br>
+Creatures you control gain deathtouch and lifelink until end of turn.
+<br><br>
+Fuse <em>(You may cast one or both halves of this card from your hand.)</em>",,,,
+67993,Armored Wolf-Rider,Armored Wolf Rider,https://tcgplayer-cdn.tcgplayer.com/product/67993_200w.jpg,1,570,https://cpt.tcgcsv.com/Tcz,2023-11-15T16:30:11.07,1,0.01,0.2,2.85,0.14,,Normal,C,52,Creature — Elf Knight,,"<em>Wolf-riders of Selesnya apprentice from a young age. Each rider raises a wolf pup from birth to serve as a mount, hoping that one day the two will share the honor of guarding the Great Concourse.</em>",4,6,
+67993,Armored Wolf-Rider,Armored Wolf Rider,https://tcgplayer-cdn.tcgplayer.com/product/67993_200w.jpg,1,570,https://cpt.tcgcsv.com/Tcz,2023-11-15T16:30:11.07,1,0.05,0.38,1.74,0.25,,Foil,C,52,Creature — Elf Knight,,"<em>Wolf-riders of Selesnya apprentice from a young age. Each rider raises a wolf pup from birth to serve as a mount, hoping that one day the two will share the honor of guarding the Great Concourse.</em>",4,6,
+67994,Ascended Lawmage,Ascended Lawmage,https://tcgplayer-cdn.tcgplayer.com/product/67994_200w.jpg,1,570,https://cpt.tcgcsv.com/Vcz,2024-07-26T17:29:46.813,1,0.01,0.25,7.3,0.06,0.01,Normal,U,53,Creature — Vedalken Wizard,"Flying, hexproof",<em>A lawmage's runic script is an act of governance given form: legislation written directly onto the air itself.</em>,3,2,
+67994,Ascended Lawmage,Ascended Lawmage,https://tcgplayer-cdn.tcgplayer.com/product/67994_200w.jpg,1,570,https://cpt.tcgcsv.com/Vcz,2024-07-26T17:29:46.813,1,0.18,0.4,1.72,0.42,0.25,Foil,U,53,Creature — Vedalken Wizard,"Flying, hexproof",<em>A lawmage's runic script is an act of governance given form: legislation written directly onto the air itself.</em>,3,2,
+67995,Beetleform Mage,Beetleform Mage,https://tcgplayer-cdn.tcgplayer.com/product/67995_200w.jpg,1,570,https://cpt.tcgcsv.com/Wcz,2023-11-15T16:44:39.28,1,0.01,0.2,3.0,0.02,,Normal,C,54,Creature — Human Insect Wizard,GU: Beetleform Mage gets +2/+2 and gains flying until end of turn. Activate this ability only once each turn.,"<em>""When the Simic say to take command of your life, we don't mean just your career.""<br>—Vorel of the Hull Clade</em>",2,2,
+67995,Beetleform Mage,Beetleform Mage,https://tcgplayer-cdn.tcgplayer.com/product/67995_200w.jpg,1,570,https://cpt.tcgcsv.com/Wcz,2023-11-15T16:44:39.28,1,0.05,0.31,1.83,0.26,,Foil,C,54,Creature — Human Insect Wizard,GU: Beetleform Mage gets +2/+2 and gains flying until end of turn. Activate this ability only once each turn.,"<em>""When the Simic say to take command of your life, we don't mean just your career.""<br>—Vorel of the Hull Clade</em>",2,2,
+67996,Blaze Commando,Blaze Commando,https://tcgplayer-cdn.tcgplayer.com/product/67996_200w.jpg,1,570,https://cpt.tcgcsv.com/Xcz,2023-11-15T16:48:11.463,1,0.01,0.24,3.0,0.09,,Normal,U,56,Creature — Minotaur Soldier,"Whenever an instant or sorcery spell you control deals damage, put two 1/1 red and white Soldier creature tokens with haste onto the battlefield.",<em>A true Boros commando only calls for reinforcements so they can clean up the mess.</em>,5,3,
+67996,Blaze Commando,Blaze Commando,https://tcgplayer-cdn.tcgplayer.com/product/67996_200w.jpg,1,570,https://cpt.tcgcsv.com/Xcz,2023-11-15T16:48:11.463,1,0.19,0.56,2.0,0.46,,Foil,U,56,Creature — Minotaur Soldier,"Whenever an instant or sorcery spell you control deals damage, put two 1/1 red and white Soldier creature tokens with haste onto the battlefield.",<em>A true Boros commando only calls for reinforcements so they can clean up the mess.</em>,5,3,
+67997,Boros Battleshaper,Boros Battleshaper,https://tcgplayer-cdn.tcgplayer.com/product/67997_200w.jpg,1,570,https://cpt.tcgcsv.com/Zcz,2023-11-15T16:51:18.33,1,0.02,0.31,7.17,0.26,0.1,Normal,R,58,Creature — Minotaur Soldier,"At the beginning of each combat, up to one target creature attacks or blocks this combat if able and up to one target creature can't attack or block this combat.",<em>Leaders shape the minds of their allies. It takes a master to shape the minds of enemies.</em>,5,5,
+67997,Boros Battleshaper,Boros Battleshaper,https://tcgplayer-cdn.tcgplayer.com/product/67997_200w.jpg,1,570,https://cpt.tcgcsv.com/Zcz,2023-11-15T16:51:18.33,1,0.23,0.62,3.0,0.25,,Foil,R,58,Creature — Minotaur Soldier,"At the beginning of each combat, up to one target creature attacks or blocks this combat if able and up to one target creature can't attack or block this combat.",<em>Leaders shape the minds of their allies. It takes a master to shape the minds of enemies.</em>,5,5,
+67998,Bronzebeak Moa,Bronzebeak Moa,https://tcgplayer-cdn.tcgplayer.com/product/67998_200w.jpg,1,570,https://cpt.tcgcsv.com/-cz,2023-11-15T17:36:59.24,1,0.01,0.25,2.01,0.06,,Normal,U,60,Creature — Bird,"Whenever another creature enters the battlefield under your control, Bronzebeak Moa gets +3/+3 until end of turn.",<em>They fight for their home with more loyalty than any conscript.</em>,2,2,
+67998,Bronzebeak Moa,Bronzebeak Moa,https://tcgplayer-cdn.tcgplayer.com/product/67998_200w.jpg,1,570,https://cpt.tcgcsv.com/-cz,2023-11-15T17:36:59.24,1,0.1,0.45,1.79,0.45,,Foil,U,60,Creature — Bird,"Whenever another creature enters the battlefield under your control, Bronzebeak Moa gets +3/+3 until end of turn.",<em>They fight for their home with more loyalty than any conscript.</em>,2,2,
+67999,Carnage Gladiator,Carnage Gladiator,https://tcgplayer-cdn.tcgplayer.com/product/67999_200w.jpg,1,570,https://cpt.tcgcsv.com/_cz,2026-03-23T19:02:27.297,1,0.01,0.25,3.0,0.07,0.05,Normal,U,61,Creature — Skeleton Warrior,"Whenever a creature blocks, that creature's controller loses 1 life.
+<br>
+1BR: Regenerate Carnage Gladiator.",<em>Not the foulest or bloodiest act at Rix Maadi by a stretch.</em>,4,2,
+67999,Carnage Gladiator,Carnage Gladiator,https://tcgplayer-cdn.tcgplayer.com/product/67999_200w.jpg,1,570,https://cpt.tcgcsv.com/_cz,2026-03-23T19:02:27.297,1,0.1,0.35,1.75,0.24,,Foil,U,61,Creature — Skeleton Warrior,"Whenever a creature blocks, that creature's controller loses 1 life.
+<br>
+1BR: Regenerate Carnage Gladiator.",<em>Not the foulest or bloodiest act at Rix Maadi by a stretch.</em>,4,2,
+68000,Debt to the Deathless,Debt to the Deathless,https://tcgplayer-cdn.tcgplayer.com/product/68000_200w.jpg,1,570,https://cpt.tcgcsv.com/0dz,2026-01-05T14:56:22.45,1,0.25,0.49,15.0,0.39,,Normal,U,64,Sorcery,Each opponent loses two times X life. You gain life equal to the life lost this way.,<em>Some of Orzhov's cruelest collectors remember their debtors by taste alone.</em>,,,
+68000,Debt to the Deathless,Debt to the Deathless,https://tcgplayer-cdn.tcgplayer.com/product/68000_200w.jpg,1,570,https://cpt.tcgcsv.com/0dz,2026-01-05T14:56:22.45,1,1.0,3.54,7.8,3.63,,Foil,U,64,Sorcery,Each opponent loses two times X life. You gain life equal to the life lost this way.,<em>Some of Orzhov's cruelest collectors remember their debtors by taste alone.</em>,,,
+68001,Drown in Filth,Drown in Filth,https://tcgplayer-cdn.tcgplayer.com/product/68001_200w.jpg,1,570,https://cpt.tcgcsv.com/2dz,2026-02-12T15:10:56.16,1,0.01,0.22,3.0,0.11,,Normal,C,67,Sorcery,"Choose target creature. Put the top four cards of your library into your graveyard, then that creature gets -1/-1 until end of turn for each land card in your graveyard.",<em>The rot farmer's first rite of passage is to craft a pair of work stilts.</em>,,,
+68001,Drown in Filth,Drown in Filth,https://tcgplayer-cdn.tcgplayer.com/product/68001_200w.jpg,1,570,https://cpt.tcgcsv.com/2dz,2026-02-12T15:10:56.16,1,0.17,0.39,1.73,0.38,,Foil,C,67,Sorcery,"Choose target creature. Put the top four cards of your library into your graveyard, then that creature gets -1/-1 until end of turn for each land card in your graveyard.",<em>The rot farmer's first rite of passage is to craft a pair of work stilts.</em>,,,
+68002,Feral Animist,Feral Animist,https://tcgplayer-cdn.tcgplayer.com/product/68002_200w.jpg,1,570,https://cpt.tcgcsv.com/3dz,2026-02-12T15:11:35.887,1,0.01,0.21,7.17,0.14,0.02,Normal,U,70,Creature — Goblin Shaman,"3: Feral Animist gets +X/+0 until end of turn, where X is its power.","<em>""Channeling the rage of the beast is the easy part. Explaining why you woke up with no memeory in a pile of mangled lawmages—that's trickier.""</em>",2,1,
+68002,Feral Animist,Feral Animist,https://tcgplayer-cdn.tcgplayer.com/product/68002_200w.jpg,1,570,https://cpt.tcgcsv.com/3dz,2026-02-12T15:11:35.887,1,0.15,0.38,1.99,0.25,,Foil,U,70,Creature — Goblin Shaman,"3: Feral Animist gets +X/+0 until end of turn, where X is its power.","<em>""Channeling the rage of the beast is the easy part. Explaining why you woke up with no memeory in a pile of mangled lawmages—that's trickier.""</em>",2,1,
+68003,Fluxcharger,Fluxcharger,https://tcgplayer-cdn.tcgplayer.com/product/68003_200w.jpg,1,570,https://cpt.tcgcsv.com/5dz,2023-11-15T18:22:06.403,1,0.01,0.22,3.0,0.14,,Normal,U,71,Creature — Weird,"Flying
+<br>
+Whenever you cast an instant or sorcery spell, you may switch Fluxcharger's power and toughness until end of turn.","<em>One part mizzium, two parts elemental energy, eleven parts danger.</em>",1,5,
+68003,Fluxcharger,Fluxcharger,https://tcgplayer-cdn.tcgplayer.com/product/68003_200w.jpg,1,570,https://cpt.tcgcsv.com/5dz,2023-11-15T18:22:06.403,1,0.08,0.4,7.3,0.14,,Foil,U,71,Creature — Weird,"Flying
+<br>
+Whenever you cast an instant or sorcery spell, you may switch Fluxcharger's power and toughness until end of turn.","<em>One part mizzium, two parts elemental energy, eleven parts danger.</em>",1,5,
+68004,Gaze of Granite,Gaze of Granite,https://tcgplayer-cdn.tcgplayer.com/product/68004_200w.jpg,1,570,https://cpt.tcgcsv.com/6dz,2026-08-27T17:55:58.41,1,0.09,0.35,50.0,0.26,0.14,Normal,R,72,Sorcery,Destroy each nonland permanent with converted mana cost X or less.,"<em>Golgari reclaimers resent the gorgons, begrudging the loss of so many fine nutrients locked away in stone.</em>",,,
+68004,Gaze of Granite,Gaze of Granite,https://tcgplayer-cdn.tcgplayer.com/product/68004_200w.jpg,1,570,https://cpt.tcgcsv.com/6dz,2026-08-27T17:55:58.41,1,0.62,1.55,5.99,1.63,,Foil,R,72,Sorcery,Destroy each nonland permanent with converted mana cost X or less.,"<em>Golgari reclaimers resent the gorgons, begrudging the loss of so many fine nutrients locked away in stone.</em>",,,
+68005,Gleam of Battle,Gleam of Battle,https://tcgplayer-cdn.tcgplayer.com/product/68005_200w.jpg,1,570,https://cpt.tcgcsv.com/7dz,2023-11-15T18:29:29.007,1,0.03,0.25,2.5,0.14,,Normal,U,73,Enchantment,"Whenever a creature you control attacks, put a +1/+1 counter on it.","<em>Every soldier returns from battle changed: by hardship, by blood, by a glimpse of glory.</em>",,,
+68005,Gleam of Battle,Gleam of Battle,https://tcgplayer-cdn.tcgplayer.com/product/68005_200w.jpg,1,570,https://cpt.tcgcsv.com/7dz,2023-11-15T18:29:29.007,1,0.54,0.9,2.49,1.34,,Foil,U,73,Enchantment,"Whenever a creature you control attacks, put a +1/+1 counter on it.","<em>Every soldier returns from battle changed: by hardship, by blood, by a glimpse of glory.</em>",,,
+68006,Gruul War Chant,Gruul War Chant,https://tcgplayer-cdn.tcgplayer.com/product/68006_200w.jpg,1,570,https://cpt.tcgcsv.com/8dz,2023-11-15T18:37:12.587,1,0.1,0.25,3.11,0.2,,Normal,U,75,Enchantment,Each attacking creature you control gets +1/+0 and can't be blocked except by two or more creatures.,"<em>""We are the heart of the wild, the fire in its eyes, and the howl in its throat. Come, join the battle to which you were born.""<br>—Kroshkar, Gruul shaman</em>",,,
+68006,Gruul War Chant,Gruul War Chant,https://tcgplayer-cdn.tcgplayer.com/product/68006_200w.jpg,1,570,https://cpt.tcgcsv.com/8dz,2023-11-15T18:37:12.587,1,0.74,1.0,2.52,1.02,,Foil,U,75,Enchantment,Each attacking creature you control gets +1/+0 and can't be blocked except by two or more creatures.,"<em>""We are the heart of the wild, the fire in its eyes, and the howl in its throat. Come, join the battle to which you were born.""<br>—Kroshkar, Gruul shaman</em>",,,
+68007,Haunter of Nightveil,Haunter of Nightveil,https://tcgplayer-cdn.tcgplayer.com/product/68007_200w.jpg,1,570,https://cpt.tcgcsv.com/9dz,2023-11-15T18:39:22.593,1,0.01,0.25,2.09,0.04,0.03,Normal,U,76,Creature — Spirit,Creatures your opponents control get -1/-0.,"<em>The Dimir employ the spirits of Ravnica's ancient, nameless dead, guiding their malevolence toward selected victims.</em>",3,4,
+68007,Haunter of Nightveil,Haunter of Nightveil,https://tcgplayer-cdn.tcgplayer.com/product/68007_200w.jpg,1,570,https://cpt.tcgcsv.com/9dz,2023-11-15T18:39:22.593,1,0.1,0.38,1.79,0.29,,Foil,U,76,Creature — Spirit,Creatures your opponents control get -1/-0.,"<em>The Dimir employ the spirits of Ravnica's ancient, nameless dead, guiding their malevolence toward selected victims.</em>",3,4,
+68008,Jelenn Sphinx,Jelenn Sphinx,https://tcgplayer-cdn.tcgplayer.com/product/68008_200w.jpg,1,570,https://cpt.tcgcsv.com/bdz,2026-02-17T15:03:25.087,1,0.01,0.25,3.0,0.16,,Normal,U,77,Creature — Sphinx,"Flying, vigilance
+<br>
+Whenever Jelenn Sphinx attacks, other attacking creatures get +1/+1 until end of turn.","<em>Few among the Azorius have ever spoken with the sphinxes, but all have felt their influence.</em>",1,5,
+68008,Jelenn Sphinx,Jelenn Sphinx,https://tcgplayer-cdn.tcgplayer.com/product/68008_200w.jpg,1,570,https://cpt.tcgcsv.com/bdz,2026-02-17T15:03:25.087,1,0.03,0.4,4.99,0.35,,Foil,U,77,Creature — Sphinx,"Flying, vigilance
+<br>
+Whenever Jelenn Sphinx attacks, other attacking creatures get +1/+1 until end of turn.","<em>Few among the Azorius have ever spoken with the sphinxes, but all have felt their influence.</em>",1,5,
+68009,Krasis Incubation,Krasis Incubation,https://tcgplayer-cdn.tcgplayer.com/product/68009_200w.jpg,1,570,https://cpt.tcgcsv.com/cdz,2023-11-15T18:55:36.517,1,0.01,0.22,999.0,0.07,,Normal,U,79,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature can't attack or block, and its activated abilities can't be activated.
+<br>
+1GU, Return Krasis Incubation to its owner's hand: Put two +1/+1 counters on enchanted creature.",,,,
+68009,Krasis Incubation,Krasis Incubation,https://tcgplayer-cdn.tcgplayer.com/product/68009_200w.jpg,1,570,https://cpt.tcgcsv.com/cdz,2023-11-15T18:55:36.517,1,0.08,0.38,1.79,0.17,,Foil,U,79,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature can't attack or block, and its activated abilities can't be activated.
+<br>
+1GU, Return Krasis Incubation to its owner's hand: Put two +1/+1 counters on enchanted creature.",,,,
+68010,Maw of the Obzedat,Maw of the Obzedat,https://tcgplayer-cdn.tcgplayer.com/product/68010_200w.jpg,1,570,https://cpt.tcgcsv.com/ddz,2023-11-15T19:01:14.11,1,0.01,0.25,7.3,0.14,,Normal,U,83,Creature — Thrull,Sacrifice a creature: Creatures you control get +1/+1 until end of turn.,"<em>The devout sacrifice themselves to it hoping for escape from their debts to the guild, but many end up owing in the afterlife.</em>",3,3,
+68010,Maw of the Obzedat,Maw of the Obzedat,https://tcgplayer-cdn.tcgplayer.com/product/68010_200w.jpg,1,570,https://cpt.tcgcsv.com/ddz,2023-11-15T19:01:14.11,1,0.2,0.51,9.0,0.57,,Foil,U,83,Creature — Thrull,Sacrifice a creature: Creatures you control get +1/+1 until end of turn.,"<em>The devout sacrifice themselves to it hoping for escape from their debts to the guild, but many end up owing in the afterlife.</em>",3,3,
+68011,Morgue Burst,Morgue Burst,https://tcgplayer-cdn.tcgplayer.com/product/68011_200w.jpg,1,570,https://cpt.tcgcsv.com/fdz,2024-07-26T17:29:47.093,1,0.01,0.2,2.51,0.03,,Normal,C,86,Sorcery,Return target creature card from your graveyard to your hand. Morgue Burst deals damage to target creature or player equal to the power of the card returned this way.,"<em>""Let him in. He's on the list.""<br>—Olrich, Rakdos club owner</em>",,,
+68011,Morgue Burst,Morgue Burst,https://tcgplayer-cdn.tcgplayer.com/product/68011_200w.jpg,1,570,https://cpt.tcgcsv.com/fdz,2024-07-26T17:29:47.093,1,0.14,0.4,1.73,0.42,,Foil,C,86,Sorcery,Return target creature card from your graveyard to your hand. Morgue Burst deals damage to target creature or player equal to the power of the card returned this way.,"<em>""Let him in. He's on the list.""<br>—Olrich, Rakdos club owner</em>",,,
+68012,Pilfered Plans,Pilfered Plans,https://tcgplayer-cdn.tcgplayer.com/product/68012_200w.jpg,1,570,https://cpt.tcgcsv.com/gdz,2023-11-15T19:23:38.387,1,0.02,0.2,3.02,0.11,,Normal,C,90,Sorcery,Target player puts the top two cards of his or her library into his or her graveyard. Draw two cards.,"<em>Mirko Vosk hunted anyone with knowledge of the maze, draining the chances of the other guilds.</em>",,,
+68012,Pilfered Plans,Pilfered Plans,https://tcgplayer-cdn.tcgplayer.com/product/68012_200w.jpg,1,570,https://cpt.tcgcsv.com/gdz,2023-11-15T19:23:38.387,1,0.2,0.44,1.74,0.39,,Foil,C,90,Sorcery,Target player puts the top two cards of his or her library into his or her graveyard. Draw two cards.,"<em>Mirko Vosk hunted anyone with knowledge of the maze, draining the chances of the other guilds.</em>",,,
+68013,Plasm Capture,Plasm Capture,https://tcgplayer-cdn.tcgplayer.com/product/68013_200w.jpg,1,570,https://cpt.tcgcsv.com/hdz,2025-01-16T09:49:34.45,1,0.18,0.4,7.3,0.36,,Normal,R,91,Instant,"Counter target spell. At the beginning of your next precombat main phase, add X mana in any combination of colors to your mana pool, where X is that spell’s converted mana cost.","<em>""Everything serves a purpose. Even you.""<br>—Vorel of the Hull Clade</em>",,,
+68013,Plasm Capture,Plasm Capture,https://tcgplayer-cdn.tcgplayer.com/product/68013_200w.jpg,1,570,https://cpt.tcgcsv.com/hdz,2025-01-16T09:49:34.45,1,1.16,2.75,9.67,3.37,,Foil,R,91,Instant,"Counter target spell. At the beginning of your next precombat main phase, add X mana in any combination of colors to your mana pool, where X is that spell’s converted mana cost.","<em>""Everything serves a purpose. Even you.""<br>—Vorel of the Hull Clade</em>",,,
+68014,Reap Intellect,Reap Intellect,https://tcgplayer-cdn.tcgplayer.com/product/68014_200w.jpg,1,570,https://cpt.tcgcsv.com/jdz,2023-11-15T19:45:29.247,1,0.01,0.41,20.0,0.27,0.01,Normal,M,95,Sorcery,"Target opponent reveals his or her hand. You choose up to X nonland cards from it and exile them. For each card exiled this way, search that player's graveyard, hand, and library for any number of cards with the same name as that card and exile them. Then that player shuffles his or her library.",,,,
+68014,Reap Intellect,Reap Intellect,https://tcgplayer-cdn.tcgplayer.com/product/68014_200w.jpg,1,570,https://cpt.tcgcsv.com/jdz,2023-11-15T19:45:29.247,1,0.18,0.75,10.59,0.41,0.23,Foil,M,95,Sorcery,"Target opponent reveals his or her hand. You choose up to X nonland cards from it and exile them. For each card exiled this way, search that player's graveyard, hand, and library for any number of cards with the same name as that card and exile them. Then that player shuffles his or her library.",,,,
+68015,Restore the Peace,Restore the Peace,https://tcgplayer-cdn.tcgplayer.com/product/68015_200w.jpg,1,570,https://cpt.tcgcsv.com/kdz,2026-03-23T18:23:59.013,1,0.01,0.25,7.3,0.06,,Normal,U,97,Instant,Return each creature that dealt damage this turn to its owner's hand.,"<em>""You can always count on the Azorius to ruin a party.""<br>—Massacre Girl</em>",,,
+68015,Restore the Peace,Restore the Peace,https://tcgplayer-cdn.tcgplayer.com/product/68015_200w.jpg,1,570,https://cpt.tcgcsv.com/kdz,2026-03-23T18:23:59.013,1,0.01,0.46,2.8,0.34,,Foil,U,97,Instant,Return each creature that dealt damage this turn to its owner's hand.,"<em>""You can always count on the Azorius to ruin a party.""<br>—Massacre Girl</em>",,,
+68016,Scab-Clan Giant,Scab Clan Giant,https://tcgplayer-cdn.tcgplayer.com/product/68016_200w.jpg,1,570,https://cpt.tcgcsv.com/ldz,2023-11-15T19:57:20.82,1,0.01,0.24,7.17,0.07,0.01,Normal,U,101,Creature — Giant Warrior,"When Scab-Clan Giant enters the battlefield, it fights target creature an opponent controls chosen at random.","<em>For the Gruul, bone-crushing rage is the first priority. Accuracy comes in a distant ninetieth.</em>",4,5,
+68016,Scab-Clan Giant,Scab Clan Giant,https://tcgplayer-cdn.tcgplayer.com/product/68016_200w.jpg,1,570,https://cpt.tcgcsv.com/ldz,2023-11-15T19:57:20.82,1,0.09,0.35,7.17,,0.1,Foil,U,101,Creature — Giant Warrior,"When Scab-Clan Giant enters the battlefield, it fights target creature an opponent controls chosen at random.","<em>For the Gruul, bone-crushing rage is the first priority. Accuracy comes in a distant ninetieth.</em>",4,5,
+68017,Species Gorger,Species Gorger,https://tcgplayer-cdn.tcgplayer.com/product/68017_200w.jpg,1,570,https://cpt.tcgcsv.com/mdz,2023-11-15T20:13:07.987,1,0.08,0.25,3.06,0.19,,Normal,U,105,Creature — Frog Beast,"At the beginning of your upkeep, return a creature you control to its owners hand.","<em>""We raised eelhawks to control the squidflies, then waspcrabs to prey on the eelhawks. Now what do we do with all these waspcrabs?""<br>—Gulistan, Simic biomancer</em>",6,6,
+68017,Species Gorger,Species Gorger,https://tcgplayer-cdn.tcgplayer.com/product/68017_200w.jpg,1,570,https://cpt.tcgcsv.com/mdz,2023-11-15T20:13:07.987,1,0.31,0.99,2.82,0.99,,Foil,U,105,Creature — Frog Beast,"At the beginning of your upkeep, return a creature you control to its owners hand.","<em>""We raised eelhawks to control the squidflies, then waspcrabs to prey on the eelhawks. Now what do we do with all these waspcrabs?""<br>—Gulistan, Simic biomancer</em>",6,6,
+68018,Spike Jester,Spike Jester,https://tcgplayer-cdn.tcgplayer.com/product/68018_200w.jpg,1,570,https://cpt.tcgcsv.com/ndz,2024-07-26T17:29:47.323,1,0.01,0.23,7.17,0.07,0.07,Normal,U,106,Creature — Goblin Warrior,Haste,"<em>For the Rakdos, ""suicidal charge"" and ""good showmanship"" are one and the same.</em>",3,1,
+68018,Spike Jester,Spike Jester,https://tcgplayer-cdn.tcgplayer.com/product/68018_200w.jpg,1,570,https://cpt.tcgcsv.com/ndz,2024-07-26T17:29:47.323,1,0.16,0.5,1.57,0.43,,Foil,U,106,Creature — Goblin Warrior,Haste,"<em>For the Rakdos, ""suicidal charge"" and ""good showmanship"" are one and the same.</em>",3,1,
+68019,Tithe Drinker,Tithe Drinker,https://tcgplayer-cdn.tcgplayer.com/product/68019_200w.jpg,1,570,https://cpt.tcgcsv.com/pdz,2026-02-16T15:02:14.513,1,0.12,0.26,8.69,0.25,0.14,Normal,C,109,Creature — Vampire,"Lifelink <em>(Damage dealt by this creature also causes you to gain that much life.)</em>
+<br>
+Extort <em>(Whenever you cast a spell, you may pay (W/B). If you do, each opponent loses 1 life and you gain that much life.)</em>",,2,1,
+68019,Tithe Drinker,Tithe Drinker,https://tcgplayer-cdn.tcgplayer.com/product/68019_200w.jpg,1,570,https://cpt.tcgcsv.com/pdz,2026-02-16T15:02:14.513,1,1.0,2.71,6.99,2.71,,Foil,C,109,Creature — Vampire,"Lifelink <em>(Damage dealt by this creature also causes you to gain that much life.)</em>
+<br>
+Extort <em>(Whenever you cast a spell, you may pay (W/B). If you do, each opponent loses 1 life and you gain that much life.)</em>",,2,1,
+68020,Woodlot Crawler,Woodlot Crawler,https://tcgplayer-cdn.tcgplayer.com/product/68020_200w.jpg,1,570,https://cpt.tcgcsv.com/qdz,2023-11-15T20:40:55.527,1,0.01,0.23,8.69,0.06,,Normal,U,118,Creature — Insect,"Forestwalk, protection from green","<em>""We learned something from the Simic. Unfortunately for them.""<br>—Nefara, Dimir agent</em>",2,1,
+68020,Woodlot Crawler,Woodlot Crawler,https://tcgplayer-cdn.tcgplayer.com/product/68020_200w.jpg,1,570,https://cpt.tcgcsv.com/qdz,2023-11-15T20:40:55.527,1,0.13,0.49,9.62,0.33,0.33,Foil,U,118,Creature — Insect,"Forestwalk, protection from green","<em>""We learned something from the Simic. Unfortunately for them.""<br>—Nefara, Dimir agent</em>",2,1,
+68021,Zhur-Taa Druid,Zhur Taa Druid,https://tcgplayer-cdn.tcgplayer.com/product/68021_200w.jpg,1,570,https://cpt.tcgcsv.com/rdz,2023-11-15T20:42:35.06,1,0.08,0.27,7.6,0.27,,Normal,C,120,Creature — Human Druid,"T: Add G to your mana pool.
+<br>
+Whenever you tap Zhur-Taa Druid for mana, it deals 1 damage to each opponent.","<em>""Only the decadent think magic should be pristine and without cost.""</em>",1,1,
+68021,Zhur-Taa Druid,Zhur Taa Druid,https://tcgplayer-cdn.tcgplayer.com/product/68021_200w.jpg,1,570,https://cpt.tcgcsv.com/rdz,2023-11-15T20:42:35.06,1,0.57,1.78,4.24,1.78,,Foil,C,120,Creature — Human Druid,"T: Add G to your mana pool.
+<br>
+Whenever you tap Zhur-Taa Druid for mana, it deals 1 damage to each opponent.","<em>""Only the decadent think magic should be pristine and without cost.""</em>",1,1,
+68028,Dragon's Maze - Intro Pack - Azorius Authority,Dragons Maze Intro Pack Azorius Authority,https://tcgplayer-cdn.tcgplayer.com/product/68028_200w.jpg,1,570,https://cpt.tcgcsv.com/Bdz,2014-01-06T17:28:02.35,1,14.99,18.58,29.99,18.48,,Normal,,,,,,,,6 53569 82207 3
+68029,Dragon's Maze - Intro Pack - Orzhov Power,Dragons Maze Intro Pack Orzhov Power,https://tcgplayer-cdn.tcgplayer.com/product/68029_200w.jpg,1,570,https://cpt.tcgcsv.com/Cdz,2014-01-06T17:28:16,1,34.59,34.59,34.59,34.59,,Normal,,,,,,,,6 53569 82207 3
+68030,Dragon's Maze - Intro Pack - Rakdos Revelry,Dragons Maze Intro Pack Rakdos Revelry,https://tcgplayer-cdn.tcgplayer.com/product/68030_200w.jpg,1,570,https://cpt.tcgcsv.com/Ddz,2014-01-06T17:28:21.493,1,,,,,,,,,,,,,,6 53569 82207 3
+68031,Dragon's Maze - Intro Pack - Gruul Siege,Dragons Maze Intro Pack Gruul Siege,https://tcgplayer-cdn.tcgplayer.com/product/68031_200w.jpg,1,570,https://cpt.tcgcsv.com/Fdz,2014-01-06T17:28:09.87,1,20.32,20.32,29.99,20.32,,Normal,,,,,,,,6 53569 82207 3
+68032,Dragon's Maze - Intro Pack - Simic Domination,Dragons Maze Intro Pack Simic Domination,https://tcgplayer-cdn.tcgplayer.com/product/68032_200w.jpg,1,570,https://cpt.tcgcsv.com/Gdz,2014-01-06T17:28:26.29,1,17.93,17.93,24.99,16.82,,Normal,,,,,,,,6 53569 82207 3
+78388,Elemental Token,Elemental Token,https://tcgplayer-cdn.tcgplayer.com/product/78388_200w.jpg,1,570,https://cpt.tcgcsv.com/NmF,2023-11-15T18:12:58.55,1,0.38,1.4,5.98,1.4,1.14,Normal,T,1,Creature — Elemental,This creature's power and toughness are each equal to the number of creatures you control.,,*,*,
+105047,Dragon's Maze - Event Deck - Strength of Selesnya,Dragons Maze Event Deck Strength of Selesnya,https://tcgplayer-cdn.tcgplayer.com/product/105047_200w.jpg,1,570,https://cpt.tcgcsv.com/Z0S,2021-08-05T13:21:19.643,1,34.97,39.3,68.92,34.93,,Normal,,,,"From its guildhome Vitu-Ghazi, the Selesnya Conclave engages in a relentless campaign of growth, sending its tendrils out into the never-ending streets of the Ravnican metropolis. With the “Strength of Selesnya” deck, you sow the field of battle with a variety of troops, many of them creature tokens. Then you can grow a mighty army using populate effects, which give you another a copy of one of your creature tokens. And finally, as your forces stretch to the horizon, your enemy will crumble in the face of your relentless expansion.
+<br><br>Each event deck contains a preconstructed 60-card deck, 10 rares, and a 15-card sideboard.",,,,
+183291,Dragon's Maze - Prerelease Guild Kit (Azorius),Dragons Maze Prerelease Guild Kit Azorius,https://tcgplayer-cdn.tcgplayer.com/product/183291_200w.jpg,1,570,https://cpt.tcgcsv.com/Rkt2,2022-08-19T15:12:05.723,1,39.99,39.99,39.99,39.88,,Normal,,,,"Contains:
+<br>• One Return to Ravnica Guild Booster Pack
+<br>• Four Dragon's Maze Booster Packs
+<br>• One Gatecrash Guild Booster Pack",,,,
+183292,Dragon's Maze - Prerelease Guild Kit (Dimir),Dragons Maze Prerelease Guild Kit Dimir,https://tcgplayer-cdn.tcgplayer.com/product/183292_200w.jpg,1,570,https://cpt.tcgcsv.com/Skt2,2019-10-20T23:53:14.71,0,,,,,,,,,,"Contains:
+<br>• One Return to Ravnica Guild Booster Pack
+<br>• Four Dragon's Maze Booster Packs
+<br>• One Gatecrash Guild Booster Pack",,,,
+183293,Dragon's Maze - Prerelease Guild Kit (Rakdos),Dragons Maze Prerelease Guild Kit Rakdos,https://tcgplayer-cdn.tcgplayer.com/product/183293_200w.jpg,1,570,https://cpt.tcgcsv.com/Tkt2,2019-10-20T23:53:36.52,0,39.85,39.95,41.05,,,Normal,,,,"Contains:
+<br>• One Return to Ravnica Guild Booster Pack
+<br>• Four Dragon's Maze Booster Packs
+<br>• One Gatecrash Guild Booster Pack",,,,
+183294,Dragon's Maze - Prerelease Guild Kit (Gruul),Dragons Maze Prerelease Guild Kit Gruul,https://tcgplayer-cdn.tcgplayer.com/product/183294_200w.jpg,1,570,https://cpt.tcgcsv.com/Vkt2,2019-10-20T23:53:22.463,0,39.99,39.99,39.99,,,Normal,,,,"Contains:
+<br>• One Return to Ravnica Guild Booster Pack
+<br>• Four Dragon's Maze Booster Packs
+<br>• One Gatecrash Guild Booster Pack",,,,
+183295,Dragon's Maze - Prerelease Guild Kit (Selesnya),Dragons Maze Prerelease Guild Kit Selesnya,https://tcgplayer-cdn.tcgplayer.com/product/183295_200w.jpg,1,570,https://cpt.tcgcsv.com/Wkt2,2022-08-19T15:12:15.553,1,41.19,41.19,41.19,39.99,,Normal,,,,"Contains:
+<br>• One Return to Ravnica Guild Booster Pack
+<br>• Four Dragon's Maze Booster Packs
+<br>• One Gatecrash Guild Booster Pack",,,,
+183296,Dragon's Maze - Prerelease Guild Kit (Orzhov),Dragons Maze Prerelease Guild Kit Orzhov,https://tcgplayer-cdn.tcgplayer.com/product/183296_200w.jpg,1,570,https://cpt.tcgcsv.com/Xkt2,2019-10-20T23:53:32.643,0,,,,,,,,,,"Contains:
+<br>• One Return to Ravnica Guild Booster Pack
+<br>• Four Dragon's Maze Booster Packs
+<br>• One Gatecrash Guild Booster Pack",,,,
+183297,Dragon's Maze - Prerelease Guild Kit (Izzet),Dragons Maze Prerelease Guild Kit Izzet,https://tcgplayer-cdn.tcgplayer.com/product/183297_200w.jpg,1,570,https://cpt.tcgcsv.com/Zkt2,2022-08-19T15:12:24.213,1,39.7,40.3,40.89,39.7,,Normal,,,,"Contains:
+<br>• One Return to Ravnica Guild Booster Pack
+<br>• Four Dragon's Maze Booster Packs
+<br>• One Gatecrash Guild Booster Pack",,,,
+183298,Dragon's Maze - Prerelease Guild Kit (Golgari),Dragons Maze Prerelease Guild Kit Golgari,https://tcgplayer-cdn.tcgplayer.com/product/183298_200w.jpg,1,570,https://cpt.tcgcsv.com/-kt2,2019-10-20T23:53:18.62,0,39.99,39.99,39.99,39.99,,Normal,,,,"Contains:
+<br>• One Return to Ravnica Guild Booster Pack
+<br>• Four Dragon's Maze Booster Packs
+<br>• One Gatecrash Guild Booster Pack",,,,
+183299,Dragon's Maze - Prerelease Guild Kit (Boros),Dragons Maze Prerelease Guild Kit Boros,https://tcgplayer-cdn.tcgplayer.com/product/183299_200w.jpg,1,570,https://cpt.tcgcsv.com/_kt2,2019-10-20T23:53:10.353,0,,,,,,,,,,"Contains:
+<br>• One Return to Ravnica Guild Booster Pack
+<br>• Four Dragon's Maze Booster Packs
+<br>• One Gatecrash Guild Booster Pack",,,,
+183300,Dragon's Maze - Prerelease Guild Kit (Simic),Dragons Maze Prerelease Guild Kit Simic,https://tcgplayer-cdn.tcgplayer.com/product/183300_200w.jpg,1,570,https://cpt.tcgcsv.com/0lt2,2019-10-20T23:53:47.5,0,39.99,39.99,39.99,,,Normal,,,,"Contains:
+<br>• One Return to Ravnica Guild Booster Pack
+<br>• Four Dragon's Maze Booster Packs
+<br>• One Gatecrash Guild Booster Pack",,,,
+183301,Dragon's Maze - Prerelease Guild Kit (10-Pack),Dragons Maze Prerelease Guild Kit 10 Pack,https://tcgplayer-cdn.tcgplayer.com/product/183301_200w.jpg,1,570,https://cpt.tcgcsv.com/2lt2,2019-10-20T23:53:02.17,1,228.0,276.49,324.97,228.0,,Normal,,,,"Contains 10 Guild Kits (one from each Guild). Each kit includes:
+<br>• One Return to Ravnica Guild Booster Pack
+<br>• Four Dragon's Maze Booster Packs
+<br>• One Gatecrash Guild Booster Pack",,,,

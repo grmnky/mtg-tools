@@ -1,0 +1,178 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extP,extT,extFlavorText
+46807,Grasslands,Grasslands,https://tcgplayer-cdn.tcgplayer.com/product/46807_200w.jpg,1,36,https://cpt.tcgcsv.com/9Ln,2026-07-23T12:07:29.027,1,U,35,Land,"Grasslands enters the battlefield tapped.
+<br>
+T, Sacrifice Grasslands: Search your library for a Forest or Plains card and put it onto the battlefield. Then shuffle your library.",0.15,0.39,7.26,0.39,,Normal,,,
+46808,Sejiri Steppe,Sejiri Steppe,https://tcgplayer-cdn.tcgplayer.com/product/46808_200w.jpg,1,36,https://cpt.tcgcsv.com/bLn,2023-09-03T19:51:23.85,1,C,36,Land,"Sejiri Steppe enters the battlefield tapped.
+<br>
+When Sejiri Steppe enters the battlefield, target creature you control gains protection from the color of your choice until end of turn.
+<br>
+T: Add W to your mana pool.",0.24,0.35,3.0,0.36,,Normal,,,
+46809,Selesnya Sanctuary,Selesnya Sanctuary,https://tcgplayer-cdn.tcgplayer.com/product/46809_200w.jpg,1,36,https://cpt.tcgcsv.com/cLn,2024-07-26T17:45:38.123,1,C,37,Land,"Selesnya Sanctuary enters the battlefield tapped.
+<br>
+When Selesnya Sanctuary enters the battlefield, return a land you control to its owner's hand.
+<br>
+T: Add GW to your mana pool.",0.1,0.3,3.0,0.24,,Normal,,,
+46810,Treetop Village,Treetop Village,https://tcgplayer-cdn.tcgplayer.com/product/46810_200w.jpg,1,36,https://cpt.tcgcsv.com/dLn,2025-01-08T21:29:34.047,1,U,38,Land,"Treetop Village enters the battlefield tapped.
+<br>
+T: Add G to your mana pool.
+<br>
+1G: Treetop Village becomes a 3/3 green Ape creature with trample until end of turn. It's still a land.",0.29,0.49,3.0,0.49,,Normal,,,
+46811,Plains (39),Plains 39,https://tcgplayer-cdn.tcgplayer.com/product/46811_200w.jpg,1,36,https://cpt.tcgcsv.com/fLn,2023-09-03T19:40:35.393,1,L,39,Basic Land — Plains,,0.1,0.36,7.17,0.25,0.24,Normal,,,
+46812,Forest (43),Forest 43,https://tcgplayer-cdn.tcgplayer.com/product/46812_200w.jpg,1,36,https://cpt.tcgcsv.com/gLn,2023-09-03T19:02:38.757,1,L,43,Basic Land — Forest,,0.15,0.88,2.33,1.08,,Normal,,,
+46813,Caravan Escort,Caravan Escort,https://tcgplayer-cdn.tcgplayer.com/product/46813_200w.jpg,1,36,https://cpt.tcgcsv.com/hLn,2023-09-03T18:49:23.53,1,C,2,Creature — Human Knight,"Level up 2 <em>(2: Put a level counter on this. Level up only as a sorcery.)</em>
+<br>
+[LEVEL 1-4] [2/2]
+<BR>
+[LEVEL 5+] First strike [5/5]",0.07,0.3,7.17,0.47,0.12,Normal,1,1,
+46814,Lionheart Maverick,Lionheart Maverick,https://tcgplayer-cdn.tcgplayer.com/product/46814_200w.jpg,1,36,https://cpt.tcgcsv.com/jLn,2023-09-03T19:26:52.253,1,C,3,Creature — Human Knight,"Vigilance
+<br>
+4W: Lionheart Maverick gets +1/+2 until end of turn.",0.01,0.25,3.0,0.36,,Normal,1,1,"<em>""Your signet is no symbol of power. It marks only your need for numbers to aid you. What do you do, guild-rat, now that you face my blade alone?""</em>"
+46815,Knight of Cliffhaven,Knight of Cliffhaven,https://tcgplayer-cdn.tcgplayer.com/product/46815_200w.jpg,1,36,https://cpt.tcgcsv.com/kLn,2025-12-04T03:16:20.02,1,C,4,Creature — Kor Knight,"Level up 3 <em>(3: Put a level counter on this. Level up only as a sorcery.)</em>
+<br>
+[LEVEL 1-3] Flying [2/3]
+<br
+[LEVEL 4+] Flying, vigilance [4/4]",0.05,0.3,7.17,0.4,0.14,Normal,2,2,
+46816,Knight of Meadowgrain,Knight of Meadowgrain,https://tcgplayer-cdn.tcgplayer.com/product/46816_200w.jpg,1,36,https://cpt.tcgcsv.com/lLn,2026-01-02T18:47:54.157,1,U,5,Creature — Kithkin Knight,"First strike, lifelink",0.2,0.48,7.17,0.36,0.39,Normal,2,2,"<em>""By tradition, we don't speak for two days after battle. If our deeds won't speak for themselves, what else could be said?""</em>"
+46817,Knight of the White Orchid,Knight of the White Orchid,https://tcgplayer-cdn.tcgplayer.com/product/46817_200w.jpg,1,36,https://cpt.tcgcsv.com/mLn,2023-09-03T19:23:55.443,1,R,6,Creature — Human Knight,"First strike
+<br>
+When Knight of the White Orchid enters the battlefield, if an opponent controls more lands than you, you may search your library for a Plains card, put it onto the battlefield, then shuffle your library.",1.53,2.81,22.56,3.22,,Normal,2,2,<em>Both guide and guard on open plain.</em>
+46818,Leonin Skyhunter,Leonin Skyhunter,https://tcgplayer-cdn.tcgplayer.com/product/46818_200w.jpg,1,36,https://cpt.tcgcsv.com/nLn,2023-09-03T19:25:59.217,1,C,7,Creature — Cat Knight,Flying,0.12,0.3,7.17,0.22,0.17,Normal,2,2,<em>The skyhunters were born when the first leonin gazed at the heavens and wished to hunt the birds overhead.</em>
+46819,Silver Knight,Silver Knight,https://tcgplayer-cdn.tcgplayer.com/product/46819_200w.jpg,1,36,https://cpt.tcgcsv.com/pLn,2023-09-03T19:54:30.363,1,U,8,Creature — Human Knight,"First strike, protection from red",0.23,0.4,3.0,0.35,,Normal,2,2,"<em>""Hammer out your doubts as you forge your weapon. To slay a dragon, your resolve must be stronger than your steel.""</em>"
+46820,White Knight,White Knight,https://tcgplayer-cdn.tcgplayer.com/product/46820_200w.jpg,1,36,https://cpt.tcgcsv.com/qLn,2023-09-03T20:07:33.863,1,U,9,Creature — Human Knight,"First strike, protection from black",0.1,0.26,2.25,0.28,,Normal,2,2,<em>Out of the blackness and stench of the engulfing swamp emerged a shimmering figure. Only the splattered armor and ichor-stained sword hinted at the unfathomable evil the knight had just laid waste.</em>
+46821,Knotvine Paladin,Knotvine Paladin,https://tcgplayer-cdn.tcgplayer.com/product/46821_200w.jpg,1,36,https://cpt.tcgcsv.com/rLn,2023-09-03T19:25:22.66,1,R,10,Creature — Human Knight,"Whenever Knotvine Paladin attacks, it gets +1/+1 until end of turn for each untapped creature you control.",0.14,0.4,4.99,0.25,0.25,Normal,2,2,"<em>""He is part of a new breed of guardian, one who embraces the best of both his world and ours.""<br>—Mayael the Anima</em>"
+46822,Steward of Valeron,Steward of Valeron,https://tcgplayer-cdn.tcgplayer.com/product/46822_200w.jpg,1,36,https://cpt.tcgcsv.com/sLn,2023-09-03T19:59:07.833,1,C,11,Creature — Human Druid Knight,"Vigilance
+<br>
+T: Add G to your mana pool.",0.15,0.29,3.0,0.29,,Normal,2,2,"<em>Knight-stewards guard the Sun-Dappled Court, a grove of immense, sculptured olive trees that represent Valeron's twelve noble families.</em>"
+46823,Benalish Lancer,Benalish Lancer,https://tcgplayer-cdn.tcgplayer.com/product/46823_200w.jpg,1,36,https://cpt.tcgcsv.com/tLn,2023-09-03T18:41:58.733,1,C,12,Creature — Human Knight,"Kicker 2W <em>(You may pay an additional 2W as you cast this spell.)</em>
+<br>
+If Benalish Lancer was kicked, it enters the battlefield with two +1/+1 counters on it and with first strike.",0.05,0.34,7.3,0.28,0.25,Normal,2,2,
+46824,Zhalfirin Commander,Zhalfirin Commander,https://tcgplayer-cdn.tcgplayer.com/product/46824_200w.jpg,1,36,https://cpt.tcgcsv.com/vLn,2023-09-03T20:09:48.86,1,U,13,Creature — Human Knight,"Flanking <em>(Whenever a creature without flanking blocks this creature, the blocking creature gets -1/-1 until end of turn.)</em>
+<br>
+1WW: Target Knight creature gets +1/+1 until end of turn.",0.02,0.25,1.99,0.05,,Normal,2,2,"<em>""Command is the act of balancing on a vine and convincing others that it is firm ground.""<br>—Sidar Jabari</em>"
+46825,Knight Exemplar,Knight Exemplar,https://tcgplayer-cdn.tcgplayer.com/product/46825_200w.jpg,1,36,https://cpt.tcgcsv.com/wLn,2026-02-17T21:11:22.563,1,R,14,Creature — Human Knight,"First strike
+<br>
+Other Knight creatures you control get +1/+1 and are indestructible.",2.0,4.66,96.95,4.6,4.79,Normal,2,2,"<em>""If you think you are brave enough to walk the path of honor, follow me into the dragon's den.""</em>"
+46826,Knight of the Reliquary,Knight of the Reliquary,https://tcgplayer-cdn.tcgplayer.com/product/46826_200w.jpg,1,36,https://cpt.tcgcsv.com/xLn,2023-09-03T19:23:03.803,1,M,1,Creature — Human Knight,"Knight of the Reliquary gets +1/+1 for each land card in your graveyard.
+<br>
+T, Sacrifice a Forest or Plains: Search your library for a land card, put it onto the battlefield, then shuffle your library.",1.15,2.53,24.27,2.7,2.36,Foil,2,2,
+46827,Wilt-Leaf Cavaliers,Wilt Leaf Cavaliers,https://tcgplayer-cdn.tcgplayer.com/product/46827_200w.jpg,1,36,https://cpt.tcgcsv.com/zLn,2025-12-04T03:30:13.057,1,U,15,Creature — Elf Knight,Vigilance,0.1,0.4,9.99,0.42,0.18,Normal,3,4,"<em>Every elf in Shadowmoor is charged from birth with a terrible duty: to strike back against the ugliness and darkness, even though they are all around and seemingly without end.</em>"
+46828,Kabira Vindicator,Kabira Vindicator,https://tcgplayer-cdn.tcgplayer.com/product/46828_200w.jpg,1,36,https://cpt.tcgcsv.com/BLn,2023-09-03T19:16:04.733,1,U,16,Creature — Human Knight,"Level up 2W <em>(2W: Put a level counter on this. Level up only as a sorcery.)</em>
+<br>
+[LEVEL 2-4] Other creatures you control get +1/+1. [3/6]
+<br>
+[LEVEL 5+] Other creatures you control get +2/+2. [4/8]",0.07,0.25,5.0,0.15,,Normal,2,4,
+46829,Kinsbaile Cavalier,Kinsbaile Cavalier,https://tcgplayer-cdn.tcgplayer.com/product/46829_200w.jpg,1,36,https://cpt.tcgcsv.com/CLn,2025-12-04T03:14:53.787,1,R,17,Creature — Kithkin Knight,Knight creatures you control have double strike.,3.24,6.7,49.42,10.16,14.67,Normal,2,2,"<em>Ambidexterity is common among kithkin. The thoughtweft links the minds of the left- and right-handed, giving each the knack of the other.</em>"
+46830,Alaborn Cavalier,Alaborn Cavalier,https://tcgplayer-cdn.tcgplayer.com/product/46830_200w.jpg,1,36,https://cpt.tcgcsv.com/DLn,2023-09-03T18:39:15.433,1,U,18,Creature — Human Knight,"Whenever Alaborn Cavalier attacks, you may tap target creature.",0.12,0.3,7.17,0.29,0.2,Normal,2,2,"<em>""Course he ran!</em> I <em>wouldn't want to stare down that barrel, either!""<br>—Alaborn soldier</em>"
+46831,Skyhunter Patrol,Skyhunter Patrol,https://tcgplayer-cdn.tcgplayer.com/product/46831_200w.jpg,1,36,https://cpt.tcgcsv.com/FLn,2023-09-03T19:55:56.243,1,C,19,Creature — Cat Knight,"Flying, first strike",0.01,0.2,4.99,0.08,,Normal,2,3,"<em>""We leonin have come to rule the plains by taking to the skies.""<br>—Raksha Golden Cub</em>"
+46832,Plover Knights,Plover Knights,https://tcgplayer-cdn.tcgplayer.com/product/46832_200w.jpg,1,36,https://cpt.tcgcsv.com/GLn,2023-09-03T19:44:09.35,1,C,20,Creature — Kithkin Knight,"Flying, first strike",0.06,0.22,3.0,0.11,,Normal,3,3,<em>The knights are a major attraction at every Lammastide festival. Teams of riders perform daring feats of flight to the delight of all below.</em>
+46833,Juniper Order Ranger,Juniper Order Ranger,https://tcgplayer-cdn.tcgplayer.com/product/46833_200w.jpg,1,36,https://cpt.tcgcsv.com/HLn,2023-09-03T19:14:56.923,1,U,21,Creature — Human Knight,"Whenever another creature enters the battlefield under your control, put a +1/+1 counter on that creature and a +1/+1 counter on Juniper Order Ranger.",0.1,0.3,9.99,0.26,0.2,Normal,2,4,"<em>To protect the alliance between Kjeldor and Yavimaya, they trained in the ways of both.</em>"
+46834,Paladin of Prahv,Paladin of Prahv,https://tcgplayer-cdn.tcgplayer.com/product/46834_200w.jpg,1,36,https://cpt.tcgcsv.com/JLn,2023-09-03T19:39:27.147,1,U,22,Creature — Human Knight,"Whenever Paladin of Prahv deals damage, you gain that much life.
+<br>
+Forecast — 1W, Reveal Paladin of Prahv from your hand: Whenever target creature deals damage this turn, you gain that much life. <em>(Activate this ability only during your upkeep and only once each turn.)</em>",0.08,0.25,1.9,0.12,,Normal,3,4,
+46835,Harm's Way,Harms Way,https://tcgplayer-cdn.tcgplayer.com/product/46835_200w.jpg,1,36,https://cpt.tcgcsv.com/KLn,2023-09-03T19:10:43.267,1,U,23,Instant,The next 2 damage that a source of your choice would deal to you and/or permanents you control this turn is dealt to target creature or player instead.,0.04,0.25,2.25,0.06,,Normal,,,"<em>Even when fate is already written, there's always time to change the names.</em>"
+46836,Reciprocate,Reciprocate,https://tcgplayer-cdn.tcgplayer.com/product/46836_200w.jpg,1,36,https://cpt.tcgcsv.com/LLn,2025-12-04T04:47:24.827,1,U,24,Instant,Exile target creature that dealt damage to you this turn.,0.21,0.34,4.99,0.31,,Normal,,,"<em>""Just as the noble soul calls virtue to itself, the evil soul summons harm.""<br>—Teachings of Eight-and-a-Half-Tails</em>"
+46837,Edge of Autumn,Edge of Autumn,https://tcgplayer-cdn.tcgplayer.com/product/46837_200w.jpg,1,36,https://cpt.tcgcsv.com/MLn,2023-09-03T18:59:12.997,1,C,25,Sorcery,"If you control four or fewer lands, search your library for a basic land card, put it onto the battlefield tapped, then shuffle your library.
+<br>
+Cycling—Sacrifice a land. <em>(Sacrifice a land, Discard this card: Draw a card.)</em>",0.24,0.57,8.99,0.92,,Normal,,,"<em>""At harvest are seeds of next year sown.""</em>"
+46838,Mighty Leap,Mighty Leap,https://tcgplayer-cdn.tcgplayer.com/product/46838_200w.jpg,1,36,https://cpt.tcgcsv.com/NLn,2025-12-04T03:18:50.413,1,C,26,Instant,Target creature gets +2/+2 and gains flying until end of turn.,0.01,0.25,7.17,0.02,0.06,Normal,,,"<em>""The southern fortress taken by invaders? Heh, sure . . . when elephants fly.""<br>—Brezard Skeinbow, captain of the guard</em>"
+46839,Reprisal,Reprisal,https://tcgplayer-cdn.tcgplayer.com/product/46839_200w.jpg,1,36,https://cpt.tcgcsv.com/PLn,2023-09-03T19:47:03.49,1,C,27,Instant,Destroy target creature with power 4 or greater. It can't be regenerated.,0.03,0.25,1.87,0.26,,Normal,,,"<em>""Fear this no more!""</em>"
+46840,Test of Faith,Test of Faith,https://tcgplayer-cdn.tcgplayer.com/product/46840_200w.jpg,1,36,https://cpt.tcgcsv.com/QLn,2023-09-03T20:03:27.24,1,U,28,Instant,"Prevent the next 3 damage that would be dealt to target creature this turn, and put a +1/+1 counter on that creature for each 1 damage prevented this way.",0.09,0.32,3.0,0.4,0.1,Normal,,,<em>Those who survive the test bear a mark of power anyone can recognize.</em>
+46841,Heroes' Reunion,Heroes Reunion,https://tcgplayer-cdn.tcgplayer.com/product/46841_200w.jpg,1,36,https://cpt.tcgcsv.com/RLn,2023-09-03T19:13:10.09,1,U,29,Instant,Target player gains 7 life.,0.07,0.25,9.99,0.18,,Normal,,,"<em>""You helped me save my people from a Phyrexian fate. Did you think I wouldn't return the favor?""<br>—Eladamri, to Gerrard</em>"
+46842,Sigil Blessing,Sigil Blessing,https://tcgplayer-cdn.tcgplayer.com/product/46842_200w.jpg,1,36,https://cpt.tcgcsv.com/SLn,2023-09-03T19:53:36.24,1,U,30,Instant,"Until end of turn, target creature you control gets +3/+3 and other creatures you control get +1/+1.",0.05,0.25,3.0,0.14,,Normal,,,"<em>“For unwavering commitment and unflinching strength, the Order of the White Orchid confers its sigil. Rise, knight-captain, and do your duty.”</em>"
+46843,Loxodon Warhammer,Loxodon Warhammer,https://tcgplayer-cdn.tcgplayer.com/product/46843_200w.jpg,1,36,https://cpt.tcgcsv.com/TLn,2023-09-03T19:28:20.35,1,R,31,Artifact — Equipment,"Equipped creature gets +3/+0 and has trample and lifelink.
+<br>
+Equip 3",1.8,3.32,11.16,3.65,,Normal,,,"<em>""Tusks to splinter skulls. Steel to shatter scale.""<br>—Warhammer inscription</em>"
+46844,Spidersilk Armor,Spidersilk Armor,https://tcgplayer-cdn.tcgplayer.com/product/46844_200w.jpg,1,36,https://cpt.tcgcsv.com/VLn,2023-09-03T19:57:00.443,1,C,32,Enchantment,Creatures you control get +0/+1 and have reach. <em>(They can block creatures with flying.)</em>,2.0,2.99,19.65,2.86,,Normal,,,"<em>It hardly weighs anything, but it takes all day to remove.</em>"
+46845,Griffin Guide,Griffin Guide,https://tcgplayer-cdn.tcgplayer.com/product/46845_200w.jpg,1,36,https://cpt.tcgcsv.com/WLn,2023-09-03T19:09:42.903,1,U,33,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets +2/+2 and has flying.
+<br>
+When enchanted creature is put into a graveyard, put a 2/2 white Griffin creature token with flying onto the battlefield.",0.05,0.25,3.0,0.07,,Normal,,,
+46846,Oblivion Ring,Oblivion Ring,https://tcgplayer-cdn.tcgplayer.com/product/46846_200w.jpg,1,36,https://cpt.tcgcsv.com/XLn,2025-12-04T04:46:16.03,1,C,34,Enchantment,"When Oblivion Ring enters the battlefield, exile another target nonland permanent.
+<br>
+When Oblivion Ring leaves the battlefield, return the exiled card to the battlefield under its owner's control.",0.27,0.5,3.0,0.51,,Normal,,,
+46847,Mountain (78),Mountain 78,https://tcgplayer-cdn.tcgplayer.com/product/46847_200w.jpg,1,36,https://cpt.tcgcsv.com/ZLn,2025-12-04T03:20:17.363,1,L,78,Basic Land — Mountain,,0.1,0.39,7.17,0.28,0.25,Normal,,,
+46848,Cinder Wall,Cinder Wall,https://tcgplayer-cdn.tcgplayer.com/product/46848_200w.jpg,1,36,https://cpt.tcgcsv.com/-Ln,2023-09-03T18:50:13.693,1,C,48,Creature — Wall,"Defender
+<br>
+When Cinder Wall blocks, destroy it at end of combat.",0.05,0.26,3.0,0.26,0.05,Normal,3,3,"<em>""The smell of roasted flesh hung over the valley for hours.""<br>—Onean sergeant</em>"
+46849,Skirk Prospector,Skirk Prospector,https://tcgplayer-cdn.tcgplayer.com/product/46849_200w.jpg,1,36,https://cpt.tcgcsv.com/_Ln,2024-03-20T21:35:01.97,1,C,49,Creature — Goblin,Sacrifice a Goblin: Add R to your mana pool.,0.25,1.06,3.77,1.76,,Normal,1,1,"<em>""I like goblins. They make funny little popping sounds when they die.""<br>—Braids, dementia summoner</em>"
+46850,Bloodmark Mentor,Bloodmark Mentor,https://tcgplayer-cdn.tcgplayer.com/product/46850_200w.jpg,1,36,https://cpt.tcgcsv.com/0Mn,2023-09-03T18:42:50.713,1,U,50,Creature — Goblin Warrior,Red creatures you control have first strike.,1.59,2.0,6.99,1.99,,Normal,1,1,"<em>Boggarts divide the world into two categories: things you can eat, and things you have to chase down and pummel before you can eat.</em>"
+46851,Fire-Belly Changeling,Fire Belly Changeling,https://tcgplayer-cdn.tcgplayer.com/product/46851_200w.jpg,1,36,https://cpt.tcgcsv.com/2Mn,2025-12-04T03:11:34.833,1,C,51,Creature — Shapeshifter,"Changeling <em>(This card is every creature type at all times.)</em>
+<br>
+R: Fire-Belly Changeling gets +1/+0 until end of turn. Activate this ability no more than twice each turn.",0.17,0.3,10.44,0.2,0.25,Normal,1,1,"<em>""My ears say it hisses. My fingers say it burns.""<br>—Auntie Wort</em>"
+46852,Mudbutton Torchrunner,Mudbutton Torchrunner,https://tcgplayer-cdn.tcgplayer.com/product/46852_200w.jpg,1,36,https://cpt.tcgcsv.com/3Mn,2023-09-03T19:35:47.167,1,C,52,Creature — Goblin Warrior,"When Mudbutton Torchrunner is put into a graveyard from the battlefield, it deals 3 damage to target creature or player.",0.01,0.25,10.59,0.13,,Normal,1,1,<em>The oil sloshes against his skull as he nears his destination: the Frogtosser Games and the lighting of the Flaming Boggart.</em>
+46853,Dragonspeaker Shaman,Dragonspeaker Shaman,https://tcgplayer-cdn.tcgplayer.com/product/46853_200w.jpg,1,36,https://cpt.tcgcsv.com/5Mn,2025-10-22T21:24:12.05,1,U,53,Creature — Human Barbarian Shaman,Dragon spells you cast cost 2 less to cast.,1.27,2.82,11.0,3.51,,Normal,2,2,"<em>""We speak the dragons' language of flame and rage. They speak our language of fury and honor. Together we shall weave a tale of destruction without equal.""</em>"
+46854,Dragon Whelp,Dragon Whelp,https://tcgplayer-cdn.tcgplayer.com/product/46854_200w.jpg,1,36,https://cpt.tcgcsv.com/6Mn,2023-09-03T18:55:51.483,1,U,54,Creature — Dragon,"Flying
+<br>
+R: Dragon Whelp gets +1/+0 until end of turn. If this ability has been activated four or more times this turn, sacrifice Dragon Whelp at the beginning of the next end step.",0.02,0.33,7.17,0.11,0.04,Normal,2,3,
+46855,Henge Guardian,Henge Guardian,https://tcgplayer-cdn.tcgplayer.com/product/46855_200w.jpg,1,36,https://cpt.tcgcsv.com/7Mn,2023-09-03T19:11:41.783,1,U,55,Artifact Creature — Dragon Wurm,2: Henge Guardian gains trample until end of turn.,0.09,0.25,1.9,0.13,,Normal,3,4,"<em>Like so many Thran relics, the wurm engine kept operating long after its creators were gone.</em>"
+46856,Voracious Dragon,Voracious Dragon,https://tcgplayer-cdn.tcgplayer.com/product/46856_200w.jpg,1,36,https://cpt.tcgcsv.com/8Mn,2023-09-03T20:06:28.107,1,R,56,Creature — Dragon,"Flying
+<br>
+Devour 1 <em>(As this enters the battlefield, you may sacrifice any number of creatures. This creature enters the battlefield with that many +1/+1 counters on it.)</em>
+<br>
+When Voracious Dragon enters the battlefield, it deals damage to target creature or player equal to twice the number of Goblins it devoured.",0.39,0.55,10.59,0.45,,Normal,4,4,
+46857,Bogardan Rager,Bogardan Rager,https://tcgplayer-cdn.tcgplayer.com/product/46857_200w.jpg,1,36,https://cpt.tcgcsv.com/9Mn,2026-03-17T00:18:38.763,1,C,57,Creature — Elemental,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+When Bogardan Rager enters the battlefield, target creature gets +4/+0 until end of turn.",0.04,0.3,7.3,0.3,,Normal,3,4,"<em>In the erupting heart of Bogardan, it's hard to tell hurtling volcanic rocks from pouncing volcanic beasts.</em>"
+46858,Mordant Dragon,Mordant Dragon,https://tcgplayer-cdn.tcgplayer.com/product/46858_200w.jpg,1,36,https://cpt.tcgcsv.com/bMn,2024-01-12T15:55:18.16,1,R,58,Creature — Dragon,"Flying
+<br>
+1R: Mordant Dragon gets +1/+0 until end of turn.
+<br>
+Whenever Mordant Dragon deals combat damage to a player, you may have it deal that much damage to target creature that player controls.",0.25,0.48,50.0,0.31,,Normal,5,5,
+46859,Kilnmouth Dragon,Kilnmouth Dragon,https://tcgplayer-cdn.tcgplayer.com/product/46859_200w.jpg,1,36,https://cpt.tcgcsv.com/cMn,2023-09-03T19:17:24.387,1,R,59,Creature — Dragon,"Amplify 3 <em>(As this creature enters the battlefield, put three +1/+1 counters on it for each Dragon card you reveal in your hand.)</em>
+<br>
+Flying
+<br>
+T: Kilnmouth Dragon deals damage equal to the number of +1/+1 counters on it to target creature or player.",0.41,0.9,9.99,0.91,0.74,Normal,5,5,
+46860,Shivan Hellkite,Shivan Hellkite,https://tcgplayer-cdn.tcgplayer.com/product/46860_200w.jpg,1,36,https://cpt.tcgcsv.com/dMn,2023-09-03T19:52:57.423,1,R,60,Creature — Dragon,"Flying
+<br>
+1R: Shivan Hellkite deals 1 damage to target creature or player.",0.1,0.37,7.17,0.2,0.2,Normal,5,5,"<em>A dragon's scale can be carved into a mighty shield, provided you can procure a dragontooth to cut it.</em>"
+46861,Thunder Dragon,Thunder Dragon,https://tcgplayer-cdn.tcgplayer.com/product/46861_200w.jpg,1,36,https://cpt.tcgcsv.com/fMn,2023-09-03T20:04:36.783,1,R,61,Creature — Dragon,"Flying
+<br>
+When Thunder Dragon enters the battlefield, it deals 3 damage to each creature without flying.",0.39,0.88,10.59,1.04,,Normal,5,5,<em>Sometimes primitive cultures attributed natural phenomena to monsters. Sometimes they were right.</em>
+46862,Bogardan Hellkite,Bogardan Hellkite,https://tcgplayer-cdn.tcgplayer.com/product/46862_200w.jpg,1,36,https://cpt.tcgcsv.com/gMn,2024-03-23T15:01:34.477,1,M,47,Creature — Dragon,"Flash
+<br>
+Flying
+<br>
+When Bogardan Hellkite enters the battlefield, it deals 5 damage divided as you choose among any number of target creatures and/or players.",0.42,0.93,10.47,1.0,,Foil,5,5,
+46863,Armillary Sphere,Armillary Sphere,https://tcgplayer-cdn.tcgplayer.com/product/46863_200w.jpg,1,36,https://cpt.tcgcsv.com/hMn,2026-03-31T19:05:35.46,1,C,62,Artifact,"2, T, Sacrifice Armillary Sphere: Search your library for up to two basic land cards, reveal them, and put them into your hand. Then shuffle your library.",0.1,0.3,7.17,0.31,0.11,Normal,,,<em>The mysterious purpose of two of the rings had eluded Esper mages—until now.</em>
+46864,Dragon's Claw,Dragons Claw,https://tcgplayer-cdn.tcgplayer.com/product/46864_200w.jpg,1,36,https://cpt.tcgcsv.com/jMn,2023-09-03T18:57:02.93,1,U,63,Artifact,"Whenever a player casts a red spell, you may gain 1 life.",0.16,0.3,3.0,0.29,,Normal,,,"<em>Though no longer attached to the hand, it still holds its adversary in its grasp.</em>"
+46865,Breath of Darigaaz,Breath of Darigaaz,https://tcgplayer-cdn.tcgplayer.com/product/46865_200w.jpg,1,36,https://cpt.tcgcsv.com/kMn,2023-09-03T18:46:43.047,1,U,64,Sorcery,"Kicker 2 <em>(You may pay an additional 2 as you cast this spell.)</em>
+<br>
+Breath of Darigaaz deals 1 damage to each creature without flying and each player. If Breath of Darigaaz was kicked, it deals 4 damage to each creature without flying and each player instead.",0.13,0.29,10.59,0.21,,Normal,,,
+46866,Dragon Fodder,Dragon Fodder,https://tcgplayer-cdn.tcgplayer.com/product/46866_200w.jpg,1,36,https://cpt.tcgcsv.com/lMn,2023-09-03T18:53:47.493,1,C,65,Sorcery,Put two 1/1 red Goblin creature tokens onto the battlefield.,0.11,0.34,7.29,0.35,,Normal,,,<em>Goblins journey to the sacrificial peaks in pairs so that the rare survivor might be able to relate the details of the other's grisly demise.</em>
+46867,Punishing Fire,Punishing Fire,https://tcgplayer-cdn.tcgplayer.com/product/46867_200w.jpg,1,36,https://cpt.tcgcsv.com/mMn,2026-01-15T19:02:37.207,1,U,66,Instant,"Punishing Fire deals 2 damage to target creature or player.
+<br>
+Whenever an opponent gains life, you may pay R. If you do, return Punishing Fire from your graveyard to your hand.",0.01,0.43,10.59,0.38,0.36,Normal,,,
+46868,Spitting Earth,Spitting Earth,https://tcgplayer-cdn.tcgplayer.com/product/46868_200w.jpg,1,36,https://cpt.tcgcsv.com/nMn,2023-09-03T19:57:46.037,1,C,67,Sorcery,Spitting Earth deals damage to target creature equal to the number of Mountains you control.,0.06,0.23,3.0,0.09,,Normal,,,"<em>""Within each of you is the strength of a landslide.""<br>—Kumano, to his pupils</em>"
+46869,Captive Flame,Captive Flame,https://tcgplayer-cdn.tcgplayer.com/product/46869_200w.jpg,1,36,https://cpt.tcgcsv.com/pMn,2023-09-03T18:47:34.18,1,U,68,Enchantment,R: Target creature gets +1/+0 until end of turn.,0.07,0.25,3.0,0.13,,Normal,,,"<em>""Kills and cooks your food in one easy stroke.""</em>"
+46870,Ghostfire,Ghostfire,https://tcgplayer-cdn.tcgplayer.com/product/46870_200w.jpg,1,36,https://cpt.tcgcsv.com/qMn,2023-09-03T19:05:27.673,1,C,69,Instant,"Ghostfire is colorless.
+<br>
+Ghostfire deals 3 damage to target creature or player.",0.05,0.25,10.59,0.25,,Normal,,,"<em>Only those gifted with the eye of Ugin, the spirit dragon, can see his fiery breath.</em>"
+46871,Seething Song,Seething Song,https://tcgplayer-cdn.tcgplayer.com/product/46871_200w.jpg,1,36,https://cpt.tcgcsv.com/rMn,2026-06-09T04:22:35.303,1,C,70,Instant,Add RRRRR to your mana pool.,10.55,13.89,72.36,13.89,,Normal,,,"<em>If your flesh can withstand the flame, the spirit of the dragon will burn within your soul.</em>"
+46872,Seismic Strike,Seismic Strike,https://tcgplayer-cdn.tcgplayer.com/product/46872_200w.jpg,1,36,https://cpt.tcgcsv.com/sMn,2023-09-03T19:48:56.373,1,C,71,Instant,Seismic Strike deals damage to target creature equal to the number of Mountains you control.,0.07,0.25,3.0,0.08,,Normal,,,"<em>""Life up here is simple. Adapt to the ways of the mountains and they will reward you. Fight them and they will end you.""<br>—Kezim, prodigal pyromancer</em>"
+46873,Claws of Valakut,Claws of Valakut,https://tcgplayer-cdn.tcgplayer.com/product/46873_200w.jpg,1,36,https://cpt.tcgcsv.com/tMn,2023-09-03T18:51:21.37,1,C,72,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets +1/+0 for each Mountain you control and has first strike.",0.19,0.37,3.0,0.36,,Normal,,,"<em>""Swords may sunder. Shields may fail. My will is stronger than steel, and my flesh and bone far more deadly.""</em>"
+46874,Temporary Insanity,Temporary Insanity,https://tcgplayer-cdn.tcgplayer.com/product/46874_200w.jpg,1,36,https://cpt.tcgcsv.com/vMn,2023-09-03T20:00:41.737,1,U,73,Instant,Untap target creature with power less than the number of cards in your graveyard and gain control of it until end of turn. That creature gains haste until end of turn.,0.07,0.25,7.17,0.09,0.1,Normal,,,
+46875,Shiv's Embrace,Shivs Embrace,https://tcgplayer-cdn.tcgplayer.com/product/46875_200w.jpg,1,36,https://cpt.tcgcsv.com/wMn,2023-09-03T19:52:09.66,1,U,74,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets +2/+2 and has flying.
+<br>
+R: Enchanted creature gets +1/+0 until end of turn.",0.04,0.25,3.0,0.25,,Normal,,,
+46876,Cone of Flame,Cone of Flame,https://tcgplayer-cdn.tcgplayer.com/product/46876_200w.jpg,1,36,https://cpt.tcgcsv.com/xMn,2023-09-03T18:52:13.18,1,U,75,Sorcery,"Cone of Flame deals 1 damage to target creature or player, 2 damage to another target creature or player, and 3 damage to a third target creature or player.",0.05,0.29,7.17,0.1,0.08,Normal,,,
+46877,Fiery Fall,Fiery Fall,https://tcgplayer-cdn.tcgplayer.com/product/46877_200w.jpg,1,36,https://cpt.tcgcsv.com/zMn,2023-09-03T19:00:28.603,1,C,76,Instant,"Fiery Fall deals 5 damage to target creature.
+<br>
+Basic landcycling 1R <em>(1R, Discard this card: Search your library for a basic land card, reveal it, and put it into your hand. Then shuffle your library.",0.01,0.26,7.17,0.19,0.05,Normal,,,<em>Jund feasts on the unprepared.</em>
+46878,Jaws of Stone,Jaws of Stone,https://tcgplayer-cdn.tcgplayer.com/product/46878_200w.jpg,1,36,https://cpt.tcgcsv.com/BMn,2023-09-03T19:14:12.533,1,U,77,Sorcery,"Jaws of Stone deals X damage divided as you choose among any number of target creatures and/or players, where X is the number of Mountains you control as you cast Jaws of Stone.",0.04,0.24,1.83,0.07,,Normal,,,"<em>When giants find their mountain homes infested, they have a whole range of solutions.</em>"
+46879,Plains (40),Plains 40,https://tcgplayer-cdn.tcgplayer.com/product/46879_200w.jpg,1,36,https://cpt.tcgcsv.com/CMn,2023-09-03T19:41:12.56,1,L,40,Basic Land — Plains,,0.1,0.25,1.0,0.21,,Normal,,,
+46880,Plains (41),Plains 41,https://tcgplayer-cdn.tcgplayer.com/product/46880_200w.jpg,1,36,https://cpt.tcgcsv.com/DMn,2023-09-03T19:42:01.487,1,L,41,Basic Land — Plains,,0.13,0.25,1.95,0.15,,Normal,,,
+46881,Plains (42),Plains 42,https://tcgplayer-cdn.tcgplayer.com/product/46881_200w.jpg,1,36,https://cpt.tcgcsv.com/FMn,2025-12-04T03:22:57.933,1,L,42,Basic Land — Plains,,0.12,0.36,0.93,0.36,,Normal,,,
+46882,Forest (44),Forest 44,https://tcgplayer-cdn.tcgplayer.com/product/46882_200w.jpg,1,36,https://cpt.tcgcsv.com/GMn,2023-09-03T19:03:14.4,1,L,44,Basic Land — Forest,,0.15,0.39,7.17,0.4,0.4,Normal,,,
+46883,Forest (45),Forest 45,https://tcgplayer-cdn.tcgplayer.com/product/46883_200w.jpg,1,36,https://cpt.tcgcsv.com/HMn,2023-09-03T19:04:07.39,1,L,45,Basic Land — Forest,,0.23,0.46,7.29,0.42,,Normal,,,
+46884,Forest (46),Forest 46,https://tcgplayer-cdn.tcgplayer.com/product/46884_200w.jpg,1,36,https://cpt.tcgcsv.com/JMn,2023-09-03T19:04:41.503,1,L,46,Basic Land — Forest,,0.17,0.26,7.17,0.25,0.25,Normal,,,
+46885,Mountain (79),Mountain 79,https://tcgplayer-cdn.tcgplayer.com/product/46885_200w.jpg,1,36,https://cpt.tcgcsv.com/KMn,2025-12-04T03:20:50.043,1,L,79,Basic Land — Mountain,,0.13,0.37,7.17,0.34,0.38,Normal,,,
+46886,Mountain (80),Mountain 80,https://tcgplayer-cdn.tcgplayer.com/product/46886_200w.jpg,1,36,https://cpt.tcgcsv.com/LMn,2024-07-26T17:45:38.167,1,L,80,Basic Land — Mountain,,0.05,0.25,3.24,0.2,,Normal,,,
+46887,Mountain (81),Mountain 81,https://tcgplayer-cdn.tcgplayer.com/product/46887_200w.jpg,1,36,https://cpt.tcgcsv.com/MMn,2023-09-03T19:34:38.01,1,L,81,Basic Land — Mountain,,0.05,0.27,7.17,0.25,0.25,Normal,,,
+78342,Duel Decks: Knights vs Dragons - Box Set,Duel Decks Knights vs Dragons Box Set,https://tcgplayer-cdn.tcgplayer.com/product/78342_200w.jpg,1,36,https://cpt.tcgcsv.com/SlF,2017-11-16T19:59:02.813,1,,,,,100.0,115.0,199.98,106.46,,Normal,,,
+78563,Goblin Token,Goblin Token,https://tcgplayer-cdn.tcgplayer.com/product/78563_200w.jpg,1,36,https://cpt.tcgcsv.com/hrF,2023-09-03T19:06:10.01,1,T,T1,Creature — Goblin,,0.2,0.34,7.78,0.25,,Normal,1,1,

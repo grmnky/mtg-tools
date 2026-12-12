@@ -1,0 +1,35 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extFlavorText,extP,extT
+32774,Balance,Balance,https://tcgplayer-cdn.tcgplayer.com/product/32774_200w.jpg,1,48,https://cpt.tcgcsv.com/v7h,2025-05-01T14:36:22.897,1,M,1,Sorcery,"Each player chooses a number of lands he or she controls equal to the number of lands controlled by the player who controls the fewest, then sacrifices the rest. Players discard cards and sacrifice creatures the same way.",8.7,13.49,94.31,12.04,,Foil,,,
+32775,Berserk,Berserk,https://tcgplayer-cdn.tcgplayer.com/product/32775_200w.jpg,1,48,https://cpt.tcgcsv.com/w7h,2025-05-01T14:37:12.033,1,M,2,Instant,"Cast Berserk only before the combat damage step.
+<br>
+Target creature gains trample and gets +X/+0 until end of turn, where X is its power. At the beginning of the end step, destroy that creature if it attacked this turn.",14.0,18.31,94.31,17.47,,Foil,,,
+32776,Channel,Channel,https://tcgplayer-cdn.tcgplayer.com/product/32776_200w.jpg,1,48,https://cpt.tcgcsv.com/x7h,2025-05-01T14:39:15.147,1,M,3,Sorcery,"Until end of turn, any time you could activate a mana ability, you may pay 1 life. If you do, add 1 to your mana pool.",5.5,10.99,94.31,10.86,23.14,Foil,"<em>To some mages, the meaning of life is less important than how much is left.</em>",,
+32777,Gifts Ungiven,Gifts Ungiven,https://tcgplayer-cdn.tcgplayer.com/product/32777_200w.jpg,1,48,https://cpt.tcgcsv.com/z7h,2025-05-01T14:40:11.663,1,M,4,Instant,Search your library for four cards with different names and reveal them. Target opponent chooses two of those cards. Put the chosen cards into your graveyard and the rest into your hand. Then shuffle your library.,15.5,22.16,149.95,17.95,,Foil,,,
+32778,Goblin Lackey,Goblin Lackey,https://tcgplayer-cdn.tcgplayer.com/product/32778_200w.jpg,1,48,https://cpt.tcgcsv.com/B7h,2025-05-01T14:42:35.663,1,M,5,Creature — Goblin,"Whenever Goblin Lackey successfully deals damage to a player, you may choose a Goblin card in your hand and put that Goblin into play.",30.59,36.55,501.95,33.79,32.99,Foil,"<em>At the first sign of enemy scouts, Jula grinned and strapped on his diplomacy helmet.</em>",1,1
+32779,Kird Ape,Kird Ape,https://tcgplayer-cdn.tcgplayer.com/product/32779_200w.jpg,1,48,https://cpt.tcgcsv.com/C7h,2025-05-01T14:43:44.357,1,M,6,Creature — Ape,Kird Ape gets +1/+2 as long as you control a Forest.,0.59,1.95,13.59,1.76,,Foil,"<em>Apes can be gentle, contemplative beasts—but context is everything.</em>",1,1
+32780,Lotus Petal,Lotus Petal,https://tcgplayer-cdn.tcgplayer.com/product/32780_200w.jpg,1,48,https://cpt.tcgcsv.com/D7h,2026-06-10T13:10:30.803,1,M,7,Artifact,"T, Sacrifice Lotus Petal: Add one mana of any color to your mana pool.",108.8,144.0,1586.06,117.68,144.0,Foil,"<em>""Hard to imagine,"" mused Hanna, stroking the petal, ""such a lovely flower inspiring such greed.""</em>",,
+32781,Mystical Tutor,Mystical Tutor,https://tcgplayer-cdn.tcgplayer.com/product/32781_200w.jpg,1,48,https://cpt.tcgcsv.com/F7h,2025-12-06T01:07:05.757,1,M,8,Instant,"Search your library for an instant or sorcery card and reveal that card. Shuffle your library, then put the card on top of it.",33.29,44.99,533.37,37.19,40.48,Foil,<em>The student searches the world for meaning. The master finds worlds of meaning in the search.</em>,,
+32782,Necropotence,Necropotence,https://tcgplayer-cdn.tcgplayer.com/product/32782_200w.jpg,1,48,https://cpt.tcgcsv.com/G7h,2025-05-01T14:57:23.053,1,M,9,Enchantment,"Skip your draw step.
+<br>
+Whenever you discard a card, exile that card from your graveyard.
+<br>
+Pay 1 life: Exile the top card of your library face down. Put that card into your hand at the beginning of your next end step.",44.85,59.99,858.55,59.57,58.99,Foil,,,
+32783,Sensei's Divining Top,Senseis Divining Top,https://tcgplayer-cdn.tcgplayer.com/product/32783_200w.jpg,1,48,https://cpt.tcgcsv.com/H7h,2025-11-28T15:56:20.157,1,M,10,Artifact,"1: Look at the top three cards of your library, then put them back in any order.
+<br>
+T: Draw a card, then put Sensei's Divining Top on top of its owner's library.",57.35,75.72,699.15,67.02,59.98,Foil,,,
+32784,Serendib Efreet,Serendib Efreet,https://tcgplayer-cdn.tcgplayer.com/product/32784_200w.jpg,1,48,https://cpt.tcgcsv.com/J7h,2026-08-07T23:56:03.46,1,M,11,Creature — Efreet,"Flying
+<br>
+At the beginning of your upkeep, Serendib Efreet deals 1 damage to you.",0.34,0.79,7.3,0.49,0.5,Foil,"<em>Summoners of efreeti remember only the power of command, never the sting of regret.</em>",3,4
+32785,Skullclamp,Skullclamp,https://tcgplayer-cdn.tcgplayer.com/product/32785_200w.jpg,1,48,https://cpt.tcgcsv.com/K7h,2025-05-01T15:17:45.243,1,M,12,Artifact — Equipment,"Equipped creature gets +1/-1.
+<br>
+When equipped creature is put into a graveyard, draw two cards.
+<br>
+Equip 1",25.97,34.99,494.69,31.05,,Foil,<em>The mind is a beautiful bounty encased in an annoying bone container.</em>,,
+32786,Strip Mine,Strip Mine,https://tcgplayer-cdn.tcgplayer.com/product/32786_200w.jpg,1,48,https://cpt.tcgcsv.com/L7h,2025-05-01T15:18:39.55,1,M,13,Land,"T: Add 1 to your mana pool.
+<br>
+T, Sacrifice Strip Mine: Destroy target land.",40.0,51.47,578.86,44.25,,Foil,"<em>Unlike previous conflicts, the war between Urza and Mishra made Dominaria itself a casualty of war.</em>",,
+32787,Tinker,Tinker,https://tcgplayer-cdn.tcgplayer.com/product/32787_200w.jpg,1,48,https://cpt.tcgcsv.com/M7h,2025-05-01T15:19:27.937,1,M,14,Sorcery,"As an additional cost to cast Tinker, sacrifice an artifact.
+<br>
+Search your library for an artifact card and put that card onto the battlefield. Then shuffle your library.",12.68,17.07,100.0,15.39,,Foil,"<em>""What separates us from mere beasts is the capacity for self-improvement.""</em>",,
+32788,Trinisphere,Trinisphere,https://tcgplayer-cdn.tcgplayer.com/product/32788_200w.jpg,1,48,https://cpt.tcgcsv.com/N7h,2025-05-01T15:20:45.527,1,M,15,Artifact,"As long as Trinisphere is untapped, each spell that would cost less than three mana to cast costs three mana to cast.",44.83,89.98,319.8,49.38,68.05,Foil,"<em>Designed to restrain petty thoughts, but used to repress entire empires.</em>",,
+32809,From the Vault: Exiled - Box Set,From the Vault Exiled Box Set,https://tcgplayer-cdn.tcgplayer.com/product/32809_200w.jpg,1,48,https://cpt.tcgcsv.com/c8h,2020-01-06T21:50:25.673,1,,,,Each From the Vault: Exiled - Box Set contains 15 premium cards.,470.99,474.99,699.95,465.96,,Normal,,,

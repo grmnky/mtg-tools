@@ -1,0 +1,170 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extP,extT,extOracleText,extFlavorText
+32804,Duel Decks: Jace vs. Chandra - Box Set,Duel Decks Jace vs Chandra Box Set,https://tcgplayer-cdn.tcgplayer.com/product/32804_200w.jpg,1,35,https://cpt.tcgcsv.com/68h,2015-10-15T16:28:06.473,1,247.95,247.95,247.95,,,Normal,,,,,,,
+36988,Aethersnipe,Aethersnipe,https://tcgplayer-cdn.tcgplayer.com/product/36988_200w.jpg,1,35,https://cpt.tcgcsv.com/NPj,2026-03-09T11:25:18.087,1,0.06,0.33,7.17,0.33,0.06,Normal,C,17,Creature — Elemental,4,4,"When Aethersnipe comes into play, return target nonland permanent to its owner's hand.
+<br>
+Evoke 1UU <em>(You may play this spell for its evoke cost. If you do, it's sacrificed when it comes into play.)</em>",
+36989,Air Elemental,Air Elemental,https://tcgplayer-cdn.tcgplayer.com/product/36989_200w.jpg,1,35,https://cpt.tcgcsv.com/PPj,2024-07-26T17:44:56.813,1,0.04,0.31,3.0,0.05,,Normal,U,13,Creature — Elemental,4,4,Flying,<em>Pray that it doesn't seek the safety of your lungs.</em>
+36990,Ancestral Vision,Ancestral Vision,https://tcgplayer-cdn.tcgplayer.com/product/36990_200w.jpg,1,35,https://cpt.tcgcsv.com/QPj,2026-04-06T20:22:58.977,1,0.85,2.42,44.99,2.47,,Normal,R,21,Sorcery,,,"Ancestral Vision is blue.
+<br>
+Suspend 4—U <em>(Rather than play this card from your hand, pay U and remove it from the game with four time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, play it without paying its mana cost.)</em>
+<br>
+Target player draws three cards.",
+36991,Bottle Gnomes,Bottle Gnomes,https://tcgplayer-cdn.tcgplayer.com/product/36991_200w.jpg,1,35,https://cpt.tcgcsv.com/RPj,2026-03-20T02:48:08.96,1,0.08,0.4,7.17,0.4,0.41,Normal,U,7,Artifact Creature — Gnome,1,3,Sacrifice Bottle Gnomes: You gain 3 life.,<em>Reinforcements . . . or refreshments?</em>
+36992,Brine Elemental,Brine Elemental,https://tcgplayer-cdn.tcgplayer.com/product/36992_200w.jpg,1,35,https://cpt.tcgcsv.com/SPj,2023-08-31T20:50:31.907,1,0.1,0.4,2.09,0.5,,Normal,U,18,Creature — Elemental,5,4,"Morph 5UU <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Brine Elemental is turned face up, each opponent skips his or her next untap step.","<em>Water calls to water, and the world is left exhausted and withered in its wake.</em>"
+36993,Chandra Nalaar,Chandra Nalaar,https://tcgplayer-cdn.tcgplayer.com/product/36993_200w.jpg,1,35,https://cpt.tcgcsv.com/TPj,2023-08-31T20:51:54.387,1,0.67,1.14,13.59,1.15,,Foil,M,34,Planeswalker — Chandra,,,"[+1]: Chandra Nalaar deals 1 damage to target player.
+<br>[-X]: Chandra Nalaar deals X damage to target creature. 
+<br>[-8]: Chandra Nalaar deals 10 damage to target player and each creature he or she controls.",
+36994,Chartooth Cougar,Chartooth Cougar,https://tcgplayer-cdn.tcgplayer.com/product/36994_200w.jpg,1,35,https://cpt.tcgcsv.com/VPj,2023-08-31T20:52:50.463,1,0.06,0.25,3.0,0.21,,Normal,C,47,Creature — Cat Beast,4,4,"R: Chartooth Cougar gets +1/+0 until end of turn.
+<br>
+Mountaincycling 2 <em>(2, Discard this card: Search your library for a Mountain card, reveal it, and put it into your hand. Then shuffle your library.)</em>",
+36995,Condescend,Condescend,https://tcgplayer-cdn.tcgplayer.com/product/36995_200w.jpg,1,35,https://cpt.tcgcsv.com/WPj,2025-11-11T04:12:43.31,1,0.29,0.56,3.0,0.53,,Normal,C,28,Instant,,,"Counter target spell unless its controller pays X.
+<br>
+Scry 2. <em>(To scry 2, look at the top two cards of your library, then put any number of them on the bottom of your library and the rest on top in any order.)</em>",
+36996,Cone of Flame,Cone of Flame,https://tcgplayer-cdn.tcgplayer.com/product/36996_200w.jpg,1,35,https://cpt.tcgcsv.com/XPj,2025-12-04T23:05:30.42,1,0.06,0.34,7.17,0.2,0.1,Normal,U,54,Sorcery,,,"Cone of Flame deals 1 damage to target creature or player, 2 damage to another target creature or player, and 3 damage to a third target creature or player.",
+36997,Counterspell,Counterspell,https://tcgplayer-cdn.tcgplayer.com/product/36997_200w.jpg,1,35,https://cpt.tcgcsv.com/ZPj,2023-08-31T20:59:11.66,1,3.87,5.61,12.0,5.31,,Normal,C,24,Instant,,,Counter target spell.,<em>The pyromancer summoned up her mightiest onslaught of fire and rage. Jace feigned interest.</em>
+36998,Daze,Daze,https://tcgplayer-cdn.tcgplayer.com/product/36998_200w.jpg,1,35,https://cpt.tcgcsv.com/-Pj,2025-11-28T21:24:20.767,1,1.68,2.44,6.63,2.44,,Normal,C,23,Instant,,,"You may return an Island you control to its owner's hand rather than pay Daze's mana cost.
+<br>
+Counter target spell unless its controller pays 1.",
+36999,Demonfire,Demonfire,https://tcgplayer-cdn.tcgplayer.com/product/36999_200w.jpg,1,35,https://cpt.tcgcsv.com/_Pj,2026-03-23T17:55:50.227,1,0.1,0.44,7.5,0.4,,Normal,R,57,Sorcery,,,"Demonfire deals X damage to target creature or player. If a creature dealt damage this way would be put into a graveyard this turn, exile it instead.
+<br>
+<em>Hellbent</em> — If you have no cards in hand, Demonfire can't be countered by spells or abilities and the damage can't be prevented.",
+37000,Elemental Shaman Token,Elemental Shaman Token,https://tcgplayer-cdn.tcgplayer.com/product/37000_200w.jpg,1,35,https://cpt.tcgcsv.com/0Qj,2023-09-03T16:22:04.567,1,0.06,0.35,1.79,0.09,,Normal,T,T1,Creature — Elemental Shaman,3,1,,
+37001,Errant Ephemeron,Errant Ephemeron,https://tcgplayer-cdn.tcgplayer.com/product/37001_200w.jpg,1,35,https://cpt.tcgcsv.com/2Qj,2023-09-03T16:23:24.95,1,0.03,0.26,7.17,,0.11,Normal,C,20,Creature — Illusion,4,4,"Flying
+<br>
+Suspend 4—1U <em>(Rather than cast this card from your hand, you may pay 1U and exile it with four time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, cast it without paying its mana cost. It has haste.)</em>",
+37002,Fact or Fiction,Fact or Fiction,https://tcgplayer-cdn.tcgplayer.com/product/37002_200w.jpg,1,35,https://cpt.tcgcsv.com/3Qj,2023-09-03T16:24:24.403,1,0.15,0.4,4.0,0.32,,Normal,U,26,Instant,,,Reveal the top five cards of your library. An opponent separates those cards into two piles. Put one pile into your hand and the other into your graveyard.,"<em>""Try to pretend like you understand what's important.""</em>"
+37003,Fathom Seer,Fathom Seer,https://tcgplayer-cdn.tcgplayer.com/product/37003_200w.jpg,1,35,https://cpt.tcgcsv.com/5Qj,2023-09-03T16:25:23.037,1,0.01,0.25,1.83,,,Normal,C,3,Creature — Illusion,1,3,"Morph—Return two Islands you control to their owner's hand. (You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Fathom Seer is turned face up, draw two cards.",
+37004,Fireball,Fireball,https://tcgplayer-cdn.tcgplayer.com/product/37004_200w.jpg,1,35,https://cpt.tcgcsv.com/6Qj,2023-09-03T16:26:23.61,1,0.09,0.32,3.0,0.33,,Normal,U,56,Sorcery,,,"As an additional cost to play Fireball, pay 1 for each target beyond the first.
+<br>
+Fireball deals X damage divided evenly, rounded down, among any number of target creatures and/or players.","<em>The spell fell upon the crowd like a dragon, ancient and full of death.</em>"
+37005,Fireblast,Fireblast,https://tcgplayer-cdn.tcgplayer.com/product/37005_200w.jpg,1,35,https://cpt.tcgcsv.com/7Qj,2025-12-05T00:02:57.343,1,0.63,1.67,6.77,0.99,,Normal,C,55,Instant,,,"You may sacrifice two Mountains rather than pay Fireblast's mana cost.
+<br>
+Fireblast deals 4 damage to target creature or player.",<em>Embermages aren't well known for their diplomatic skills.</em>
+37006,Firebolt,Firebolt,https://tcgplayer-cdn.tcgplayer.com/product/37006_200w.jpg,1,35,https://cpt.tcgcsv.com/8Qj,2026-02-17T06:19:57.89,1,0.12,0.32,3.0,0.24,,Normal,C,49,Sorcery,,,"Firebolt deals 2 damage to target creature or player.
+<br>
+Flashback 4R <em>(You may play this card from your graveyard for its flashback cost. Then remove it from the game.)</em>",<em>Reach out and torch someone.</em>
+37007,Fireslinger,Fireslinger,https://tcgplayer-cdn.tcgplayer.com/product/37007_200w.jpg,1,35,https://cpt.tcgcsv.com/9Qj,2023-12-12T15:17:35.073,1,0.18,0.35,3.0,0.24,,Normal,C,36,Creature — Human Wizard,1,1,T: Fireslinger deals 1 damage to target creature or player and 1 damage to you.,"<em>""Remember the moral of the fireslinger fable: with power comes isolation.""<br>—Karn, silver golem</em>"
+37008,Flame Javelin,Flame Javelin,https://tcgplayer-cdn.tcgplayer.com/product/37008_200w.jpg,1,35,https://cpt.tcgcsv.com/bQj,2023-09-03T16:30:35.307,1,0.02,0.39,3.0,0.11,,Normal,U,53,Instant,,,"<em>((2/R) can be paid with any two mana or with R. This card's converted mana cost is 6.)</em>
+<br>
+Flame Javelin deals 4 damage to target creature or player.","<em>Gyara Spearhurler would have been renowned for her deadly accuracy, if it weren't for her deadly accuracy.</em>"
+37009,Flamekin Brawler,Flamekin Brawler,https://tcgplayer-cdn.tcgplayer.com/product/37009_200w.jpg,1,35,https://cpt.tcgcsv.com/cQj,2023-09-03T16:31:55.997,1,0.05,0.25,3.0,,,Normal,C,35,Creature — Elemental Warrior,0,2,R: Flamekin Brawler gets +1/+0 until end of turn.,"<em>When he hits people, they stay hit.</em>"
+37010,Flametongue Kavu,Flametongue Kavu,https://tcgplayer-cdn.tcgplayer.com/product/37010_200w.jpg,1,35,https://cpt.tcgcsv.com/dQj,2026-03-09T15:37:40.307,1,0.1,0.4,18.99,0.21,,Normal,U,42,Creature — Kavu,4,2,"When Flametongue Kavu comes into play, it deals 4 damage to target creature.","<em>""For dim-witted, thick-skulled genetic mutants, they have pretty good aim.""<br>—Sisay, captain of the</em> Weatherlight"
+37011,Flamewave Invoker,Flamewave Invoker,https://tcgplayer-cdn.tcgplayer.com/product/37011_200w.jpg,1,35,https://cpt.tcgcsv.com/fQj,2023-09-03T16:34:36.2,1,0.1,0.38,7.3,0.33,,Normal,U,40,Creature — Goblin Mutant,2,2,7R: Flamewave Invoker deals 5 damage to target player.,<em>Inside even the humblest goblin lurks the potential for far greater things—and far worse.</em>
+37012,Fledgling Mawcor,Fledgling Mawcor,https://tcgplayer-cdn.tcgplayer.com/product/37012_200w.jpg,1,35,https://cpt.tcgcsv.com/gQj,2023-09-03T16:35:26.547,1,0.07,0.25,1.91,0.13,,Normal,U,10,Creature — Beast,2,2,"Flying
+<br>
+T: Fledgling Mawcor deals 1 damage to target creature or player.
+<br>
+Morph UU <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>",
+37013,Furnace Whelp,Furnace Whelp,https://tcgplayer-cdn.tcgplayer.com/product/37013_200w.jpg,1,35,https://cpt.tcgcsv.com/hQj,2025-12-05T00:04:38.973,1,0.07,0.3,3.0,0.1,,Normal,U,43,Creature — Dragon,2,2,"Flying
+<br>
+R: Furnace Whelp gets +1/+0 until end of turn.","<em>Baby dragons can't figure out humans—if they didn't want to be killed, why were they made of meat and treasure?</em>"
+37014,Guile,Guile,https://tcgplayer-cdn.tcgplayer.com/product/37014_200w.jpg,1,35,https://cpt.tcgcsv.com/jQj,2023-09-03T16:38:10.95,1,0.66,0.88,7.5,0.74,,Normal,R,14,Creature — Elemental Incarnation,6,6,"Guile can't be blocked except by three or more creatures.
+<br>
+If a spell or ability you control would counter a spell, instead exile that spell and you may play that card without paying its mana cost.
+<br>
+When Guile is put into a graveyard from anywhere, shuffle it into its owner's library.",
+37015,Gush,Gush,https://tcgplayer-cdn.tcgplayer.com/product/37015_200w.jpg,1,35,https://cpt.tcgcsv.com/kQj,2023-09-03T16:39:41.17,1,2.34,2.89,18.99,2.89,,Normal,C,27,Instant,,,"You may return two Islands you control to their owner's hand rather than pay Gush's mana cost.
+<br>
+Draw two cards.",<em>Don't trust your secrets to the sea.</em>
+37016,Hostility,Hostility,https://tcgplayer-cdn.tcgplayer.com/product/37016_200w.jpg,1,35,https://cpt.tcgcsv.com/lQj,2025-12-05T00:05:20.27,1,0.15,0.49,7.5,0.2,,Normal,R,48,Creature — Elemental Incarnation,6,6,"Haste
+<br>
+If a spell you control would deal damage to an opponent, prevent that damage. Put a 3/1 red Elemental Shaman creature token with haste into play for each 1 damage prevented this way.
+<br>
+When Hostility is put into a graveyard from anywhere, shuffle it into its owner's library.",
+37017,Incinerate,Incinerate,https://tcgplayer-cdn.tcgplayer.com/product/37017_200w.jpg,1,35,https://cpt.tcgcsv.com/mQj,2025-11-12T22:50:02.773,1,0.19,0.43,3.0,0.43,0.4,Normal,C,51,Instant,,,Incinerate deals 3 damage to target creature or player. A creature dealt damage this way can't be regenerated this turn.,"<em>""Who said there are no assurances in life? I assure you this is going to hurt.""</em>"
+37018,Ingot Chewer,Ingot Chewer,https://tcgplayer-cdn.tcgplayer.com/product/37018_200w.jpg,1,35,https://cpt.tcgcsv.com/nQj,2023-09-03T16:43:04.437,1,0.14,0.3,3.0,0.24,,Normal,C,45,Creature — Elemental,3,3,"When Ingot Chewer comes into play, destroy target artifact.
+<br>
+Evoke R <em>(You may play this spell for its evoke cost. If you do, it's sacrificed when it comes into play.)</em>","<em>Elementals are ideas given form. This one is the idea of ""smashitude.""</em>"
+37019,Inner-Flame Acolyte,Inner Flame Acolyte,https://tcgplayer-cdn.tcgplayer.com/product/37019_200w.jpg,1,35,https://cpt.tcgcsv.com/pQj,2023-09-03T16:44:19.603,1,0.07,0.37,3.0,0.1,,Normal,C,41,Creature — Elemental Shaman,2,2,"When Inner-Flame Acolyte comes into play, target creature gets +2/+0 and gains haste until end of turn.
+<br>
+Evoke R <em>(You may play this spell for its evoke cost. If you do, it's sacrificed when it comes into play.)</em>",
+37020,Island (31),Island 31,https://tcgplayer-cdn.tcgplayer.com/product/37020_200w.jpg,1,35,https://cpt.tcgcsv.com/qQj,2023-09-03T16:45:24.957,1,0.15,0.36,7.17,0.17,0.15,Normal,L,31,Basic Land — Island,,,,
+37021,Jace Beleren,Jace Beleren,https://tcgplayer-cdn.tcgplayer.com/product/37021_200w.jpg,1,35,https://cpt.tcgcsv.com/rQj,2025-01-06T09:32:09.837,1,2.0,3.81,39.04,3.88,39.04,Foil,M,1,Planeswalker — Jace,,,"[+2]: Each player draws a card.
+<br>[-1]: Target player draws a card. 
+<br>[-10]: Target player puts the top twenty cards of his or her library into his or her graveyard.",
+37022,Keldon Megaliths,Keldon Megaliths,https://tcgplayer-cdn.tcgplayer.com/product/37022_200w.jpg,1,35,https://cpt.tcgcsv.com/sQj,2025-11-12T22:49:08.22,1,0.1,0.4,7.3,0.4,,Normal,U,58,Land,,,"Keldon Megaliths enters the battlefield tapped.
+<br>
+T: Add R to your mana pool.
+<br>
+<em>Hellbent</em> — 1R, T: Keldon Megaliths deals 1 damage to target creature or player. Play this ability only if you have no cards in hand.",
+37023,Magma Jet,Magma Jet,https://tcgplayer-cdn.tcgplayer.com/product/37023_200w.jpg,1,35,https://cpt.tcgcsv.com/tQj,2023-09-03T16:52:07.267,1,0.07,0.39,3.0,0.19,,Normal,U,52,Instant,,,"Magma Jet deals 2 damage to target creature or player.
+<br>
+Scry 2. <em>(To scry 2, look at the top two cards of your library, then put any number of them on the bottom of your library and the rest on top in any order.)</em>",
+37024,Man-o'-War,Man o War,https://tcgplayer-cdn.tcgplayer.com/product/37024_200w.jpg,1,35,https://cpt.tcgcsv.com/vQj,2023-09-03T16:52:48.803,1,0.05,0.38,3.0,0.1,,Normal,C,8,Creature — Jellyfish,2,2,"When Man-o'-War comes into play, return target creature to its owner's hand.","<em>""Beauty to the eye does not always translate to the touch.""<br>—Naimah, Femeref philosopher</em>"
+37025,Martyr of Frost,Martyr of Frost,https://tcgplayer-cdn.tcgplayer.com/product/37025_200w.jpg,1,35,https://cpt.tcgcsv.com/wQj,2023-09-03T16:53:48.57,1,0.08,0.3,1.87,0.08,,Normal,C,2,Creature — Human Wizard,1,1,"2, Reveal X blue cards from your hand, Sacrifice Martyr of Frost: Counter target spell unless its controller pays X.","<em>""Do not call the Balduvians barbaric. Their magic is as potent as it is primal.""<br>—Zur the Enchanter</em>"
+37026,Mind Stone,Mind Stone,https://tcgplayer-cdn.tcgplayer.com/product/37026_200w.jpg,1,35,https://cpt.tcgcsv.com/xQj,2023-09-03T16:54:41.303,1,0.42,0.66,2.19,0.66,,Normal,U,22,Artifact,,,"T: Add 1 to your mana pool.
+<br>
+1, T, Sacrifice Mind Stone: Draw a card.","<em>""What is mana but possibility, an idea not yet given form?""<br>—Jhoira, master artificer</em>"
+37027,Mountain (60),Mountain 60,https://tcgplayer-cdn.tcgplayer.com/product/37027_200w.jpg,1,35,https://cpt.tcgcsv.com/zQj,2023-09-03T16:55:38.3,1,0.19,0.4,7.17,0.32,0.28,Normal,L,60,Basic Land — Mountain,,,,
+37028,Mulldrifter,Mulldrifter,https://tcgplayer-cdn.tcgplayer.com/product/37028_200w.jpg,1,35,https://cpt.tcgcsv.com/BQj,2024-01-25T19:41:19.99,1,0.25,0.49,5.99,0.35,,Normal,C,12,Creature — Elemental,2,2,"Flying
+<br>
+When Mulldrifter comes into play, draw two cards.
+<br>
+Evoke 2U <em>(You may play this spell for its evoke cost. If you do, it's sacrificed when it comes into play.)</em>",
+37029,Ophidian,Ophidian,https://tcgplayer-cdn.tcgplayer.com/product/37029_200w.jpg,1,35,https://cpt.tcgcsv.com/CQj,2023-09-03T16:59:49.907,1,0.09,0.25,3.0,0.15,,Normal,C,9,Creature — Snake,1,3,"Whenever Ophidian attacks and isn't blocked, you may draw a card. If you do, Ophidian deals no combat damage this turn.",
+37030,Oxidda Golem,Oxidda Golem,https://tcgplayer-cdn.tcgplayer.com/product/37030_200w.jpg,1,35,https://cpt.tcgcsv.com/DQj,2023-09-03T17:00:51.223,1,0.08,0.25,3.0,0.11,,Normal,C,46,Artifact Creature — Golem,3,2,"Affinity for Mountains <em>(This spell costs 1 less to play for each Mountain you control.)</em>
+<br>
+Haste","<em>The longer it patrols the smoldering crags of the Oxidda Chain, the more it adopts their fiery temper.</em>"
+37031,Pyre Charger,Pyre Charger,https://tcgplayer-cdn.tcgplayer.com/product/37031_200w.jpg,1,35,https://cpt.tcgcsv.com/FQj,2023-09-03T17:01:35.817,1,0.06,0.31,1.86,,,Normal,U,38,Creature — Elemental Warrior,1,1,"Haste
+<br>
+R: Pyre Charger gets +1/+0 until end of turn.","<em>His blade was forged over coals of moaning treefolk, curved at the optimum angle for severing heads, and heated to volcanic temperatures by his touch.</em>"
+37032,Quicksilver Dragon,Quicksilver Dragon,https://tcgplayer-cdn.tcgplayer.com/product/37032_200w.jpg,1,35,https://cpt.tcgcsv.com/GQj,2023-09-03T17:03:08.837,1,0.25,0.5,5.0,0.4,,Normal,R,19,Creature — Dragon,5,5,"Flying
+<br>
+U: If target spell has only one target and that target is Quicksilver Dragon, change that spell's target to another creature.
+<br>
+Morph 4U <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>",
+37033,Rakdos Pit Dragon,Rakdos Pit Dragon,https://tcgplayer-cdn.tcgplayer.com/product/37033_200w.jpg,1,35,https://cpt.tcgcsv.com/HQj,2023-09-03T17:04:20.83,1,0.11,0.48,7.5,0.4,,Normal,R,44,Creature — Dragon,3,3,"RR: Rakdos Pit Dragon gains flying until end of turn.
+<br>
+R: Rakdos Pit Dragon gets +1/+0 until end of turn.
+<br>
+<em>Hellbent</em> — Rakdos Pit Dragon has double strike as long as you have no cards in hand.",
+37034,Repulse,Repulse,https://tcgplayer-cdn.tcgplayer.com/product/37034_200w.jpg,1,35,https://cpt.tcgcsv.com/JQj,2023-09-03T17:04:58.26,1,0.1,0.29,3.0,0.14,,Normal,C,25,Instant,,,"Return target creature to its owner's hand.
+<br>
+Draw a card.","<em>""You aren't invited.""</em>"
+37035,Riftwing Cloudskate,Riftwing Cloudskate,https://tcgplayer-cdn.tcgplayer.com/product/37035_200w.jpg,1,35,https://cpt.tcgcsv.com/KQj,2023-09-03T17:06:03.393,1,0.02,0.33,3.0,0.1,,Normal,U,15,Creature — Illusion,2,2,"Flying
+<br>
+When Riftwing Cloudskate enters the battlefield, return target permanent to its owner's hand.
+<br>
+Suspend 3—1U <em>(Rather than play this card from your hand, you may pay 1U and exile it with three time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, play it without paying its mana cost. It has haste.)</em>",
+37036,Seal of Fire,Seal of Fire,https://tcgplayer-cdn.tcgplayer.com/product/37036_200w.jpg,1,35,https://cpt.tcgcsv.com/LQj,2023-09-03T17:07:05.31,1,0.2,0.4,3.0,0.38,,Normal,C,50,Enchantment,,,Sacrifice Seal of Fire: Seal of Fire deals 2 damage to target creature or player.,"<em>After the fourth time Chandra left a place engulfed in flames, she decided to just go ahead and make it her thing.</em>"
+37037,Slith Firewalker,Slith Firewalker,https://tcgplayer-cdn.tcgplayer.com/product/37037_200w.jpg,1,35,https://cpt.tcgcsv.com/MQj,2026-03-31T19:13:48.71,1,0.08,0.34,7.17,0.22,0.11,Normal,U,39,Creature — Slith,1,1,"Haste
+<br>
+Whenever Slith Firewalker deals combat damage to a player, put a +1/+1 counter on it.","<em>The slith incubate in the Great Furnace's heat, emerging on Mirrodin's surface only when the four suns have aligned overhead.</em>"
+37038,Soulbright Flamekin,Soulbright Flamekin,https://tcgplayer-cdn.tcgplayer.com/product/37038_200w.jpg,1,35,https://cpt.tcgcsv.com/NQj,2023-09-03T17:09:41.557,1,0.12,0.35,3.0,0.3,,Normal,C,37,Creature — Elemental Shaman,2,1,"2: Target creature gains trample until end of turn. If this is the third time this ability has resolved this turn, you may add RRRRRRRR to your mana pool.","<em>When provoked, a flamekin's inner fire burns far hotter than any giant's forge.</em>"
+37039,Spire Golem,Spire Golem,https://tcgplayer-cdn.tcgplayer.com/product/37039_200w.jpg,1,35,https://cpt.tcgcsv.com/PQj,2023-09-03T17:11:09.56,1,0.01,0.39,3.0,0.23,,Normal,C,16,Artifact Creature — Golem,2,4,"Affinity for Islands <em>(This spell costs 1 less to cast for each Island you control.)</em>
+<br>
+Flying","<em>The longer it soars above the shimmering swirls of the Quicksilver Sea, the more it adopts their unpredictability.</em>"
+37040,Terrain Generator,Terrain Generator,https://tcgplayer-cdn.tcgplayer.com/product/37040_200w.jpg,1,35,https://cpt.tcgcsv.com/QQj,2023-09-03T17:11:58.963,1,2.59,2.99,8.52,2.9,,Normal,U,29,Land,,,"T: Add 1 to your mana pool.
+<br>
+2, T: You may put a basic land card from your hand onto the battlefield tapped.",
+37041,Voidmage Apprentice,Voidmage Apprentice,https://tcgplayer-cdn.tcgplayer.com/product/37041_200w.jpg,1,35,https://cpt.tcgcsv.com/RQj,2023-09-03T17:12:39.507,1,0.2,0.44,3.0,0.38,,Normal,C,4,Creature — Human Wizard,1,1,"Morph 2UU <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Voidmage Apprentice is turned face up, counter target spell.",
+37042,Wall of Deceit,Wall of Deceit,https://tcgplayer-cdn.tcgplayer.com/product/37042_200w.jpg,1,35,https://cpt.tcgcsv.com/SQj,2023-09-03T17:13:37.747,1,0.11,0.3,3.0,0.15,,Normal,U,5,Creature — Wall,0,5,"Defender
+<br>
+3: Turn Wall of Deceit face down.
+<br>
+Morph U <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>",
+37043,Waterspout Djinn,Waterspout Djinn,https://tcgplayer-cdn.tcgplayer.com/product/37043_200w.jpg,1,35,https://cpt.tcgcsv.com/TQj,2024-07-26T17:44:56.873,1,0.03,0.26,1.88,,,Normal,U,11,Creature — Djinn,4,4,"Flying
+<br>
+At the beginning of your upkeep, sacrifice Waterspout Djinn unless you return an untapped Island you control to its owner's hand.","<em>""Fly us higher, out of its storm.""<br>—Sisay, captain of the</em> Weatherlight"
+37044,Willbender,Willbender,https://tcgplayer-cdn.tcgplayer.com/product/37044_200w.jpg,1,35,https://cpt.tcgcsv.com/VQj,2023-09-03T17:15:32.297,1,0.1,0.39,5.0,0.11,,Normal,U,6,Creature — Human Wizard,1,2,"Morph 1U <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Willbender is turned face up, change the target of target spell or ability with a single target.",
+78341,Duel Decks: Jace vs. Chandra - Japanese Box Set,Duel Decks Jace vs Chandra Japanese Box Set,https://tcgplayer-cdn.tcgplayer.com/product/78341_200w.jpg,1,35,https://cpt.tcgcsv.com/RlF,2017-04-06T19:36:52.917,1,52.47,68.97,89.99,54.46,,Normal,,,,,,,
+92180,Island (30),Island 30,https://tcgplayer-cdn.tcgplayer.com/product/92180_200w.jpg,1,35,https://cpt.tcgcsv.com/DTL,2023-09-03T16:44:52.117,1,0.12,0.39,2.07,0.25,,Normal,L,30,Basic Land — Island,,,,
+92181,Island (32),Island 32,https://tcgplayer-cdn.tcgplayer.com/product/92181_200w.jpg,1,35,https://cpt.tcgcsv.com/FTL,2023-09-03T16:45:54.373,1,0.11,0.35,1.59,0.25,,Normal,L,32,Basic Land — Island,,,,
+92183,Island (33),Island 33,https://tcgplayer-cdn.tcgplayer.com/product/92183_200w.jpg,1,35,https://cpt.tcgcsv.com/HTL,2023-09-03T16:46:14.887,1,0.21,0.37,7.17,0.33,0.33,Normal,L,33,Basic Land — Island,,,,
+92188,Mountain (59),Mountain 59,https://tcgplayer-cdn.tcgplayer.com/product/92188_200w.jpg,1,35,https://cpt.tcgcsv.com/NTL,2023-09-03T16:55:11.447,1,0.12,0.25,1.99,0.24,,Normal,L,59,Basic Land — Mountain,,,,
+92189,Mountain (62),Mountain 62,https://tcgplayer-cdn.tcgplayer.com/product/92189_200w.jpg,1,35,https://cpt.tcgcsv.com/PTL,2023-09-03T16:58:03.8,1,0.1,0.37,1.99,0.32,,Normal,L,62,Basic Land — Mountain,,,,
+92191,Mountain (61),Mountain 61,https://tcgplayer-cdn.tcgplayer.com/product/92191_200w.jpg,1,35,https://cpt.tcgcsv.com/RTL,2026-03-31T19:12:47.68,1,0.13,0.4,7.17,0.18,0.13,Normal,L,61,Basic Land — Mountain,,,,
+107019,Jace Beleren (Japanese Alternate Art),Jace Beleren Japanese Alternate Art,https://tcgplayer-cdn.tcgplayer.com/product/107019_200w.jpg,1,35,https://cpt.tcgcsv.com/pQS,2019-12-26T14:14:57.88,1,,,,,,,M,1,Planeswalker — Jace,,,"[+2]: Each player draws a card.
+<br>[-1]: Target player draws a card. 
+<br>[-10]: Target player puts the top twenty cards of his or her library into his or her graveyard.",
+107020,Chandra Nalaar (Japanese Alternate Art),Chandra Nalaar Japanese Alternate Art,https://tcgplayer-cdn.tcgplayer.com/product/107020_200w.jpg,1,35,https://cpt.tcgcsv.com/qQS,2023-08-31T20:52:08.35,1,,,,,,,M,34,Planeswalker — Chandra,,,"[+1]: Chandra Nalaar deals 1 damage to target player.
+<br>[-X]: Chandra Nalaar deals X damage to target creature. 
+<br>[-8]: Chandra Nalaar deals 10 damage to target player and each creature he or she controls.",

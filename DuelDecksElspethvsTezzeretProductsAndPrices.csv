@@ -1,0 +1,183 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extOracleText,extFlavorText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extP,extT,extUPC
+36915,Abolish,Abolish,https://tcgplayer-cdn.tcgplayer.com/product/36915_200w.jpg,1,32,https://cpt.tcgcsv.com/kNj,2026-02-05T23:11:56.07,1,U,29,Instant,"You may discard a Plains card rather than pay Abolish's mana cost.
+<br>
+Destroy target artifact or enchantment.","<em>As war raged on, the young mages became more direct in their tactics, often at great cost.</em>",0.39,0.94,6.99,1.39,0.65,Normal,,,
+36916,Aether Spellbomb,Aether Spellbomb,https://tcgplayer-cdn.tcgplayer.com/product/36916_200w.jpg,1,32,https://cpt.tcgcsv.com/lNj,2025-12-04T04:48:41.713,1,C,61,Artifact,"U, Sacrifice AEther Spellbomb: Return target creature to its owner's hand.
+<br>
+1, Sacrifice AEther Spellbomb: Draw a card.","<em>""Release that which was never caged.""<br>—Spellbomb inscription</em>",0.2,0.35,7.17,0.35,0.39,Normal,,,
+36917,Angel of Salvation,Angel of Salvation,https://tcgplayer-cdn.tcgplayer.com/product/36917_200w.jpg,1,32,https://cpt.tcgcsv.com/mNj,2025-12-04T03:31:12.8,1,R,20,Creature — Angel,"Flash; convoke <em>(Each creature you tap while casting this spell reduces its cost by 1 or by one mana of that creature's color.)</em>
+<br>
+Flying 
+<br>
+When Angel of Salvation enters the battlefield, prevent the next 5 damage that would be dealt this turn to any number of target creatures and/or players, divided as you choose.",,0.1,0.4,3.0,0.29,,Normal,5,5,
+36918,Arcbound Worker,Arcbound Worker,https://tcgplayer-cdn.tcgplayer.com/product/36918_200w.jpg,1,32,https://cpt.tcgcsv.com/nNj,2023-08-27T16:36:33.51,1,C,40,Artifact Creature — Construct,"Modular 1 <em>(This enters the battlefield with a +1/+1 counter on it. When it's put into a graveyard, you may put its +1/+1 counters on target artifact creature.)</em>",<em>The parts are as strong as the whole.</em>,0.1,0.35,3.16,0.16,,Normal,0,0,
+36919,Argivian Restoration,Argivian Restoration,https://tcgplayer-cdn.tcgplayer.com/product/36919_200w.jpg,1,32,https://cpt.tcgcsv.com/pNj,2023-08-27T16:37:22.03,1,U,69,Sorcery,Return target artifact card from your graveyard to the battlefield.,"<em>""The Argivian University taught me two things: always look to the past, and never dismiss what appears useless.""<br>—Hanna,</em> Weatherlight <em>navigator</em>",0.08,0.35,3.0,0.33,,Normal,,,
+36920,Assembly-Worker,Assembly Worker,https://tcgplayer-cdn.tcgplayer.com/product/36920_200w.jpg,1,32,https://cpt.tcgcsv.com/qNj,2023-08-27T16:41:26.437,1,U,45,Artifact Creature — Assembly-Worker,T: Target Assembly-Worker creature gets +1/+1 until end of turn.,"<em>With their factories long destroyed, some of Mishra's creations still toil in remote areas, endlessly performing and reperforming their last orders.</em>",0.04,0.39,7.29,0.33,,Normal,2,2,
+36921,Blinding Beam,Blinding Beam,https://tcgplayer-cdn.tcgplayer.com/product/36921_200w.jpg,1,32,https://cpt.tcgcsv.com/rNj,2023-08-27T16:43:24.77,1,C,28,Instant,"Choose one — Tap two target creatures; or creatures don't untap during target player's next untap step.
+<br>
+Entwine 1 <em>(Choose both if you pay the entwine cost.)</em>",,0.01,0.25,7.17,0.29,0.14,Normal,,,
+36922,Burrenton Bombardier,Burrenton Bombardier,https://tcgplayer-cdn.tcgplayer.com/product/36922_200w.jpg,1,32,https://cpt.tcgcsv.com/sNj,2024-07-26T17:37:35.8,1,C,11,Creature — Kithkin Soldier,"Flying
+<br>
+Reinforce 2—2W <em>(2W, Discard this card: Put two +1/+1 counters on target creature.)</em>","<em>The flasks provide ballast, a means of steering, and—with a little luck—a way to deliver ward-spells to cohorts below.</em>",0.01,0.4,7.17,0.4,0.19,Normal,2,2,
+36923,Catapult Master,Catapult Master,https://tcgplayer-cdn.tcgplayer.com/product/36923_200w.jpg,1,32,https://cpt.tcgcsv.com/tNj,2023-08-27T16:45:03.25,1,R,18,Creature — Human Soldier,Tap five untapped Soldiers you control: Exile target creature.,"<em>""There's no 'I' in 'team,' but there's a 'we' in 'weapon.'""</em>",0.96,1.44,4.99,1.62,,Normal,3,3,
+36924,Celestial Crusader,Celestial Crusader,https://tcgplayer-cdn.tcgplayer.com/product/36924_200w.jpg,1,32,https://cpt.tcgcsv.com/vNj,2023-08-27T16:46:32.1,1,U,14,Creature — Spirit,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+Split second <em>(As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)</em>
+<br>
+Flying
+<br>
+Other white creatures get +1/+1.",,0.05,0.34,7.3,0.34,0.24,Normal,2,2,
+36925,Clockwork Condor,Clockwork Condor,https://tcgplayer-cdn.tcgplayer.com/product/36925_200w.jpg,1,32,https://cpt.tcgcsv.com/wNj,2023-08-27T16:47:03.92,1,C,50,Artifact Creature — Bird,"Flying
+<br>
+Clockwork Condor enters the battlefield with three +1/+1 counters on it.
+<br>
+Whenever Clockwork Condor attacks or blocks, remove a +1/+1 counter from it at end of combat.",,0.07,0.25,3.0,0.17,,Normal,0,0,
+36926,Clockwork Hydra,Clockwork Hydra,https://tcgplayer-cdn.tcgplayer.com/product/36926_200w.jpg,1,32,https://cpt.tcgcsv.com/xNj,2026-06-16T05:16:36.137,1,U,55,Artifact Creature — Hydra,"Clockwork Hydra enters the battlefield with four +1/+1 counters on it.
+<br>
+Whenever Clockwork Hydra attacks or blocks, remove a +1/+1 counter from it. If you do, Clockwork Hydra deals 1 damage to target creature or player.
+<br>
+T: Put a +1/+1 counter on Clockwork Hydra.",,0.1,0.39,4.98,0.25,0.1,Normal,0,0,
+36927,Conclave Equenaut,Conclave Equenaut,https://tcgplayer-cdn.tcgplayer.com/product/36927_200w.jpg,1,32,https://cpt.tcgcsv.com/zNj,2023-08-27T16:49:56.267,1,C,19,Creature — Human Soldier,"Convoke <em>(Each creature you tap while casting this spell reduces its cost by 1 or by one mana of that creature's color.)</em>
+<br>
+Flying","<em>Equenauts are the seeds of the Conclave, scattered on the four winds, searching for new places to take root.</em>",0.04,0.26,3.0,0.2,,Normal,3,3,
+36928,Conclave Phalanx,Conclave Phalanx,https://tcgplayer-cdn.tcgplayer.com/product/36928_200w.jpg,1,32,https://cpt.tcgcsv.com/BNj,2023-08-27T16:52:01.767,1,U,16,Creature — Human Soldier,"Convoke <em>(Each creature you tap while casting this spell reduces its cost by 1 or by one mana of that creature's color.)</em>
+<br>
+When Conclave Phalanx enters the battlefield, you gain 1 life for each creature you control.",,0.05,0.27,3.0,0.12,,Normal,2,4,
+36929,Contagion Clasp,Contagion Clasp,https://tcgplayer-cdn.tcgplayer.com/product/36929_200w.jpg,1,32,https://cpt.tcgcsv.com/CNj,2026-05-08T18:21:41.427,1,U,63,Artifact,"When Contagion Clasp enters the battlefield, put a -1/-1 counter on target creature.
+<br>
+4, T: Proliferate. <em>(You choose any number of permanents and/or players with counters on them, then give each another counter of a kind already there.)</em>",,0.35,0.66,20.0,0.67,0.67,Normal,,,
+36931,Darksteel Citadel,Darksteel Citadel,https://tcgplayer-cdn.tcgplayer.com/product/36931_200w.jpg,1,32,https://cpt.tcgcsv.com/FNj,2023-08-27T16:54:36.133,1,C,72,Artifact Land,"Darksteel Citadel is indestructible. <em>(""Destroy"" effects and lethal damage don't destroy it.)</em>
+<br>
+T: Add 1 to your mana pool.","<em>Panopticon, forge of the Darksteel Eye, home of Mirrodin's keeper.</em>",0.89,1.34,5.99,1.33,,Normal,,,
+36932,Daru Encampment,Daru Encampment,https://tcgplayer-cdn.tcgplayer.com/product/36932_200w.jpg,1,32,https://cpt.tcgcsv.com/GNj,2023-08-27T16:56:27.9,1,U,32,Land,"T: Add 1 to your mana pool.
+<br>
+W, T: Target Soldier creature gets +1/+1 until end of turn.",,0.1,0.35,3.0,0.34,,Normal,,,
+36933,Echoing Truth,Echoing Truth,https://tcgplayer-cdn.tcgplayer.com/product/36933_200w.jpg,1,32,https://cpt.tcgcsv.com/HNj,2023-08-27T16:57:16.24,1,C,66,Instant,Return target nonland permanent and all other permanents with the same name as that permanent to their owners' hands.,<em>A single lie unleashes a tide of disbelief.</em>,0.06,0.5,7.17,0.6,0.42,Normal,,,
+36934,Elite Vanguard,Elite Vanguard,https://tcgplayer-cdn.tcgplayer.com/product/36934_200w.jpg,1,32,https://cpt.tcgcsv.com/JNj,2023-08-27T17:00:58.71,1,U,2,Creature — Human Soldier,,<em>The vanguard is skilled at waging war alone. The enemy is often defeated before its reinforcements reach the front.</em>,0.03,0.36,7.17,0.4,0.1,Normal,2,1,
+36935,Elixir of Immortality,Elixir of Immortality,https://tcgplayer-cdn.tcgplayer.com/product/36935_200w.jpg,1,32,https://cpt.tcgcsv.com/KNj,2023-08-27T17:01:55.63,1,U,62,Artifact,"2, T: You gain 5 life. Shuffle Elixir of Immortality and your graveyard into your library.","<em>""Bottled life. Not as tasty as I'm used to, rather stale, but it has the same effect.""<br>—Baron Sengir</em>",0.26,0.93,3.0,1.1,,Normal,,,
+36936,"Elspeth, Knight-Errant",Elspeth Knight Errant,https://tcgplayer-cdn.tcgplayer.com/product/36936_200w.jpg,1,32,https://cpt.tcgcsv.com/LNj,2025-12-01T14:19:29.723,1,M,1,Planeswalker — Elspeth,"[+1]: Put a 1/1 white Soldier creature token onto the battlefield.
+<br>[+1]: Target creature gets +3/+3 and gains flying until end of turn. 
+<br>[-8]: You get an emblem with ""Artifacts, creatures, enchantments, and lands you control are indestructible"".",,5.21,9.0,96.95,8.75,9.72,Foil,,,
+36937,Energy Chamber,Energy Chamber,https://tcgplayer-cdn.tcgplayer.com/product/36937_200w.jpg,1,32,https://cpt.tcgcsv.com/MNj,2026-03-19T21:31:41.79,1,U,64,Artifact,"At the beginning of your upkeep, choose one — Put a +1/+1 counter on target artifact creature; or put a charge counter on target noncreature artifact.",,0.9,4.8,19.15,6.16,5.98,Normal,,,
+36938,Esperzoa,Esperzoa,https://tcgplayer-cdn.tcgplayer.com/product/36938_200w.jpg,1,32,https://cpt.tcgcsv.com/NNj,2023-08-27T17:03:40.823,1,U,47,Artifact Creature — Jellyfish,"Flying
+<br>
+At the beginning of your upkeep, return an artifact you control to its owner's hand.","<em>The more metal it digests, the more its jelly will fetch on the alchemists' market.</em>",0.03,0.29,7.17,0.16,0.14,Normal,4,3,
+36939,Everflowing Chalice,Everflowing Chalice,https://tcgplayer-cdn.tcgplayer.com/product/36939_200w.jpg,1,32,https://cpt.tcgcsv.com/PNj,2025-12-04T04:49:25.213,1,U,60,Artifact,"Multikicker 2 <em>(You may pay an additional 2 any number of times as you cast this spell.)</em>
+<br>
+Everflowing Chalice enters the battlefield with a charge counter on it for each time it was kicked.
+<br>
+T: Add 1 to your mana pool for each charge counter on Everflowing Chalice.",,0.23,0.5,5.77,0.49,0.24,Normal,,,
+36940,Faerie Mechanist,Faerie Mechanist,https://tcgplayer-cdn.tcgplayer.com/product/36940_200w.jpg,1,32,https://cpt.tcgcsv.com/QNj,2023-08-27T17:07:12.357,1,C,54,Artifact Creature — Faerie Artificer,"Flying
+<br>
+When Faerie Mechanist enters the battlefield, look at the top three cards of your library. You may reveal an artifact card from among them and put it into your hand. Put the rest on the bottom of your library in any order.",,0.05,0.25,7.17,0.19,0.14,Normal,2,2,
+36941,Foil,Foil,https://tcgplayer-cdn.tcgplayer.com/product/36941_200w.jpg,1,32,https://cpt.tcgcsv.com/RNj,2023-08-27T17:07:52.713,1,U,70,Instant,"You may discard an Island card and another card rather than pay Foil's mana cost.
+<br>
+Counter target spell.",,1.59,3.2,14.78,3.2,,Normal,,,
+36942,Frogmite,Frogmite,https://tcgplayer-cdn.tcgplayer.com/product/36942_200w.jpg,1,32,https://cpt.tcgcsv.com/SNj,2023-08-27T17:08:58.033,1,C,51,Artifact Creature — Frog,Affinity for artifacts <em>(This spell costs 1 less to cast for each artifact you control.)</em>,"<em>At first, vedalken observers thought blinkmoths naturally avoided certain places. Then they realized those places were frogmite feeding grounds.</em>",0.1,0.5,3.0,0.26,,Normal,2,2,
+36943,Glory Seeker,Glory Seeker,https://tcgplayer-cdn.tcgplayer.com/product/36943_200w.jpg,1,32,https://cpt.tcgcsv.com/TNj,2025-12-04T22:01:15.02,1,C,7,Creature — Human Soldier,,"<em>""There's no contract to sign, no oath to swear. The enlistment procedure is to unsheathe your sword and point it at the enemy.""</em>",0.04,0.25,7.17,,0.1,Normal,2,2,
+36944,Goldmeadow Harrier,Goldmeadow Harrier,https://tcgplayer-cdn.tcgplayer.com/product/36944_200w.jpg,1,32,https://cpt.tcgcsv.com/VNj,2023-08-27T17:11:44.033,1,C,3,Creature — Kithkin Soldier,"W, T: Tap target creature.","<em>""It's a proven fact that sling-stones from the dawn side of the riverbank sail the farthest and truest.""<br>—Deagan, cenn of Burrenton</em>",0.1,0.35,3.0,0.23,,Normal,1,1,
+36945,Infantry Veteran,Infantry Veteran,https://tcgplayer-cdn.tcgplayer.com/product/36945_200w.jpg,1,32,https://cpt.tcgcsv.com/WNj,2024-07-26T17:37:36.063,1,C,4,Creature — Human Soldier,T: Target attacking creature gets +1/+1 until end of turn.,"<em>""Any fool can pick up a sword and charge into battle. To emerge alive at the end, that is a gift that comes from leadership and experience.""</em>",0.02,0.25,2.99,,,Normal,1,1,
+36946,Island (77),Island 77,https://tcgplayer-cdn.tcgplayer.com/product/36946_200w.jpg,1,32,https://cpt.tcgcsv.com/XNj,2023-08-27T17:15:02.643,1,L,77,Basic Land — Island,,,0.01,0.31,1.89,0.34,,Normal,,,
+36947,Journey to Nowhere,Journey to Nowhere,https://tcgplayer-cdn.tcgplayer.com/product/36947_200w.jpg,1,32,https://cpt.tcgcsv.com/ZNj,2023-08-27T17:16:21.833,1,C,23,Enchantment,"When Journey to Nowhere enters the battlefield, exile target creature.
+<br>
+When Journey to Nowhere leaves the battlefield, return the exiled card to the battlefield under its owner's control.",,0.19,0.4,7.17,0.34,0.35,Normal,,,
+36948,Juggernaut,Juggernaut,https://tcgplayer-cdn.tcgplayer.com/product/36948_200w.jpg,1,32,https://cpt.tcgcsv.com/-Nj,2023-08-27T17:16:56.057,1,U,52,Artifact Creature — Juggernaut,"Juggernaut attacks each turn if able.
+<br>
+Juggernaut can't be blocked by Walls.","<em>The mighty city of An Karras, with its rich history, built over thousands of years, fell in three hours.</em>",0.02,0.25,7.17,0.05,0.03,Normal,5,3,
+36949,Kabira Crossroads,Kabira Crossroads,https://tcgplayer-cdn.tcgplayer.com/product/36949_200w.jpg,1,32,https://cpt.tcgcsv.com/_Nj,2026-02-19T20:53:32.613,1,C,33,Land,"Kabira Crossroads enters the battlefield tapped.
+<br>
+When Kabira Crossroads enters the battlefield, you gain 2 life.
+<br>
+T: Add W to your mana pool.",,0.05,0.39,3.0,0.34,,Normal,,,
+36950,Kemba's Skyguard,Kembas Skyguard,https://tcgplayer-cdn.tcgplayer.com/product/36950_200w.jpg,1,32,https://cpt.tcgcsv.com/0Pj,2023-08-27T17:19:08.713,1,C,13,Creature — Cat Knight,"Flying
+<br>
+When Kemba's Skyguard enters the battlefield, you gain 2 life.","<em>""We're now to dispense aid to any Mirran we see battling anything . . . 'strange.' Regent's orders.""<br>—Ranya, skyhunter captain</em>",0.1,0.3,7.17,0.29,0.1,Normal,2,2,
+36951,Kor Aeronaut,Kor Aeronaut,https://tcgplayer-cdn.tcgplayer.com/product/36951_200w.jpg,1,32,https://cpt.tcgcsv.com/2Pj,2025-12-04T22:04:08.323,1,U,10,Creature — Kor Soldier,"Kicker 1W <em>(You may pay an additional 1W as you cast this spell.)</em>
+<br>
+Flying
+<br>
+When Kor Aeronaut enters the battlefield, if it was kicked, target creature gains flying until end of turn.",,0.04,0.25,7.17,0.14,0.04,Normal,2,2,
+36952,Kor Hookmaster,Kor Hookmaster,https://tcgplayer-cdn.tcgplayer.com/product/36952_200w.jpg,1,32,https://cpt.tcgcsv.com/3Pj,2023-08-27T17:22:06.823,1,C,12,Creature — Kor Soldier,"When Kor Hookmaster enters the battlefield, tap target creature an opponent controls. That creature doesn't untap during its controller's next untap step.","<em>""For us, a rope represents the ties that bind the kor. For you, it's more literal.""</em>",0.05,0.25,7.17,0.1,0.07,Normal,2,2,
+36953,Kor Skyfisher,Kor Skyfisher,https://tcgplayer-cdn.tcgplayer.com/product/36953_200w.jpg,1,32,https://cpt.tcgcsv.com/5Pj,2023-08-27T17:23:03.41,1,C,8,Creature — Kor Soldier,"Flying
+<br>
+When Kor Skyfisher enters the battlefield, return a permanent you control to its owner's hand.","<em>""Sometimes I snare the unexpected, but I know its purpose will be revealed in time.""</em>",0.35,0.75,3.0,0.75,,Normal,2,3,
+36954,Loyal Sentry,Loyal Sentry,https://tcgplayer-cdn.tcgplayer.com/product/36954_200w.jpg,1,32,https://cpt.tcgcsv.com/6Pj,2023-08-27T17:23:54.213,1,R,5,Creature — Human Soldier,"When Loyal Sentry blocks a creature, destroy that creature and Loyal Sentry.","<em>""My cause is simple: To stop you, at any cost, from ever seeing the inside of this keep.""</em>",0.09,0.39,3.0,0.32,,Normal,1,1,
+36955,Master of Etherium,Master of Etherium,https://tcgplayer-cdn.tcgplayer.com/product/36955_200w.jpg,1,32,https://cpt.tcgcsv.com/7Pj,2023-08-27T17:24:40.51,1,R,48,Artifact Creature — Vedalken Wizard,"Master of Etherium's power and toughness are each equal to the number of artifacts you control.
+<br>
+Other artifact creatures you control get +1/+1.","<em>""Only a mind unfettered with the concerns of the flesh can see the world as it truly is.""</em>",0.27,0.9,4.35,0.61,,Normal,*,*,
+36956,Mighty Leap,Mighty Leap,https://tcgplayer-cdn.tcgplayer.com/product/36956_200w.jpg,1,32,https://cpt.tcgcsv.com/8Pj,2024-07-26T17:37:36.273,1,C,24,Instant,Target creature gets +2/+2 and gains flying until end of turn.,"<em>""The southern fortress taken by invaders? Heh, sure . . . when elephants fly.""<br>—Brezard Skeinbow, captain of the guard</em>",0.01,0.25,7.17,0.1,0.01,Normal,,,
+36957,Mishra's Factory,Mishras Factory,https://tcgplayer-cdn.tcgplayer.com/product/36957_200w.jpg,1,32,https://cpt.tcgcsv.com/9Pj,2025-11-11T02:38:15.89,1,U,73,Land,"T: Add 1 to your mana pool.
+<br>
+1: Mishra's Factory becomes a 2/2 Assembly-Worker artifact creature until end of turn. It's still a land.
+<br>
+T: Target Assembly-Worker creature gets +1/+1 until end of turn.",,0.05,0.4,4.99,0.16,,Normal,,,
+36958,Moonglove Extract,Moonglove Extract,https://tcgplayer-cdn.tcgplayer.com/product/36958_200w.jpg,1,32,https://cpt.tcgcsv.com/bPj,2023-08-28T12:33:06.333,1,C,67,Artifact,Sacrifice Moonglove Extract: Moonglove Extract deals 2 damage to target creature or player.,"<em>Diluted, moonglove can etch living tissue. Concentrated, a drop will kill a giant.</em>",0.04,0.34,3.0,0.14,,Normal,,,
+36959,Mosquito Guard,Mosquito Guard,https://tcgplayer-cdn.tcgplayer.com/product/36959_200w.jpg,1,32,https://cpt.tcgcsv.com/cPj,2023-08-29T12:41:06.317,1,C,6,Creature — Kithkin Soldier,"First strike
+<br>
+Reinforce 1—1W <em>(1W, Discard this card: Put a +1/+1 counter on target creature.)</em>","<em>His aim is as sure as a mosquito's sting, but with none of the warning.</em>",0.06,0.34,7.29,0.26,0.14,Normal,1,1,
+36960,Pentavus,Pentavus,https://tcgplayer-cdn.tcgplayer.com/product/36960_200w.jpg,1,32,https://cpt.tcgcsv.com/dPj,2023-08-29T12:42:50.117,1,R,58,Artifact Creature — Construct,"Pentavus enters the battlefield with five +1/+1 counters on it.
+<br>
+1, Remove a +1/+1 counter from Pentavus: Put a 1/1 colorless Pentavite artifact creature token with flying onto the battlefield.
+<br>
+1, Sacrifice a Pentavite: Put a +1/+1 counter on Pentavus.",,0.1,0.45,5.99,0.16,,Normal,0,0,
+36961,Plains (36),Plains 36,https://tcgplayer-cdn.tcgplayer.com/product/36961_200w.jpg,1,32,https://cpt.tcgcsv.com/fPj,2026-06-04T19:39:13.567,1,L,36,Basic Land — Plains,,,0.09,0.26,7.3,0.23,,Normal,,,
+36962,Qumulox,Qumulox,https://tcgplayer-cdn.tcgplayer.com/product/36962_200w.jpg,1,32,https://cpt.tcgcsv.com/gPj,2025-12-04T22:08:45.357,1,U,59,Creature — Beast,"Affinity for artifacts <em>(This spell costs 1 less to cast for each artifact you control.)</em>
+<br>
+Flying","<em>Even the clouds bend themselves to Memnarch's will, eager to swallow those who oppose him.</em>",0.07,0.4,3.0,0.34,0.14,Normal,5,4,
+36963,Raise the Alarm,Raise the Alarm,https://tcgplayer-cdn.tcgplayer.com/product/36963_200w.jpg,1,32,https://cpt.tcgcsv.com/hPj,2024-08-09T13:00:01.983,1,C,25,Instant,Put two 1/1 white Soldier creature tokens onto the battlefield.,"<em>""The nim raid our homes without warning. We must defend our homes without hesitation.""</em>",0.01,0.33,7.29,0.34,0.13,Normal,,,
+36964,Razor Barrier,Razor Barrier,https://tcgplayer-cdn.tcgplayer.com/product/36964_200w.jpg,1,32,https://cpt.tcgcsv.com/jPj,2023-08-30T13:57:57.497,1,C,26,Instant,Target permanent you control gains protection from artifacts or from the color of your choice until end of turn.,"<em>""We protect our homelands. Why should they not protect us?""</em>",0.11,0.35,7.17,0.15,0.19,Normal,,,
+36965,Razormane Masticore,Razormane Masticore,https://tcgplayer-cdn.tcgplayer.com/product/36965_200w.jpg,1,32,https://cpt.tcgcsv.com/kPj,2023-08-30T13:58:45.313,1,R,56,Artifact Creature — Masticore,"First strike
+<br>
+At the beginning of your upkeep, sacrifice Razormane Masticore unless you discard a card.
+<br>
+At the beginning of your draw step, you may have Razormane Masticore deal 3 damage to target creature.",,0.08,0.36,3.0,0.18,,Normal,5,5,
+36966,Runed Servitor,Runed Servitor,https://tcgplayer-cdn.tcgplayer.com/product/36966_200w.jpg,1,32,https://cpt.tcgcsv.com/lPj,2024-07-26T17:37:36.42,1,U,42,Artifact Creature — Construct,"When Runed Servitor is put into a graveyard from the battlefield, each player draws a card.",<em>Scholars had puzzled for centuries over the ruins at Tal Terig. Its secrets had always lived within one rune-carved head.</em>,0.03,0.3,7.17,0.08,0.03,Normal,2,2,
+36967,Rustic Clachan,Rustic Clachan,https://tcgplayer-cdn.tcgplayer.com/product/36967_200w.jpg,1,32,https://cpt.tcgcsv.com/mPj,2023-08-30T14:03:50.89,1,R,34,Land,"As Rustic Clachan enters the battlefield, you may reveal a Kithkin card from your hand. If you don't, Rustic Clachan enters the battlefield tapped.
+<br>
+T: Add W to your mana pool.
+<br>
+Reinforce 1—1W <em>(1W, Discard this card: Put a +1/+1 counter on target creature.)</em>",,0.09,0.45,7.17,0.35,0.26,Normal,,,
+36968,Saltblast,Saltblast,https://tcgplayer-cdn.tcgplayer.com/product/36968_200w.jpg,1,32,https://cpt.tcgcsv.com/nPj,2023-08-30T14:04:58.557,1,U,30,Sorcery,Destroy target nonwhite permanent.,<em>Dominaria erodes with each passing gust.</em>,0.01,0.33,7.17,0.08,0.14,Normal,,,
+36969,Seasoned Marshal,Seasoned Marshal,https://tcgplayer-cdn.tcgplayer.com/product/36969_200w.jpg,1,32,https://cpt.tcgcsv.com/pPj,2023-08-30T14:05:35.993,1,U,15,Creature — Human Soldier,"Whenever Seasoned Marshal attacks, you may tap target creature.","<em>There are only two rules of tactics: never be without a plan, and never rely on it.</em>",0.05,0.29,7.17,0.14,0.06,Normal,2,2,
+36970,Seat of the Synod,Seat of the Synod,https://tcgplayer-cdn.tcgplayer.com/product/36970_200w.jpg,1,32,https://cpt.tcgcsv.com/qPj,2023-08-30T14:07:27.017,1,C,74,Artifact Land,T: Add U to your mana pool.,"<em>Lumengrid, site of the Knowledge Pool, source of vedalken arcana.</em>",0.94,2.04,13.45,2.56,,Normal,,,
+36971,Serrated Biskelion,Serrated Biskelion,https://tcgplayer-cdn.tcgplayer.com/product/36971_200w.jpg,1,32,https://cpt.tcgcsv.com/rPj,2025-12-04T22:10:33.743,1,U,46,Artifact Creature — Construct,T: Put a -1/-1 counter on Serrated Biskelion and a -1/-1 counter on target creature.,"<em>""Whereas I was created to protect, the biskelion was created to destroy.""<br>—Karn, silver golem</em>",0.12,0.37,5.0,0.33,,Normal,2,2,
+36972,Silver Myr,Silver Myr,https://tcgplayer-cdn.tcgplayer.com/product/36972_200w.jpg,1,32,https://cpt.tcgcsv.com/sPj,2025-03-31T22:02:56.513,1,C,43,Artifact Creature — Myr,T: Add U to your mana pool.,"<em>The vedalken saw the myr as toys, unaware of the intelligence lurking behind their empty eyes.</em>",0.19,0.67,8.99,0.72,,Normal,1,1,
+36973,Stalking Stones,Stalking Stones,https://tcgplayer-cdn.tcgplayer.com/product/36973_200w.jpg,1,32,https://cpt.tcgcsv.com/tPj,2023-08-30T14:14:29.7,1,U,75,Land,"T: Add 1 to your mana pool.
+<br>
+6: Stalking Stones becomes a 3/3 Elemental artifact creature that's still a land.",,0.1,0.3,3.0,0.14,,Normal,,,
+36974,Steel Overseer,Steel Overseer,https://tcgplayer-cdn.tcgplayer.com/product/36974_200w.jpg,1,32,https://cpt.tcgcsv.com/vPj,2023-08-30T14:17:11.627,1,R,44,Artifact Creature — Construct,T: Put a +1/+1 counter on each artifact creature you control.,"<em>""The world is already run by all manner of machines. One day, they'll remind us of that fact.""<br>—Sargis Haz, artificer</em>",0.4,1.0,19.65,1.0,,Normal,1,1,
+36975,Steel Wall,Steel Wall,https://tcgplayer-cdn.tcgplayer.com/product/36975_200w.jpg,1,32,https://cpt.tcgcsv.com/wPj,2023-08-30T14:19:57.41,1,C,41,Artifact Creature — Wall,Defender,"<em>""We sculpt the land into what we need—homes, armament, fortresses of war. Our strength comes not only from knowing, but from</em> commanding <em>the terrain.""<br>—Raksha Golden Cub, leonin kha</em>",0.17,0.41,6.99,0.37,,Normal,0,4,
+36976,Stormfront Riders,Stormfront Riders,https://tcgplayer-cdn.tcgplayer.com/product/36976_200w.jpg,1,32,https://cpt.tcgcsv.com/xPj,2025-03-17T08:38:56.737,1,U,17,Creature — Human Soldier,"Flying
+<br>
+When Stormfront Riders enters the battlefield, return two creatures you control to their owner's hand.
+<br>
+Whenever Stormfront Riders or another creature is returned to your hand from the battlefield, put a 1/1 white Soldier creature token onto the battlefield.",,0.01,0.3,7.17,0.29,0.24,Normal,4,3,
+36977,Sunlance,Sunlance,https://tcgplayer-cdn.tcgplayer.com/product/36977_200w.jpg,1,32,https://cpt.tcgcsv.com/zPj,2023-08-30T14:22:37.137,1,C,21,Sorcery,Sunlance deals 3 damage to target nonwhite creature.,"<em>""It's easy for the innocent to speak of justice. They seldom feel its terrible power.""<br>—Orim, Samite inquisitor</em>",0.01,0.25,3.0,0.2,,Normal,,,
+36978,Swell of Courage,Swell of Courage,https://tcgplayer-cdn.tcgplayer.com/product/36978_200w.jpg,1,32,https://cpt.tcgcsv.com/BPj,2023-08-30T14:24:20.32,1,U,31,Instant,"Creatures you control get +2/+2 until end of turn.
+<br>
+Reinforce X—XWW <em>(XWW, Discard this card: Put X +1/+1 counters on target creature.)</em>","<em>""Tideshaping is more than creating a few new puddles.""</em>",0.06,0.33,7.17,0.33,0.14,Normal,,,
+36979,Swords to Plowshares,Swords to Plowshares,https://tcgplayer-cdn.tcgplayer.com/product/36979_200w.jpg,1,32,https://cpt.tcgcsv.com/CPj,2023-08-30T14:24:57.133,1,U,22,Instant,Exile target creature. Its controller gains life equal to its power.,<em>The smallest seed of regret can bloom into redemption.</em>,1.44,1.75,15.92,1.77,,Normal,,,
+36980,Synod Centurion,Synod Centurion,https://tcgplayer-cdn.tcgplayer.com/product/36980_200w.jpg,1,32,https://cpt.tcgcsv.com/DPj,2023-08-30T14:26:10.083,1,U,53,Artifact Creature — Construct,"When you control no other artifacts, sacrifice Synod Centurion.","<em>""We order them to stand, they stand. We order them to wait, they wait. We order them to die, they die.""<br>—Pontifex, elder researcher</em>",0.01,0.3,7.17,0.25,0.14,Normal,4,4,
+36981,Temple Acolyte,Temple Acolyte,https://tcgplayer-cdn.tcgplayer.com/product/36981_200w.jpg,1,32,https://cpt.tcgcsv.com/FPj,2023-08-30T14:26:47.483,1,C,9,Creature — Human Cleric,"When Temple Acolyte enters the battlefield, you gain 3 life.","<em>Young, yes. Inexperienced, yes. Weak? Don't count on it.</em>",0.09,0.25,3.0,0.17,,Normal,1,3,
+36982,Tezzeret the Seeker,Tezzeret the Seeker,https://tcgplayer-cdn.tcgplayer.com/product/36982_200w.jpg,1,32,https://cpt.tcgcsv.com/GPj,2024-09-11T08:47:49.01,1,M,39,Planeswalker — Tezzeret,"[+1]: Untap up to two target artifacts.
+<br>
+[-X]: Search your library for an artifact card with converted mana cost X or less and put it onto the battlefield. Then shuffle your library. 
+<br>
+[-5]: Artifacts you control become 5/5 artifact creatures until end of turn.",,18.75,22.63,287.42,22.19,,Foil,,,
+36983,Thirst for Knowledge,Thirst for Knowledge,https://tcgplayer-cdn.tcgplayer.com/product/36983_200w.jpg,1,32,https://cpt.tcgcsv.com/HPj,2025-12-04T22:12:57.167,1,U,68,Instant,Draw three cards. Then discard two cards unless you discard an artifact card.,"<em>""To truly know something, you must become it. The trick is to not lose yourself in the process.""</em>",0.05,0.3,3.0,0.2,,Normal,,,
+36984,Thoughtcast,Thoughtcast,https://tcgplayer-cdn.tcgplayer.com/product/36984_200w.jpg,1,32,https://cpt.tcgcsv.com/JPj,2023-08-30T14:30:14.197,1,C,71,Sorcery,"Affinity for artifacts <em>(This spell costs 1 less to cast for each artifact you control.)</em>
+<br>
+Draw two cards.",<em>Vedalken eyes don't see the beauty in things. They see only what those things can teach.</em>,0.78,2.5,11.99,2.85,,Normal,,,
+36985,Trinket Mage,Trinket Mage,https://tcgplayer-cdn.tcgplayer.com/product/36985_200w.jpg,1,32,https://cpt.tcgcsv.com/KPj,2023-08-30T14:30:43.057,1,C,49,Creature — Human Wizard,"When Trinket Mage enters the battlefield, you may search your library for an artifact card with converted mana cost 1 or less, reveal that card, and put it into your hand. If you do, shuffle your library.",,0.12,0.44,3.0,0.32,,Normal,2,2,
+36986,Trip Noose,Trip Noose,https://tcgplayer-cdn.tcgplayer.com/product/36986_200w.jpg,1,32,https://cpt.tcgcsv.com/LPj,2023-08-30T14:32:11.743,1,U,65,Artifact,"2, T: Tap target creature.",<em>A taut slipknot trigger is the only thing standing between you and standing.</em>,0.08,0.38,7.17,0.19,,Normal,,,
+36987,Triskelion,Triskelion,https://tcgplayer-cdn.tcgplayer.com/product/36987_200w.jpg,1,32,https://cpt.tcgcsv.com/MPj,2023-08-30T14:32:51.48,1,R,57,Artifact Creature — Construct,"Triskelion enters the battlefield with three +1/+1 counters on it.
+<br>
+Remove a +1/+1 counter from Triskelion: Triskelion deals 1 damage to target creature or player.","<em>""Why do bad things always come in threes?""<br>—Gisulf, expedition survivor</em>",0.14,0.49,30.0,0.33,,Normal,1,1,
+78338,Duel Decks: Elspeth vs Tezzeret - Box Set,Duel Decks Elspeth vs Tezzeret Box Set,https://tcgplayer-cdn.tcgplayer.com/product/78338_200w.jpg,1,32,https://cpt.tcgcsv.com/NlF,2022-05-16T19:32:19.65,1,,,,"These two 60-card decks showcase some of the best spells white and blue have in their arsenal. The decks include twelve rares and six cards with new artwork, including foil art versions of two Planeswalker cards. Each card in these two decks is black-bordered and tournament-legal. They were designed to be played right out of the box, with no deckbuilding required.",,59.95,67.45,74.95,54.85,,Normal,,,653569510826
+78553,Soldier Token,Soldier Token,https://tcgplayer-cdn.tcgplayer.com/product/78553_200w.jpg,1,32,https://cpt.tcgcsv.com/5rF,2023-08-30T14:13:42.643,1,T,T1,Creature — Soldier,,,0.07,0.25,7.17,0.21,0.15,Normal,1,1,
+83136,Island (76),Island 76,https://tcgplayer-cdn.tcgplayer.com/product/83136_200w.jpg,1,32,https://cpt.tcgcsv.com/LgH,2026-05-21T03:59:23.39,1,L,76,Basic Land — Island,,,0.01,0.25,7.17,0.19,0.09,Normal,,,
+83137,Island (78),Island 78,https://tcgplayer-cdn.tcgplayer.com/product/83137_200w.jpg,1,32,https://cpt.tcgcsv.com/MgH,2023-08-27T17:15:30.49,1,L,78,Basic Land —— Island,,,0.1,0.25,1.59,0.1,,Normal,,,
+83138,Island (79),Island 79,https://tcgplayer-cdn.tcgplayer.com/product/83138_200w.jpg,1,32,https://cpt.tcgcsv.com/NgH,2023-08-27T17:15:51.34,1,L,79,Basic Land — Island,,,0.01,0.27,0.99,0.25,,Normal,,,
+83139,Plains (35),Plains 35,https://tcgplayer-cdn.tcgplayer.com/product/83139_200w.jpg,1,32,https://cpt.tcgcsv.com/PgH,2023-08-30T13:44:43.227,1,L,35,Basic Land —— Plains,,,0.07,0.25,7.17,0.14,0.15,Normal,,,
+83140,Plains (37),Plains 37,https://tcgplayer-cdn.tcgplayer.com/product/83140_200w.jpg,1,32,https://cpt.tcgcsv.com/QgH,2023-08-30T13:48:47.063,1,L,37,Basic Land — Plains,,,0.1,0.25,1.26,0.15,,Normal,,,
+83141,Plains (38),Plains 38,https://tcgplayer-cdn.tcgplayer.com/product/83141_200w.jpg,1,32,https://cpt.tcgcsv.com/RgH,2023-08-30T13:49:33.48,1,L,38,Basic Land — Plains,,,0.1,0.25,1.99,0.19,,Normal,,,

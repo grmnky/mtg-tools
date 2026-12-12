@@ -1,0 +1,188 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extOracleText,extP,extT,extFlavorText
+71895,Duel Decks: Jace vs. Vraska - Box Set,Duel Decks Jace vs Vraska Box Set,https://tcgplayer-cdn.tcgplayer.com/product/71895_200w.jpg,1,1166,https://cpt.tcgcsv.com/WMB,2014-03-03T19:38:26.103,1,20.0,27.99,59.98,26.87,,Normal,,,,,,,
+72022,"Jace, Architect of Thought",Jace Architect of Thought,https://tcgplayer-cdn.tcgplayer.com/product/72022_200w.jpg,1,1166,https://cpt.tcgcsv.com/sQB,2024-04-10T12:52:24.827,1,0.25,0.7,10.0,0.5,0.6,Foil,M,1,Planeswalker — Jace,"[+1]: Until your next turn, whenever a creature an opponent controls attacks, it gets -1/-0 until end of turn.
+<br>[-2]: Reveal the top three cards of your library. An opponent separates those cards into two piles. Put one pile into your hand and the other on the bottom of your library in any order.
+<br>[-8]: For each player, search that player's library for a nonland card and exile it, then that player shuffles his or her library. You may cast those cards without paying their mana costs.",,,
+72023,Vraska the Unseen,Vraska the Unseen,https://tcgplayer-cdn.tcgplayer.com/product/72023_200w.jpg,1,1166,https://cpt.tcgcsv.com/tQB,2023-10-15T03:48:18.507,1,0.25,0.75,10.59,0.73,,Foil,M,42,Planeswalker — Vraska,"[+1]: Until your next turn, whenever a creature deals combat damage to Vraska the Unseen, destroy that creature.
+<BR>[-3]: Destroy target nonland permanent.
+<BR>[-7]: Put three 1/1 black Assassin tokens onto the battlefield with ""Whenever this creature deals combat damage to a player, that player loses the game.""",,,
+79913,Acidic Slime,Acidic Slime,https://tcgplayer-cdn.tcgplayer.com/product/79913_200w.jpg,1,1166,https://cpt.tcgcsv.com/h-F,2023-09-03T17:18:04.62,1,0.08,0.25,6.5,0.2,,Normal,U,64,Creature — Ooze,"Deathtouch <em>(Any amount of damage this deals to a creature is enough to destroy it.)</em>
+<br>
+When Acidic Slime enters the battlefield, destroy target artifact, enchantment, or land.",2,2,
+79914,Aeon Chronicler,Aeon Chronicler,https://tcgplayer-cdn.tcgplayer.com/product/79914_200w.jpg,1,1166,https://cpt.tcgcsv.com/j-F,2025-11-10T22:41:33.367,1,0.14,0.39,7.5,0.24,,Normal,R,17,Creature — Avatar,"Aeon Chronicler's power and toughness are each equal to the number of cards in your hand.
+<br>
+Suspend X—X3U. X can't be 0.
+<br>
+Whenever a time counter is removed from Aeon Chronicler while it's removed from the game, draw a card.",*,*,
+79915,Aether Adept,Aether Adept,https://tcgplayer-cdn.tcgplayer.com/product/79915_200w.jpg,1,1166,https://cpt.tcgcsv.com/k-F,2023-09-03T17:19:40.073,1,0.05,0.25,3.0,0.08,,Normal,C,12,Creature — Human Wizard,"When Æther Adept enters the battlefield, return target creature to its owner's hand.",2,2,"<em>""The universe is my instrument, and the song I play upon it is one you are forbidden to hear.""</em>"
+79916,Aether Figment,Aether Figment,https://tcgplayer-cdn.tcgplayer.com/product/79916_200w.jpg,1,1166,https://cpt.tcgcsv.com/l-F,2026-01-09T02:54:56.33,1,0.05,0.29,7.3,0.26,0.1,Normal,U,5,Creature — Illusion,"Kicker 3 <em>(You may pay an additional 3 as you cast this spell.)</em>
+<br>
+Æther Figment can't be blocked.
+<br>
+If Æther Figment was kicked, it enters the battlefield with two +1/+1 counters on it.",1,1,
+79917,Agoraphobia,Agoraphobia,https://tcgplayer-cdn.tcgplayer.com/product/79917_200w.jpg,1,1166,https://cpt.tcgcsv.com/m-F,2023-09-03T17:21:49.6,1,0.01,0.25,7.17,0.09,0.01,Normal,U,22,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets -5/-0.
+<br>
+2U: Return Agoraphobia to its owner's hand.",,,"<em>""Everyone in this city is choosing sides. I choose inside.""</em>"
+79918,Archaeomancer,Archaeomancer,https://tcgplayer-cdn.tcgplayer.com/product/79918_200w.jpg,1,1166,https://cpt.tcgcsv.com/n-F,2026-03-25T01:42:20.163,1,0.25,0.33,3.0,0.31,,Normal,C,13,Creature — Human Wizard,"When Archaeomancer enters the battlefield, return target instant or sorcery card from your graveyard to your hand.",1,2,"<em>""Words of power never disappear. They sleep, awaiting those with the will to rouse them.""</em>"
+79919,Body Double,Body Double,https://tcgplayer-cdn.tcgplayer.com/product/79919_200w.jpg,1,1166,https://cpt.tcgcsv.com/p-F,2025-11-10T22:44:51.247,1,0.1,0.39,13.99,0.28,,Normal,R,15,Creature — Shapeshifter,You may have Body Double enter the battlefield as a copy of any creature card in a graveyard.,0,0,"<em>""I am who I pretend to be.""</em>"
+79920,Chronomaton,Chronomaton,https://tcgplayer-cdn.tcgplayer.com/product/79920_200w.jpg,1,1166,https://cpt.tcgcsv.com/q-F,2023-09-03T17:25:37.393,1,0.05,0.29,3.0,0.33,,Normal,U,2,Artifact Creature — Golem,"1, T: Put a +1/+1 counter on Chronomaton.",1,1,"<em>On the third night, the villagers destroyed their clocks. The sounds of whirring gears and chiming metal held only dread for them.</em>"
+79921,Claustrophobia,Claustrophobia,https://tcgplayer-cdn.tcgplayer.com/product/79921_200w.jpg,1,1166,https://cpt.tcgcsv.com/r-F,2023-09-03T17:26:50.07,1,0.01,0.25,2.25,0.1,,Normal,C,27,Enchantment — Aura,"Enchant creature
+<br>
+When Claustrophobia enters the battlefield, tap enchanted creature.
+<br>
+Enchanted creature doesn't untap during its controller's untap step.",,,<em>Six feet of earth muffled his cries.</em>
+79922,Consume Strength,Consume Strength,https://tcgplayer-cdn.tcgplayer.com/product/79922_200w.jpg,1,1166,https://cpt.tcgcsv.com/s-F,2023-09-03T17:27:25.3,1,0.01,0.25,3.0,0.15,,Normal,C,74,Instant,Target creature gets +2/+2 until end of turn. Another target creature gets -2/-2 until end of turn.,,,"<em>""You are correct. This is going to hurt.""<br>—Vraska</em>"
+79923,Control Magic,Control Magic,https://tcgplayer-cdn.tcgplayer.com/product/79923_200w.jpg,1,1166,https://cpt.tcgcsv.com/t-F,2025-11-10T22:45:48.963,1,0.35,1.56,18.29,1.78,,Normal,U,30,Enchantment — Aura,"Enchant creature
+<br>
+You control enchanted creature.",,,"<em>""Do as I think, not as I do.""<br>—Jace Belern</em>"
+79924,Corpse Traders,Corpse Traders,https://tcgplayer-cdn.tcgplayer.com/product/79924_200w.jpg,1,1166,https://cpt.tcgcsv.com/v-F,2023-09-03T17:29:29.287,1,0.03,0.31,7.17,0.33,0.04,Normal,U,58,Creature — Human Rogue,"2B, Sacrifice a creature: Target opponent reveals his or her hand. You choose a card from it. That player discards that card. Activate this ability only any time you could cast a sorcery.",3,3,<em>Those without breath can't complain.</em>
+79925,Crosstown Courier,Crosstown Courier,https://tcgplayer-cdn.tcgplayer.com/product/79925_200w.jpg,1,1166,https://cpt.tcgcsv.com/w-F,2023-09-03T17:30:31.003,1,0.01,0.25,3.99,0.15,0.02,Normal,C,6,Creature — Vedalken,"Whenever Crosstown Courier deals combat damage to a player, that player puts that many cards from the top of his or her library into his or her graveyard.",2,1,<em>Information travels quickly through Ravnica's network of messengers and thought agents.</em>
+79926,Death-Hood Cobra,Death Hood Cobra,https://tcgplayer-cdn.tcgplayer.com/product/79926_200w.jpg,1,1166,https://cpt.tcgcsv.com/x-F,2025-12-03T20:28:00.877,1,0.01,0.25,3.0,0.06,,Normal,C,47,Creature — Snake,"1G: Death-Hood Cobra gains reach until end of turn. <em>(It can block creatures with flying.)</em>
+<br>
+1G: Death-Hood Cobra gains deathtouch until end of turn. <em>(Any amount of damage it deals to a creature is enough to destroy it.)</em>",2,2,
+79927,Dread Statuary,Dread Statuary,https://tcgplayer-cdn.tcgplayer.com/product/79927_200w.jpg,1,1166,https://cpt.tcgcsv.com/z-F,2025-11-21T03:13:27.027,1,0.1,0.33,9.99,0.3,0.19,Normal,U,35,Land,"T: Add 1 to your mana pool.
+<br>
+4: Dread Statuary becomes a 4/2 Golem artifact creature until end of turn. It's still a land.",,,<em>The last reliable landmark in Tazeem just walked away.</em>
+79928,Dream Stalker,Dream Stalker,https://tcgplayer-cdn.tcgplayer.com/product/79928_200w.jpg,1,1166,https://cpt.tcgcsv.com/B-F,2023-09-03T17:33:07.043,1,0.05,0.28,7.17,0.29,0.05,Normal,C,7,Creature — Illusion,"When Dream Stalker enters the battlefield, return a permanent you control to its owner's hand.",1,5,<em>What happens when it is the dream that wakes and the sleeper that fades into memory?</em>
+79929,Drooling Groodion,Drooling Groodion,https://tcgplayer-cdn.tcgplayer.com/product/79929_200w.jpg,1,1166,https://cpt.tcgcsv.com/C-F,2025-12-17T03:28:47.673,1,0.01,0.25,7.17,0.08,0.04,Normal,U,65,Creature — Beast,"2BG, Sacrifice a creature: Target creature gets +2/+2 until end of turn. Another target creature gets -2/-2 until end of turn.",4,3,"<em>""The Golgari expand, yes, but I refuse to call their tainted creations 'growth.'""<br>—Niszka, Selesnya evangel</em>"
+79930,Errant Ephemeron,Errant Ephemeron,https://tcgplayer-cdn.tcgplayer.com/product/79930_200w.jpg,1,1166,https://cpt.tcgcsv.com/D-F,2023-09-03T17:35:23.517,1,0.01,0.25,3.0,0.05,,Normal,C,20,Creature — Illusion,"Flying
+<br>
+Suspend 4 — 1U <em>(Rather than cast this card from your hand, you may pay 1U and exile it with four time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, cast it without paying its mana cost. It has haste.)</em>",4,4,
+79931,Festerhide Boar,Festerhide Boar,https://tcgplayer-cdn.tcgplayer.com/product/79931_200w.jpg,1,1166,https://cpt.tcgcsv.com/F-F,2023-09-03T17:36:31.847,1,0.01,0.25,7.17,0.13,0.03,Normal,C,59,Creature — Boar,"Trample
+<br>
+Morbid — Festerhide Boar enters the battlefield with two +1/+1 counters on it if a creature died this turn.",3,3,"<em>""Bury your dead deep. The boars are hungriest while the corpse is still warm.""<br>—Paulin, trapper of Somberwald</em>"
+79932,Forest (84),Forest 84,https://tcgplayer-cdn.tcgplayer.com/product/79932_200w.jpg,1,1166,https://cpt.tcgcsv.com/G-F,2025-11-13T06:14:00.99,1,0.07,0.25,7.17,0.16,0.15,Normal,L,84,Basic Land — Forest,,,,
+79933,Forest (85),Forest 85,https://tcgplayer-cdn.tcgplayer.com/product/79933_200w.jpg,1,1166,https://cpt.tcgcsv.com/H-F,2023-09-03T17:38:16.283,1,0.04,0.25,4.99,0.16,,Normal,L,85,Basic Land — Forest,,,,
+79934,Forest (86),Forest 86,https://tcgplayer-cdn.tcgplayer.com/product/79934_200w.jpg,1,1166,https://cpt.tcgcsv.com/J-F,2023-09-03T17:38:38.713,1,0.06,0.25,7.17,0.17,0.06,Normal,L,86,Basic Land — Forest,,,,
+79935,Forest (87),Forest 87,https://tcgplayer-cdn.tcgplayer.com/product/79935_200w.jpg,1,1166,https://cpt.tcgcsv.com/K-F,2023-09-03T17:38:55.023,1,0.05,0.27,3.99,0.27,,Normal,L,87,Basic Land — Forest,,,,
+79936,Forest (88),Forest 88,https://tcgplayer-cdn.tcgplayer.com/product/79936_200w.jpg,1,1166,https://cpt.tcgcsv.com/L-F,2023-09-03T17:39:28.94,1,0.08,0.26,7.17,0.19,0.18,Normal,L,88,Basic Land — Forest,,,,
+79937,Future Sight,Future Sight,https://tcgplayer-cdn.tcgplayer.com/product/79937_200w.jpg,1,1166,https://cpt.tcgcsv.com/M-F,2023-09-03T17:40:13.91,1,0.17,0.4,5.0,0.27,,Normal,R,33,Enchantment,"Play with the top card of your library revealed.
+<br>
+You may play the top card of your library.",,,"<em>""Is the inevitable any less miraculous?""<br>—Veldka, wandering sage</em>"
+79938,Gatecreeper Vine,Gatecreeper Vine,https://tcgplayer-cdn.tcgplayer.com/product/79938_200w.jpg,1,1166,https://cpt.tcgcsv.com/N-F,2025-12-03T06:07:05.04,1,0.15,0.3,16.0,0.27,,Normal,C,48,Creature — Plant,"Defender
+<br>
+When Gatecreeper Vine enters the battlefield, you may search your library for a basic land card or a Gate card, reveal it, put it into your hand, then shuffle your library.",0,2,<em>Every inch of Ravnica is home to something.</em>
+79939,Golgari Guildgate,Golgari Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/79939_200w.jpg,1,1166,https://cpt.tcgcsv.com/P-F,2023-09-03T17:41:46.283,1,0.08,0.3,3.0,0.3,,Normal,C,76,Land,"Golgari Guildgate enters the battlefield tapped.
+<br>
+T: Add B or G to your mana pool.",,,<em>Enter those who are starving and sick. You are welcome among the Swarm when the rest of Ravnica rejects you.</em>
+79940,Griptide,Griptide,https://tcgplayer-cdn.tcgplayer.com/product/79940_200w.jpg,1,1166,https://cpt.tcgcsv.com/Q-F,2023-09-03T17:42:30.547,1,0.01,0.25,7.3,0.22,,Normal,C,28,Instant,Put target creature on top of its owner's library.,,,"<em>""Beware the seagrafs just off the shore. These waters are filled with hungry geists looking for an easy meal.""<br>—Captain Eberhart</em>"
+79941,Grisly Spectacle,Grisly Spectacle,https://tcgplayer-cdn.tcgplayer.com/product/79941_200w.jpg,1,1166,https://cpt.tcgcsv.com/R-F,2023-09-03T17:43:31.327,1,0.07,0.26,7.17,0.09,0.14,Normal,C,75,Instant,Destroy target nonartifact creature. Its controller puts a number of cards equal to that creature's power from the top of his or her library into his or her graveyard.,,,"<em>""Watch people flock to a murder scene. Then tell me we're not all a little sick in the head.""<br>—Juri, proprietor of the Juri Revue</em>"
+79942,Halimar Depths,Halimar Depths,https://tcgplayer-cdn.tcgplayer.com/product/79942_200w.jpg,1,1166,https://cpt.tcgcsv.com/S-F,2025-11-10T22:48:49.873,1,0.3,0.46,3.99,0.4,,Normal,C,36,Land,"Halimar Depths enters the battlefield tapped.
+<br>
+When Halimar Depths enters the battlefield, look at the top three cards of your library, then put them back in any order.
+<br>
+T: Add U to your mana pool.",,,
+79943,Highway Robber,Highway Robber,https://tcgplayer-cdn.tcgplayer.com/product/79943_200w.jpg,1,1166,https://cpt.tcgcsv.com/T-F,2024-07-26T17:45:14.79,1,0.01,0.25,4.99,0.1,,Normal,C,61,Creature — Human Mercenary,"When Highway Robber enters the battlefield, target opponent loses 2 life and you gain 2 life.",2,2,"<em>""Tonight, madam, it's your money</em> and <em>your life.""</em>"
+79944,Hypnotic Cloud,Hypnotic Cloud,https://tcgplayer-cdn.tcgplayer.com/product/79944_200w.jpg,1,1166,https://cpt.tcgcsv.com/V-F,2023-09-03T17:49:41.657,1,0.04,0.25,7.17,0.14,0.07,Normal,C,67,Sorcery,"Kicker 4 <em>(You may pay an additional 4 as you cast this spell.)</em>
+<br>
+Target player discards a card. If Hypnotic Cloud was kicked, that player discards three cards instead.",,,
+79945,Into the Roil,Into the Roil,https://tcgplayer-cdn.tcgplayer.com/product/79945_200w.jpg,1,1166,https://cpt.tcgcsv.com/W-F,2023-09-03T17:51:06.787,1,0.07,0.25,3.0,0.23,,Normal,C,23,Instant,"Kicker 1U <em>(You may pay an additional 1U as you cast this spell.)</em>
+<br>
+Return target nonland permanent to its owner's hand. If Into the Roil was kicked, draw a card.",,,"<em>""Roil tide! Roil tide! Tie yourselves down!""</em>"
+79946,Island (37),Island 37,https://tcgplayer-cdn.tcgplayer.com/product/79946_200w.jpg,1,1166,https://cpt.tcgcsv.com/X-F,2025-05-01T20:56:47.5,1,0.05,0.25,7.3,0.19,,Normal,L,37,Basic Land — Island,,,,
+79947,Island (38),Island 38,https://tcgplayer-cdn.tcgplayer.com/product/79947_200w.jpg,1,1166,https://cpt.tcgcsv.com/Z-F,2024-07-26T17:45:14.837,1,0.05,0.25,7.17,0.17,0.16,Normal,L,38,Basic Land — Island,,,,
+79948,Island (39),Island 39,https://tcgplayer-cdn.tcgplayer.com/product/79948_200w.jpg,1,1166,https://cpt.tcgcsv.com/--F,2025-12-03T06:08:56.603,1,0.05,0.25,7.17,0.1,0.24,Normal,L,39,Basic Land — Island,,,,
+79949,Island (40),Island 40,https://tcgplayer-cdn.tcgplayer.com/product/79949_200w.jpg,1,1166,https://cpt.tcgcsv.com/_-F,2023-09-03T17:53:03.103,1,0.05,0.22,7.17,0.13,0.12,Normal,L,40,Basic Land — Island,,,,
+79950,Island (41),Island 41,https://tcgplayer-cdn.tcgplayer.com/product/79950_200w.jpg,1,1166,https://cpt.tcgcsv.com/0_F,2023-09-03T17:53:23.213,1,0.07,0.25,7.17,0.13,0.38,Normal,L,41,Basic Land — Island,,,,
+79951,Jace's Ingenuity,Jaces Ingenuity,https://tcgplayer-cdn.tcgplayer.com/product/79951_200w.jpg,1,1166,https://cpt.tcgcsv.com/2_F,2023-09-03T17:55:54.37,1,0.03,0.26,3.99,0.27,,Normal,U,32,Instant,Draw three cards.,,,"<em>""Brute force can sometimes kick down a locked door, but knowledge is a skeleton key.""</em>"
+79952,Wight of Precinct Six,Wight of Precinct Six,https://tcgplayer-cdn.tcgplayer.com/product/79952_200w.jpg,1,1166,https://cpt.tcgcsv.com/3_F,2023-09-03T18:36:51.327,1,0.09,0.25,3.0,0.25,,Normal,U,46,Creature — Zombie,Wight of Precinct Six gets +1/+1 for each creature card in your opponents' graveyards.,1,1,<em>Even the lost and undead need a protector.</em>
+79953,Jace's Mindseeker,Jaces Mindseeker,https://tcgplayer-cdn.tcgplayer.com/product/79953_200w.jpg,1,1166,https://cpt.tcgcsv.com/5_F,2023-09-03T17:56:35.423,1,0.2,0.47,20.0,0.41,0.41,Normal,R,19,Creature — Fish Illusion,"Flying
+<br>
+When Jace's Mindseeker enters the battlefield, target opponent puts the top five cards of his or her library into his or her graveyard. You may cast an instant or sorcery card from among them without paying its mana cost.",4,4,
+79954,Vinelasher Kudzu,Vinelasher Kudzu,https://tcgplayer-cdn.tcgplayer.com/product/79954_200w.jpg,1,1166,https://cpt.tcgcsv.com/6_F,2023-09-03T18:36:08.907,1,0.19,0.47,4.0,0.38,,Normal,R,50,Creature — Plant,"Whenever a land comes into play under your control, put a +1/+1 counter on Vinelasher Kudzu.",1,1,<em>It grows to hate you.</em>
+79955,Jace's Phantasm,Jaces Phantasm,https://tcgplayer-cdn.tcgplayer.com/product/79955_200w.jpg,1,1166,https://cpt.tcgcsv.com/7_F,2023-09-03T17:58:12.777,1,0.2,0.36,3.0,0.35,,Normal,U,3,Creature — Illusion,"Flying
+<br>
+Jace's Phantasm gets +4/+4 as long as an opponent has ten or more cards in his or her graveyard.",1,1,"<em>In the abstract memories of the Iquati, Jace found interesting ideas to improve upon.</em>"
+79956,Underworld Connections,Underworld Connections,https://tcgplayer-cdn.tcgplayer.com/product/79956_200w.jpg,1,1166,https://cpt.tcgcsv.com/8_F,2023-09-03T18:35:45.107,1,0.21,0.4,7.5,0.34,,Normal,R,73,Enchantment — Aura,"Enchant land
+<br>
+Enchanted land has ""T, Pay 1 life: Draw a card.""",,,"<em>If you're looking for it, it's available. The question is how much you're willing to pay.</em>"
+79957,Krovikan Mist,Krovikan Mist,https://tcgplayer-cdn.tcgplayer.com/product/79957_200w.jpg,1,1166,https://cpt.tcgcsv.com/9_F,2024-07-26T17:45:14.883,1,0.04,0.3,7.17,0.27,0.06,Normal,C,8,Creature — Illusion,"Flying
+<br>
+Krovikan Mist's power and toughness are each equal to the number of Illusions on the battlefield.",*,*,"<em>""It's as strong as you believe it is, and it's very convincing.""<br>—Jace Beleren</em>"
+79958,Treasured Find,Treasured Find,https://tcgplayer-cdn.tcgplayer.com/product/79958_200w.jpg,1,1166,https://cpt.tcgcsv.com/b_F,2023-09-03T18:34:18.403,1,0.13,0.31,9.99,0.32,,Normal,U,70,Sorcery,Return target card from your graveyard to your hand. Exile Treasured Find.,,,"<em>Gorgons crave beautiful things: gems, exquisite amulets, the alabaster corpses of the petrified dead . . . </em>"
+79959,Tragic Slip,Tragic Slip,https://tcgplayer-cdn.tcgplayer.com/product/79959_200w.jpg,1,1166,https://cpt.tcgcsv.com/c_F,2025-12-03T06:20:42.557,1,0.15,0.33,7.17,0.33,0.32,Normal,C,66,Instant,"Target creature gets -1/-1 until end of turn.
+<br>
+<em>Morbid</em> — That creature gets -13/-13 until end of turn instead if a creature died this turn.",,,<em>Linger on death's door and risk being invited in.</em>
+79960,Last Kiss,Last Kiss,https://tcgplayer-cdn.tcgplayer.com/product/79960_200w.jpg,1,1166,https://cpt.tcgcsv.com/d_F,2026-03-31T18:42:12.913,1,0.01,0.25,7.17,0.2,0.01,Normal,C,71,Instant,Last Kiss deals 2 damage to target creature and you gain 2 life.,,,"<em>""Romanticize it, glamorize it, call it what you will. To me, it will always be carnal, bloody murder.""<br>—Ayli, Kamsa cleric</em>"
+79961,Leyline Phantom,Leyline Phantom,https://tcgplayer-cdn.tcgplayer.com/product/79961_200w.jpg,1,1166,https://cpt.tcgcsv.com/f_F,2023-09-03T18:01:39.15,1,0.01,0.25,30.0,0.27,0.05,Normal,C,16,Creature — Illusion,"Whenever Leyline Phantom deals combat damage, return it to its owner's hand. <em>(Return it only if it survived combat.)</em>",5,5,"<em>""Is the maze itself a phantom? Or is one as real as the other? Perhaps I am as mad as the dragon.""<br>—Jace Beleren, journal</em>"
+79962,Thought Scour,Thought Scour,https://tcgplayer-cdn.tcgplayer.com/product/79962_200w.jpg,1,1166,https://cpt.tcgcsv.com/g_F,2023-09-03T18:33:12.253,1,0.29,0.49,16.89,0.48,0.47,Normal,C,21,Instant,"Target player puts the top two cards of his or her library into his or her graveyard.
+<br>
+Draw a card.",,,"<em>""As you inject the</em> viscus vitae <em>into the brain stem, don't let the spastic moaning bother you. It will soon become music to your ears.""<br>—Stitcher Geralf</em>"
+79963,Tavern Swindler,Tavern Swindler,https://tcgplayer-cdn.tcgplayer.com/product/79963_200w.jpg,1,1166,https://cpt.tcgcsv.com/h_F,2023-09-03T18:32:21.717,1,0.02,0.25,9.99,0.22,0.14,Normal,U,45,Creature — Human Rogue,"T, Pay 3 life: Flip a coin. If you win the flip, you gain 6 life.",2,2,<em>Rakdos cultists are her best customers. They never flinch at pain and are seldom good at math.</em>
+79964,Marsh Casualties,Marsh Casualties,https://tcgplayer-cdn.tcgplayer.com/product/79964_200w.jpg,1,1166,https://cpt.tcgcsv.com/j_F,2023-09-03T18:02:14.6,1,0.01,0.3,7.17,0.12,0.15,Normal,U,69,Sorcery,"Kicker 3 <em>(You may pay an additional 3 as you cast this spell.)</em>
+<br>
+Creatures target player controls get -1/-1 until end of turn. If Marsh Casualties was kicked, those creatures get -2/-2 until end of turn instead.",,,
+79965,Tainted Wood,Tainted Wood,https://tcgplayer-cdn.tcgplayer.com/product/79965_200w.jpg,1,1166,https://cpt.tcgcsv.com/k_F,2023-09-03T18:31:49.383,1,0.16,0.4,4.89,0.27,,Normal,U,78,Land,"T: Add 1 to your mana pool.
+<br>
+T: Add B or G to your mana pool. Activate this ability only if you control a Swamp.",,,
+79966,Memory Lapse,Memory Lapse,https://tcgplayer-cdn.tcgplayer.com/product/79966_200w.jpg,1,1166,https://cpt.tcgcsv.com/l_F,2026-01-09T02:58:14.987,1,0.3,0.5,3.0,0.54,,Normal,C,24,Instant,"Counter target spell. If that spell is countered this way, put it on top of its owner's library instead of into that player's graveyard.",,,"<em>""To sculpt a mind is to see every memory and thought as an individual piece that can be rearranged—or removed.""<br>—Jace Beleren</em>"
+79967,Swamp (83),Swamp 83,https://tcgplayer-cdn.tcgplayer.com/product/79967_200w.jpg,1,1166,https://cpt.tcgcsv.com/m_F,2026-01-02T19:55:10.773,1,0.1,0.35,7.17,0.22,0.21,Normal,L,83,Basic Land — Swamp,,,,
+79968,Swamp (82),Swamp 82,https://tcgplayer-cdn.tcgplayer.com/product/79968_200w.jpg,1,1166,https://cpt.tcgcsv.com/n_F,2023-09-03T18:30:53.967,1,0.07,0.29,7.17,0.17,0.38,Normal,L,82,Basic Land — Swamp,,,,
+79969,Swamp (81),Swamp 81,https://tcgplayer-cdn.tcgplayer.com/product/79969_200w.jpg,1,1166,https://cpt.tcgcsv.com/p_F,2026-01-02T19:54:45.367,1,0.1,0.25,7.17,0.16,0.38,Normal,L,81,Basic Land — Swamp,,,,
+79970,Swamp (80),Swamp 80,https://tcgplayer-cdn.tcgplayer.com/product/79970_200w.jpg,1,1166,https://cpt.tcgcsv.com/q_F,2023-09-03T18:30:02.553,1,0.05,0.25,7.17,0.17,0.16,Normal,L,80,Basic Land — Swamp,,,,
+79971,Swamp (79),Swamp 79,https://tcgplayer-cdn.tcgplayer.com/product/79971_200w.jpg,1,1166,https://cpt.tcgcsv.com/r_F,2023-09-03T18:29:45.907,1,0.08,0.25,7.17,0.21,0.2,Normal,L,79,Basic Land — Swamp,,,,
+79972,Merfolk Wayfinder,Merfolk Wayfinder,https://tcgplayer-cdn.tcgplayer.com/product/79972_200w.jpg,1,1166,https://cpt.tcgcsv.com/s_F,2023-09-03T18:04:15.953,1,0.04,0.25,7.17,0.16,0.04,Normal,U,9,Creature — Merfolk Scout,"Flying
+<br>
+When Merfolk Wayfinder enters the battlefield, reveal the top three cards of your library. Put all Island cards revealed this way into your hand and the rest on the bottom of your library in any order.",1,2,
+79973,Summoner's Bane,Summoners Bane,https://tcgplayer-cdn.tcgplayer.com/product/79973_200w.jpg,1,1166,https://cpt.tcgcsv.com/t_F,2023-09-03T18:29:11.477,1,0.01,0.25,3.0,0.11,,Normal,U,31,Instant,Counter target creature spell. Put a 2/2 blue Illusion creature token onto the battlefield.,,,"<em>""I don't need to have the perfect plan. My foe just has to have an imperfect one.""<br>—Jace Beleren</em>"
+79974,Mold Shambler,Mold Shambler,https://tcgplayer-cdn.tcgplayer.com/product/79974_200w.jpg,1,1166,https://cpt.tcgcsv.com/v_F,2023-09-03T18:05:45.77,1,0.07,0.25,3.0,0.22,,Normal,C,60,Creature — Fungus Beast,"Kicker 1G <em>(You may pay an additional 1G as you cast this spell.)</em>
+<br>
+When Mold Shambler enters the battlefield, if it was kicked, destroy target noncreature permanent.",3,3,"<em>When civilization encroaches on nature, Zendikar encroaches back.</em>"
+79975,Stonefare Crocodile,Stonefare Crocodile,https://tcgplayer-cdn.tcgplayer.com/product/79975_200w.jpg,1,1166,https://cpt.tcgcsv.com/w_F,2023-09-03T18:28:16.103,1,0.01,0.24,2.51,0.12,,Normal,C,56,Creature — Crocodile,2B: Stonefare Crocodile gains lifelink until end of turn. <em>(Damage dealt by this creature also causes you to gain that much life.)</em>,3,2,<em>The Izzet's plans to exploit the undercity ran into a few stubborn obstacles.</em>
+79976,Stealer of Secrets,Stealer of Secrets,https://tcgplayer-cdn.tcgplayer.com/product/79976_200w.jpg,1,1166,https://cpt.tcgcsv.com/x_F,2023-09-03T18:27:32.133,1,0.01,0.3,7.17,0.22,0.03,Normal,C,11,Creature — Human Rogue,"Whenever Stealer of Secrets deals combat damage to a player, draw a card.",2,2,"<em>The Dimir would hire her, if only they knew where she lived. The Azorius would condemn her, if only they knew her name.</em>"
+79977,Nekrataal,Nekrataal,https://tcgplayer-cdn.tcgplayer.com/product/79977_200w.jpg,1,1166,https://cpt.tcgcsv.com/z_F,2025-11-10T22:53:33.803,1,0.06,0.26,3.0,0.25,,Normal,U,62,Creature — Human Assassin,"First strike
+<br>
+When Nekrataal enters the battlefield, destroy target nonartifact, nonblack creature. That creature can't be regenerated.",2,1,"<em>""You can't protect them all, Jace.""<br>—Vraska</em>"
+79978,Stab Wound,Stab Wound,https://tcgplayer-cdn.tcgplayer.com/product/79978_200w.jpg,1,1166,https://cpt.tcgcsv.com/B_F,2025-12-03T06:18:34.847,1,0.04,0.25,7.17,0.18,0.04,Normal,C,72,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets -2/-2.
+<br>
+ At the beginning of the upkeep of enchanted creature's controller, that player loses 2 life.",,,
+79979,Night's Whisper,Nights Whisper,https://tcgplayer-cdn.tcgplayer.com/product/79979_200w.jpg,1,1166,https://cpt.tcgcsv.com/C_F,2023-09-03T18:08:35.21,1,0.36,0.84,16.89,0.86,,Normal,U,68,Sorcery,You draw two cards and you lose 2 life.,,,"<em>""I have seen things that would reduce a weaker person to blubbering and raving. Want to hear about them?""<br>—Vraska</em>"
+79980,Ohran Viper,Ohran Viper,https://tcgplayer-cdn.tcgplayer.com/product/79980_200w.jpg,1,1166,https://cpt.tcgcsv.com/D_F,2026-07-22T15:48:32.923,1,0.99,1.84,96.94,1.84,,Normal,R,57,Snow Creature — Snake,"Whenever Ohran Viper deals combat damage to a creature, destroy that creature at the end of combat.
+<br>
+Whenever Ohran Viper deals combat damage to a player, you may draw a card.",1,3,<em>The ohran viper is not cold-blooded. Its veins course with the same antigelid venom used to kill its prey.</em>
+79981,Spelltwine,Spelltwine,https://tcgplayer-cdn.tcgplayer.com/product/79981_200w.jpg,1,1166,https://cpt.tcgcsv.com/F_F,2024-07-26T17:45:14.97,1,0.19,0.44,9.99,0.29,,Normal,R,34,Sorcery,Exile target instant or sorcery card from your graveyard and target instant or sorcery from your opponent's graveyard. Copy those cards. Cast the copies if able without paying their mana costs. Exile Spelltwine.,,,
+79982,Oran-Rief Recluse,Oran Rief Recluse,https://tcgplayer-cdn.tcgplayer.com/product/79982_200w.jpg,1,1166,https://cpt.tcgcsv.com/G_F,2023-09-03T18:10:31.937,1,0.1,0.25,3.0,0.16,,Normal,C,54,Creature — Spider,"Kicker 2G <em>(You may pay an additional 2G as you cast this spell.)</em>
+<br>
+Reach <em>(This creature can block creatures with flying.)</em>
+<br>
+When Oran-Rief Recluse enters the battlefield, if it was kicked, destroy target creature with flying.",1,3,
+79983,Spawnwrithe,Spawnwrithe,https://tcgplayer-cdn.tcgplayer.com/product/79983_200w.jpg,1,1166,https://cpt.tcgcsv.com/H_F,2023-09-03T18:25:45.797,1,0.25,0.48,7.69,0.4,0.38,Normal,R,55,Creature — Elemental,"Trample
+<br>
+Whenever Spawnwrithe deals combat damage to a player, put a token that's a copy of Spawnwrithe onto the battlefield.",2,2,"<em>Its victims feel only an itchy, wriggling feeling just under their skin. By then, it's far too late.</em>"
+79984,Phantasmal Bear,Phantasmal Bear,https://tcgplayer-cdn.tcgplayer.com/product/79984_200w.jpg,1,1166,https://cpt.tcgcsv.com/J_F,2023-09-03T18:11:14.56,1,0.03,0.26,7.17,0.15,0.08,Normal,C,4,Creature — Bear Illusion,"When Phantasmal Bear becomes the target of a spell or ability, sacrifice it.",2,2,"<em>""You know it to be false, but when its claws find you, what you know won't matter much at all.""<br>—Pol Jamaar, illusionist</em>"
+79985,Phantasmal Dragon,Phantasmal Dragon,https://tcgplayer-cdn.tcgplayer.com/product/79985_200w.jpg,1,1166,https://cpt.tcgcsv.com/K_F,2023-09-03T18:11:53.303,1,0.07,0.3,7.3,0.25,,Normal,U,14,Creature — Dragon Illusion,"Flying
+<br>
+When Phantasmal Dragon becomes the target of a spell or ability, sacrifice it.",5,5,<em>Its hunger and ire are no less for being wrought of lies and mist.</em>
+79986,Prohibit,Prohibit,https://tcgplayer-cdn.tcgplayer.com/product/79986_200w.jpg,1,1166,https://cpt.tcgcsv.com/L_F,2023-09-03T18:13:09.053,1,0.07,0.25,9.99,0.12,0.1,Normal,C,25,Instant,"Kicker 2 <em>(You may pay an additional 2 as you cast this spell.)</em>
+<br>
+Counter target spell if its converted mana cost is 2 or less. If Prohibit was kicked, counter that spell if its converted mana cost is 4 or less instead.",,,
+79987,Pulse Tracker,Pulse Tracker,https://tcgplayer-cdn.tcgplayer.com/product/79987_200w.jpg,1,1166,https://cpt.tcgcsv.com/M_F,2023-09-03T18:14:04.607,1,0.1,0.25,4.99,0.17,,Normal,C,43,Creature — Vampire Rogue,"Whenever Pulse Tracker attacks, each opponent loses 1 life.",1,1,"<em>""You can't think your way out of this, Jace. Thought implies life, and life requires a pulse—music to a hunter's ears.""<br>—Vraska</em>"
+79988,Putrid Leech,Putrid Leech,https://tcgplayer-cdn.tcgplayer.com/product/79988_200w.jpg,1,1166,https://cpt.tcgcsv.com/N_F,2023-09-03T18:15:08.1,1,0.04,0.3,7.17,0.07,0.1,Normal,C,51,Creature — Zombie Leech,Pay 2 life: Putrid Leech gets +2/+2 until end of turn. Activate this ability only once each turn.,2,2,"<em>""The Golgari would say that life comes from death and death comes from life. But sometimes, death comes from the dead.""<br>—Vraska</em>"
+79989,Ray of Command,Ray of Command,https://tcgplayer-cdn.tcgplayer.com/product/79989_200w.jpg,1,1166,https://cpt.tcgcsv.com/P_F,2023-09-03T18:15:41.463,1,0.1,0.29,4.99,0.29,,Normal,C,29,Instant,"Untap target creature an opponent controls and gain control of it until end of turn. That creature gains haste until end of turn. When you lose control of the creature, tap it.",,,"<em>""Heel.""</em>"
+79990,Reaper of the Wilds,Reaper of the Wilds,https://tcgplayer-cdn.tcgplayer.com/product/79990_200w.jpg,1,1166,https://cpt.tcgcsv.com/Q_F,2023-09-03T18:16:13.377,1,0.09,0.35,16.89,0.22,,Normal,R,63,Creature — Gorgon,"Whenever another creature dies, scry 1. <em>(Look at the top card of your library. You may put that card on the bottom of your library.)</em>
+<br>
+B: Reaper of the Wild gains deathtouch until end of turn.
+<br>
+1G: Reaper of the Wild gains hexproof until end of turn.",4,5,
+79991,Remand,Remand,https://tcgplayer-cdn.tcgplayer.com/product/79991_200w.jpg,1,1166,https://cpt.tcgcsv.com/R_F,2026-03-18T22:36:35.777,1,0.25,0.49,15.0,0.32,,Normal,U,26,Instant,"Counter target spell. If that spell is countered this way, put it into its owner's hand instead of into that player's graveyard.
+<br>
+Draw a card.",,,"<em>For the Azorius, the law can be a physical shield against chaos and anarchy.</em>"
+79992,Riftwing Cloudskate,Riftwing Cloudskate,https://tcgplayer-cdn.tcgplayer.com/product/79992_200w.jpg,1,1166,https://cpt.tcgcsv.com/S_F,2024-07-26T17:45:15.143,1,0.04,0.25,3.0,0.07,,Normal,U,18,Creature — Illusion,"Flying
+<br>
+When Riftwing Cloudskate enters the battlefield, return target permanent to its owner's hand.
+<br>Suspend 3—1U <em>(Rather than cast this card from your hand, you may pay 1U and exile it with three time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, cast it without paying its mana cost. It has haste.)</em>",2,2,
+79993,River Boa,River Boa,https://tcgplayer-cdn.tcgplayer.com/product/79993_200w.jpg,1,1166,https://cpt.tcgcsv.com/T_F,2023-09-03T18:20:20.62,1,0.05,0.3,3.0,0.19,,Normal,U,49,Creature — Snake,"Islandwalk <em>(This creature can't be blocked as long as defending player controls an Island.)</em>
+<br>
+G: Regenerate River Boa,",2,1,"<em>""Sheath your swords! Cudgels only. I see a new pair of waterproof trek boots slithering away.""<br>—Nablus, North Hada trapper</em>"
+79994,Rogue's Passage,Rogues Passage,https://tcgplayer-cdn.tcgplayer.com/product/79994_200w.jpg,1,1166,https://cpt.tcgcsv.com/V_F,2023-09-03T18:21:10.603,1,0.33,0.47,3.0,0.42,,Normal,U,77,Land,"T: Add 1 to your mana pool.
+<br>
+4, T: Target creature can't be blocked this turn.",,,<em>Rumors quickly spread among thieves about a labyrinth without walls and a prize beyond all measures of worth.</em>
+79995,Sadistic Augermage,Sadistic Augermage,https://tcgplayer-cdn.tcgplayer.com/product/79995_200w.jpg,1,1166,https://cpt.tcgcsv.com/W_F,2024-12-02T06:19:49.15,1,0.01,0.25,3.0,0.08,,Normal,C,52,Creature — Human Wizard,"When Sadistic Augermage dies, each player puts a card from his or her hand on top of his or her library.",3,1,"<em>""Don't worry. I know the drill.""</em>"
+79996,Sea Gate Oracle,Sea Gate Oracle,https://tcgplayer-cdn.tcgplayer.com/product/79996_200w.jpg,1,1166,https://cpt.tcgcsv.com/X_F,2025-12-03T06:15:01.603,1,0.01,0.26,4.88,0.24,,Normal,C,10,Creature — Human Wizard,"When Sea Gate Oracle enters the battlefield, look at the top two cards of your library. Put one of them into your hand and the other on the bottom of your library.",1,3,"<em>""The secret entrance should be near.""</em>"
+79997,Slate Street Ruffian,Slate Street Ruffian,https://tcgplayer-cdn.tcgplayer.com/product/79997_200w.jpg,1,1166,https://cpt.tcgcsv.com/Z_F,2023-09-03T18:24:50.073,1,0.03,0.25,7.17,0.16,0.03,Normal,C,53,Creature — Human Warrior,"Whenever Slate Street Ruffian becomes blocked, defending player discards a card.",2,2,"<em>""Merciless to the point of psychosis. Let's give him a job.""<br>—Zelinas, Orzhov recruiter</em>"
+79998,Shadow Alley Denizen,Shadow Alley Denizen,https://tcgplayer-cdn.tcgplayer.com/product/79998_200w.jpg,1,1166,https://cpt.tcgcsv.com/-_F,2025-12-03T06:16:06.34,1,0.09,0.26,3.0,0.26,,Normal,C,44,Creature — Vampire Rogue,"Whenever another black creature enters the battlefield under your control, target creature gains intimidate until end of turn. <em>(It can't be blocked except by artifact creatures and/or creatures that share a color with it.)</em>",1,1,
+81582,Assassin Token,Assassin Token,https://tcgplayer-cdn.tcgplayer.com/product/81582_200w.jpg,1,1166,https://cpt.tcgcsv.com/GFG,2025-10-28T23:41:51.9,1,0.1,0.3,9.99,0.21,,Normal,T,T1,Creature — Assassin,"Whenever this creature deals combat damage to a player, that player loses the game.",1,1,

@@ -1,0 +1,164 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extP,extT,extFlavorText
+67794,"Sorin, Lord of Innistrad",Sorin Lord of Innistrad,https://tcgplayer-cdn.tcgplayer.com/product/67794_200w.jpg,1,601,https://cpt.tcgcsv.com/V7z,2024-03-13T16:10:22.193,1,M,1,Planeswalker — Sorin,"[+1]: Put a 1/1 black Vampire creature token with lifelink onto the battlefield.
+<br>
+[-2]: You get an emblem with ""Creatures you control get +1/+0.""
+<br>
+[-6]: Destroy up to 3 target creatures and/or other planeswalkers. Return each card put into a graveyard this way to the battlefield under your control.",0.6,1.97,20.0,1.99,,Foil,,,
+67795,Doomed Traveler,Doomed Traveler,https://tcgplayer-cdn.tcgplayer.com/product/67795_200w.jpg,1,601,https://cpt.tcgcsv.com/W7z,2024-03-13T15:46:37.47,1,C,2,Creature — Human Soldier,"When Doomed Traveler dies, put a 1/1 white Spirit creature token with flying onto the battlefield.",0.03,0.25,7.3,0.08,,Normal,1,1,<em>He vowed he would never rest until he reached his destination. He doesn't know how right he was.</em>
+67796,Vampire Lacerator,Vampire Lacerator,https://tcgplayer-cdn.tcgplayer.com/product/67796_200w.jpg,1,601,https://cpt.tcgcsv.com/X7z,2024-03-13T16:18:04.5,1,C,3,Creature — Vampire Warrior,"At the beginning of your upkeep, you lose 1 life unless an opponent has 10 or less life.",0.04,0.25,1.55,0.14,,Normal,2,2,<em>The lacerators cut themselves before each hunt. They must feed before the sun rises or bleed to death.</em>
+67797,Wall of Omens,Wall of Omens,https://tcgplayer-cdn.tcgplayer.com/product/67797_200w.jpg,1,601,https://cpt.tcgcsv.com/Z7z,2026-01-07T19:50:38.537,1,U,4,Creature — Wall,"Defender
+<br>
+When Wall of Omens enters the battlefield, draw a card.",0.19,0.4,15.0,0.32,0.35,Normal,0,4,"<em>""I search for a vision of Zendikar that does not include the Eldrazi.""<br>—Expedition journal entry</em>"
+67798,Child of Night,Child of Night,https://tcgplayer-cdn.tcgplayer.com/product/67798_200w.jpg,1,601,https://cpt.tcgcsv.com/-7z,2024-03-13T15:42:51.22,1,C,5,Creature — Vampire,Lifelink <em>(Damage dealt by this creature also causes you to gain that much life.)</em>,0.03,0.25,3.05,0.14,,Normal,2,1,<em>Sins that would be too gruesome in the light of day are made more pleasing in the dark of night.</em>
+67799,Duskhunter Bat,Duskhunter Bat,https://tcgplayer-cdn.tcgplayer.com/product/67799_200w.jpg,1,601,https://cpt.tcgcsv.com/_7z,2024-03-13T15:47:08.053,1,C,6,Creature — Bat,"Bloodthirst 1 <em>(If an opponent was dealt damage this turn, this creature enters the battlefield with a +1/+1 counter on it.)</em>
+<br>
+Flying",0.04,0.3,7.17,0.36,0.19,Normal,1,1,"<em>The swamps go silent at its approach, but it still hears the heartbeat of the prey within.</em>"
+67800,Mesmeric Fiend,Mesmeric Fiend,https://tcgplayer-cdn.tcgplayer.com/product/67800_200w.jpg,1,601,https://cpt.tcgcsv.com/08z,2024-03-13T15:59:41.163,1,C,7,Creature — Nightmare Horror,"When Mesmeric Fiend enters the battlefield, target opponent reveals his or her hand and you choose a nonland card from it. Exile that card.
+<br>
+When Mesmeric Fiend leaves the battlefield, return the exiled card to its owner's hand.",0.69,1.02,9.75,1.02,,Normal,1,1,
+67801,Gatekeeper of Malakir,Gatekeeper of Malakir,https://tcgplayer-cdn.tcgplayer.com/product/67801_200w.jpg,1,601,https://cpt.tcgcsv.com/28z,2024-03-13T15:52:26.04,1,U,8,Creature — Vampire Warrior,"Kicker B <em>(You may pay an additional  as you cast this spell.)</em>
+<br>
+When Gatekeeper of Malakir enters the battlefield, if it was kicked, target player sacrifices a creature.",0.05,0.3,4.77,0.24,,Normal,2,2,"<em>""You may enter the city—once the toll is paid.""</em>"
+67802,Twilight Drover,Twilight Drover,https://tcgplayer-cdn.tcgplayer.com/product/67802_200w.jpg,1,601,https://cpt.tcgcsv.com/38z,2024-03-13T16:16:58.903,1,R,9,Creature — Spirit,"Whenever a creature token leaves the battlefield, put a +1/+1 counter on Twilight Drover.
+<br>
+2W, Remove a +1/+1 counter from Twilight Drover: Put two 1/1 white Spirit creature tokens with flying onto the battlefield.",0.17,0.4,50.0,0.26,,Normal,1,1,
+67803,Bloodrage Vampire,Bloodrage Vampire,https://tcgplayer-cdn.tcgplayer.com/product/67803_200w.jpg,1,601,https://cpt.tcgcsv.com/58z,2024-03-13T15:36:55.433,1,C,10,Creature — Vampire,"Bloodthirst 1 <em>(If an opponent was dealt damage this turn, this creature enters the battlefield with a +1/+1 counter on it.)</em>",0.05,0.25,1.75,0.1,,Normal,3,1,<em>The most genteel facades hide the most abominable desires.</em>
+67804,Fiend Hunter,Fiend Hunter,https://tcgplayer-cdn.tcgplayer.com/product/67804_200w.jpg,1,601,https://cpt.tcgcsv.com/68z,2025-12-04T03:41:43.91,1,U,11,Creature — Human Cleric,"When Fiend Hunter enters the battlefield, you may exile another target creature.
+<br>
+When Fiend Hunter leaves the battlefield, return the exiled card to the battlefield under its owner's control.",0.05,0.26,3.99,0.2,,Normal,1,3,
+67805,Vampire Nighthawk,Vampire Nighthawk,https://tcgplayer-cdn.tcgplayer.com/product/67805_200w.jpg,1,601,https://cpt.tcgcsv.com/78z,2026-02-18T18:14:57.92,1,U,12,Creature — Vampire Shaman,"Flying
+<br>
+Deathtouch <em>(Any amount of damage this deals to a creature is enough to destroy it.)</em>
+<br>
+Lifelink <em>(Damage dealt by this creature also causes you to gain that much life.)</em>",0.19,0.39,3.0,0.23,,Normal,2,3,
+67806,Mausoleum Guard,Mausoleum Guard,https://tcgplayer-cdn.tcgplayer.com/product/67806_200w.jpg,1,601,https://cpt.tcgcsv.com/88z,2024-03-13T15:59:14.457,1,U,13,Creature — Human Scout,"When Mausoleum Guard dies, put two 1/1 white Spirit creature tokens with flying onto the battlefield.",0.03,0.35,3.99,0.1,0.13,Normal,2,2,"<em>""Ghoulcallers trying to get in, geists trying to get out . . . . This duty is never dull.""</em>"
+67807,Phantom General,Phantom General,https://tcgplayer-cdn.tcgplayer.com/product/67807_200w.jpg,1,601,https://cpt.tcgcsv.com/98z,2024-03-13T16:00:59.15,1,U,14,Creature — Spirit Soldier,Creature tokens you control get +1/+1.,0.04,0.32,50.0,0.32,0.25,Normal,2,3,"<em>After his death, the general was reunited with fallen soldiers from over thirty of his campaigns.</em>"
+67808,Vampire Outcasts,Vampire Outcasts,https://tcgplayer-cdn.tcgplayer.com/product/67808_200w.jpg,1,601,https://cpt.tcgcsv.com/b8z,2024-03-13T16:19:07.943,1,U,15,Creature — Vampire,"Bloodthirst 2 <em>(If an opponent was dealt damage this turn, this creature enters the battlefield with two +1/+1 counters on it.)</em>
+<br>
+Lifelink <em>(Damage dealt by this creature also causes you to gain that much life.)</em>",0.03,0.25,1.53,0.11,,Normal,2,2,
+67809,Revenant Patriarch,Revenant Patriarch,https://tcgplayer-cdn.tcgplayer.com/product/67809_200w.jpg,1,601,https://cpt.tcgcsv.com/c8z,2025-12-03T23:59:08.58,1,U,16,Creature — Spirit,"When Revenant Patriarch enters the battlefield, if W was spent to cast it, target player skips his or her next combat phase.
+<br>
+Revenant Patriarch can't block.",0.04,0.25,1.86,0.09,,Normal,4,3,
+67810,Butcher of Malakir,Butcher of Malakir,https://tcgplayer-cdn.tcgplayer.com/product/67810_200w.jpg,1,601,https://cpt.tcgcsv.com/d8z,2024-03-13T15:41:06,1,R,18,Creature — Vampire Warrior,"Flying
+<br>
+Whenever Butcher of Malakir or another creature you control dies, each opponent sacrifices a creature.",0.28,0.5,4.0,0.46,,Normal,5,4,<em>His verdict is always guilty. His sentence is always death.</em>
+67811,Sengir Vampire,Sengir Vampire,https://tcgplayer-cdn.tcgplayer.com/product/67811_200w.jpg,1,601,https://cpt.tcgcsv.com/f8z,2024-07-26T17:49:02.357,1,U,17,Creature — Vampire,"Flying
+<br>
+Whenever a creature dealt damage by Sengir Vampire this turn dies, put a +1/+1 counter on Sengir Vampire.",0.03,0.25,3.01,0.11,,Normal,4,4,"<em>Empires rise and fall, but evil is eternal.</em>"
+67812,Field of Souls,Field of Souls,https://tcgplayer-cdn.tcgplayer.com/product/67812_200w.jpg,1,601,https://cpt.tcgcsv.com/g8z,2025-12-03T23:53:04.67,1,R,30,Enchantment,"Whenever a nontoken creature is put into your graveyard from the battlefield, put a 1/1 white Spirit creature token with flying onto the battlefield.",0.15,0.41,50.0,0.2,,Normal,,,
+67813,Decompose,Decompose,https://tcgplayer-cdn.tcgplayer.com/product/67813_200w.jpg,1,601,https://cpt.tcgcsv.com/h8z,2024-03-13T15:45:24.817,1,U,20,Sorcery,Exile up to three target cards from a single graveyard.,0.02,0.25,9.99,0.2,,Normal,,,"<em>""Sheesh! How am I supposed to make a decent living around here?""<br>—Cabal grave robber</em>"
+67814,Lingering Souls,Lingering Souls,https://tcgplayer-cdn.tcgplayer.com/product/67814_200w.jpg,1,601,https://cpt.tcgcsv.com/j8z,2024-03-13T15:56:14.317,1,U,24,Sorcery,"Put two 1/1 white Spirit creature tokens with flying onto the battlefield.
+<br>
+Flashback 1B <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",0.05,0.3,50.0,0.15,,Normal,,,<em>The murdered inhabitants of Hollowhenge impart to the living the terror they felt in death.</em>
+67815,Spectral Procession,Spectral Procession,https://tcgplayer-cdn.tcgplayer.com/product/67815_200w.jpg,1,601,https://cpt.tcgcsv.com/k8z,2026-02-13T21:05:43.36,1,U,26,Sorcery,Put three 1/1 white Spirit creature tokens with flying onto the battlefield.,0.14,0.36,1.98,0.34,0.25,Normal,,,"<em>""I need never remember my past associates, my victims, my mistakes. Innistrad preserves them all for me.""<br>—Sorin Markov</em>"
+67816,Ancient Craving,Ancient Craving,https://tcgplayer-cdn.tcgplayer.com/product/67816_200w.jpg,1,601,https://cpt.tcgcsv.com/l8z,2024-03-13T15:35:21.933,1,R,28,Sorcery,You draw three cards and you lose 3 life.,0.24,0.4,50.0,0.28,,Normal,,,<em>Knowledge demands sacrifice.</em>
+67817,Absorb Vis,Absorb Vis,https://tcgplayer-cdn.tcgplayer.com/product/67817_200w.jpg,1,601,https://cpt.tcgcsv.com/m8z,2026-03-10T22:29:20.703,1,C,31,Sorcery,"Target player loses 4 life and you gain 4 life.
+<br>
+Basic landcycling 1B <em>(1B, Discard this card: Search your library for a basic land card, reveal it, and put it into your hand. Then shuffle your library.)</em>",0.04,0.25,3.02,0.07,,Normal,,,
+67818,Mark of the Vampire,Mark of the Vampire,https://tcgplayer-cdn.tcgplayer.com/product/67818_200w.jpg,1,601,https://cpt.tcgcsv.com/n8z,2024-03-13T15:58:54.173,1,C,29,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets +2/+2 and has lifelink. <em>(Damage dealt by the creature also causes its controller to gain that much life.)</em>",0.04,0.25,1.7,0.12,,Normal,,,"<em>""My ‘condition' is a trial. The weak are consumed by it. The strong transcend it.""<br>—Sorin Markov</em>"
+67819,Death Grasp,Death Grasp,https://tcgplayer-cdn.tcgplayer.com/product/67819_200w.jpg,1,601,https://cpt.tcgcsv.com/p8z,2024-03-13T15:44:27.807,1,R,32,Sorcery,Death Grasp deals X damage to target creature or player. You gain X life.,0.16,0.4,20.17,0.25,,Normal,,,"<em>Plate mail, the skin of the chest, the rib cage, the heart—all useless against the mage who can reach directly for the soul.</em>"
+67820,Vampire's Bite,Vampires Bite,https://tcgplayer-cdn.tcgplayer.com/product/67820_200w.jpg,1,601,https://cpt.tcgcsv.com/q8z,2024-03-13T16:21:54.137,1,C,19,Instant,"Kicker 2B <em>(You may pay an additional  2B as you cast this spell.)</em>
+<br>
+Target creature gets +3/+0 until end of turn. If Vampire's Bite was kicked, that creature gains lifelink until end of turn. <em>(Damage dealt by the creature also causes its controller to gain that much life.)</em>",0.15,0.29,1.68,0.27,,Normal,,,
+67821,Sorin's Thirst,Sorins Thirst,https://tcgplayer-cdn.tcgplayer.com/product/67821_200w.jpg,1,601,https://cpt.tcgcsv.com/r8z,2024-03-13T16:10:37.357,1,C,21,Instant,Sorin's Thirst deals 2 damage to target creature and you gain 2 life.,0.04,0.32,1.7,0.14,0.04,Normal,,,"<em>""All your steel won't protect you if your will is weak.""</em>"
+67822,Urge to Feed,Urge to Feed,https://tcgplayer-cdn.tcgplayer.com/product/67822_200w.jpg,1,601,https://cpt.tcgcsv.com/s8z,2024-03-13T16:17:36.48,1,U,22,Instant,"Target creature gets -3/-3 until end of turn. You may tap any number of untapped Vampire creatures you control. If you do, put a +1/+1 counter on each of those Vampires.",0.11,0.29,1.91,0.21,,Normal,,,
+67823,Zealous Persecution,Zealous Persecution,https://tcgplayer-cdn.tcgplayer.com/product/67823_200w.jpg,1,601,https://cpt.tcgcsv.com/t8z,2024-03-13T16:26:38.183,1,U,23,Instant,"Until end of turn, creatures you control get +1/+1 and creatures your opponents control get -1/-1.",0.05,0.3,50.0,0.19,,Normal,,,"<em>""Jharic returned from Grixis changed, a haunted look in her eyes. She destroyed them with an unholy glee that made me shudder.""<br>—Knight-Captain Wyhorn</em>"
+67824,Mortify,Mortify,https://tcgplayer-cdn.tcgplayer.com/product/67824_200w.jpg,1,601,https://cpt.tcgcsv.com/v8z,2024-03-13T16:00:00.897,1,U,25,Instant,Destroy target creature or enchantment.,0.15,0.31,50.0,0.23,,Normal,,,<em>Many who cross Sorin's path come down with a sudden and fatal case of being-in-the-way-of-a-millennia-old-vampire.</em>
+67825,Unmake,Unmake,https://tcgplayer-cdn.tcgplayer.com/product/67825_200w.jpg,1,601,https://cpt.tcgcsv.com/w8z,2024-03-13T16:17:22.687,1,C,27,Instant,Exile target creature.,0.17,0.43,5.97,0.42,,Normal,,,<em>A gwyllion's favorite trap is the vanity mirror. A bewitched piece of glass traps the looker's soul and does away with the body.</em>
+67826,Evolving Wilds,Evolving Wilds,https://tcgplayer-cdn.tcgplayer.com/product/67826_200w.jpg,1,601,https://cpt.tcgcsv.com/x8z,2024-03-13T15:47:27.363,1,C,33,Land,"T, Sacrifice Evolving Wilds: Search your library for a basic land card and put it onto the battlefield tapped. Then shuffle your library.",0.05,0.25,3.0,0.1,,Normal,,,"<em>Without the interfering hands of civilization, nature will always shape itself to its own needs.</em>"
+67827,Tainted Field,Tainted Field,https://tcgplayer-cdn.tcgplayer.com/product/67827_200w.jpg,1,601,https://cpt.tcgcsv.com/z8z,2026-01-13T17:25:11.87,1,U,34,Land,"T: Add 1 to your mana pool.
+<br>
+T: Add  W or  B to your mana pool. Activate this ability only if you control a Swamp.",0.25,0.48,2.0,0.34,,Normal,,,
+67828,Swamp (37),Swamp 37,https://tcgplayer-cdn.tcgplayer.com/product/67828_200w.jpg,1,601,https://cpt.tcgcsv.com/B8z,2024-03-13T16:13:26.483,1,L,37,Basic Land — Swamp,,0.1,0.25,2.09,0.15,,Normal,,,
+67829,Swamp (36),Swamp 36,https://tcgplayer-cdn.tcgplayer.com/product/67829_200w.jpg,1,601,https://cpt.tcgcsv.com/C8z,2024-03-13T16:13:13.063,1,L,36,Basic Land — Swamp,,0.1,0.25,1.7,0.18,,Normal,,,
+67830,Swamp (35),Swamp 35,https://tcgplayer-cdn.tcgplayer.com/product/67830_200w.jpg,1,601,https://cpt.tcgcsv.com/D8z,2026-03-10T22:32:10.59,1,L,35,Basic Land — Swamp,,0.1,0.2,7.17,0.14,0.14,Normal,,,
+67831,Swamp (78),Swamp 78,https://tcgplayer-cdn.tcgplayer.com/product/67831_200w.jpg,1,601,https://cpt.tcgcsv.com/F8z,2024-03-13T16:13:40.327,1,L,78,Basic Land — Swamp,,0.1,0.33,1.37,0.16,,Normal,,,
+67832,Swamp (80),Swamp 80,https://tcgplayer-cdn.tcgplayer.com/product/67832_200w.jpg,1,601,https://cpt.tcgcsv.com/G8z,2024-03-13T16:14:06.113,1,L,80,Basic Land — Swamp,,0.08,0.28,1.99,0.28,,Normal,,,
+67833,Swamp (79),Swamp 79,https://tcgplayer-cdn.tcgplayer.com/product/67833_200w.jpg,1,601,https://cpt.tcgcsv.com/H8z,2026-01-07T19:49:52.203,1,L,79,Basic Land — Swamp,,0.08,0.25,7.17,0.21,0.2,Normal,,,
+67834,Plains (38),Plains 38,https://tcgplayer-cdn.tcgplayer.com/product/67834_200w.jpg,1,601,https://cpt.tcgcsv.com/J8z,2024-03-13T16:04:33.257,1,L,38,Basic Land — Plains,,0.08,0.25,1.7,0.12,,Normal,,,
+67835,Plains (39),Plains 39,https://tcgplayer-cdn.tcgplayer.com/product/67835_200w.jpg,1,601,https://cpt.tcgcsv.com/K8z,2024-03-13T16:05:09.007,1,L,39,Basic Land — Plains,,0.07,0.24,1.55,0.13,,Normal,,,
+67836,Plains (40),Plains 40,https://tcgplayer-cdn.tcgplayer.com/product/67836_200w.jpg,1,601,https://cpt.tcgcsv.com/L8z,2024-03-13T16:05:21.12,1,L,40,Basic Land — Plains,,0.1,0.25,1.55,0.15,,Normal,,,
+67837,"Tibalt, the Fiend-Blooded",Tibalt the Fiend Blooded,https://tcgplayer-cdn.tcgplayer.com/product/67837_200w.jpg,1,601,https://cpt.tcgcsv.com/M8z,2024-03-13T16:15:14.513,1,M,41,Planeswalker — Tibalt,"[+1]: Draw a card, then discard a card at random.
+<br>
+[-4]: Tibalt, the Fiend-Blooded deals damage equal to the number of cards in target player's hand to that player.
+<br>
+[-6]: Gain control of all creatures until end of turn. Untap them. They gain haste until end of turn.",0.18,0.64,20.0,0.6,,Foil,,,
+67838,Goblin Arsonist,Goblin Arsonist,https://tcgplayer-cdn.tcgplayer.com/product/67838_200w.jpg,1,601,https://cpt.tcgcsv.com/N8z,2024-03-13T15:53:12.77,1,C,42,Creature — Goblin Shaman,"When Goblin Arsonist dies, you may have it deal 1 damage to target creature or player.",0.04,0.25,1.53,0.12,,Normal,1,1,<em>With great power comes great risk of getting yourself killed.</em>
+67839,Scorched Rusalka,Scorched Rusalka,https://tcgplayer-cdn.tcgplayer.com/product/67839_200w.jpg,1,601,https://cpt.tcgcsv.com/P8z,2024-03-13T16:07:51.223,1,U,43,Creature — Spirit,"R, Sacrifice a creature: Scorched Rusalka deals 1 damage to target player.",0.06,0.26,20.0,0.1,,Normal,1,1,"<em>Each small blaze she sets jogs her memory, letting her piece together the mystery of her own fiery end.</em>"
+67840,Reassembling Skeleton,Reassembling Skeleton,https://tcgplayer-cdn.tcgplayer.com/product/67840_200w.jpg,1,601,https://cpt.tcgcsv.com/Q8z,2026-03-26T00:49:58.373,1,U,44,Creature — Skeleton Warrior,1B: Return Reassembling Skeleton from your graveyard to the battlefield tapped.,0.15,0.3,7.17,0.28,0.25,Normal,1,1,"<em>""They may show up with the wrong thigh bone or mandible, but they always show up.""<br>—Zul Ashur, lich lord</em>"
+67841,Ashmouth Hound,Ashmouth Hound,https://tcgplayer-cdn.tcgplayer.com/product/67841_200w.jpg,1,601,https://cpt.tcgcsv.com/R8z,2024-03-13T15:35:52.143,1,C,45,Creature — Elemental Hound,"Whenever Ashmouth Hound blocks or becomes blocked by a creature, Ashmouth Hound deals 1 damage to that creature.",0.01,0.25,1.79,0.06,,Normal,2,1,"<em>Its fiery paws make it easy to track, which is very useful when you want to go in exactly the opposite direction.</em>"
+67842,Hellspark Elemental,Hellspark Elemental,https://tcgplayer-cdn.tcgplayer.com/product/67842_200w.jpg,1,601,https://cpt.tcgcsv.com/S8z,2024-03-13T15:55:25.08,1,U,46,Creature — Elemental,"Trample, haste
+<br>
+At the beginning of the end step, sacrifice Hellspark Elemental.
+<br>
+Unearth 1R <em>(1R: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Unearth only as a sorcery.)</em>",0.08,0.3,3.0,0.2,,Normal,3,1,
+67843,Vithian Stinger,Vithian Stinger,https://tcgplayer-cdn.tcgplayer.com/product/67843_200w.jpg,1,601,https://cpt.tcgcsv.com/T8z,2024-03-13T16:25:44.24,1,C,47,Creature — Human Shaman,"T: Vithian Stinger deals 1 damage to target creature or player.
+<br>
+Unearth 1R <em>(1R: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Unearth only as a sorcery.)</em>",0.05,0.25,1.79,0.08,,Normal,0,1,
+67844,Shambling Remains,Shambling Remains,https://tcgplayer-cdn.tcgplayer.com/product/67844_200w.jpg,1,601,https://cpt.tcgcsv.com/V8z,2026-01-07T19:48:08.007,1,U,48,Creature — Zombie Horror,"Shambling Remains can't block.
+<br>
+Unearth BR <em>(BR: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Unearth only as a sorcery.)</em>",0.04,0.25,7.3,0.09,0.1,Normal,4,3,
+67845,Coal Stoker,Coal Stoker,https://tcgplayer-cdn.tcgplayer.com/product/67845_200w.jpg,1,601,https://cpt.tcgcsv.com/W8z,2024-03-13T15:43:21.51,1,C,49,Creature — Elemental,"When Coal Stoker enters the battlefield, if you cast it from your hand, add RRR  to your mana pool.",0.02,0.25,7.3,0.18,,Normal,3,3,"<em>""The day is mine! I sent three such creatures against my foe, then watched as my magefire popped her soldiers like overripe spleenfruits.""<br>—Dobruk the Unstable, pyromancer</em>"
+67846,Lavaborn Muse,Lavaborn Muse,https://tcgplayer-cdn.tcgplayer.com/product/67846_200w.jpg,1,601,https://cpt.tcgcsv.com/X8z,2024-03-13T15:55:48.603,1,R,50,Creature — Spirit,"At the beginning of each opponent's upkeep, if that player has two or fewer cards in hand, Lavaborn Muse deals 3 damage to him or her.",0.1,0.37,50.0,0.27,,Normal,3,3,"<em>""Her voice is disaster, painful and final.""<br>—Matoc, lavamancer</em>"
+67847,Mad Prophet,Mad Prophet,https://tcgplayer-cdn.tcgplayer.com/product/67847_200w.jpg,1,601,https://cpt.tcgcsv.com/Z8z,2024-07-26T17:49:02.533,1,C,51,Creature — Human Shaman,"Haste
+<br>
+T, Discard a card: Draw a card.",0.1,0.25,8.4,0.25,,Normal,2,2,"<em>""There's no heron in the moon! It's a shrew, a five-legged shrew, with a voice like whispering thunder!""</em>"
+67848,Hellrider,Hellrider,https://tcgplayer-cdn.tcgplayer.com/product/67848_200w.jpg,1,601,https://cpt.tcgcsv.com/-8z,2024-03-13T15:54:56.467,1,R,52,Creature — Devil,"Haste
+<br>
+Whenever a creature you control attacks, Hellrider deals 1 damage to defending player.",0.45,0.73,7.5,0.52,,Normal,3,3,"<em>""Behind every devil's mayhem lurks a demon's scheme.""<br>—Rem Karolus, Blade of the Inquisitors</em>"
+67849,Skirsdag Cultist,Skirsdag Cultist,https://tcgplayer-cdn.tcgplayer.com/product/67849_200w.jpg,1,601,https://cpt.tcgcsv.com/_8z,2024-03-13T16:09:45.177,1,U,53,Creature — Human Shaman,"R, Sacrifice a creature: Skirsdag Cultist deals 2 damage to target creature or player.",0.03,0.27,1.82,0.11,,Normal,2,2,"<em>""Within blood is life. Within life is fire. Within fire is the path to our masters' glory!""</em>"
+67850,Corpse Connoisseur,Corpse Connoisseur,https://tcgplayer-cdn.tcgplayer.com/product/67850_200w.jpg,1,601,https://cpt.tcgcsv.com/09z,2024-03-13T15:44:04.877,1,U,54,Creature — Zombie Wizard,"When Corpse Connoisseur enters the battlefield, you may search your library for a creature card and put that card into your graveyard. If you do, shuffle your library.
+<br>
+Unearth 3B <em>(3B: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Unearth only as a sorcery.)</em>",0.21,0.61,20.0,1.2,,Normal,3,3,
+67851,Scourge Devil,Scourge Devil,https://tcgplayer-cdn.tcgplayer.com/product/67851_200w.jpg,1,601,https://cpt.tcgcsv.com/29z,2024-03-13T16:08:16.437,1,U,55,Creature — Devil,"When Scourge Devil enters the battlefield, creatures you control get +1/+0 until end of turn.
+<br>
+Unearth 2R <em>(2R: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Unearth only as a sorcery.)</em>",0.02,0.26,20.0,0.08,,Normal,3,3,
+67852,Gang of Devils,Gang of Devils,https://tcgplayer-cdn.tcgplayer.com/product/67852_200w.jpg,1,601,https://cpt.tcgcsv.com/39z,2024-03-13T15:51:52.753,1,U,56,Creature — Devil,"When Gang of Devils dies, it deals 3 damage divided as you choose among one, two, or three target creatures and/or players.",0.01,0.25,20.0,0.13,,Normal,3,3,"<em>""Well, how could I know they'd explode?""<br>—Gregel, township militia</em>"
+67853,Bump in the Night,Bump in the Night,https://tcgplayer-cdn.tcgplayer.com/product/67853_200w.jpg,1,601,https://cpt.tcgcsv.com/59z,2024-03-13T15:40:39.907,1,C,57,Sorcery,"Target opponent loses 3 life.
+<br>
+Flashback 5R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",0.1,0.29,7.17,0.19,,Normal,,,<em>It's not just the wind. It's not all in your head. And it's</em> definitely <em>something to worry about.</em>
+67854,Faithless Looting,Faithless Looting,https://tcgplayer-cdn.tcgplayer.com/product/67854_200w.jpg,1,601,https://cpt.tcgcsv.com/69z,2026-03-31T18:43:41.877,1,C,59,Sorcery,"Draw two cards, then discard two cards.
+<br>
+Flashback 2R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",0.3,0.67,7.29,0.61,,Normal,,,"<em>""Avacyn has abandoned us! We have nothing left except what we can take!""</em>"
+67855,Flame Slash,Flame Slash,https://tcgplayer-cdn.tcgplayer.com/product/67855_200w.jpg,1,601,https://cpt.tcgcsv.com/79z,2024-03-13T15:51:17.657,1,C,60,Sorcery,Flame Slash deals 4 damage to target creature.,0.1,0.3,3.2,0.23,,Normal,,,"<em>After millennia asleep, the Eldrazi had forgotten about Zendikar's fiery temper and dislike of strangers.</em>"
+67856,Pyroclasm,Pyroclasm,https://tcgplayer-cdn.tcgplayer.com/product/67856_200w.jpg,1,601,https://cpt.tcgcsv.com/89z,2024-07-26T17:49:02.597,1,U,62,Sorcery,Pyroclasm deals 2 damage to each creature.,0.05,0.35,3.0,0.16,,Normal,,,<em>Chaos does not choose its enemies.</em>
+67857,Recoup,Recoup,https://tcgplayer-cdn.tcgplayer.com/product/67857_200w.jpg,1,601,https://cpt.tcgcsv.com/99z,2025-12-03T23:58:10.733,1,U,63,Sorcery,"Target sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.
+<br>
+Flashback 3R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",0.19,0.4,7.26,0.23,,Normal,,,
+67858,Browbeat,Browbeat,https://tcgplayer-cdn.tcgplayer.com/product/67858_200w.jpg,1,601,https://cpt.tcgcsv.com/b9z,2024-03-13T15:37:43.633,1,U,66,Sorcery,"Any player may have Browbeat deal 5 damage to him or her. If no one does, target player draws three cards.",0.2,0.46,2.35,0.48,,Normal,,,"<em>""Pained defiance or shameful surrender—every reaction is a pleasant surprise.""<br>—Tibalt</em>"
+67859,Breaking Point,Breaking Point,https://tcgplayer-cdn.tcgplayer.com/product/67859_200w.jpg,1,601,https://cpt.tcgcsv.com/c9z,2024-03-13T15:37:20.653,1,R,67,Sorcery,"Any player may have Breaking Point deal 6 damage to him or her. If no one does, destroy all creatures. Creatures destroyed this way can't be regenerated.",0.22,0.44,50.0,0.27,,Normal,,,"<em>""Enough!""</em>"
+67860,Blightning,Blightning,https://tcgplayer-cdn.tcgplayer.com/product/67860_200w.jpg,1,601,https://cpt.tcgcsv.com/d9z,2024-03-13T15:36:29.2,1,C,69,Sorcery,Blightning deals 3 damage to target player. That player discards two cards.,0.14,0.28,2.33,0.17,,Normal,,,"<em>In the spirit of inquiry, Tibalt applied a battery of agony spells. They yielded nothing on the vampire's whereabouts, but the screams were reward enough.</em>"
+67861,Torrent of Souls,Torrent of Souls,https://tcgplayer-cdn.tcgplayer.com/product/67861_200w.jpg,1,601,https://cpt.tcgcsv.com/f9z,2024-03-13T16:15:47.197,1,U,71,Sorcery,Return up to one target creature card from your graveyard to the battlefield if B was spent to cast Torrent of Souls. Creatures target player controls get +2/+0 and gain haste until end of turn if R was spent to cast Torrent of Souls. <em>(Do both if BR was spent.)</em>,0.07,0.25,1.87,0.13,,Normal,,,
+67862,Devil's Play,Devils Play,https://tcgplayer-cdn.tcgplayer.com/product/67862_200w.jpg,1,601,https://cpt.tcgcsv.com/g9z,2026-04-23T01:48:15.763,1,R,72,Sorcery,"Devil's Play deals X damage to target creature or player.
+<br>
+Flashback XRRR <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",0.18,0.4,50.0,0.32,,Normal,,,<em>A devil's hands are never idle.</em>
+67863,Blazing Salvo,Blazing Salvo,https://tcgplayer-cdn.tcgplayer.com/product/67863_200w.jpg,1,601,https://cpt.tcgcsv.com/h9z,2025-12-04T03:43:14.857,1,C,58,Instant,Blazing Salvo deals 3 damage to target creature unless that creature's controller has Blazing Salvo deal 5 damage to him or her.,0.11,0.29,20.0,0.18,,Normal,,,<em>Barbarians equate courage with the ability to endure pain.</em>
+67864,Geistflame,Geistflame,https://tcgplayer-cdn.tcgplayer.com/product/67864_200w.jpg,1,601,https://cpt.tcgcsv.com/j9z,2024-03-13T15:52:53.28,1,C,61,Instant,"Geistflame deals 1 damage to target creature or player.
+<br>
+Flashback 3R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",0.04,0.25,1.7,0.11,,Normal,,,<em>Innistrad pyromancers find their best raw materials in the fury of the dead.</em>
+67865,Terminate,Terminate,https://tcgplayer-cdn.tcgplayer.com/product/67865_200w.jpg,1,601,https://cpt.tcgcsv.com/k9z,2024-03-13T16:14:52.287,1,C,64,Instant,Destroy target creature. It can't be regenerated.,0.26,0.5,2.37,0.53,,Normal,,,"<em>""I've seen death before. My mother succumbing to illness, my comrades bleeding on the battlefield . . . But I'd never seen anything as dreadful as that.""<br>—Taani, berserker of Etlan</em>"
+67866,Strangling Soot,Strangling Soot,https://tcgplayer-cdn.tcgplayer.com/product/67866_200w.jpg,1,601,https://cpt.tcgcsv.com/l9z,2024-03-13T16:12:03.25,1,C,65,Instant,"Destroy target creature with toughness 3 or less.
+<br>
+Flashback 5R <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",0.01,0.35,7.17,0.13,0.05,Normal,,,"<em>""What good is your blade without your breath?""<br>—Greht, Gathan warlord</em>"
+67867,Flame Javelin,Flame Javelin,https://tcgplayer-cdn.tcgplayer.com/product/67867_200w.jpg,1,601,https://cpt.tcgcsv.com/m9z,2026-07-10T04:07:14.5,1,U,70,Instant,Flame Javelin deals 4 damage to target creature or player.,0.04,0.35,20.0,0.11,0.17,Normal,,,"<em>Gyara Spearhurler would have been renowned for her deadly accuracy, if it weren't for her deadly accuracy.</em>"
+67868,Sulfuric Vortex,Sulfuric Vortex,https://tcgplayer-cdn.tcgplayer.com/product/67868_200w.jpg,1,601,https://cpt.tcgcsv.com/n9z,2024-03-13T16:12:17.87,1,R,68,Enchantment,"At the beginning of each player's upkeep, Sulfuric Vortex deals 2 damage to that player.
+<br>
+If a player would gain life, that player gains no life instead.",0.78,1.1,4.99,0.87,,Normal,,,
+67869,Akoum Refuge,Akoum Refuge,https://tcgplayer-cdn.tcgplayer.com/product/67869_200w.jpg,1,601,https://cpt.tcgcsv.com/p9z,2025-12-03T23:45:17.043,1,U,73,Land,"Akoum Refuge enters the battlefield tapped.
+<br>
+When Akoum Refuge enters the battlefield, you gain 1 life.
+<br>
+T: Add  B or R  to your mana pool.",0.15,0.35,3.99,0.31,,Normal,,,
+67870,Rakdos Carnarium,Rakdos Carnarium,https://tcgplayer-cdn.tcgplayer.com/product/67870_200w.jpg,1,601,https://cpt.tcgcsv.com/q9z,2024-03-13T16:06:02.49,1,C,74,Land,"Rakdos Carnarium enters the battlefield tapped.
+<br>
+When Rakdos Carnarium enters the battlefield, return a land you control to its owner's hand.
+<br>
+T: Add BR to your mana pool.",0.28,0.4,3.0,0.35,,Normal,,,
+67871,Mountain (76),Mountain 76,https://tcgplayer-cdn.tcgplayer.com/product/67871_200w.jpg,1,601,https://cpt.tcgcsv.com/r9z,2024-03-13T16:00:24.05,1,L,76,Basic Land — Mountain,,0.08,0.22,1.7,0.12,,Normal,,,
+67872,Mountain (75),Mountain 75,https://tcgplayer-cdn.tcgplayer.com/product/67872_200w.jpg,1,601,https://cpt.tcgcsv.com/s9z,2024-03-13T16:00:12.853,1,L,75,Basic Land — Mountain,,0.03,0.24,0.99,0.11,,Normal,,,
+67873,Mountain (77),Mountain 77,https://tcgplayer-cdn.tcgplayer.com/product/67873_200w.jpg,1,601,https://cpt.tcgcsv.com/t9z,2024-03-13T16:00:40.807,1,L,77,Basic Land — Mountain,,0.05,0.18,1.7,0.12,,Normal,,,
+67874,Duel Decks: Sorin vs. Tibalt - Box Set,Duel Decks Sorin vs Tibalt Box Set,https://tcgplayer-cdn.tcgplayer.com/product/67874_200w.jpg,1,601,https://cpt.tcgcsv.com/v9z,2019-04-01T20:04:24.257,1,,,,,28.09,37.95,75.0,35.1,,Normal,,,
+78567,Spirit Token,Spirit Token,https://tcgplayer-cdn.tcgplayer.com/product/78567_200w.jpg,1,601,https://cpt.tcgcsv.com/mrF,2024-03-13T16:11:31.01,1,T,1,Creature — Spirit,Flying,0.05,0.25,3.99,0.12,,Normal,1,1,
+689037,Duel Decks: Sorin vs. Tibalt - Box Set Display,Duel Decks Sorin vs Tibalt Box Set Display,https://tcgplayer-cdn.tcgplayer.com/product/689037_200w.jpg,1,601,https://cpt.tcgcsv.com/MDw7,2026-04-09T14:23:28.333,1,,,,Each display contains 6  Duel Decks: Sorin Vs. Tibalt Box Sets.,140.0,140.0,140.0,,,Normal,,,
