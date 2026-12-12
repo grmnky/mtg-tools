@@ -1,0 +1,344 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extSubType,extP,extT,extOracleText,extFlavorText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extNumber
+5801,Aku Djinn,Aku Djinn,https://tcgplayer-cdn.tcgplayer.com/product/5801_200w.jpg,1,120,https://cpt.tcgcsv.com/2l3,2024-01-23T14:25:27.017,1,R,Summon Djinn,5,6,"Trample
+<br>
+During your upkeep, each opponent puts a +1/+1 counter on each creature he or she controls.","<em>""Your arrogance amazes me, Kaervek. Did you not know the price you would pay?""<br>—Mangara</em>",0.25,0.89,89.99,0.76,,Normal,
+5802,Anvil of Bogardan,Anvil of Bogardan,https://tcgplayer-cdn.tcgplayer.com/product/5802_200w.jpg,1,120,https://cpt.tcgcsv.com/3l3,2024-01-23T14:25:59.623,1,R,Artifact,,,"Each player skips his or her discard phase.
+<br>
+During each player’s draw phase, that player draws an additional card and then chooses and discards a card.",,37.38,51.05,700.0,47.39,,Normal,
+5803,Archangel,Archangel,https://tcgplayer-cdn.tcgplayer.com/product/5803_200w.jpg,1,120,https://cpt.tcgcsv.com/5l3,2024-01-23T14:26:34.47,1,R,Summon Angel,5,5,"Flying
+<br>
+Attacking does not cause Archangel to tap.","<em>""My mother once told me angels sing their swords' names with each strike.""<br>—Sisay, Captain of the</em> Weatherlight",0.25,0.65,22.0,0.58,,Normal,
+5804,Army Ants,Army Ants,https://tcgplayer-cdn.tcgplayer.com/product/5804_200w.jpg,1,120,https://cpt.tcgcsv.com/6l3,2026-08-21T14:05:17.98,1,U,Summon Insects,1,1,"T, Sacrifice a land: Destroy target land.","<em>""Do not underestimate the power of many against one.""<br>—Sidar Jabari</em>",0.11,0.4,7.3,0.38,0.22,Normal,
+5805,Betrayal,Betrayal,https://tcgplayer-cdn.tcgplayer.com/product/5805_200w.jpg,1,120,https://cpt.tcgcsv.com/7l3,2026-02-21T07:47:36.593,1,C,Enchant Creature,,,"Play only on a creature an opponent controls.
+<br>
+If enchanted creature becomes tapped, draw a card.","<em>""Sometimes a burden can be borne only on the shoulders of a willing enemy.""<br>—Suq'Ata aphorism</em>",0.05,0.29,20.0,0.17,,Normal,
+5806,Blanket of Night,Blanket of Night,https://tcgplayer-cdn.tcgplayer.com/product/5806_200w.jpg,1,120,https://cpt.tcgcsv.com/8l3,2026-03-26T22:36:20.64,1,U,Enchantment,,,Each mana-producing land is a swamp in addition to its normal land type.,"<em>""Kaervek imprisoned Mangara out of jealousy, but he taints Jamuraa simply out of spite.""<br>—Asmira, Holy Avenger</em>",0.75,1.23,48.0,1.32,1.3,Normal,
+5807,Bogardan Phoenix,Bogardan Phoenix,https://tcgplayer-cdn.tcgplayer.com/product/5807_200w.jpg,1,120,https://cpt.tcgcsv.com/9l3,2026-03-16T13:36:44.18,1,R,Summon Phoenix,3,3,"Flying
+<br>
+If Bogardan Phoenix is put into any graveyard from play and has no death counter on it, return Bogardan Phoenix to play and put a death counter on it.
+<br>
+If Bogardan Phoenix is put into any graveyard from play and has a death counter on it, remove it from the game.",,0.29,1.18,99.99,1.17,0.44,Normal,
+5808,Brass-Talon Chimera,Brass Talon Chimera,https://tcgplayer-cdn.tcgplayer.com/product/5808_200w.jpg,1,120,https://cpt.tcgcsv.com/bl3,2026-03-26T22:36:51.737,1,U,Artifact Creature,2,2,"First strike
+<br>
+Brass-Talon Chimera counts as a Chimera.
+<br>
+Sacrifice Brass-Talon Chimera: Put a +2/+2 counter on target Chimera and that Chimera gains first strike permanently.",,0.08,0.27,7.17,0.26,0.15,Normal,142
+5809,Breathstealer's Crypt,Breathstealers Crypt,https://tcgplayer-cdn.tcgplayer.com/product/5809_200w.jpg,1,120,https://cpt.tcgcsv.com/cl3,2026-03-26T22:37:27.243,1,R,Enchantment,,,"Whenever any player draws a card, he or she reveals that card. If the card is a creature card, that player pays 3 life or discards the card.","<em>""Far too many soldiers have died in their beds.""<br>—Telim'Tor</em>",3.34,10.0,777.99,10.47,5.47,Normal,
+5810,Breezekeeper,Breezekeeper,https://tcgplayer-cdn.tcgplayer.com/product/5810_200w.jpg,1,120,https://cpt.tcgcsv.com/dl3,2025-05-15T20:48:58.31,1,C,Summon Djinn,4,4,"Flying, phasing","<em>""He blows a gust across the cliff to vanish in a breath of wind.""<br>—""Song of the Wind Being""</em>",0.03,0.24,4.99,0.11,,Normal,
+5811,Brood of Cockroaches,Brood of Cockroaches,https://tcgplayer-cdn.tcgplayer.com/product/5811_200w.jpg,1,120,https://cpt.tcgcsv.com/fl3,2024-09-25T18:38:01.717,1,U,Summon Insects,1,1,"If Brood of Cockroaches is put into your graveyard from play, pay 1 life and return Brood of Cockroaches to your hand at end of turn.","<em>""It's like waking on a bed of a thousand olives during an earthquake of subtle force.""<br>—Afari,</em> Tales",0.12,0.38,7.17,0.35,0.19,Normal,
+5812,Bull Elephant,Bull Elephant,https://tcgplayer-cdn.tcgplayer.com/product/5812_200w.jpg,1,120,https://cpt.tcgcsv.com/gl3,2026-02-21T07:49:02.45,1,C,Summon Elephant,4,4,"When Bull Elephant comes into play, return two forests you control to owner’s hand or bury Bull Elephant.","<em>Four gray trees and a long, coiling snake. What am I?<br>—Zhalfirin riddle</em>",0.01,0.25,4.99,0.2,,Normal,
+5813,Chronatog,Chronatog,https://tcgplayer-cdn.tcgplayer.com/product/5813_200w.jpg,1,120,https://cpt.tcgcsv.com/hl3,2024-01-23T14:41:01.543,1,R,Summon Atog,1,2,Skip your next turn: Chronatog gets +3/+3 until end of turn. Use this ability only once each turn.,"<em>For the chronatog, there is no meal like the present.</em>",3.3,6.44,69.98,6.44,4.88,Normal,
+5814,City of Solitude,City of Solitude,https://tcgplayer-cdn.tcgplayer.com/product/5814_200w.jpg,1,120,https://cpt.tcgcsv.com/jl3,2026-05-11T17:53:01.543,1,R,Enchantment,,,Each player may play spells and abilities only during his or her turn.,"<em>""My horizon was the arcing petals, my new home resplendent with spires of weeds and pillows of fragrant pollen.""<br>—Naimah, Femeref philosopher</em>",16.36,23.47,2499.99,23.04,18.78,Normal,
+5815,Cloud Elemental,Cloud Elemental,https://tcgplayer-cdn.tcgplayer.com/product/5815_200w.jpg,1,120,https://cpt.tcgcsv.com/kl3,2026-02-21T07:49:44.697,1,C,Summon Elemental,2,3,"Flying
+<br>
+Cloud Elemental can block only creatures with flying.","<em>""You know you've angered the gods when the clouds turn against you.""<br>—Sisay, Captain of the</em> Weatherlight",0.01,0.24,7.17,0.11,0.01,Normal,
+5816,Coercion,Coercion,https://tcgplayer-cdn.tcgplayer.com/product/5816_200w.jpg,1,120,https://cpt.tcgcsv.com/ll3,2026-02-21T07:50:48.427,1,C,Sorcery,,,Look at target opponent’s hand. Choose a card from that player’s hand. That player discards that card.,"<em>A rhino's bargain<br>—Femeref expression meaning<br>""a situation with no choices""</em>",0.01,0.25,7.17,0.17,0.03,Normal,
+5817,Coral Atoll,Coral Atoll,https://tcgplayer-cdn.tcgplayer.com/product/5817_200w.jpg,1,120,https://cpt.tcgcsv.com/ml3,2026-03-26T15:48:14.26,1,U,Land,,,"Coral Atoll comes into play tapped.
+<br>
+When Coral Atoll comes into play, return an untapped island you control to owner’s hand or bury Coral Atoll.
+<br>
+T: Add U and one colorless mana to your mana pool.",,0.4,0.69,10.99,0.66,,Normal,
+5818,Corrosion,Corrosion,https://tcgplayer-cdn.tcgplayer.com/product/5818_200w.jpg,1,120,https://cpt.tcgcsv.com/nl3,2026-06-02T05:54:04.94,1,R,Enchantment,,,"Cumulative upkeep 1
+<br>
+During your upkeep, put a rust counter on each artifact target opponent controls. If the number of rust counters on an artifact equals or exceeds that artifact’s casting cost, bury the artifact.
+<br>
+If Corrosion leaves play, remove all rust counters from the game.",,0.8,1.39,199.99,1.37,0.9,Normal,
+5819,Creeping Mold,Creeping Mold,https://tcgplayer-cdn.tcgplayer.com/product/5819_200w.jpg,1,120,https://cpt.tcgcsv.com/pl3,2025-05-15T20:48:58.457,1,U,Sorcery,,,"Destroy target artifact, land, or enchantment.","<em>""Mold could catch you.""<br>— Suq'Ata insult</em>",0.1,0.3,3.24,0.24,,Normal,
+5820,Crypt Rats,Crypt Rats,https://tcgplayer-cdn.tcgplayer.com/product/5820_200w.jpg,1,120,https://cpt.tcgcsv.com/ql3,2026-06-01T17:39:40.303,1,C,Summon Rats,1,1,X: Crypt Rats deals X damage to each creature and player. Spend only black mana in this way.,"<em>""Once I dreamt of death, but now it dreams of me | And only rats and rotting flesh can hear my silent plea.""<br>—Mundungu chant</em>",0.28,0.75,7.29,0.73,0.83,Normal,
+5821,Daraja Griffin,Daraja Griffin,https://tcgplayer-cdn.tcgplayer.com/product/5821_200w.jpg,1,120,https://cpt.tcgcsv.com/rl3,2024-01-23T14:53:47.58,1,U,Summon Griffin,2,2,"Flying
+<br>
+Sacrifice Daraja Griffin: Destroy target black creature.","<em>""And the flamingos said, 'Get out of our nest—we can't be seen with the likes of you!' So, the griffin ate them.""<br>—Azeworai, ""The Ugly Bird""</em>",0.09,0.25,3.08,0.21,,Normal,
+5822,Dark Privilege,Dark Privilege,https://tcgplayer-cdn.tcgplayer.com/product/5822_200w.jpg,1,120,https://cpt.tcgcsv.com/sl3,2026-03-26T22:38:07.807,1,C,Enchant Creature,,,"Enchanted creature gets +1/+1.
+<br>
+Sacrifice a creature: Regenerate enchanted creature.","<em>""As you breathe your last, understand why I accept such forbidden gifts.""<br>—Purraj of Urborg</em>",0.08,0.29,2.62,0.23,,Normal,
+5823,Death Watch,Death Watch,https://tcgplayer-cdn.tcgplayer.com/product/5823_200w.jpg,1,120,https://cpt.tcgcsv.com/tl3,2024-01-23T15:40:17.987,1,C,Enchant Creature,,,"If enchanted creature is put into any graveyard, that creature’s controller loses an amount of life equal to its power and you gain an amount of life equal to its toughness.","<em>""Watch death wait | Wait, death, watch | Steal breath swiftly | but steal life slowly.""<br>—Suq'Ata dirge</em>",0.05,0.25,2.5,0.16,,Normal,
+5824,Desertion,Desertion,https://tcgplayer-cdn.tcgplayer.com/product/5824_200w.jpg,1,120,https://cpt.tcgcsv.com/vl3,2024-01-23T15:41:11.39,1,R,Interrupt,,,"Counter target spell. If that spell is an artifact or summon spell, put that card into play under your control as though it were just played.","<em>First the insult, then the injury.</em>",0.99,2.45,18.99,2.45,,Normal,
+5825,Desolation,Desolation,https://tcgplayer-cdn.tcgplayer.com/product/5825_200w.jpg,1,120,https://cpt.tcgcsv.com/wl3,2024-01-23T15:41:45.83,1,U,Enchantment,,,"At the end of each turn, each player who tapped a land for mana during that turn sacrifices a land. If a plains is sacrificed in this way, Desolation deals 2 damage to that plains’ controller.","<em>""Kill a creature, destroy the present. Kill the land, destroy the future.""<br>—Kaervek</em>",0.45,1.59,20.0,2.23,2.49,Normal,
+5826,Diamond Kaleidoscope,Diamond Kaleidoscope,https://tcgplayer-cdn.tcgplayer.com/product/5826_200w.jpg,1,120,https://cpt.tcgcsv.com/xl3,2024-01-23T15:42:25.82,1,R,Artifact,,,"3, T: Put a Prism token into play. Treat this token as a 0/1 artifact creature.
+<br>
+Sacrifice a Prism token: Add one mana of any color to your mana pool. Play this ability as a mana source.","<em>""A pretty toy. Now show me its tactical applications.""<br>—Telim'Tor</em>",0.4,0.96,99.99,0.87,,Normal,
+5827,Dormant Volcano,Dormant Volcano,https://tcgplayer-cdn.tcgplayer.com/product/5827_200w.jpg,1,120,https://cpt.tcgcsv.com/zl3,2026-03-26T22:38:37.873,1,U,Land,,,"Dormant Volcano comes into play tapped.
+<br>
+When Dormant Volcano comes into play, return an untapped mountain you control to owner’s hand or bury Dormant Volcano.
+<br>
+T: Add R and one colorless mana to your mana pool.",,0.27,0.68,9.99,0.66,,Normal,
+5828,Dragon Mask,Dragon Mask,https://tcgplayer-cdn.tcgplayer.com/product/5828_200w.jpg,1,120,https://cpt.tcgcsv.com/Bl3,2024-01-24T14:23:14.597,1,U,Artifact,,,"3, T: Target creature you control gets +2/+2 until end of turn. At end of turn, if that creature is in play, return it to owner’s hand.","<em>""With no further options, I was forced to don the mask.""<br>—Rashida Scalebane</em>",0.07,0.29,10.25,0.27,,Normal,
+5829,Dream Tides,Dream Tides,https://tcgplayer-cdn.tcgplayer.com/product/5829_200w.jpg,1,120,https://cpt.tcgcsv.com/Cl3,2024-01-24T14:23:35.967,1,U,Enchantment,,,"Creatures do not untap during their controllers’ untap phase.
+<br>
+Each nongreen creature’s controller may pay an additional 2 during his or her upkeep to untap that creature.",,0.28,0.5,9.99,0.39,,Normal,
+5830,Dwarven Vigilantes,Dwarven Vigilantes,https://tcgplayer-cdn.tcgplayer.com/product/5830_200w.jpg,1,120,https://cpt.tcgcsv.com/Dl3,2024-01-24T14:24:11.23,1,C,Summon Dwarves,2,2,"If Dwarven Vigilantes attacks and is not blocked, you may choose to have it deal no combat damage this turn. If you do, Dwarven Vigilantes deals an amount of damage equal to its power to target creature.",<em>Some dwarves can only be pushed so far.</em>,0.04,0.25,7.17,0.22,0.15,Normal,
+5831,Elephant Grass,Elephant Grass,https://tcgplayer-cdn.tcgplayer.com/product/5831_200w.jpg,1,120,https://cpt.tcgcsv.com/Fl3,2026-07-16T20:35:55.823,1,U,Enchantment,,,"Cumulative upkeep 1
+<br>
+Black creatures cannot attack you. Nonblack creatures cannot attack you unless their controller pays an additional 2 for each attacking creature.","<em>""How have I angered nature that she would imprison me in a labyrinth of grass?""<br>—Kasib ibn Naji, Letters</em>",1.48,3.25,999.99,3.33,2.49,Normal,
+5832,Elkin Lair,Elkin Lair,https://tcgplayer-cdn.tcgplayer.com/product/5832_200w.jpg,1,120,https://cpt.tcgcsv.com/Gl3,2026-06-17T22:41:28.897,1,R,Enchant World,,,"During each player’s upkeep, that player chooses a card at random from his or her hand and sets it aside face up. The player may play that card as though it were in his or her hand. If the player does not play the card by end of turn, bury that card.",,0.69,1.41,99.99,1.32,1.45,Normal,
+5833,Elven Cache,Elven Cache,https://tcgplayer-cdn.tcgplayer.com/product/5833_200w.jpg,1,120,https://cpt.tcgcsv.com/Hl3,2026-02-21T07:52:51.463,1,C,Sorcery,,,Return target card from your graveyard to your hand.,"<em>""The elves can hide better than most can look.""<br>—Mwani, Mtenda herder</em>",0.03,0.25,7.17,0.15,0.03,Normal,
+5834,Emerald Charm,Emerald Charm,https://tcgplayer-cdn.tcgplayer.com/product/5834_200w.jpg,1,120,https://cpt.tcgcsv.com/Jl3,2024-01-24T14:36:06.977,1,C,Instant,,,Choose one — Untap target permanent; or destroy target global enchantment; or target creature loses flying until end of turn.,,0.05,0.32,7.3,0.33,,Normal,106
+5835,Equipoise,Equipoise,https://tcgplayer-cdn.tcgplayer.com/product/5835_200w.jpg,1,120,https://cpt.tcgcsv.com/Kl3,2024-01-24T15:07:43.53,1,R,Enchantment,,,"During your upkeep, for each land target player controls in excess of the number of lands you control, target land he or she controls phases out. Repeat this process for artifacts and then for creatures.",,2.23,5.56,99.99,5.36,4.48,Normal,
+5836,Everglades,Everglades,https://tcgplayer-cdn.tcgplayer.com/product/5836_200w.jpg,1,120,https://cpt.tcgcsv.com/Ll3,2024-01-24T15:08:12.79,1,U,Land,,,"Everglades comes into play tapped.
+<br>
+When Everglades comes into play, return an untapped swamp you control to owner’s hand or bury Everglades.
+<br>
+T: Add B and one colorless mana to your mana pool.",,0.49,1.55,12.99,1.6,1.22,Normal,
+5837,Eye of Singularity,Eye of Singularity,https://tcgplayer-cdn.tcgplayer.com/product/5837_200w.jpg,1,120,https://cpt.tcgcsv.com/Ml3,2024-01-24T15:08:36.553,1,R,Enchant World,,,"When Eye of Singularity comes into play, bury all permanents with the same name except basic lands.
+<br>
+Whenever any permanent other than a basic land comes into play, bury any permanent already in play with the same name.",,0.69,2.5,250.0,2.54,1.55,Normal,
+5838,Fallen Askari,Fallen Askari,https://tcgplayer-cdn.tcgplayer.com/product/5838_200w.jpg,1,120,https://cpt.tcgcsv.com/Nl3,2024-01-24T15:16:42.16,1,C,Summon Knight,2,2,"Flanking <em>(Whenever a creature without flanking is assigned to block this creature, the blocking creature gets -1/-1 until end of turn.)</em>
+<br>
+Fallen Askari cannot block.","<em>In troubled times, there are few greater sorrows than a wayward savior.</em>",0.03,0.25,2.2,0.09,,Normal,
+5839,Femeref Enchantress,Femeref Enchantress,https://tcgplayer-cdn.tcgplayer.com/product/5839_200w.jpg,1,120,https://cpt.tcgcsv.com/Pl3,2025-12-02T18:13:07.99,1,R,Summon Enchantress,1,2,"Whenever an enchantment is put into any graveyard from play, draw a card.","<em>""Then she spread a fine dust over the land, like a butterfly shaking its wing.""<br>—""The Enchantress,"" Femeref tale</em>",5.86,9.71,96.95,9.12,7.84,Normal,
+5840,Feral Instinct,Feral Instinct,https://tcgplayer-cdn.tcgplayer.com/product/5840_200w.jpg,1,120,https://cpt.tcgcsv.com/Ql3,2024-01-24T15:18:31.003,1,C,Instant,,,"Target creature gets +1/+1 until end of turn.
+<br>
+Draw a card at the beginning of the next turn’s upkeep.","<em>""If a rhino's head is lower than its shoulders, trust me—it is</em> not <em>praying.""<br>—Mwani, Mtenda herder</em>",0.01,0.23,2.51,0.14,,Normal,
+5841,Fireblast,Fireblast,https://tcgplayer-cdn.tcgplayer.com/product/5841_200w.jpg,1,120,https://cpt.tcgcsv.com/Rl3,2025-05-15T20:48:58.52,1,C,Instant,,,"You may sacrifice two mountains instead of paying Fireblast’s casting cost.
+<br>
+Fireblast deals 4 damage to target creature or player.",<em>Embermages aren’t well known for their diplomatic skills.</em>,0.46,2.37,99.99,2.33,,Normal,
+5842,Firestorm Hellkite,Firestorm Hellkite,https://tcgplayer-cdn.tcgplayer.com/product/5842_200w.jpg,1,120,https://cpt.tcgcsv.com/Sl3,2026-03-16T13:37:04.897,1,R,Summon Dragon,6,6,"Flying, trample
+<br>
+Cumulative upkeep UR","<em>""If it can scar the sky with fire, do not share its destination.""<br>—Mwani, Mtenda herder</em>",0.43,0.86,99.99,0.8,0.63,Normal,
+5843,Flooded Shoreline,Flooded Shoreline,https://tcgplayer-cdn.tcgplayer.com/product/5843_200w.jpg,1,120,https://cpt.tcgcsv.com/Tl3,2021-12-22T19:07:28.58,1,R,Enchantment,,,"UU, Return two islands you control to owner’s hand: Return target creature to owner’s hand.",,0.57,2.57,250.0,2.88,1.13,Normal,
+5844,Forbidden Ritual,Forbidden Ritual,https://tcgplayer-cdn.tcgplayer.com/product/5844_200w.jpg,1,120,https://cpt.tcgcsv.com/Vl3,2024-01-24T15:30:08.483,1,R,Sorcery,,,"Sacrifice a card in play: Target opponent loses 2 life unless he or she sacrifices a permanent or chooses and discards a card.
+<br>
+You may repeat this process as many times as you choose.",,0.59,1.12,250.0,1.1,,Normal,
+5845,Foreshadow,Foreshadow,https://tcgplayer-cdn.tcgplayer.com/product/5845_200w.jpg,1,120,https://cpt.tcgcsv.com/Wl3,2024-01-24T15:32:16.64,1,U,Instant,,,"Name a card. Put the top card from target opponent’s library into his or her graveyard. If that card is the one named, draw a card.
+<br>
+Draw a card at the beginning of the next turn’s upkeep.",,0.09,0.28,9.99,0.25,,Normal,
+5846,Freewind Falcon,Freewind Falcon,https://tcgplayer-cdn.tcgplayer.com/product/5846_200w.jpg,1,120,https://cpt.tcgcsv.com/Xl3,2026-02-21T07:54:20.9,1,C,Summon Falcon,1,1,"Flying, protection from red","<em>""That does it! I'm going back to hunting chickens!""<br>—Rhirhok, goblin archer</em>",0.05,0.27,3.0,0.2,,Normal,
+5847,Funeral Charm,Funeral Charm,https://tcgplayer-cdn.tcgplayer.com/product/5847_200w.jpg,1,120,https://cpt.tcgcsv.com/Zl3,2025-05-15T20:48:58.58,1,C,Instant,,,"Choose one — Target player chooses and discards a card; or target creature gets +2/-1 until end of turn; or target creature gains swampwalk until end of turn. <em>(If defending player controls any swamps, that creature is unblockable.)</em>",,0.1,0.43,7.17,0.43,0.17,Normal,
+5848,Giant Caterpillar,Giant Caterpillar,https://tcgplayer-cdn.tcgplayer.com/product/5848_200w.jpg,1,120,https://cpt.tcgcsv.com/-l3,2026-02-21T07:55:25.3,1,C,Summon Caterpillar,3,3,"G, Sacrifice Giant Caterpillar: Put a Butterfly token into play at end of turn. Treat this token as a 1/1 green creature with flying.","<em>""I''ve seen hornworms big as a man's fist,' the traveler said, and nodded soberly when our jaws went slack at his ignorance.""<br>—Afari,</em> Tales",0.01,0.25,7.17,0.12,0.02,Normal,
+5849,Goblin Recruiter,Goblin Recruiter,https://tcgplayer-cdn.tcgplayer.com/product/5849_200w.jpg,1,120,https://cpt.tcgcsv.com/_l3,2026-03-26T15:50:17.563,1,U,Summon Goblin,1,1,"When Goblin Recruiter comes into play, search your library for any number of Goblin cards. Reveal those cards to all players. Shuffle your library, then put the cards on top of your library in any order.",<em>“Next!”</em>,4.94,7.22,149.99,6.51,6.5,Normal,
+5850,Goblin Swine-Rider,Goblin Swine Rider,https://tcgplayer-cdn.tcgplayer.com/product/5850_200w.jpg,1,120,https://cpt.tcgcsv.com/0m3,2026-02-21T07:56:05.91,1,C,Summon Goblin,1,1,"If Goblin Swine-Rider is blocked, it deals 2 damage to each attacking creature and 2 damage to each blocking creature.","<em>""May you get the mount you deserve.""<br>—Suq'Ata curse</em>",0.05,0.25,7.17,0.19,0.05,Normal,
+5851,Gossamer Chains,Gossamer Chains,https://tcgplayer-cdn.tcgplayer.com/product/5851_200w.jpg,1,120,https://cpt.tcgcsv.com/2m3,2024-01-24T15:55:36.023,1,C,Enchantment,,,Return Gossamer Chains to owner’s hand: Target unblocked creature deals no combat damage this turn.,"<em>""Harah swung his sword mightily, but still the air held him fast.""<br>—Azeworai, ""Kenechi's Dream""",0.07,0.25,1.99,0.22,,Normal,
+5852,Griffin Canyon,Griffin Canyon,https://tcgplayer-cdn.tcgplayer.com/product/5852_200w.jpg,1,120,https://cpt.tcgcsv.com/3m3,2024-01-24T15:59:53.133,1,R,Land,,,"T: Add one colorless mana to your mana pool.
+<br>
+T: Untap target Griffin. That Griffin gets +1/+1 until end of turn.","<em>""Where are falling feathers deadlier than falling rock?""</em><br>—The One Thousand Questions",3.32,5.17,499.99,5.17,4.0,Normal,
+5853,Guiding Spirit,Guiding Spirit,https://tcgplayer-cdn.tcgplayer.com/product/5853_200w.jpg,1,120,https://cpt.tcgcsv.com/5m3,2024-11-06T13:14:54.557,1,R,Summon Angel,1,2,"Flying
+<br>
+T: If the top card of target player’s graveyard is a creature card, put that card on the top of that player’s library.","<em>""Retainer of eternal Sun! Life flash again upon thy wings.""<br>—""Song to the Sun,"" Femeref song</em>",0.31,0.99,11.0,0.9,,Normal,
+5854,Hearth Charm,Hearth Charm,https://tcgplayer-cdn.tcgplayer.com/product/5854_200w.jpg,1,120,https://cpt.tcgcsv.com/6m3,2024-01-25T13:54:05.687,1,C,Instant,,,Choose one — Destroy target artifact creature; or all attacking creatures get +1/+0 until end of turn; or target creature with power 2 or less is unblockable this turn.,,0.05,0.25,2.0,0.14,,Normal,
+5855,Heat Wave,Heat Wave,https://tcgplayer-cdn.tcgplayer.com/product/5855_200w.jpg,1,120,https://cpt.tcgcsv.com/7m3,2024-01-25T13:54:29.833,1,U,Enchantment,,,"Cumulative upkeep R
+<br>
+Blue creatures cannot block creatures you control. Nonblue creatures cannot block creatures you control unless their controller pays an additional 1 life for each blocking creature.",,0.08,0.3,3.0,0.25,,Normal,
+5856,Helm of Awakening,Helm of Awakening,https://tcgplayer-cdn.tcgplayer.com/product/5856_200w.jpg,1,120,https://cpt.tcgcsv.com/8m3,2024-03-20T13:57:41.387,1,U,Artifact,,,All spells cost one generic mana less to play.,"<em>“This little prize will cover your head, your spells, your bets, and your behind!”<br>—Pashad ibn Asim, Suq’Ata trader</em>",1.2,3.25,29.98,3.22,2.84,Normal,
+5857,Honorable Passage,Honorable Passage,https://tcgplayer-cdn.tcgplayer.com/product/5857_200w.jpg,1,120,https://cpt.tcgcsv.com/9m3,2024-01-25T13:58:25.22,1,U,Instant,,,"Prevent all damage to you or target creature from any one source. If that source is red, Honorable Passage deals to the source’s controller an amount of damage equal to the amount of damage prevented.",,0.1,0.3,7.3,0.21,,Normal,
+5858,Hope Charm,Hope Charm,https://tcgplayer-cdn.tcgplayer.com/product/5858_200w.jpg,1,120,https://cpt.tcgcsv.com/bm3,2024-01-25T13:58:50.38,1,C,Instant,,,Choose one — Target creature gains first strike until end of turn; or target player gains 2 life; or destroy target local enchantment.,,0.03,0.25,7.3,0.2,0.04,Normal,
+5859,Hulking Cyclops,Hulking Cyclops,https://tcgplayer-cdn.tcgplayer.com/product/5859_200w.jpg,1,120,https://cpt.tcgcsv.com/cm3,2024-01-25T14:00:11.863,1,U,Summon Cyclops,5,5,Hulking Cyclops cannot block.,"<em>""Some say a great cyclops turns the world in its hands, looking down upon it with its one bright eye.""<br>—Afari,</em> Tales",0.05,0.27,7.17,0.26,0.22,Normal,
+5860,Impulse,Impulse,https://tcgplayer-cdn.tcgplayer.com/product/5860_200w.jpg,1,120,https://cpt.tcgcsv.com/dm3,2025-12-09T16:17:18.13,1,C,Instant,,,Look at the top four cards of your library. Put one of them into your hand and the rest on the bottom of your library. Shuffle your library afterwards.,<em>“Controlling time ensures you need never look impulsive again.”<br>—Teferi</em>,0.63,1.33,14.0,1.3,1.26,Normal,
+5861,Infantry Veteran,Infantry Veteran,https://tcgplayer-cdn.tcgplayer.com/product/5861_200w.jpg,1,120,https://cpt.tcgcsv.com/fm3,2024-01-25T14:01:28.257,1,C,Summon Soldier,1,1,T: Target attacking creature gets +1/+1 until end of turn.,"<em>""The true dishonor for a soldier is surviving the war.""<br>—Telim'Tor</em>",0.01,0.25,2.62,0.09,0.02,Normal,
+5862,Infernal Harvest,Infernal Harvest,https://tcgplayer-cdn.tcgplayer.com/product/5862_200w.jpg,1,120,https://cpt.tcgcsv.com/gm3,2025-05-15T20:48:58.707,1,C,Sorcery,,,"Return X swamps you control to owner’s hand: Infernal Harvest deals X damage, divided any way you choose, among any number of target creatures.","<em>""I offered you eternal life; I just didn't say</em> where.<em>""<br>—Shauku, Endbringer</em>",0.02,0.25,6.99,0.16,,Normal,
+5863,Inspiration,Inspiration,https://tcgplayer-cdn.tcgplayer.com/product/5863_200w.jpg,1,120,https://cpt.tcgcsv.com/hm3,2024-01-25T14:07:19.897,1,C,Instant,,,Target player draws two cards.,"<em>""Madness and genius are separated only by degrees of success.""<br>—Sidar Jabari</em>",0.01,0.25,7.17,0.16,0.02,Normal,
+5864,Iron-Heart Chimera,Iron Heart Chimera,https://tcgplayer-cdn.tcgplayer.com/product/5864_200w.jpg,1,120,https://cpt.tcgcsv.com/jm3,2024-01-25T14:11:43.373,1,U,Artifact Creature,2,2,"Attacking does not cause Iron-Heart Chimera to tap.
+<br>
+Iron-Heart Chimera counts as a Chimera.
+<br>
+Sacrifice Iron-Heart Chimera: Put a +2/+2 counter on target Chimera and attacking any turn does not cause that Chimera to tap.",,0.05,0.25,2.09,0.15,,Normal,
+5865,Jamuraan Lion,Jamuraan Lion,https://tcgplayer-cdn.tcgplayer.com/product/5865_200w.jpg,1,120,https://cpt.tcgcsv.com/km3,2025-05-15T20:48:58.77,1,C,Summon Lion,3,1,"W, T: Target creature cannot block this turn.","<em>The lion blinked<br>—Femeref expression meaning<br>""situation avoided""</em>",0.02,0.25,1.79,0.19,,Normal,
+5866,Juju Bubble,Juju Bubble,https://tcgplayer-cdn.tcgplayer.com/product/5866_200w.jpg,1,120,https://cpt.tcgcsv.com/lm3,2024-01-25T14:20:20.407,1,U,Artifact,,,"Cumulative upkeep 1
+<br>
+If you play a card, bury Juju Bubble.
+<br>
+2: Gain 1 life.","<em>""If my heart had a lid, I would lift it and show you my joy.""<br>—From Suq'Ata wedding ceremony</em>",0.1,0.29,15.0,0.19,,Normal,
+5867,Jungle Basin,Jungle Basin,https://tcgplayer-cdn.tcgplayer.com/product/5867_200w.jpg,1,120,https://cpt.tcgcsv.com/mm3,2024-01-25T14:21:41.113,1,U,Land,,,"Jungle Basin comes into play tapped.
+<br>
+When Jungle Basin comes into play, return an untapped forest you control to owner’s hand or bury Jungle Basin.
+<br>
+T: Add G and one colorless mana to your mana pool.",,0.4,0.56,14.99,0.54,0.52,Normal,
+5868,Kaervek's Spite,Kaerveks Spite,https://tcgplayer-cdn.tcgplayer.com/product/5868_200w.jpg,1,120,https://cpt.tcgcsv.com/nm3,2024-01-25T14:23:59.177,1,R,Instant,,,"Sacrifice all permanents, Discard your hand: Target player loses 5 life.",<em>“The end justifies the means. What do I care if I rule over the dead rather than over the living? The dead ask fewer questions.”<br>—Kaervek</em>,1.16,2.5,149.99,2.55,1.5,Normal,
+5869,Karoo,Karoo,https://tcgplayer-cdn.tcgplayer.com/product/5869_200w.jpg,1,120,https://cpt.tcgcsv.com/pm3,2025-11-18T05:26:56.027,1,U,Land,,,"Karoo comes into play tapped.
+<br>
+When Karoo comes into play, return an untapped plains you control to owner’s hand or bury Karoo.
+<br>
+T: Add W and one colorless mana to your mana pool.",,0.65,1.5,16.99,1.92,1.08,Normal,
+5870,Katabatic Winds,Katabatic Winds,https://tcgplayer-cdn.tcgplayer.com/product/5870_200w.jpg,1,120,https://cpt.tcgcsv.com/qm3,2024-01-25T14:31:02.827,1,R,Enchantment,,,"Phasing
+<br>
+Creatures with flying cannot attack, block, or use any ability that includes T in the activation cost.","<em>Wind will win, whatever we wish.</em>",0.56,1.08,50.93,1.01,1.27,Normal,
+5871,Keeper of Kookus,Keeper of Kookus,https://tcgplayer-cdn.tcgplayer.com/product/5871_200w.jpg,1,120,https://cpt.tcgcsv.com/rm3,2025-05-15T20:48:58.837,1,C,Summon Goblin,1,1,R: Protection from red until end of turn.,<em>Wanted: Thick-skinned goblin for guarding mean ol' Kookus. Must like fires. Must heal quickly.</em>,0.04,0.25,7.3,0.17,,Normal,
+5872,King Cheetah,King Cheetah,https://tcgplayer-cdn.tcgplayer.com/product/5872_200w.jpg,1,120,https://cpt.tcgcsv.com/sm3,2026-02-17T21:28:09.18,1,C,Summon Cheetah,3,2,You may choose to play King Cheetah whenever you could play an instant.,"<em>If you find yourself and a friend being chased by a King Cheetah, you have but one change: Trip your friend.<br>—Suq'Ata wisdom</em>",0.02,0.25,7.3,0.18,0.02,Normal,
+5873,Knight of the Mists,Knight of the Mists,https://tcgplayer-cdn.tcgplayer.com/product/5873_200w.jpg,1,120,https://cpt.tcgcsv.com/tm3,2024-01-25T14:41:27.097,1,C,Summon Knight,2,2,"Flanking <em>(Whenever a creature without flanking is assigned to block this creature, the blocking creature gets -1/-1 until end of turn.)</em>
+<br>
+When Knight of the Mists comes into play, pay U or bury target Knight.","<em>Fear the mists, for they are armed.</em>",0.03,0.25,7.17,0.09,0.03,Normal,
+5874,Knight of Valor,Knight of Valor,https://tcgplayer-cdn.tcgplayer.com/product/5874_200w.jpg,1,120,https://cpt.tcgcsv.com/vm3,2024-01-25T14:45:04.287,1,C,Summon Knight,2,2,"Flanking <em>(Whenever a creature without flanking is assigned to block this creature, the blocking creature gets -1/-1 until end of turn.)</em>
+<br>
+1W: Each creature without flanking blocking Knight of Valor gets -1/-1 until end of turn. Use this ability only once each turn.",,0.01,0.25,7.17,0.19,0.02,Normal,
+5875,Kookus,Kookus,https://tcgplayer-cdn.tcgplayer.com/product/5875_200w.jpg,1,120,https://cpt.tcgcsv.com/wm3,2024-01-25T14:45:50.71,1,R,Summon Djinn,3,5,"Trample
+<br>
+During your upkeep, if you do not control at least one Keeper of Kookus, Kookus deals 3 damage to you and attacks this turn if able.
+<br>
+R: +1/+0 until end of turn.",,0.27,0.7,149.99,0.59,0.49,Normal,
+5876,Kyscu Drake,Kyscu Drake,https://tcgplayer-cdn.tcgplayer.com/product/5876_200w.jpg,1,120,https://cpt.tcgcsv.com/xm3,2024-01-25T14:46:51.05,1,U,Summon Drake,2,2,"Flying
+<br>
+G: +0/+1 until end of turn. You cannot spend more than G in this way each turn.
+<br>
+Sacrifice Kyscu Drake and Spitting Drake: Search your library for Viashivan Dragon and put it into play. Shuffle your library afterwards.",,0.05,0.25,1.99,0.2,,Normal,
+5877,Lead-Belly Chimera,Lead Belly Chimera,https://tcgplayer-cdn.tcgplayer.com/product/5877_200w.jpg,1,120,https://cpt.tcgcsv.com/zm3,2024-01-25T14:47:22.217,1,U,Artifact Creature,2,2,"Trample
+<br>
+Lead-Belly Chimera counts as a Chimera.
+<br>
+Sacrifice Lead-Belly Chimera: Put a +2/+2 counter on target Chimera and that Chimera gains trample permanently.",,0.01,0.25,20.0,0.19,,Normal,
+5878,Lichenthrope,Lichenthrope,https://tcgplayer-cdn.tcgplayer.com/product/5878_200w.jpg,1,120,https://cpt.tcgcsv.com/Bm3,2025-05-15T20:48:58.9,1,R,Summon Lichenthrope,5,5,"For each 1 damage dealt to Lichenthrope, put a -1/-1 counter on it instead.
+<br>
+During your upkeep, remove one of these -1/-1 counters from Lichenthrope.",,0.25,0.62,149.99,0.6,0.25,Normal,
+5879,Lightning Cloud,Lightning Cloud,https://tcgplayer-cdn.tcgplayer.com/product/5879_200w.jpg,1,120,https://cpt.tcgcsv.com/Cm3,2024-01-25T14:50:34.677,1,R,Enchantment,,,R: Lightning Cloud deals 1 damage to target creature or player. Use this ability only when a red spell is successfully cast and only once for each such spell.,<em>The mightiest clouds sit upon spires of fire.<br>—Femeref adage</em>,0.32,0.73,149.99,0.66,0.46,Normal,
+5880,Longbow Archer,Longbow Archer,https://tcgplayer-cdn.tcgplayer.com/product/5880_200w.jpg,1,120,https://cpt.tcgcsv.com/Dm3,2024-01-25T14:51:07.687,1,U,Summon Archer,2,2,"First strike
+<br>
+Longbow Archer can block creatures with flying.","<em>""If it bears wings, I will pin it to the skies over Tefemburu.""<br>—Ruya, Zhalfirin archer</em>",0.1,0.35,5.0,0.3,,Normal,
+5881,Magma Mine,Magma Mine,https://tcgplayer-cdn.tcgplayer.com/product/5881_200w.jpg,1,120,https://cpt.tcgcsv.com/Fm3,2025-05-15T20:48:58.963,1,U,Artifact,,,"4: Put a pressure counter on Magma Mine.
+<br>
+T, Sacrifice Magma Mine: For each pressure counter on it, Magma Mine deals 1 damage to target creature or player.",<em>BOOM!</em>,0.08,0.31,5.0,0.21,,Normal,
+5882,Man-o'-War,Man o War,https://tcgplayer-cdn.tcgplayer.com/product/5882_200w.jpg,1,120,https://cpt.tcgcsv.com/Gm3,2024-11-21T03:06:28.043,1,C,Summon Jellyfish,2,2,"When Man-o’-War comes into play, return target creature to owner’s hand.","<em>""Beauty to the eye does not always translate to the touch.""<br>—Naimah, Femeref philosopher</em>",0.09,0.28,7.3,0.27,,Normal,
+5883,Matopi Golem,Matopi Golem,https://tcgplayer-cdn.tcgplayer.com/product/5883_200w.jpg,1,120,https://cpt.tcgcsv.com/Hm3,2024-01-25T14:57:42.977,1,U,Artifact Creature,3,3,1: Regenerate and put a -1/-1 counter on Matopi Golem.,<em>Some potmakers claim to use the mud of such creatures to make their finest bowls—and that the bowls scream when fired.</em>,0.05,0.25,7.17,0.16,0.07,Normal,
+5884,Miraculous Recovery,Miraculous Recovery,https://tcgplayer-cdn.tcgplayer.com/product/5884_200w.jpg,1,120,https://cpt.tcgcsv.com/Jm3,2025-05-15T20:48:59.04,1,U,Instant,,,Put target creature card from your graveyard into play and put a +1/+1 counter on that creature. Treat the creature as though it were just played.,"<em>""You stop breathing for just a few minutes and everyone jumps to conclusions.""<br>—Zarkuu, necrosavant</em>",0.09,0.3,5.0,0.25,,Normal,
+5885,Mob Mentality,Mob Mentality,https://tcgplayer-cdn.tcgplayer.com/product/5885_200w.jpg,1,120,https://cpt.tcgcsv.com/Km3,2026-03-23T18:17:45.547,1,U,Enchant Creature,,,"Enchanted creature gains trample.
+<br>
+If all non-Wall creatures you control attack, enchanted creature gets +*/+0 until end of turn, where * is equal to the number of attacking creatures.","<em>""Why is loud stupidity so infectious?""<br>—Rana, Suq'Ata market fool</em>",0.13,0.31,7.3,0.31,0.13,Normal,
+5886,Mortal Wound,Mortal Wound,https://tcgplayer-cdn.tcgplayer.com/product/5886_200w.jpg,1,120,https://cpt.tcgcsv.com/Lm3,2024-01-25T15:03:57.763,1,C,Enchant Creature,,,"If damage is dealt to enchanted creature, destroy it.","<em>""Their tears spill over Jamuraa. Mixed with blood, they wash everything red.""<br>—""Love Song of Night and Day""</em>",0.02,0.25,1.79,0.1,,Normal,
+5887,Mundungu,Mundungu,https://tcgplayer-cdn.tcgplayer.com/product/5887_200w.jpg,1,120,https://cpt.tcgcsv.com/Mm3,2025-05-15T20:48:59.11,1,U,Summon Wizard,1,1,T: Counter target spell unless that spell’s caster pays an additional 1 and 1 life. Play this ability as an interrupt.,"<em>""Our buried kings silently await the revolt of dead peasants.""<br>—Tuwile, mundungu of Aku</em>",0.2,0.38,9.99,0.32,0.2,Normal,
+5888,Mystic Veil,Mystic Veil,https://tcgplayer-cdn.tcgplayer.com/product/5888_200w.jpg,1,120,https://cpt.tcgcsv.com/Nm3,2024-01-25T15:06:08.21,1,C,Enchant Creature,,,"You may choose to play Mystic Veil as an instant; if you do, bury it at end of turn.
+<br>
+Enchanted creature cannot be the target of spells or effects.","<em>""Magic is my thread, my will the needle. I weave over you as if you never were.""<br>—Poetics of Hanan</em>",0.04,0.25,2.66,0.12,,Normal,
+5889,Natural Order,Natural Order,https://tcgplayer-cdn.tcgplayer.com/product/5889_200w.jpg,1,120,https://cpt.tcgcsv.com/Pm3,2024-01-25T15:06:59.94,1,R,Sorcery,,,Sacrifice a green creature: Search your library for a green creature card and put it into play as though it were just played. Shuffle your library afterwards.,<em>. . . but the price of Mangara's freedom was Asmira's life.</em>,30.37,38.93,174.77,38.93,33.6,Normal,
+5890,Necromancy,Necromancy,https://tcgplayer-cdn.tcgplayer.com/product/5890_200w.jpg,1,120,https://cpt.tcgcsv.com/Qm3,2026-03-17T05:16:09.527,1,U,Enchantment,,,"You may choose to play Necromancy as an instant; if you do, bury it at end of turn.
+<br>
+When you play Necromancy, choose target creature card in any graveyard. When Necromancy comes into play, put that creature into play as though it were just played and Necromancy becomes a creature enchantment that targets the creature. If Necromancy leaves play, bury the creature.",,15.0,20.31,269.89,20.07,21.99,Normal,
+5891,Necrosavant,Necrosavant,https://tcgplayer-cdn.tcgplayer.com/product/5891_200w.jpg,1,120,https://cpt.tcgcsv.com/Rm3,2026-03-04T23:01:29.023,1,R,Summon Necrosavant,5,5,"3BB, Sacrifice a creature: Put Necrosavant into play. Use this ability only during your upkeep and only if Necrosavant is in your graveyard.","<em>""Ah, I remember my first death.""<br>—Zarkuu, necrosavant</em>",0.05,0.43,10.5,0.38,,Normal,
+5892,Nekrataal,Nekrataal,https://tcgplayer-cdn.tcgplayer.com/product/5892_200w.jpg,1,120,https://cpt.tcgcsv.com/Sm3,2025-05-15T20:48:59.187,1,U,Summon Nekrataal,2,1,"First strike
+<br>
+When Nekrataal comes into play, bury target nonartifact, nonblack creature.","<em>""I have seen the horrors Kaervek has freed. My betrayal is certain—but of Kaervek or of Jamuraa, I cannot say.""<br>—Jolrael</em>",0.13,0.42,14.63,0.43,0.44,Normal,
+5893,Ogre Enforcer,Ogre Enforcer,https://tcgplayer-cdn.tcgplayer.com/product/5893_200w.jpg,1,120,https://cpt.tcgcsv.com/Tm3,2026-03-16T13:37:27.563,1,R,Summon Ogre,4,4,Ogre Enforcer cannot be destroyed by lethal damage unless a single source deals enough damage to destroy it.,"<em>""Ate up all of his siblings in the first week. A good beginning for one destined to command.""<br>—Suka, ogre matron</em>",0.19,0.49,149.99,0.38,0.33,Normal,
+5894,Ovinomancer,Ovinomancer,https://tcgplayer-cdn.tcgplayer.com/product/5894_200w.jpg,1,120,https://cpt.tcgcsv.com/Vm3,2024-02-27T18:04:46.76,1,U,Summon Sorcerer,0,1,"When Ovinomancer comes into play, return three basic lands you control to owner’s hand or bury Ovinomancer.
+<br>
+T, Return Ovinomancer to owner’s hand: Bury target creature and put a Sheep token into play under the control of the creature’s controller. Treat this token as a 0/1 green creature.",,0.07,0.3,14.99,0.28,0.07,Normal,
+5895,Panther Warriors,Panther Warriors,https://tcgplayer-cdn.tcgplayer.com/product/5895_200w.jpg,1,120,https://cpt.tcgcsv.com/Wm3,2024-01-25T15:14:10.223,1,C,Summon Cat Warriors,6,3,,"<em>""When you run you're graceful and swift, sleek as a powerful panther.""<br>—""Love Song of Night and Day""</em>",0.01,0.25,2.62,0.13,,Normal,
+5896,Parapet,Parapet,https://tcgplayer-cdn.tcgplayer.com/product/5896_200w.jpg,1,120,https://cpt.tcgcsv.com/Xm3,2024-01-25T15:18:47.15,1,C,Enchantment,,,"You may choose to play Parapet as an instant; if you do, bury it at end of turn.
+<br>
+All creatures you control get +0/+1.",<em>There is no wall that can't be improved by making it taller.</em>,0.04,0.25,2.51,0.18,0.04,Normal,
+5897,Peace Talks,Peace Talks,https://tcgplayer-cdn.tcgplayer.com/product/5897_200w.jpg,1,120,https://cpt.tcgcsv.com/Zm3,2024-01-25T15:19:21.953,1,U,Sorcery,,,"During this turn and the next one, players cannot declare an attack and cannot play spells or abilities that target any permanent or player.","<em>""By the tongues of a thousand serpents, this time I do not lie.""<br>—Ahmahz il Kin, Suq'Ata diplomat</em>",0.1,0.3,14.99,0.23,,Normal,
+5898,Phyrexian Marauder,Phyrexian Marauder,https://tcgplayer-cdn.tcgplayer.com/product/5898_200w.jpg,1,120,https://cpt.tcgcsv.com/-m3,2024-01-25T15:20:18.31,1,R,Artifact Creature,0,0,"Phryexian Marauder comes into play with X +1/+1 counters on it.
+<br>
+Phyrexian Marauder cannot block.
+<br>
+Phyrexian Marauder cannot attack unless you pay 1 for each +1/+1 counter on it.",,1.0,3.31,149.99,3.53,1.68,Normal,
+5899,Phyrexian Walker,Phyrexian Walker,https://tcgplayer-cdn.tcgplayer.com/product/5899_200w.jpg,1,120,https://cpt.tcgcsv.com/_m3,2026-10-21T13:25:50.513,1,C,Artifact Creature,0,3,,"<em>""I have heard terrible tales of black rains, ashen fields, and metal that screams. I have consoled myself that the tales were a myth of some fevered mind. But today I saw a walker—and now I fear the truth.""<br>—Kasib Ibn Naji, Letters</em>",1.0,2.11,22.0,1.94,2.99,Normal,
+5900,Pillar Tombs of Aku,Pillar Tombs of Aku,https://tcgplayer-cdn.tcgplayer.com/product/5900_200w.jpg,1,120,https://cpt.tcgcsv.com/0n3,2024-01-25T15:21:36.963,1,R,Enchant World,,,"During each player’s upkeep, that player sacrifices a creature, or that player loses 5 life and you bury Pillar Tombs of Aku.","<em>""Aku, City of Hidden Graves | Aku, City of Lost Kings | Aku, welcome me.""<br>—Pillar tomb inscription</em>",0.47,0.99,49.98,0.93,0.67,Normal,
+5901,Prosperity,Prosperity,https://tcgplayer-cdn.tcgplayer.com/product/5901_200w.jpg,1,120,https://cpt.tcgcsv.com/2n3,2024-01-25T15:22:55.803,1,U,Sorcery,,,Each player draws X cards.,"<em>""Wealth is a good thing, compared to poverty—your food is better, your robes are softer, and your companions have bathed more recently.""<br>—Kipkemboi, Kukemssa pirate</em>",0.99,1.89,39.99,1.6,1.35,Normal,
+5902,Pygmy Hippo,Pygmy Hippo,https://tcgplayer-cdn.tcgplayer.com/product/5902_200w.jpg,1,120,https://cpt.tcgcsv.com/3n3,2024-01-25T15:23:30.56,1,R,Summon Hippopotamus,2,2,"If Pygmy Hippo attacks and is not blocked, you may choose to have it deal no combat damage this turn. If you do, defending player draws all mana from his or her lands and then his or her mana pool is emptied. After combat, add an equal amount of colorless mana to your mana pool.",,1.0,2.17,149.99,2.09,2.09,Normal,
+5903,Python,Python,https://tcgplayer-cdn.tcgplayer.com/product/5903_200w.jpg,1,120,https://cpt.tcgcsv.com/5n3,2024-02-27T18:09:09.02,1,C,Summon Python,3,2,,"<em>""How can you claim the gods are merciless when they robbed the snake of its limbs to give the other creatures a sporting chance?""<br>—Hakim, Loreweaver</em>",0.02,0.25,7.17,0.19,0.04,Normal,
+5904,Quicksand,Quicksand,https://tcgplayer-cdn.tcgplayer.com/product/5904_200w.jpg,1,120,https://cpt.tcgcsv.com/6n3,2024-01-25T15:27:32.697,1,U,Land,,,"T: Add one colorless mana to your mana pool.
+<br>
+T, Sacrifice Quicksand: Target attacking creature without flying gets -1/-2 until end of turn.",,0.09,0.45,14.99,0.46,,Normal,
+5905,Quirion Druid,Quirion Druid,https://tcgplayer-cdn.tcgplayer.com/product/5905_200w.jpg,1,120,https://cpt.tcgcsv.com/7n3,2024-01-25T15:28:12.573,1,R,Summon Druid,1,2,"G, T: Target land becomes a 2/2 green creature permanently. That land still counts as a land.","<em>""The land has been gracious enough to let you tread upon her for years. That privilege is about to end.""<br>—Liefellen, Quirion exarch</em>",0.52,1.29,149.99,1.27,0.7,Normal,
+5906,Quirion Ranger,Quirion Ranger,https://tcgplayer-cdn.tcgplayer.com/product/5906_200w.jpg,1,120,https://cpt.tcgcsv.com/8n3,2024-02-03T19:30:13.567,1,C,Summon Elf,1,1,Return a forest you control to owner’s hand: Untap target creature. Use this ability only once each turn.,"<em>""Respect the earth, for it will one day be your shield and another day your blanket.""<br>—Liefellen, Quirion exarch</em>",0.74,2.1,15.99,1.98,,Normal,
+5907,Raging Gorilla,Raging Gorilla,https://tcgplayer-cdn.tcgplayer.com/product/5907_200w.jpg,1,120,https://cpt.tcgcsv.com/9n3,2024-02-27T18:09:39.007,1,C,Summon Gorilla,2,3,"If Raging Gorilla blocks or is blocked, it gets +2/-2 until end of turn.","<em>""Every temper tantrum makes another angry gorilla.""<br>—Femeref children's myth</em>",0.05,0.25,3.09,0.2,,Normal,
+5908,Rainbow Efreet,Rainbow Efreet,https://tcgplayer-cdn.tcgplayer.com/product/5908_200w.jpg,1,120,https://cpt.tcgcsv.com/bn3,2024-01-25T15:30:24.987,1,R,Summon Efreet,3,1,"Flying
+<br>
+UU: Phase out","<em>""A beauty made more so by its fleeting visitations.""<br>—Teferi</em>",0.39,1.0,149.99,1.04,,Normal,
+5909,Relentless Assault,Relentless Assault,https://tcgplayer-cdn.tcgplayer.com/product/5909_200w.jpg,1,120,https://cpt.tcgcsv.com/cn3,2024-01-25T15:31:21.807,1,R,Sorcery,,,"Untap all creatures that attacked this turn. You may declare an additional attack during your main phase this turn,","<em>""Flog and Squee | Up the tree | See the army | Flee, flee, flee.""<br>—Goblin nursery rhyme/war cry</em>",2.47,4.58,18.99,4.64,,Normal,
+5910,Relic Ward,Relic Ward,https://tcgplayer-cdn.tcgplayer.com/product/5910_200w.jpg,1,120,https://cpt.tcgcsv.com/dn3,2024-01-25T15:32:21.313,1,U,Enchant Artifact,,,"You may choose to play Relic Ward as an instant; if you do, bury it at end of turn.
+<br>
+Enchanted artifact cannot be the target of spells or effects.",<em>Asmira's prayers alone should have freed Mangara from the amber prison . . .</em>,0.05,0.29,5.0,0.13,,Normal,
+5911,Remedy,Remedy,https://tcgplayer-cdn.tcgplayer.com/product/5911_200w.jpg,1,120,https://cpt.tcgcsv.com/fn3,2026-03-16T15:12:27.69,1,C,Instant,,,Prevent up to 5 damage total to any number of creatures and/or players.,"<em>""These things will protect you while I'm gone, remind you of my love for you.""<br>—""Love Song of Night and Day""</em>",0.03,0.25,7.17,0.17,0.03,Normal,
+5912,Resistance Fighter,Resistance Fighter,https://tcgplayer-cdn.tcgplayer.com/product/5912_200w.jpg,1,120,https://cpt.tcgcsv.com/gn3,2024-01-25T15:33:34.543,1,C,Summon Soldier,1,1,Sacrifice Resistance Fighter: Target creature deals no combat damage this turn.,"<em>""My soldiers fought without hesitation, died without doubt.""<br>—Sidar Jabari</em>",0.03,0.25,1.99,0.12,,Normal,
+5913,Retribution of the Meek,Retribution of the Meek,https://tcgplayer-cdn.tcgplayer.com/product/5913_200w.jpg,1,120,https://cpt.tcgcsv.com/hn3,2026-06-04T18:24:07.64,1,R,Sorcery,,,Bury all creatures with power 4 or greater.,"<em>“Tread upon the meek, and they shall wound your feet and make you crawl.”<br>—Asmira, Holy Avenger</em>",6.0,8.0,550.0,7.44,7.73,Normal,
+5914,Righteous Aura,Righteous Aura,https://tcgplayer-cdn.tcgplayer.com/product/5914_200w.jpg,1,120,https://cpt.tcgcsv.com/jn3,2024-01-25T15:35:45.567,1,C,Enchantment,,,"W, Pay 2 life: Prevent all damage to you from any one source.","<em>“Good is not a ‘thing.’ You can neither touch nor own it. No, Good is a vision we all share and strive to make real.”<br>—Asmira, Holy Avenger</em>",0.12,0.34,2.1,0.33,0.17,Normal,
+5915,Righteous War,Righteous War,https://tcgplayer-cdn.tcgplayer.com/product/5915_200w.jpg,1,120,https://cpt.tcgcsv.com/kn3,2024-01-25T15:36:18.43,1,R,Enchantment,,,"All white creatures you control gain protection from black.
+<br>
+All black creatures you control gain protection from white.","<em>“This is a war without neutrality.”<br>—Asmira, Holy Avenger</em>",1.0,2.99,250.0,3.16,1.29,Normal,
+5916,River Boa,River Boa,https://tcgplayer-cdn.tcgplayer.com/product/5916_200w.jpg,1,120,https://cpt.tcgcsv.com/ln3,2026-03-16T15:12:11.427,1,C,Summon Snake,2,1,"Islandwalk <em>(If defending player controls an island, this creature is unblockable.)</em>
+<br>
+G: Regenerate","<em>""But no one heard the snake's gentle hiss for peace over the elephant's trumpeting of war.""<br>—Afari,</em> Tales",0.1,0.36,25.0,0.37,0.1,Normal,
+5917,Rock Slide,Rock Slide,https://tcgplayer-cdn.tcgplayer.com/product/5917_200w.jpg,1,120,https://cpt.tcgcsv.com/mn3,2026-03-16T15:13:01.853,1,C,Instant,,,"Rock Slide deals X damage, divided any way you choose, among any number of target attacking or blocking creatures without flying.","<em>""Good ol' rock. Nothing beats rock.""<br>—Rhirhok, goblin archer</em>",0.02,0.25,7.17,0.11,0.02,Normal,
+5918,Rowen,Rowen,https://tcgplayer-cdn.tcgplayer.com/product/5918_200w.jpg,1,120,https://cpt.tcgcsv.com/nn3,2024-01-25T15:38:18.083,1,R,Enchantment,,,"During your draw phase, reveal the first card you draw to all players. If that card is a basic land, draw a card.","<em>""I've dreamt of a second harvest but fear I will not see it.""<br>—Asmira, Holy Avenger</em>",0.06,0.59,21.0,0.65,,Normal,
+5919,Sands of Time,Sands of Time,https://tcgplayer-cdn.tcgplayer.com/product/5919_200w.jpg,1,120,https://cpt.tcgcsv.com/pn3,2026-01-02T21:34:56.657,1,R,Artifact,,,"Each player skips his or her untap phase.
+<br>
+At the beginning of each player’s turn, untap each tapped artifact, creature, and land he or she controls and tap each untapped artifact, creature, and land he or she controls.","<em>""But once, with a magician's help, Time was stopped and Day stood still.""<br>—""Love Song of Night and Day""</em>",2.82,4.37,250.0,4.31,4.63,Normal,
+5920,Scalebane's Elite,Scalebanes Elite,https://tcgplayer-cdn.tcgplayer.com/product/5920_200w.jpg,1,120,https://cpt.tcgcsv.com/qn3,2024-01-25T15:39:32.03,1,U,Summon Soldiers,4,4,Protection from black,"<em>""With Rashida's blades, my guiding vision and the luck of the blessed, today we will free Mangara!""<br>—Asmira, Holy Avenger</em>",0.03,0.25,7.17,0.15,0.05,Normal,
+5921,Shimmering Efreet,Shimmering Efreet,https://tcgplayer-cdn.tcgplayer.com/product/5921_200w.jpg,1,120,https://cpt.tcgcsv.com/rn3,2024-01-25T15:40:03.78,1,U,Summon Efreet,2,2,"Flying, phasing
+<br>
+When Shimmering Efreet phases in, target creature phases out.","<em>Life or death: which is the illusion?""<br>—Naimah, Femeref philosopher</em>",0.05,0.25,9.99,0.19,0.05,Normal,
+5922,Shrieking Drake,Shrieking Drake,https://tcgplayer-cdn.tcgplayer.com/product/5922_200w.jpg,1,120,https://cpt.tcgcsv.com/sn3,2025-05-15T20:48:59.327,1,C,Summon Drake,1,1,"Flying
+<br>
+When Shrieking Drake comes into play, return a creature you control to owner’s hand.","<em>""Kaervek believes the drakes' cries herald his victory; in truth, they mourn aloud for his impending demise.""<br>—Teferi</em>",0.08,0.36,99.99,0.27,0.09,Normal,
+5923,Simoon,Simoon,https://tcgplayer-cdn.tcgplayer.com/product/5923_200w.jpg,1,120,https://cpt.tcgcsv.com/tn3,2026-03-09T22:29:43.857,1,U,Instant,,,Simoon deals 1 damage to each creature target opponent controls.,"<em>""The black-and-white sacred monkey holders her children to her, and waits.""<br>—""Love Song of Night and Day""</em>",0.05,0.3,7.3,0.18,,Normal,
+5924,Sisay's Ring,Sisays Ring,https://tcgplayer-cdn.tcgplayer.com/product/5924_200w.jpg,1,120,https://cpt.tcgcsv.com/vn3,2026-03-20T21:42:08.813,1,C,Artifact,,,T: Add two colorless mana to your mana pool. Play this ability as a mana source.,"<em>""With this ring, you have friends in worlds you've never heard of.""<br>—Sisay, Captain of the</em> Weatherlight",0.12,0.35,7.17,0.35,,Normal,
+5925,Snake Basket,Snake Basket,https://tcgplayer-cdn.tcgplayer.com/product/5925_200w.jpg,1,120,https://cpt.tcgcsv.com/wn3,2024-06-30T06:14:35.077,1,R,Artifact,,,"X, Sacrifice Snake Basket: Put X Cobra tokens into play. Treat these tokens as 1/1 green creatures. Play this ability as a sorcery.","<em>""Uh, does anyone have a flute?""<br>—Rana, Suq'Ata market fool</em>",0.61,1.48,18.99,1.48,,Normal,
+5926,Solfatara,Solfatara,https://tcgplayer-cdn.tcgplayer.com/product/5926_200w.jpg,1,120,https://cpt.tcgcsv.com/xn3,2024-01-25T15:45:35.783,1,C,Instant,,,Target player cannot play any land cards this turn. Draw a card at the beginning of the next turn’s upkeep.,"<em>""A burst of hot air tossed the moon into the air, and the moon liked it up there so much it never needed the ground again.""<br>—Azeworai, ""Glitter Moon""</em>",0.02,0.25,4.99,0.11,,Normal,
+5927,Song of Blood,Song of Blood,https://tcgplayer-cdn.tcgplayer.com/product/5927_200w.jpg,1,120,https://cpt.tcgcsv.com/zn3,2026-03-09T22:29:08.337,1,C,Sorcery,,,"Put the top four cards from your library into your graveyard. For each creature card put into your graveyard in this way, all creatures that attack this turn get +1/+0 until end of turn.",<em>Purraj sang slaughter and danced death.</em>,0.05,0.25,20.0,0.15,0.09,Normal,
+5928,Spider Climb,Spider Climb,https://tcgplayer-cdn.tcgplayer.com/product/5928_200w.jpg,1,120,https://cpt.tcgcsv.com/Bn3,2026-03-26T16:05:08.627,1,C,Enchant Creature,,,"You may choose to play Spider Climb as an instant; if you do, bury it at end of turn.
+<br>
+Enchanted creature gets +0/+3 and can block creatures with flying.",,0.03,0.25,7.17,0.18,0.03,Normal,
+5929,Spitting Drake,Spitting Drake,https://tcgplayer-cdn.tcgplayer.com/product/5929_200w.jpg,1,120,https://cpt.tcgcsv.com/Cn3,2024-01-25T15:56:56.917,1,U,Summon Drake,2,2,"Flying
+<br>
+R: +1/+0 until end of turn. You cannot spend more than R in this way each turn.",<em>It prefers its meals cooked.</em>,0.1,0.25,2.0,0.23,,Normal,
+5930,Squandered Resources,Squandered Resources,https://tcgplayer-cdn.tcgplayer.com/product/5930_200w.jpg,1,120,https://cpt.tcgcsv.com/Dn3,2025-10-31T18:36:37.817,1,R,Enchantment,,,Sacrifice a land: Add to your mana pool one mana of any type the sacrificed land could produce. Play this ability as a mana source.,"<em>""He traded sand for skins, skins for gold, gold for life. In the end, he traded life for sand.""<br>—Afari,</em> Tales",70.0,84.99,895.0,83.11,78.99,Normal,
+5931,Stampeding Wildebeests,Stampeding Wildebeests,https://tcgplayer-cdn.tcgplayer.com/product/5931_200w.jpg,1,120,https://cpt.tcgcsv.com/Fn3,2024-02-27T18:10:07.127,1,U,Summon Wildebeests,5,4,"Trample
+<br>
+During your upkeep, return a green creature you control to owner’s hand.",<em>Prayers for rain are answered with the thunder of hooves.</em>,0.1,0.3,7.3,0.24,,Normal,
+5932,Suleiman's Legacy,Suleimans Legacy,https://tcgplayer-cdn.tcgplayer.com/product/5932_200w.jpg,1,120,https://cpt.tcgcsv.com/Gn3,2026-03-16T15:14:27.67,1,R,Enchantment,,,"When Suleiman’s Legacy comes into play, bury all Djinns and Efreets.
+<br>
+Whenever a Djinn or Efreet comes into play, bury it.","<em>With Suleiman's ascension to power, the djinn and efreets of ancient Rabiah learned humility.</em>",0.15,1.12,99.98,1.12,0.54,Normal,
+5933,Summer Bloom,Summer Bloom,https://tcgplayer-cdn.tcgplayer.com/product/5933_200w.jpg,1,120,https://cpt.tcgcsv.com/Hn3,2026-03-26T22:39:10.86,1,U,Sorcery,,,You may play up to three additional lands this turn.,"<em>""Our love is like the river in the summer season of long rains. | For a little while it spilled its banks, flooding the crops in the fields.""<br>—""Love Song of Night and Day""</em>",0.9,1.99,42.99,2.12,2.49,Normal,
+5934,Sun Clasp,Sun Clasp,https://tcgplayer-cdn.tcgplayer.com/product/5934_200w.jpg,1,120,https://cpt.tcgcsv.com/Jn3,2024-01-29T21:38:02.28,1,C,Enchant Creature,,,"Enchanted creature gets +1/+3.
+<br>
+W: Return enchanted creature to owner’s hand.","<em>""And darkness shall be cast from me<br>For my soul resides in the Sun.""<br>—Femeref dirge</em>",0.01,0.24,5.2,0.09,,Normal,
+5935,Suq'Ata Assassin,SuqAta Assassin,https://tcgplayer-cdn.tcgplayer.com/product/5935_200w.jpg,1,120,https://cpt.tcgcsv.com/Kn3,2026-03-26T22:39:49.683,1,U,Summon Assassin,1,1,"Suq’Ata Assassin cannot be blocked except by artifact or black creatures.
+<br>
+If Suq’Ata Assassin attacks and is not blocked, defending player gets a poison counter. If any player has ten or more poison counters, he or she loses the game.",,0.17,0.5,7.17,0.55,0.19,Normal,
+5936,Suq'Ata Lancer,SuqAta Lancer,https://tcgplayer-cdn.tcgplayer.com/product/5936_200w.jpg,1,120,https://cpt.tcgcsv.com/Ln3,2024-01-29T21:39:24.05,1,C,Summon Knight,2,2,"Flanking <em>(Whenever a creature without flanking is assigned to block this creature, the blocking creature gets -1/-1 until end of turn.)</em>
+<br>
+Suq’Ata Lancer is unaffected by summoning sickness.","<em>""Never stop 'til you see your lance come out the other side.""<br>—Telim'Tor</em>",0.03,0.25,3.03,0.14,0.03,Normal,
+5937,Talruum Champion,Talruum Champion,https://tcgplayer-cdn.tcgplayer.com/product/5937_200w.jpg,1,120,https://cpt.tcgcsv.com/Mn3,2024-01-29T21:39:56.233,1,C,Summon Minotaur,3,3,"First strike
+<br>
+Whenever Talruum Champion blocks or is blocked by any creature, that creature loses first strike until end of turn.","<em>In the Talruum language, there is no word for ""surprised.""</em>",0.03,0.25,7.3,0.18,0.03,Normal,
+5938,Talruum Piper,Talruum Piper,https://tcgplayer-cdn.tcgplayer.com/product/5938_200w.jpg,1,120,https://cpt.tcgcsv.com/Nn3,2024-01-29T21:40:55.487,1,U,Summon Minotaur,3,3,All creatures with flying able to block Talruum Piper do so.,"<em>When the Talruum began to play, the dragons fell from the sky to squash the obnoxious noise.</em>",0.04,0.28,7.17,0.24,0.04,Normal,
+5939,Tar Pit Warrior,Tar Pit Warrior,https://tcgplayer-cdn.tcgplayer.com/product/5939_200w.jpg,1,120,https://cpt.tcgcsv.com/Pn3,2025-05-15T20:48:59.407,1,C,Summon Cyclops,3,4,"If Tar Pit Warrior is the target of a spell or effect, bury Tar Pit Warrior.","<em>""The cyclops shrugged off savage blows, but casual insults made him weep.""<br>—Azeworai, ""The Cyclops who Couldn't""</em>",0.02,0.25,2.2,0.09,,Normal,
+5940,Teferi's Honor Guard,Teferis Honor Guard,https://tcgplayer-cdn.tcgplayer.com/product/5940_200w.jpg,1,120,https://cpt.tcgcsv.com/Qn3,2024-01-29T21:42:23.293,1,U,Summon Knight,2,2,"Flanking <em>(Whenever a creature without flanking is assigned to block this creature, the blocking creature gets -1/-1 until end of turn.)</em>
+<br>
+UU: Phase out","<em>""They may seem ceremonial, but their swords are still sharp.""<br>—Kipkemboi, Kukemssa pirate</em>",0.05,0.25,14.99,0.19,0.08,Normal,
+5941,Teferi's Puzzle Box,Teferis Puzzle Box,https://tcgplayer-cdn.tcgplayer.com/product/5941_200w.jpg,1,120,https://cpt.tcgcsv.com/Rn3,2024-01-29T21:42:52.55,1,R,Artifact,,,"During each player’s draw phase, that player counts the cards in his or her hand, puts those cards on the bottom of his or her library, and then draws that number of cards.",,10.28,18.3,115.37,17.99,16.95,Normal,
+5942,Teferi's Realm,Teferis Realm,https://tcgplayer-cdn.tcgplayer.com/product/5942_200w.jpg,1,120,https://cpt.tcgcsv.com/Sn3,2024-01-29T21:43:35.61,1,R,Enchant World,,,"At the beginning of each player’s upkeep, that player chooses artifacts, creatures, lands, or global enchantments. All cards of that type phase out.","<em>""Fire is dead. Water has killed him.""<br>—From</em> The Stories of Nature",1.08,2.31,250.0,2.31,2.14,Normal,
+5943,Tempest Drake,Tempest Drake,https://tcgplayer-cdn.tcgplayer.com/product/5943_200w.jpg,1,120,https://cpt.tcgcsv.com/Tn3,2024-01-29T21:44:14.52,1,U,Summon Drake,2,2,"Flying
+<br>
+Attacking does not cause Tempest Drake to tap.","<em>""Its speed will be equaled only by the swiftness of my enemy's fall.""<br>—Kaervek</em>",0.04,0.25,5.0,0.15,,Normal,
+5944,Three Wishes,Three Wishes,https://tcgplayer-cdn.tcgplayer.com/product/5944_200w.jpg,1,120,https://cpt.tcgcsv.com/Vn3,2024-01-29T21:44:53.12,1,R,Instant,,,"Take the top three cards from your library, look at them, and set them aside face down. You may play those cards as though they were in your hand. At the beginning of your next turn, bury any of those cards not played.",,1.29,3.58,250.0,3.58,1.68,Normal,
+5945,Time and Tide,Time and Tide,https://tcgplayer-cdn.tcgplayer.com/product/5945_200w.jpg,1,120,https://cpt.tcgcsv.com/Wn3,2024-01-29T21:45:20.47,1,U,Instant,,,All creatures that are phased out phase in and all creatures with phasing phase out.,"<em>""Time may heal all wounds, but what heals time?""<br>—Teferi</em>",0.07,0.3,7.48,0.24,0.07,Normal,
+5946,Tin-Wing Chimera,Tin Wing Chimera,https://tcgplayer-cdn.tcgplayer.com/product/5946_200w.jpg,1,120,https://cpt.tcgcsv.com/Xn3,2024-01-29T21:45:43.793,1,U,Artifact Creature,2,2,"Flying
+<br>
+Tin-Wing Chimera counts as a Chimera.
+<br>
+Sacrifice Tin-Wing Chimera: Put a +2/+2 counter on target Chimera and that Chimera gains flying permanently.",,0.01,0.25,2.0,0.21,,Normal,
+5947,Tithe,Tithe,https://tcgplayer-cdn.tcgplayer.com/product/5947_200w.jpg,1,120,https://cpt.tcgcsv.com/Zn3,2025-10-21T22:25:03.147,1,R,Instant,,,"Search your library for a plains card. If you control fewer lands than target opponent, you may search your library for an additional plains card. Reveal those cards to all players and put them into your hand. Shuffle your library afterwards.",,25.0,33.62,203.04,35.27,29.16,Normal,
+5948,Tremor,Tremor,https://tcgplayer-cdn.tcgplayer.com/product/5948_200w.jpg,1,120,https://cpt.tcgcsv.com/-n3,2026-05-26T14:50:37.29,1,C,Sorcery,,,Tremor deals 1 damage to each creature without flying.,"<em>""Where do you run when the earth becomes your enemy?""<br>—Naimah, Femeref philosopher</em>",0.01,0.25,4.99,0.22,0.02,Normal,
+5949,Triangle of War,Triangle of War,https://tcgplayer-cdn.tcgplayer.com/product/5949_200w.jpg,1,120,https://cpt.tcgcsv.com/_n3,2025-12-09T20:10:31.937,1,R,Artifact,,,"2, Sacrifice Triangle of War: Choose target creature you control and target creature an opponent controls. Each creature deals an amount of damage equal to its power to the other.","<em>The Zhalfirin war triangle represents a trinity of might, faith, and guile.</em>",0.59,1.35,149.99,1.33,1.28,Normal,
+5950,Uktabi Orangutan,Uktabi Orangutan,https://tcgplayer-cdn.tcgplayer.com/product/5950_200w.jpg,1,120,https://cpt.tcgcsv.com/0p3,2024-04-17T11:13:56.033,1,U,Summon Ape,2,2,"When Uktabi Orangutan comes into play, destroy target artifact.","<em>""Is it true that the apes wear furs of gold when they marry?""<br>—Rana, Suq'Ata market fool</em>",1.11,1.8,12.49,1.8,1.4,Normal,
+5951,Undiscovered Paradise,Undiscovered Paradise,https://tcgplayer-cdn.tcgplayer.com/product/5951_200w.jpg,1,120,https://cpt.tcgcsv.com/2p3,2024-06-16T11:45:35.94,1,R,Land,,,"T: Add one mana of any color to your mana pool. At the beginning of your next untap phase, return Undiscovered Paradise to owner’s hand.",<em>Jolrael’s choice of homes was far better than her choice of allies.</em>,19.99,34.18,874.48,34.54,25.72,Normal,
+5952,Undo,Undo,https://tcgplayer-cdn.tcgplayer.com/product/5952_200w.jpg,1,120,https://cpt.tcgcsv.com/3p3,2025-05-15T20:48:59.483,1,C,Sorcery,,,Return two target creatures to owner’s hand.,"<em>""Oft have I wished to undo past deeds, but never did I imagine they would be undone for me.""<br>—Naimah, Femeref philosopher</em>",0.02,0.25,7.3,0.14,,Normal,
+5953,Urborg Mindsucker,Urborg Mindsucker,https://tcgplayer-cdn.tcgplayer.com/product/5953_200w.jpg,1,120,https://cpt.tcgcsv.com/5p3,2024-02-27T18:12:26.603,1,C,Summon Mindsucker,2,2,"B, Sacrifice Urborg Mindsucker: Target opponent discards a card at random. Play this ability as a sorcery.","<em>""My pet will pick the ripe fruit from your tortured brain as if it were hanging from a vine.""<br>—Kaervek</em>",0.02,0.24,7.17,0.13,0.02,Normal,
+5954,Vampiric Tutor,Vampiric Tutor,https://tcgplayer-cdn.tcgplayer.com/product/5954_200w.jpg,1,120,https://cpt.tcgcsv.com/6p3,2026-05-26T14:46:00.887,1,R,Instant,,,"Pay 2 life: Search your library for any one card. Shuffle your library, then put that card on top of your library.","<em>""I write upon clean white parchment with a sharp quill and the blood of my students, divining their secrets.""<br>—Shauku, Endbringer</em>",56.6,69.99,332.64,74.5,,Normal,
+5955,Vampirism,Vampirism,https://tcgplayer-cdn.tcgplayer.com/product/5955_200w.jpg,1,120,https://cpt.tcgcsv.com/7p3,2024-01-29T21:52:36.34,1,U,Enchant Creature,,,"Draw a card at the beginning of the upkeep of the turn after Vampirism comes into play.
+<br>
+Enchanted creature gets +1/+1 for each other creature you control. All other creatures you control get -1/-1.",,0.11,0.27,3.0,0.22,0.11,Normal,
+5956,Vanishing,Vanishing,https://tcgplayer-cdn.tcgplayer.com/product/5956_200w.jpg,1,120,https://cpt.tcgcsv.com/8p3,2026-06-02T19:56:42.96,1,C,Enchant Creature,,,UU: Enchanted creature phases out.,"<em>""Careless, like a child with fire, so was I with time.""<br>—Teferi</em>",0.19,0.49,9.99,0.39,0.39,Normal,
+5957,Viashino Sandstalker,Viashino Sandstalker,https://tcgplayer-cdn.tcgplayer.com/product/5957_200w.jpg,1,120,https://cpt.tcgcsv.com/9p3,2026-06-17T18:55:39.34,1,U,Summon Viashino,4,2,"Viashino Sandstalker is unaffected by summoning sickness.
+<br>
+At the end of any turn, return Viashino Sandstalker to owner’s hand.","<em>""Some believe Sandstalkers to be illusions; those with scars know better.""</em><br>—Zhalfirin Guide to the Desert",0.16,0.32,7.17,0.32,0.19,Normal,
+5958,Viashivan Dragon,Viashivan Dragon,https://tcgplayer-cdn.tcgplayer.com/product/5958_200w.jpg,1,120,https://cpt.tcgcsv.com/bp3,2026-09-14T15:33:13.813,1,R,Summon Dragon,4,4,"Flying
+<br>
+R: +1/+0 until end of turn
+<br>
+G: +0/+1 until end of turn",<em>The Viashivan understand that cruelty arises from opportunity.</em>,0.4,1.13,149.99,1.13,0.92,Normal,
+5959,Vision Charm,Vision Charm,https://tcgplayer-cdn.tcgplayer.com/product/5959_200w.jpg,1,120,https://cpt.tcgcsv.com/cp3,2026-03-16T15:14:50.767,1,C,Instant,,,Choose one — Target artifact phases out; or put the top four cards from target player’s library into his or her graveyard; or all lands of one type are basic lands of your choice until end of turn.,,0.3,1.2,21.89,1.04,0.8,Normal,
+5960,Wake of Vultures,Wake of Vultures,https://tcgplayer-cdn.tcgplayer.com/product/5960_200w.jpg,1,120,https://cpt.tcgcsv.com/dp3,2024-02-27T18:13:26.273,1,C,Summon Vultures,3,1,"Flying
+<br>
+1B, Sacrifice a creature: Regenerate","<em>""So the vulture said to the griffin, 'You gonna eat that?'""<br>—Azeworai, ""The Ugly Bird""</em>",0.02,0.25,6.0,0.11,,Normal,
+5961,Wand of Denial,Wand of Denial,https://tcgplayer-cdn.tcgplayer.com/product/5961_200w.jpg,1,120,https://cpt.tcgcsv.com/fp3,2024-01-29T21:56:19.223,1,R,Artifact,,,"T: Look at the top card of target player’s library. If that card is a nonland card, you may pay 2 life to put it into that player’s graveyard.",<em>You'll never miss what you never had.</em>,0.56,0.77,79.99,0.77,0.68,Normal,
+5962,Warrior's Honor,Warriors Honor,https://tcgplayer-cdn.tcgplayer.com/product/5962_200w.jpg,1,120,https://cpt.tcgcsv.com/gp3,2024-01-29T21:56:46.727,1,C,Instant,,,All creatures you control get +1/+1 until end of turn.,"<em>""We are to be bound together as the reeds of a basket.""<br>—Asmira, Rashida, and Jabari, unity chant</em>",0.02,0.25,7.17,0.14,0.02,Normal,
+5963,Warthog,Warthog,https://tcgplayer-cdn.tcgplayer.com/product/5963_200w.jpg,1,120,https://cpt.tcgcsv.com/hp3,2024-01-29T21:57:23.533,1,C,Summon Warthog,3,2,"Swampwalk <em>(If defending player controls any swamps, this creature is unblockable.)</em>","<em>""Too much work—it takes a long time to break them in, and more than a few recruits.""<br>—Grebog, goblin swine-rider</em>",0.02,0.21,7.3,0.12,,Normal,
+5964,Waterspout Djinn,Waterspout Djinn,https://tcgplayer-cdn.tcgplayer.com/product/5964_200w.jpg,1,120,https://cpt.tcgcsv.com/jp3,2024-01-29T21:57:55.667,1,U,Summon Djinn,4,4,"Flying
+<br>
+During your upkeep, return an untapped island you control to owner’s hand or bury Waterspout Djinn.","<em>""Fly us higher, out of its storm.""<br>—Sisay, Captain of the</em> Weatherlight",0.05,0.28,7.3,0.25,,Normal,
+5965,Wicked Reward,Wicked Reward,https://tcgplayer-cdn.tcgplayer.com/product/5965_200w.jpg,1,120,https://cpt.tcgcsv.com/kp3,2024-01-29T21:58:20.063,1,C,Instant,,,Sacrifice a creature: Target creature gets +4/+2 until end of turn.,"<em>""The blood on my hands is merely proof of my ambition.""<br>—Kaervek</em>",0.02,0.25,2.02,0.1,,Normal,
+5966,Wind Shear,Wind Shear,https://tcgplayer-cdn.tcgplayer.com/product/5966_200w.jpg,1,120,https://cpt.tcgcsv.com/lp3,2024-01-29T21:58:48.203,1,U,Instant,,,All attacking creatures with flying get -2/-2 and lose flying until end of turn.,"<em>""As the winds abated, there was a shower of dragonscales, then nothing more.""<br>—Azeworai, ""The Unruly Wind""</em>",0.05,0.3,4.69,0.19,,Normal,
+5967,Zhalfirin Crusader,Zhalfirin Crusader,https://tcgplayer-cdn.tcgplayer.com/product/5967_200w.jpg,1,120,https://cpt.tcgcsv.com/mp3,2024-01-29T21:59:28.9,1,R,Summon Knight,2,2,"Flanking <em>(Whenever a creature without flanking is assigned to block this creature, the blocking creature gets -1/-1 until end of turn.)</em>
+<br>
+1W: Redirect 1 damage from Zhalfirin Crusader to target creature or player.","<em>""War is the crucible of leadership.""<br>—Rashida Scalebane</em>",0.34,0.7,149.99,0.63,0.54,Normal,
+27317,Visions - Booster Box,Visions Booster Box,https://tcgplayer-cdn.tcgplayer.com/product/27317_200w.jpg,1,120,https://cpt.tcgcsv.com/mXd,2013-05-09T12:13:41.653,1,,,,,,,1969.0,2234.5,2500.0,1675.0,,Normal,
+27379,Visions - Booster Pack,Visions Booster Pack,https://tcgplayer-cdn.tcgplayer.com/product/27379_200w.jpg,1,120,https://cpt.tcgcsv.com/CZd,2014-07-19T18:22:10.157,1,,,,,,,50.45,63.35,89.99,55.68,,Normal,
