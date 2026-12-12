@@ -1,0 +1,986 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extP,extT,extOracleText,extFlavorText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName
+12228,Akki Blizzard-Herder,Akki Blizzard Herder,https://tcgplayer-cdn.tcgplayer.com/product/12228_200w.jpg,1,18,https://cpt.tcgcsv.com/BV6,2024-08-13T15:59:29.503,1,C,91,Creature — Goblin Shaman,1,1,"When Akki Blizzard-Herder is put into a graveyard from play, each player sacrifices a land.","<em>""It remains unclear whether the akki shamans could in fact create storms or simply predicted them.""</em>
+<br>
+ —The History of Kamigawa",0.08,0.27,3.07,0.27,0.16,Normal
+12228,Akki Blizzard-Herder,Akki Blizzard Herder,https://tcgplayer-cdn.tcgplayer.com/product/12228_200w.jpg,1,18,https://cpt.tcgcsv.com/BV6,2024-08-13T15:59:29.503,1,C,91,Creature — Goblin Shaman,1,1,"When Akki Blizzard-Herder is put into a graveyard from play, each player sacrifices a land.","<em>""It remains unclear whether the akki shamans could in fact create storms or simply predicted them.""</em>
+<br>
+ —The History of Kamigawa",1.19,4.76,96.91,7.62,3.59,Foil
+12229,Akki Raider,Akki Raider,https://tcgplayer-cdn.tcgplayer.com/product/12229_200w.jpg,1,18,https://cpt.tcgcsv.com/CV6,2024-08-13T15:59:51.073,1,U,92,Creature — Goblin Warrior,2,1,"Whenever a land is put into a graveyard from play, Akki Raider gets +1/+0 until end of turn.","<em>Akki were very territorial, attacking and destroying any settlements that came too close to their mountain homes. The more successful their raids, the bolder they became.</em>",0.06,0.28,2.58,0.1,,Normal
+12229,Akki Raider,Akki Raider,https://tcgplayer-cdn.tcgplayer.com/product/12229_200w.jpg,1,18,https://cpt.tcgcsv.com/CV6,2024-08-13T15:59:51.073,1,U,92,Creature — Goblin Warrior,2,1,"Whenever a land is put into a graveyard from play, Akki Raider gets +1/+0 until end of turn.","<em>Akki were very territorial, attacking and destroying any settlements that came too close to their mountain homes. The more successful their raids, the bolder they became.</em>",0.4,0.61,7.87,2.23,0.51,Foil
+12230,Ashen Monstrosity,Ashen Monstrosity,https://tcgplayer-cdn.tcgplayer.com/product/12230_200w.jpg,1,18,https://cpt.tcgcsv.com/DV6,2024-08-13T16:00:43.477,1,U,93,Creature — Spirit,7,4,"Haste
+<br>
+Ashen Monstrosity attacks each turn if able.","<em>There was a dull thunder at the vanguard, then shocked cries in the midst of the column. Moments later, Takada, last of the rearguard, faced the kami alone.</em>",0.04,0.3,8.99,0.24,0.13,Normal
+12230,Ashen Monstrosity,Ashen Monstrosity,https://tcgplayer-cdn.tcgplayer.com/product/12230_200w.jpg,1,18,https://cpt.tcgcsv.com/DV6,2024-08-13T16:00:43.477,1,U,93,Creature — Spirit,7,4,"Haste
+<br>
+Ashen Monstrosity attacks each turn if able.","<em>There was a dull thunder at the vanguard, then shocked cries in the midst of the column. Moments later, Takada, last of the rearguard, faced the kami alone.</em>",0.4,0.6,7.17,0.75,0.43,Foil
+12231,Aura Barbs,Aura Barbs,https://tcgplayer-cdn.tcgplayer.com/product/12231_200w.jpg,1,18,https://cpt.tcgcsv.com/FV6,2024-08-13T16:01:01.667,1,U,94,Instant — Arcane,,,"Each enchantment deals 2 damage to its controller, then each enchantment enchanting a creature deals 2 damage to the creature it's enchanting.",,0.07,0.3,20.0,0.3,0.07,Normal
+12231,Aura Barbs,Aura Barbs,https://tcgplayer-cdn.tcgplayer.com/product/12231_200w.jpg,1,18,https://cpt.tcgcsv.com/FV6,2024-08-13T16:01:01.667,1,U,94,Instant — Arcane,,,"Each enchantment deals 2 damage to its controller, then each enchantment enchanting a creature deals 2 damage to the creature it's enchanting.",,0.49,0.8,7.17,0.8,0.61,Foil
+12232,Baku Altar,Baku Altar,https://tcgplayer-cdn.tcgplayer.com/product/12232_200w.jpg,1,18,https://cpt.tcgcsv.com/GV6,2024-08-13T16:01:18.98,1,R,152,Artifact,,,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Baku Altar.
+<br>
+2, T, Remove a ki counter from Baku Altar: Put a 1/1 colorless Spirit creature token into play.",,0.29,0.99,64.29,1.09,,Normal
+12232,Baku Altar,Baku Altar,https://tcgplayer-cdn.tcgplayer.com/product/12232_200w.jpg,1,18,https://cpt.tcgcsv.com/GV6,2024-08-13T16:01:18.98,1,R,152,Artifact,,,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Baku Altar.
+<br>
+2, T, Remove a ki counter from Baku Altar: Put a 1/1 colorless Spirit creature token into play.",,1.93,4.01,12.63,4.48,,Foil
+12233,Bile Urchin,Bile Urchin,https://tcgplayer-cdn.tcgplayer.com/product/12233_200w.jpg,1,18,https://cpt.tcgcsv.com/HV6,2024-08-13T16:03:19.54,1,C,61,Creature — Spirit,1,1,Sacrifice Bile Urchin: Target player loses 1 life.,"<em>""The two youths argued and tempers flared. One youth opened his mouth to utter a vile curse, but what he spat out instead was a kami of poison and filth.""
+<br>
+—Sensei Golden-Tail</em>",0.02,0.25,3.0,0.12,,Normal
+12233,Bile Urchin,Bile Urchin,https://tcgplayer-cdn.tcgplayer.com/product/12233_200w.jpg,1,18,https://cpt.tcgcsv.com/HV6,2024-08-13T16:03:19.54,1,C,61,Creature — Spirit,1,1,Sacrifice Bile Urchin: Target player loses 1 life.,"<em>""The two youths argued and tempers flared. One youth opened his mouth to utter a vile curse, but what he spat out instead was a kami of poison and filth.""
+<br>
+—Sensei Golden-Tail</em>",0.25,0.49,5.99,0.38,,Foil
+12234,Blademane Baku,Blademane Baku,https://tcgplayer-cdn.tcgplayer.com/product/12234_200w.jpg,1,18,https://cpt.tcgcsv.com/JV6,2024-08-13T16:04:10.58,1,C,95,Creature — Spirit,1,1,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Blademane Baku.
+<br>
+1, Remove X ki counters from Blademane Baku: For each counter removed, Blademane Baku gets +2/+0 until end of turn.",,0.01,0.24,20.0,0.15,0.1,Normal
+12234,Blademane Baku,Blademane Baku,https://tcgplayer-cdn.tcgplayer.com/product/12234_200w.jpg,1,18,https://cpt.tcgcsv.com/JV6,2024-08-13T16:04:10.58,1,C,95,Creature — Spirit,1,1,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Blademane Baku.
+<br>
+1, Remove X ki counters from Blademane Baku: For each counter removed, Blademane Baku gets +2/+0 until end of turn.",,0.18,0.45,7.17,0.4,0.18,Foil
+12235,Blazing Shoal,Blazing Shoal,https://tcgplayer-cdn.tcgplayer.com/product/12235_200w.jpg,1,18,https://cpt.tcgcsv.com/KV6,2024-08-13T16:05:19.4,1,R,96,Instant,,,"You may remove a red card with converted mana cost X in your hand from the game rather than pay Blazing Shoal's mana cost.
+<br>
+Target creature gets +X/+0 until end of turn.",,3.09,4.37,37.89,4.24,,Normal
+12235,Blazing Shoal,Blazing Shoal,https://tcgplayer-cdn.tcgplayer.com/product/12235_200w.jpg,1,18,https://cpt.tcgcsv.com/KV6,2024-08-13T16:05:19.4,1,R,96,Instant,,,"You may remove a red card with converted mana cost X in your hand from the game rather than pay Blazing Shoal's mana cost.
+<br>
+Target creature gets +X/+0 until end of turn.",,39.95,51.99,182.13,95.0,,Foil
+12236,Blessing of Leeches,Blessing of Leeches,https://tcgplayer-cdn.tcgplayer.com/product/12236_200w.jpg,1,18,https://cpt.tcgcsv.com/LV6,2025-10-22T06:03:16.513,1,C,62,Enchant Creature,,,"You may play Blessing of Leeches any time you could play an instant. 
+<br>
+At the beginning of your upkeep, you lose 1 life. 
+<br>
+0: Regenerate enchanted creature.",,0.19,0.4,20.0,0.34,,Normal
+12236,Blessing of Leeches,Blessing of Leeches,https://tcgplayer-cdn.tcgplayer.com/product/12236_200w.jpg,1,18,https://cpt.tcgcsv.com/LV6,2025-10-22T06:03:16.513,1,C,62,Enchant Creature,,,"You may play Blessing of Leeches any time you could play an instant. 
+<br>
+At the beginning of your upkeep, you lose 1 life. 
+<br>
+0: Regenerate enchanted creature.",,11.56,14.46,21.04,13.17,15.99,Foil
+12237,Blinding Powder,Blinding Powder,https://tcgplayer-cdn.tcgplayer.com/product/12237_200w.jpg,1,18,https://cpt.tcgcsv.com/MV6,2026-05-06T17:55:27.39,1,U,153,Artifact — Equipment,,,"Equipped creature has ""Unattach Blinding Powder: Prevent all combat damage that would be dealt to this creature this turn.""
+<br>
+Equip 2 <em>(2: Attach to target creature you control. Equip only as a sorcery.)</em>",,0.17,0.5,25.0,0.44,0.52,Normal
+12237,Blinding Powder,Blinding Powder,https://tcgplayer-cdn.tcgplayer.com/product/12237_200w.jpg,1,18,https://cpt.tcgcsv.com/MV6,2026-05-06T17:55:27.39,1,U,153,Artifact — Equipment,,,"Equipped creature has ""Unattach Blinding Powder: Prevent all combat damage that would be dealt to this creature this turn.""
+<br>
+Equip 2 <em>(2: Attach to target creature you control. Equip only as a sorcery.)</em>",,2.15,2.82,76.7,39.99,,Foil
+12238,Body of Jukai,Body of Jukai,https://tcgplayer-cdn.tcgplayer.com/product/12238_200w.jpg,1,18,https://cpt.tcgcsv.com/NV6,2024-08-13T16:06:04.937,1,U,121,Creature — Spirit,8,5,"Trample
+<br>
+Soulshift 8 <em>(When this is put into a graveyard from play, you may return target Spirit card with converted mana cost 8 or less from your graveyard to your hand.)</em>",,0.09,0.28,9.99,0.19,,Normal
+12238,Body of Jukai,Body of Jukai,https://tcgplayer-cdn.tcgplayer.com/product/12238_200w.jpg,1,18,https://cpt.tcgcsv.com/NV6,2024-08-13T16:06:04.937,1,U,121,Creature — Spirit,8,5,"Trample
+<br>
+Soulshift 8 <em>(When this is put into a graveyard from play, you may return target Spirit card with converted mana cost 8 or less from your graveyard to your hand.)</em>",,0.25,0.73,2.76,0.66,,Foil
+12239,Budoka Pupil,Budoka Pupil,https://tcgplayer-cdn.tcgplayer.com/product/12239_200w.jpg,1,18,https://cpt.tcgcsv.com/PV6,2024-08-13T16:08:39.993,1,U,122,Creature — Human Monk // Legendary Creature — Spirit,2/4,2/3,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Budoka Pupil. 
+<br>
+At end of turn, if there are two or more ki counters on Budoka Pupil, you may flip it.
+<br>/<br>
+<strong>Ichiga, Who Topples Oaks</strong>
+<br>
+Trample
+<br>
+Remove a ki counter from Ichiga, Who Topples Oaks: Target creature gets +2/+2 until end of turn.",,0.01,0.28,9.99,0.08,,Normal
+12239,Budoka Pupil,Budoka Pupil,https://tcgplayer-cdn.tcgplayer.com/product/12239_200w.jpg,1,18,https://cpt.tcgcsv.com/PV6,2024-08-13T16:08:39.993,1,U,122,Creature — Human Monk // Legendary Creature — Spirit,2/4,2/3,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Budoka Pupil. 
+<br>
+At end of turn, if there are two or more ki counters on Budoka Pupil, you may flip it.
+<br>/<br>
+<strong>Ichiga, Who Topples Oaks</strong>
+<br>
+Trample
+<br>
+Remove a ki counter from Ichiga, Who Topples Oaks: Target creature gets +2/+2 until end of turn.",,0.2,0.5,7.17,0.55,0.63,Foil
+12240,Call for Blood,Call for Blood,https://tcgplayer-cdn.tcgplayer.com/product/12240_200w.jpg,1,18,https://cpt.tcgcsv.com/QV6,2024-08-13T16:07:48.37,1,C,63,Instant — Arcane,,,"As an additional cost to play Call for Blood, sacrifice a creature. 
+<br>
+Target creature gets -X/-X until end of turn, where X is the sacrificed creature's power.",,0.01,0.25,7.17,0.07,0.05,Normal
+12240,Call for Blood,Call for Blood,https://tcgplayer-cdn.tcgplayer.com/product/12240_200w.jpg,1,18,https://cpt.tcgcsv.com/QV6,2024-08-13T16:07:48.37,1,C,63,Instant — Arcane,,,"As an additional cost to play Call for Blood, sacrifice a creature. 
+<br>
+Target creature gets -X/-X until end of turn, where X is the sacrificed creature's power.",,0.2,0.43,2.0,0.34,,Foil
+12241,Callow Jushi,Callow Jushi,https://tcgplayer-cdn.tcgplayer.com/product/12241_200w.jpg,1,18,https://cpt.tcgcsv.com/RV6,2024-08-13T16:09:18.857,1,U,31,Creature — Human Wizard // Legendary Creature — Spirit,2/3,2/4,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Callow Jushi. 
+<br>
+At end of turn, if there are two or more ki counters on Callow Jushi, you may flip it. 
+<br>/<br>
+<strong>Jaraku the Interloper</strong>
+<br>
+Remove a ki counter from Jaraku the Interloper: Counter target spell unless its controller pays 2.",,0.09,0.31,9.99,0.29,0.25,Normal
+12241,Callow Jushi,Callow Jushi,https://tcgplayer-cdn.tcgplayer.com/product/12241_200w.jpg,1,18,https://cpt.tcgcsv.com/RV6,2024-08-13T16:09:18.857,1,U,31,Creature — Human Wizard // Legendary Creature — Spirit,2/3,2/4,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Callow Jushi. 
+<br>
+At end of turn, if there are two or more ki counters on Callow Jushi, you may flip it. 
+<br>/<br>
+<strong>Jaraku the Interloper</strong>
+<br>
+Remove a ki counter from Jaraku the Interloper: Counter target spell unless its controller pays 2.",,0.45,1.33,5.0,1.32,,Foil
+12242,Child of Thorns,Child of Thorns,https://tcgplayer-cdn.tcgplayer.com/product/12242_200w.jpg,1,18,https://cpt.tcgcsv.com/SV6,2024-08-13T16:09:45.343,1,C,123,Creature — Spirit,1,1,Sacrifice Child of Thorns: Target creature gets +1/+1 until end of turn.,"<em>""The soratami scoff at the perils of Jukai, calling the forest an ‘unruly garden.' Perhaps we should send them a rose such as this.""
+<br>
+—Dokai, Weaver of Life</em>",0.02,0.24,3.0,0.07,,Normal
+12242,Child of Thorns,Child of Thorns,https://tcgplayer-cdn.tcgplayer.com/product/12242_200w.jpg,1,18,https://cpt.tcgcsv.com/SV6,2024-08-13T16:09:45.343,1,C,123,Creature — Spirit,1,1,Sacrifice Child of Thorns: Target creature gets +1/+1 until end of turn.,"<em>""The soratami scoff at the perils of Jukai, calling the forest an ‘unruly garden.' Perhaps we should send them a rose such as this.""
+<br>
+—Dokai, Weaver of Life</em>",0.22,0.48,7.17,0.33,0.24,Foil
+12243,"Chisei, Heart of Oceans",Chisei Heart of Oceans,https://tcgplayer-cdn.tcgplayer.com/product/12243_200w.jpg,1,18,https://cpt.tcgcsv.com/TV6,2026-08-20T16:24:04.917,1,R,32,Legendary Creature — Spirit,4,4,"Flying
+<br>
+At the beginning of your upkeep, sacrifice Chisei, Heart of Oceans unless you remove a counter from a permanent you control.",,0.72,1.59,54.99,1.85,2.2,Normal
+12243,"Chisei, Heart of Oceans",Chisei Heart of Oceans,https://tcgplayer-cdn.tcgplayer.com/product/12243_200w.jpg,1,18,https://cpt.tcgcsv.com/TV6,2026-08-20T16:24:04.917,1,R,32,Legendary Creature — Spirit,4,4,"Flying
+<br>
+At the beginning of your upkeep, sacrifice Chisei, Heart of Oceans unless you remove a counter from a permanent you control.",,13.58,17.53,50.0,37.25,,Foil
+12244,Clash of Realities,Clash of Realities,https://tcgplayer-cdn.tcgplayer.com/product/12244_200w.jpg,1,18,https://cpt.tcgcsv.com/VV6,2026-04-04T04:00:19.94,1,R,97,Enchantment,,,"All Spirits have ""When this creature comes into play, you may have it deal 3 damage to target non-Spirit creature.""
+<br>
+All non-Spirit creatures have ""When this creature comes into play, you may have it deal 3 damage to target Spirit.""",,0.09,0.49,29.99,0.44,,Normal
+12244,Clash of Realities,Clash of Realities,https://tcgplayer-cdn.tcgplayer.com/product/12244_200w.jpg,1,18,https://cpt.tcgcsv.com/VV6,2026-04-04T04:00:19.94,1,R,97,Enchantment,,,"All Spirits have ""When this creature comes into play, you may have it deal 3 damage to target non-Spirit creature.""
+<br>
+All non-Spirit creatures have ""When this creature comes into play, you may have it deal 3 damage to target Spirit.""",,0.5,1.49,10.0,1.45,,Foil
+12245,Crack the Earth,Crack the Earth,https://tcgplayer-cdn.tcgplayer.com/product/12245_200w.jpg,1,18,https://cpt.tcgcsv.com/WV6,2026-03-16T18:04:29.857,1,C,98,Sorcery — Arcane,,,Each player sacrifices a permanent.,"<em>""As the war progressed, the destruction the kami caused became more widespread and less predictable.""</em>
+<br>
+—Observations of the Kami War",0.05,0.32,20.0,0.21,0.25,Normal
+12245,Crack the Earth,Crack the Earth,https://tcgplayer-cdn.tcgplayer.com/product/12245_200w.jpg,1,18,https://cpt.tcgcsv.com/WV6,2026-03-16T18:04:29.857,1,C,98,Sorcery — Arcane,,,Each player sacrifices a permanent.,"<em>""As the war progressed, the destruction the kami caused became more widespread and less predictable.""</em>
+<br>
+—Observations of the Kami War",1.23,3.93,28.5,2.78,1.49,Foil
+12246,Crawling Filth,Crawling Filth,https://tcgplayer-cdn.tcgplayer.com/product/12246_200w.jpg,1,18,https://cpt.tcgcsv.com/XV6,2024-08-13T16:11:07.13,1,C,64,Creature — Spirit,2,2,"Fear
+<br>
+Soulshift 5 <em>(When this is put into a graveyard from play, you may return target Spirit card with converted mana cost 5 or less from your graveyard to your hand.)</em>",,0.01,0.25,3.0,0.05,,Normal
+12246,Crawling Filth,Crawling Filth,https://tcgplayer-cdn.tcgplayer.com/product/12246_200w.jpg,1,18,https://cpt.tcgcsv.com/XV6,2024-08-13T16:11:07.13,1,C,64,Creature — Spirit,2,2,"Fear
+<br>
+Soulshift 5 <em>(When this is put into a graveyard from play, you may return target Spirit card with converted mana cost 5 or less from your graveyard to your hand.)</em>",,0.16,0.57,7.17,0.25,0.69,Foil
+12247,Cunning Bandit,Cunning Bandit,https://tcgplayer-cdn.tcgplayer.com/product/12247_200w.jpg,1,18,https://cpt.tcgcsv.com/ZV6,2024-08-13T16:11:54.163,1,U,99,Creature — Human Warrior // Legendary Creature — Spirit,2/5,2/2,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Cunning Bandit.
+<br>
+At end of turn, if there are two or more ki counters on Cunning Bandit, you may flip it.
+<br>/<br>
+<strong>Azamuki, Treachery Incarnate</strong>
+<br>
+Remove a ki counter from Azamuki, Treachery Incarnate: Gain control of target creature until end of turn.",,0.08,0.27,20.0,0.16,,Normal
+12247,Cunning Bandit,Cunning Bandit,https://tcgplayer-cdn.tcgplayer.com/product/12247_200w.jpg,1,18,https://cpt.tcgcsv.com/ZV6,2024-08-13T16:11:54.163,1,U,99,Creature — Human Warrior // Legendary Creature — Spirit,2/5,2/2,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Cunning Bandit.
+<br>
+At end of turn, if there are two or more ki counters on Cunning Bandit, you may flip it.
+<br>/<br>
+<strong>Azamuki, Treachery Incarnate</strong>
+<br>
+Remove a ki counter from Azamuki, Treachery Incarnate: Gain control of target creature until end of turn.",,0.67,1.0,7.89,0.75,4.25,Foil
+12248,Day of Destiny,Day of Destiny,https://tcgplayer-cdn.tcgplayer.com/product/12248_200w.jpg,1,18,https://cpt.tcgcsv.com/-V6,2024-08-13T16:12:31.603,1,R,1,Legendary Enchantment,,,Legendary creatures you control get +2/+2.,"<em>""Rise like the sun, stand like the mountain, charge like the lion, die as a hero.""
+<br>
+—General Takeno</em>",0.25,0.75,9.99,0.61,,Normal
+12248,Day of Destiny,Day of Destiny,https://tcgplayer-cdn.tcgplayer.com/product/12248_200w.jpg,1,18,https://cpt.tcgcsv.com/-V6,2024-08-13T16:12:31.603,1,R,1,Legendary Enchantment,,,Legendary creatures you control get +2/+2.,"<em>""Rise like the sun, stand like the mountain, charge like the lion, die as a hero.""
+<br>
+—General Takeno</em>",8.5,14.13,37.91,15.0,,Foil
+12249,Disrupting Shoal,Disrupting Shoal,https://tcgplayer-cdn.tcgplayer.com/product/12249_200w.jpg,1,18,https://cpt.tcgcsv.com/_V6,2024-08-13T16:12:59.797,1,R,33,Instant,,,"You may remove a blue card with converted mana cost X in your hand from the game rather than pay Disrupting Shoal's mana cost.
+<br>
+Counter target spell if its converted mana cost is X.",,12.5,17.64,106.84,16.04,14.52,Normal
+12249,Disrupting Shoal,Disrupting Shoal,https://tcgplayer-cdn.tcgplayer.com/product/12249_200w.jpg,1,18,https://cpt.tcgcsv.com/_V6,2024-08-13T16:12:59.797,1,R,33,Instant,,,"You may remove a blue card with converted mana cost X in your hand from the game rather than pay Disrupting Shoal's mana cost.
+<br>
+Counter target spell if its converted mana cost is X.",,300.0,324.3,479.99,309.85,,Foil
+12250,Empty-Shrine Kannushi,Empty Shrine Kannushi,https://tcgplayer-cdn.tcgplayer.com/product/12250_200w.jpg,1,18,https://cpt.tcgcsv.com/0W6,2024-08-13T16:13:39.39,1,U,2,Creature — Human Cleric,1,1,Empty-Shrine Kannushi has protection from the colors of permanents you control.,"<em>""Crease the folds, bend the paper, turn the spirits, shield the soul.""</em>",0.08,0.26,6.99,0.14,,Normal
+12250,Empty-Shrine Kannushi,Empty Shrine Kannushi,https://tcgplayer-cdn.tcgplayer.com/product/12250_200w.jpg,1,18,https://cpt.tcgcsv.com/0W6,2024-08-13T16:13:39.39,1,U,2,Creature — Human Cleric,1,1,Empty-Shrine Kannushi has protection from the colors of permanents you control.,"<em>""Crease the folds, bend the paper, turn the spirits, shield the soul.""</em>",1.49,2.38,50.0,1.97,,Foil
+12251,Enshrined Memories,Enshrined Memories,https://tcgplayer-cdn.tcgplayer.com/product/12251_200w.jpg,1,18,https://cpt.tcgcsv.com/2W6,2024-08-13T16:14:15.493,1,R,124,Sorcery,,,Reveal the top X cards of your library. Put all creature cards revealed this way into your hand and the rest on the bottom of your library in any order.,"<em>""The race is run in the mind before the first step is taken.""
+<br>
+—Dosan the Falling Leaf</em>",0.44,0.75,74.89,0.69,,Normal
+12251,Enshrined Memories,Enshrined Memories,https://tcgplayer-cdn.tcgplayer.com/product/12251_200w.jpg,1,18,https://cpt.tcgcsv.com/2W6,2024-08-13T16:14:15.493,1,R,124,Sorcery,,,Reveal the top X cards of your library. Put all creature cards revealed this way into your hand and the rest on the bottom of your library in any order.,"<em>""The race is run in the mind before the first step is taken.""
+<br>
+—Dosan the Falling Leaf</em>",2.0,4.64,10.0,4.92,,Foil
+12252,Eradicate,Eradicate,https://tcgplayer-cdn.tcgplayer.com/product/12252_200w.jpg,1,18,https://cpt.tcgcsv.com/3W6,2024-08-13T16:14:33.673,1,U,65,Sorcery,,,"Remove target nonblack creature from the game. Search its controller's graveyard, hand, and library for all cards with the same name as that creature and remove them from the game. That player then shuffles his or her library.",,0.13,0.37,3.0,0.27,,Normal
+12252,Eradicate,Eradicate,https://tcgplayer-cdn.tcgplayer.com/product/12252_200w.jpg,1,18,https://cpt.tcgcsv.com/3W6,2024-08-13T16:14:33.673,1,U,65,Sorcery,,,"Remove target nonblack creature from the game. Search its controller's graveyard, hand, and library for all cards with the same name as that creature and remove them from the game. That player then shuffles his or her library.",,4.93,5.85,11.25,5.85,,Foil
+12253,Faithful Squire,Faithful Squire,https://tcgplayer-cdn.tcgplayer.com/product/12253_200w.jpg,1,18,https://cpt.tcgcsv.com/5W6,2024-08-13T16:15:59.13,1,U,3,Creature — Human Soldier // Legendary Creature — Spirit,2/3,2/4,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Faithful Squire.
+<br>
+At end of turn, if there are two or more ki counters on Faithful Squire, you may flip it.
+<br>/<br>
+<strong>Kaiso, Memory of Loyalty</strong>
+<br>
+Flying 
+<br>
+Remove a ki counter from Kaiso, Memory of Loyalty: Prevent all damage that would be dealt to target creature this turn.",,0.05,0.26,3.04,0.25,,Normal
+12253,Faithful Squire,Faithful Squire,https://tcgplayer-cdn.tcgplayer.com/product/12253_200w.jpg,1,18,https://cpt.tcgcsv.com/5W6,2024-08-13T16:15:59.13,1,U,3,Creature — Human Soldier // Legendary Creature — Spirit,2/3,2/4,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Faithful Squire.
+<br>
+At end of turn, if there are two or more ki counters on Faithful Squire, you may flip it.
+<br>/<br>
+<strong>Kaiso, Memory of Loyalty</strong>
+<br>
+Flying 
+<br>
+Remove a ki counter from Kaiso, Memory of Loyalty: Prevent all damage that would be dealt to target creature this turn.",,0.27,0.47,3.0,0.38,,Foil
+12254,Final Judgment,Final Judgment,https://tcgplayer-cdn.tcgplayer.com/product/12254_200w.jpg,1,18,https://cpt.tcgcsv.com/6W6,2024-08-13T16:16:34.22,1,R,4,Sorcery,,,Remove all creatures from the game.,"<em>""The clashing warriors turned to face O-Kagachi, the greatest kami, and their sigh of awe was their last breath.""</em>
+<br>
+—Great Battles of Kamigawa",0.3,0.9,12.98,0.75,0.45,Normal
+12254,Final Judgment,Final Judgment,https://tcgplayer-cdn.tcgplayer.com/product/12254_200w.jpg,1,18,https://cpt.tcgcsv.com/6W6,2024-08-13T16:16:34.22,1,R,4,Sorcery,,,Remove all creatures from the game.,"<em>""The clashing warriors turned to face O-Kagachi, the greatest kami, and their sigh of awe was their last breath.""</em>
+<br>
+—Great Battles of Kamigawa",3.34,11.74,23.79,12.36,,Foil
+12255,First Volley,First Volley,https://tcgplayer-cdn.tcgplayer.com/product/12255_200w.jpg,1,18,https://cpt.tcgcsv.com/7W6,2024-08-13T16:16:54.487,1,C,100,Instant — Arcane,,,First Volley deals 1 damage to target creature and 1 damage to that creature's controller.,"<em>""We searched their bodies for signs of the blades that had killed them, but found nothing more than scorched flesh.""
+<br>
+—Tender-Hand, kitsune healer</em>",0.01,0.25,20.0,0.12,,Normal
+12255,First Volley,First Volley,https://tcgplayer-cdn.tcgplayer.com/product/12255_200w.jpg,1,18,https://cpt.tcgcsv.com/7W6,2024-08-13T16:16:54.487,1,C,100,Instant — Arcane,,,First Volley deals 1 damage to target creature and 1 damage to that creature's controller.,"<em>""We searched their bodies for signs of the blades that had killed them, but found nothing more than scorched flesh.""
+<br>
+—Tender-Hand, kitsune healer</em>",0.24,0.49,6.99,0.31,,Foil
+12256,Flames of the Blood Hand,Flames of the Blood Hand,https://tcgplayer-cdn.tcgplayer.com/product/12256_200w.jpg,1,18,https://cpt.tcgcsv.com/8W6,2024-08-13T16:17:40.077,1,U,101,Instant,,,"Flames of the Blood Hand deals 4 damage to target player. The damage can't be prevented. If that player would gain life this turn, that player gains no life instead.",<em>Many ogres extracted blood oaths from the oni they summoned. Others simply extracted blood.</em>,0.05,0.38,8.99,0.29,,Normal
+12256,Flames of the Blood Hand,Flames of the Blood Hand,https://tcgplayer-cdn.tcgplayer.com/product/12256_200w.jpg,1,18,https://cpt.tcgcsv.com/8W6,2024-08-13T16:17:40.077,1,U,101,Instant,,,"Flames of the Blood Hand deals 4 damage to target player. The damage can't be prevented. If that player would gain life this turn, that player gains no life instead.",<em>Many ogres extracted blood oaths from the oni they summoned. Others simply extracted blood.</em>,0.34,1.61,9.99,1.53,,Foil
+12257,Floodbringer,Floodbringer,https://tcgplayer-cdn.tcgplayer.com/product/12257_200w.jpg,1,18,https://cpt.tcgcsv.com/9W6,2024-08-13T16:18:17.743,1,C,34,Creature — Moonfolk Wizard,1,2,"Flying
+<br>
+2, Return a land you control to its owner's hand: Tap target land.","<em>""Such a small thing, a drop of water . . . And yet enough of them together can flood a field, cleanse a mire, or choke a forest.""</em>",0.02,0.25,20.0,0.13,,Normal
+12257,Floodbringer,Floodbringer,https://tcgplayer-cdn.tcgplayer.com/product/12257_200w.jpg,1,18,https://cpt.tcgcsv.com/9W6,2024-08-13T16:18:17.743,1,C,34,Creature — Moonfolk Wizard,1,2,"Flying
+<br>
+2, Return a land you control to its owner's hand: Tap target land.","<em>""Such a small thing, a drop of water . . . And yet enough of them together can flood a field, cleanse a mire, or choke a forest.""</em>",2.79,5.34,16.52,5.96,4.26,Foil
+12258,Forked-Branch Garami,Forked Branch Garami,https://tcgplayer-cdn.tcgplayer.com/product/12258_200w.jpg,1,18,https://cpt.tcgcsv.com/bW6,2024-08-13T16:18:45.02,1,U,125,Creature — Spirit,4,4,"Soulshift 4, soulshift 4 <em>(When this is put into a graveyard from play, you may return up to two target Spirit cards with converted mana cost 4 or less from your graveyard to your hand.)</em>",,0.07,0.28,8.99,0.25,0.16,Normal
+12258,Forked-Branch Garami,Forked Branch Garami,https://tcgplayer-cdn.tcgplayer.com/product/12258_200w.jpg,1,18,https://cpt.tcgcsv.com/bW6,2024-08-13T16:18:45.02,1,U,125,Creature — Spirit,4,4,"Soulshift 4, soulshift 4 <em>(When this is put into a graveyard from play, you may return up to two target Spirit cards with converted mana cost 4 or less from your graveyard to your hand.)</em>",,0.44,0.79,7.17,0.42,0.44,Foil
+12259,Frost Ogre,Frost Ogre,https://tcgplayer-cdn.tcgplayer.com/product/12259_200w.jpg,1,18,https://cpt.tcgcsv.com/cW6,2024-08-13T16:19:03.467,1,C,102,Creature — Ogre Warrior,5,3,,"<em>Mountain ogres allowed blizzards to sheathe them in ice, both to reinforce their armor and to hide their pungent musk from potential prey.</em>",0.01,0.25,20.0,0.06,,Normal
+12259,Frost Ogre,Frost Ogre,https://tcgplayer-cdn.tcgplayer.com/product/12259_200w.jpg,1,18,https://cpt.tcgcsv.com/cW6,2024-08-13T16:19:03.467,1,C,102,Creature — Ogre Warrior,5,3,,"<em>Mountain ogres allowed blizzards to sheathe them in ice, both to reinforce their armor and to hide their pungent musk from potential prey.</em>",0.18,0.38,4.99,0.25,,Foil
+12260,Frostling,Frostling,https://tcgplayer-cdn.tcgplayer.com/product/12260_200w.jpg,1,18,https://cpt.tcgcsv.com/dW6,2024-08-13T16:19:45.183,1,C,103,Creature — Spirit,1,1,Sacrifice Frostling: Frostling deals 1 damage to target creature.,<em>Its bite will take off more than a toe.</em>,0.01,0.25,20.0,0.06,,Normal
+12260,Frostling,Frostling,https://tcgplayer-cdn.tcgplayer.com/product/12260_200w.jpg,1,18,https://cpt.tcgcsv.com/dW6,2024-08-13T16:19:45.183,1,C,103,Creature — Spirit,1,1,Sacrifice Frostling: Frostling deals 1 damage to target creature.,<em>Its bite will take off more than a toe.</em>,0.2,0.43,2.06,0.39,,Foil
+12261,Fumiko the Lowblood,Fumiko the Lowblood,https://tcgplayer-cdn.tcgplayer.com/product/12261_200w.jpg,1,18,https://cpt.tcgcsv.com/fW6,2024-08-13T16:20:14.903,1,R,104,Legendary Creature — Human Samurai,3,2,"Fumiko the Lowblood has bushido X, where X is the number of attacking creatures. <em>(When this blocks or becomes blocked, it gets +X/+X until end of turn.)</em>
+<br>
+Creatures your opponents control attack each turn if able.",,0.64,0.99,10.39,0.79,,Normal
+12261,Fumiko the Lowblood,Fumiko the Lowblood,https://tcgplayer-cdn.tcgplayer.com/product/12261_200w.jpg,1,18,https://cpt.tcgcsv.com/fW6,2024-08-13T16:20:14.903,1,R,104,Legendary Creature — Human Samurai,3,2,"Fumiko the Lowblood has bushido X, where X is the number of attacking creatures. <em>(When this blocks or becomes blocked, it gets +X/+X until end of turn.)</em>
+<br>
+Creatures your opponents control attack each turn if able.",,18.42,21.65,40.0,18.42,,Foil
+12262,Genju of the Cedars,Genju of the Cedars,https://tcgplayer-cdn.tcgplayer.com/product/12262_200w.jpg,1,18,https://cpt.tcgcsv.com/gW6,2024-08-13T16:21:11.947,1,U,126,Enchant Forest,,,"2: Enchanted Forest becomes a 4/4 green Spirit creature until end of turn. It's still a land.
+<br>
+When enchanted Forest is put into a graveyard, you may return Genju of the Cedars from your graveyard to your hand.",,0.1,0.3,8.99,0.21,0.12,Normal
+12262,Genju of the Cedars,Genju of the Cedars,https://tcgplayer-cdn.tcgplayer.com/product/12262_200w.jpg,1,18,https://cpt.tcgcsv.com/gW6,2024-08-13T16:21:11.947,1,U,126,Enchant Forest,,,"2: Enchanted Forest becomes a 4/4 green Spirit creature until end of turn. It's still a land.
+<br>
+When enchanted Forest is put into a graveyard, you may return Genju of the Cedars from your graveyard to your hand.",,1.29,1.78,3.69,1.7,,Foil
+12263,Genju of the Falls,Genju of the Falls,https://tcgplayer-cdn.tcgplayer.com/product/12263_200w.jpg,1,18,https://cpt.tcgcsv.com/hW6,2024-08-13T16:21:32.027,1,U,35,Enchant Island,,,"2: Enchanted Island becomes a 3/2 blue Spirit creature with flying until end of turn. It's still a land.
+<br>
+When enchanted Island is put into a graveyard, you may return Genju of the Falls from your graveyard to your hand.",,0.02,0.28,3.98,0.14,0.02,Normal
+12263,Genju of the Falls,Genju of the Falls,https://tcgplayer-cdn.tcgplayer.com/product/12263_200w.jpg,1,18,https://cpt.tcgcsv.com/hW6,2024-08-13T16:21:32.027,1,U,35,Enchant Island,,,"2: Enchanted Island becomes a 3/2 blue Spirit creature with flying until end of turn. It's still a land.
+<br>
+When enchanted Island is put into a graveyard, you may return Genju of the Falls from your graveyard to your hand.",,0.63,1.01,4.99,0.99,,Foil
+12264,Genju of the Fens,Genju of the Fens,https://tcgplayer-cdn.tcgplayer.com/product/12264_200w.jpg,1,18,https://cpt.tcgcsv.com/jW6,2024-08-13T16:22:35.31,1,U,66,Enchant Swamp,,,"2: Until end of turn, enchanted Swamp becomes a 2/2 black Spirit creature with ""B: This creature gets +1/+1 until end of turn."" It's still a land.
+<br>
+When enchanted Swamp is put into a graveyard, you may return Genju of the Fens from your graveyard to your hand.",,0.03,0.29,7.99,0.22,0.04,Normal
+12264,Genju of the Fens,Genju of the Fens,https://tcgplayer-cdn.tcgplayer.com/product/12264_200w.jpg,1,18,https://cpt.tcgcsv.com/jW6,2024-08-13T16:22:35.31,1,U,66,Enchant Swamp,,,"2: Until end of turn, enchanted Swamp becomes a 2/2 black Spirit creature with ""B: This creature gets +1/+1 until end of turn."" It's still a land.
+<br>
+When enchanted Swamp is put into a graveyard, you may return Genju of the Fens from your graveyard to your hand.",,0.79,0.99,2.71,0.93,,Foil
+12265,Genju of the Fields,Genju of the Fields,https://tcgplayer-cdn.tcgplayer.com/product/12265_200w.jpg,1,18,https://cpt.tcgcsv.com/kW6,2024-08-13T16:22:58.847,1,U,5,Enchant Plains,,,"2: Until end of turn, enchanted Plains becomes a 2/5 white Spirit creature with ""Whenever this creature deals damage, you gain that much life."" It's still a land.
+<br>
+When enchanted Plains is put into a graveyard, you may return Genju of the Fields from your graveyard to your hand.",,0.1,0.37,7.17,0.38,0.37,Normal
+12265,Genju of the Fields,Genju of the Fields,https://tcgplayer-cdn.tcgplayer.com/product/12265_200w.jpg,1,18,https://cpt.tcgcsv.com/kW6,2024-08-13T16:22:58.847,1,U,5,Enchant Plains,,,"2: Until end of turn, enchanted Plains becomes a 2/5 white Spirit creature with ""Whenever this creature deals damage, you gain that much life."" It's still a land.
+<br>
+When enchanted Plains is put into a graveyard, you may return Genju of the Fields from your graveyard to your hand.",,0.65,2.2,23.19,0.79,1.56,Foil
+12266,Genju of the Realm,Genju of the Realm,https://tcgplayer-cdn.tcgplayer.com/product/12266_200w.jpg,1,18,https://cpt.tcgcsv.com/lW6,2026-07-31T00:41:07.82,1,R,151,Legendary Enchant Land,,,"2: Enchanted land becomes a legendary 8/12 Spirit creature with trample until end of turn. It's still a land.
+<br>
+When enchanted land is put into a graveyard, you may return Genju of the Realm from your graveyard to your hand.",,2.78,4.1,74.0,5.13,5.12,Normal
+12266,Genju of the Realm,Genju of the Realm,https://tcgplayer-cdn.tcgplayer.com/product/12266_200w.jpg,1,18,https://cpt.tcgcsv.com/lW6,2026-07-31T00:41:07.82,1,R,151,Legendary Enchant Land,,,"2: Enchanted land becomes a legendary 8/12 Spirit creature with trample until end of turn. It's still a land.
+<br>
+When enchanted land is put into a graveyard, you may return Genju of the Realm from your graveyard to your hand.",,12.71,15.66,41.0,15.66,,Foil
+12267,Genju of the Spires,Genju of the Spires,https://tcgplayer-cdn.tcgplayer.com/product/12267_200w.jpg,1,18,https://cpt.tcgcsv.com/mW6,2024-08-13T16:25:34.183,1,U,105,Enchant Mountain,,,"2: Enchanted Mountain becomes a 6/1 red Spirit creature until end of turn. It's still a land.
+<br>
+When enchanted Mountain is put into a graveyard, you may return Genju of the Spires from your graveyard to your hand.",,0.09,0.35,8.99,0.36,0.09,Normal
+12267,Genju of the Spires,Genju of the Spires,https://tcgplayer-cdn.tcgplayer.com/product/12267_200w.jpg,1,18,https://cpt.tcgcsv.com/mW6,2024-08-13T16:25:34.183,1,U,105,Enchant Mountain,,,"2: Enchanted Mountain becomes a 6/1 red Spirit creature until end of turn. It's still a land.
+<br>
+When enchanted Mountain is put into a graveyard, you may return Genju of the Spires from your graveyard to your hand.",,0.2,0.79,9.46,0.29,0.6,Foil
+12268,Gnarled Mass,Gnarled Mass,https://tcgplayer-cdn.tcgplayer.com/product/12268_200w.jpg,1,18,https://cpt.tcgcsv.com/nW6,2024-08-13T16:25:48,1,C,127,Creature — Spirit,3,3,,"<em>""On the fifty-seventh day of the Battle of Silk, the bell again tolled in hopes of summoning mortal aid. This time, a new breed of kami rose to answer its call.""</em>
+<br>
+—Great Battles of Kamigawa",0.02,0.24,7.17,0.13,0.02,Normal
+12268,Gnarled Mass,Gnarled Mass,https://tcgplayer-cdn.tcgplayer.com/product/12268_200w.jpg,1,18,https://cpt.tcgcsv.com/nW6,2024-08-13T16:25:48,1,C,127,Creature — Spirit,3,3,,"<em>""On the fifty-seventh day of the Battle of Silk, the bell again tolled in hopes of summoning mortal aid. This time, a new breed of kami rose to answer its call.""</em>
+<br>
+—Great Battles of Kamigawa",0.2,0.45,7.17,0.4,0.4,Foil
+12269,Goblin Cohort,Goblin Cohort,https://tcgplayer-cdn.tcgplayer.com/product/12269_200w.jpg,1,18,https://cpt.tcgcsv.com/pW6,2025-02-03T14:43:53.503,1,C,106,Creature — Goblin Warrior,2,2,Goblin Cohort can't attack unless you've played a creature spell this turn.,<em>Akki shells provided good protection when downhill charging became headlong tumbling.</em>,0.03,0.25,20.0,0.18,0.07,Normal
+12269,Goblin Cohort,Goblin Cohort,https://tcgplayer-cdn.tcgplayer.com/product/12269_200w.jpg,1,18,https://cpt.tcgcsv.com/pW6,2025-02-03T14:43:53.503,1,C,106,Creature — Goblin Warrior,2,2,Goblin Cohort can't attack unless you've played a creature spell this turn.,<em>Akki shells provided good protection when downhill charging became headlong tumbling.</em>,0.54,0.9,7.17,0.6,0.69,Foil
+12270,"Gods' Eye, Gate to the Reikai",Gods Eye Gate to the Reikai,https://tcgplayer-cdn.tcgplayer.com/product/12270_200w.jpg,1,18,https://cpt.tcgcsv.com/qW6,2026-09-11T23:21:18.653,1,U,164,Legendary Land,,,"T: Add 1 to your mana pool.
+<br>
+When Gods' Eye, Gate to the Reikai is put into a graveyard from play, put a 1/1 colorless Spirit creature token into play.",,0.3,0.73,18.99,0.73,0.57,Normal
+12270,"Gods' Eye, Gate to the Reikai",Gods Eye Gate to the Reikai,https://tcgplayer-cdn.tcgplayer.com/product/12270_200w.jpg,1,18,https://cpt.tcgcsv.com/qW6,2026-09-11T23:21:18.653,1,U,164,Legendary Land,,,"T: Add 1 to your mana pool.
+<br>
+When Gods' Eye, Gate to the Reikai is put into a graveyard from play, put a 1/1 colorless Spirit creature token into play.",,4.63,8.96,95.0,6.68,4.63,Foil
+12271,Goryo's Vengeance,Goryos Vengeance,https://tcgplayer-cdn.tcgplayer.com/product/12271_200w.jpg,1,18,https://cpt.tcgcsv.com/rW6,2026-07-28T17:13:33.517,1,R,67,Instant — Arcane,,,"Return target legendary creature card from your graveyard to play. That creature gains haste. Remove it from the game at end of turn.
+<br>
+Splice onto Arcane 2B <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,14.86,23.4,182.22,20.03,22.21,Normal
+12271,Goryo's Vengeance,Goryos Vengeance,https://tcgplayer-cdn.tcgplayer.com/product/12271_200w.jpg,1,18,https://cpt.tcgcsv.com/rW6,2026-07-28T17:13:33.517,1,R,67,Instant — Arcane,,,"Return target legendary creature card from your graveyard to play. That creature gains haste. Remove it from the game at end of turn.
+<br>
+Splice onto Arcane 2B <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,105.49,133.81,248.95,129.79,,Foil
+12272,Harbinger of Spring,Harbinger of Spring,https://tcgplayer-cdn.tcgplayer.com/product/12272_200w.jpg,1,18,https://cpt.tcgcsv.com/sW6,2024-08-13T16:28:40.43,1,C,128,Creature — Spirit,2,1,"Protection from non-Spirit creatures
+<br>
+Soulshift 4 <em>(When this is put into a graveyard from play, you may return target Spirit card with converted mana cost 4 or less from your graveyard to your hand.)</em>",,0.01,0.3,20.0,0.07,,Normal
+12272,Harbinger of Spring,Harbinger of Spring,https://tcgplayer-cdn.tcgplayer.com/product/12272_200w.jpg,1,18,https://cpt.tcgcsv.com/sW6,2024-08-13T16:28:40.43,1,C,128,Creature — Spirit,2,1,"Protection from non-Spirit creatures
+<br>
+Soulshift 4 <em>(When this is put into a graveyard from play, you may return target Spirit card with converted mana cost 4 or less from your graveyard to your hand.)</em>",,0.2,0.85,8.6,0.4,3.61,Foil
+12273,Heart of Light,Heart of Light,https://tcgplayer-cdn.tcgplayer.com/product/12273_200w.jpg,1,18,https://cpt.tcgcsv.com/tW6,2024-08-13T16:29:07.997,1,C,6,Enchant Creature,,,Prevent all damage that would be dealt to and dealt by enchanted creature.,"<em>""There is a shining in the mortal heart that even the kami cannot reach.""
+<br>
+—Sensei Golden-Tail</em>",0.01,0.25,20.0,0.1,0.04,Normal
+12273,Heart of Light,Heart of Light,https://tcgplayer-cdn.tcgplayer.com/product/12273_200w.jpg,1,18,https://cpt.tcgcsv.com/tW6,2024-08-13T16:29:07.997,1,C,6,Enchant Creature,,,Prevent all damage that would be dealt to and dealt by enchanted creature.,"<em>""There is a shining in the mortal heart that even the kami cannot reach.""
+<br>
+—Sensei Golden-Tail</em>",0.25,0.72,7.17,0.66,0.69,Foil
+12274,Heartless Hidetsugu,Heartless Hidetsugu,https://tcgplayer-cdn.tcgplayer.com/product/12274_200w.jpg,1,18,https://cpt.tcgcsv.com/vW6,2024-08-13T16:29:27.62,1,R,107,Legendary Creature — Ogre Shaman,4,3,"T: Heartless Hidetsugu deals to each player damage equal to half that player's life total, rounded down.","<em>Hidetsugu held over a dozen oni in blood oath. At his touch, rocks scorched. At his word, cities burned.</em>",1.79,4.26,18.58,4.39,,Normal
+12274,Heartless Hidetsugu,Heartless Hidetsugu,https://tcgplayer-cdn.tcgplayer.com/product/12274_200w.jpg,1,18,https://cpt.tcgcsv.com/vW6,2024-08-13T16:29:27.62,1,R,107,Legendary Creature — Ogre Shaman,4,3,"T: Heartless Hidetsugu deals to each player damage equal to half that player's life total, rounded down.","<em>Hidetsugu held over a dozen oni in blood oath. At his touch, rocks scorched. At his word, cities burned.</em>",13.06,16.0,45.5,25.5,,Foil
+12275,Heed the Mists,Heed the Mists,https://tcgplayer-cdn.tcgplayer.com/product/12275_200w.jpg,1,18,https://cpt.tcgcsv.com/wW6,2024-08-13T16:29:45.253,1,U,36,Sorcery — Arcane,,,"Put the top card of your library into your graveyard, then draw cards equal to that card's converted mana cost.","<em>""Once, I looked to the mists for wisdom. Now I wish only for understanding.""</em>",0.09,0.27,9.99,0.2,,Normal
+12275,Heed the Mists,Heed the Mists,https://tcgplayer-cdn.tcgplayer.com/product/12275_200w.jpg,1,18,https://cpt.tcgcsv.com/wW6,2024-08-13T16:29:45.253,1,U,36,Sorcery — Arcane,,,"Put the top card of your library into your graveyard, then draw cards equal to that card's converted mana cost.","<em>""Once, I looked to the mists for wisdom. Now I wish only for understanding.""</em>",0.18,0.68,2.49,0.4,,Foil
+12276,Hero's Demise,Heros Demise,https://tcgplayer-cdn.tcgplayer.com/product/12276_200w.jpg,1,18,https://cpt.tcgcsv.com/xW6,2024-08-13T16:30:59.457,1,R,68,Instant,,,Destroy target legendary creature.,"<em>""What will it say on our graves, Lord Konda? Will it say we led our world to conquer immortal forces or that we were crushed by our own arrogance? At each defeat, I wonder.""
+<br>
+—Sensei Hisoka, letter to Lord Konda</em>",0.73,1.2,8.04,1.19,,Normal
+12276,Hero's Demise,Heros Demise,https://tcgplayer-cdn.tcgplayer.com/product/12276_200w.jpg,1,18,https://cpt.tcgcsv.com/xW6,2024-08-13T16:30:59.457,1,R,68,Instant,,,Destroy target legendary creature.,"<em>""What will it say on our graves, Lord Konda? Will it say we led our world to conquer immortal forces or that we were crushed by our own arrogance? At each defeat, I wonder.""
+<br>
+—Sensei Hisoka, letter to Lord Konda</em>",4.96,8.9,11.99,5.75,,Foil
+12277,"Higure, the Still Wind",Higure the Still Wind,https://tcgplayer-cdn.tcgplayer.com/product/12277_200w.jpg,1,18,https://cpt.tcgcsv.com/zW6,2026-03-17T05:03:53.567,1,R,37,Legendary Creature — Human Ninja,3,4,"Ninjutsu 2UU <em>(2UU, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Higure deals combat damage to a player, you may search your library for a Ninja card, reveal it, and put it into your hand. If you do, shuffle your library.
+<br>
+2: Target Ninja is unblockable this turn.",,8.01,15.56,96.82,14.86,24.61,Normal
+12277,"Higure, the Still Wind",Higure the Still Wind,https://tcgplayer-cdn.tcgplayer.com/product/12277_200w.jpg,1,18,https://cpt.tcgcsv.com/zW6,2026-03-17T05:03:53.567,1,R,37,Legendary Creature — Human Ninja,3,4,"Ninjutsu 2UU <em>(2UU, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Higure deals combat damage to a player, you may search your library for a Ninja card, reveal it, and put it into your hand. If you do, shuffle your library.
+<br>
+2: Target Ninja is unblockable this turn.",,66.0,86.55,189.87,84.43,,Foil
+12278,Hired Muscle,Hired Muscle,https://tcgplayer-cdn.tcgplayer.com/product/12278_200w.jpg,1,18,https://cpt.tcgcsv.com/BW6,2024-08-13T16:32:29.637,1,U,69,Creature — Human Warrior // Legendary Creature — Spirit,2/4,2/4,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Hired Muscle.
+<br>
+At end of turn, if there are two or more ki counters on Hired Muscle, you may flip it.. 
+<br>/<br>
+<strong>Scarmaker</strong>
+<br>
+Remove a ki counter from Scarmaker: Target creature gains fear until end of turn.",,0.05,0.25,8.99,0.14,,Normal
+12278,Hired Muscle,Hired Muscle,https://tcgplayer-cdn.tcgplayer.com/product/12278_200w.jpg,1,18,https://cpt.tcgcsv.com/BW6,2024-08-13T16:32:29.637,1,U,69,Creature — Human Warrior // Legendary Creature — Spirit,2/4,2/4,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Hired Muscle.
+<br>
+At end of turn, if there are two or more ki counters on Hired Muscle, you may flip it.. 
+<br>/<br>
+<strong>Scarmaker</strong>
+<br>
+Remove a ki counter from Scarmaker: Target creature gains fear until end of turn.",,0.25,0.63,2.48,0.63,,Foil
+12279,"Hokori, Dust Drinker",Hokori Dust Drinker,https://tcgplayer-cdn.tcgplayer.com/product/12279_200w.jpg,1,18,https://cpt.tcgcsv.com/CW6,2024-08-13T16:32:51.027,1,R,7,Legendary Creature — Spirit,2,2,"Lands don't untap during their controllers' untap steps.
+<br>
+At the beginning of each player's upkeep, that player untaps a land he or she controls.",,1.3,2.11,12.0,2.19,,Normal
+12279,"Hokori, Dust Drinker",Hokori Dust Drinker,https://tcgplayer-cdn.tcgplayer.com/product/12279_200w.jpg,1,18,https://cpt.tcgcsv.com/CW6,2024-08-13T16:32:51.027,1,R,7,Legendary Creature — Spirit,2,2,"Lands don't untap during their controllers' untap steps.
+<br>
+At the beginning of each player's upkeep, that player untaps a land he or she controls.",,15.5,20.5,91.56,19.0,36.89,Foil
+12280,Horobi's Whisper,Horobis Whisper,https://tcgplayer-cdn.tcgplayer.com/product/12280_200w.jpg,1,18,https://cpt.tcgcsv.com/DW6,2024-08-13T16:33:54.947,1,C,70,Instant — Arcane,,,"If you control a Swamp, destroy target nonblack creature.
+<br>
+Splice onto Arcane—Remove four cards in your graveyard from the game. <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,0.01,0.24,20.0,0.08,0.02,Normal
+12280,Horobi's Whisper,Horobis Whisper,https://tcgplayer-cdn.tcgplayer.com/product/12280_200w.jpg,1,18,https://cpt.tcgcsv.com/DW6,2024-08-13T16:33:54.947,1,C,70,Instant — Arcane,,,"If you control a Swamp, destroy target nonblack creature.
+<br>
+Splice onto Arcane—Remove four cards in your graveyard from the game. <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,0.32,0.69,1.99,0.48,,Foil
+12281,Hundred-Talon Strike,Hundred Talon Strike,https://tcgplayer-cdn.tcgplayer.com/product/12281_200w.jpg,1,18,https://cpt.tcgcsv.com/FW6,2024-08-13T16:34:07.02,1,C,8,Instant — Arcane,,,"Target creature gets +1/+0 and gains first strike until end of turn.
+<br>
+Splice onto Arcane—Tap an untapped white creature you control. <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,0.02,0.25,20.0,0.17,0.09,Normal
+12281,Hundred-Talon Strike,Hundred Talon Strike,https://tcgplayer-cdn.tcgplayer.com/product/12281_200w.jpg,1,18,https://cpt.tcgcsv.com/FW6,2024-08-13T16:34:07.02,1,C,8,Instant — Arcane,,,"Target creature gets +1/+0 and gains first strike until end of turn.
+<br>
+Splice onto Arcane—Tap an untapped white creature you control. <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,0.24,0.52,7.17,0.55,0.58,Foil
+12282,In the Web of War,In the Web of War,https://tcgplayer-cdn.tcgplayer.com/product/12282_200w.jpg,1,18,https://cpt.tcgcsv.com/GW6,2026-07-01T19:08:26.147,1,R,108,Enchantment,,,"Whenever a creature comes into play under your control, it gets +2/+0 and gains haste until end of turn.","<em>""In desperation, Konda sent warriors to parley with the ogre-magi. No one knows whether they were slaughtered at Shinka or if they even reached its bloodstained walls.""</em>
+<br>
+—Observations of the Kami War",0.34,0.91,12.98,0.91,0.62,Normal
+12282,In the Web of War,In the Web of War,https://tcgplayer-cdn.tcgplayer.com/product/12282_200w.jpg,1,18,https://cpt.tcgcsv.com/GW6,2026-07-01T19:08:26.147,1,R,108,Enchantment,,,"Whenever a creature comes into play under your control, it gets +2/+0 and gains haste until end of turn.","<em>""In desperation, Konda sent warriors to parley with the ogre-magi. No one knows whether they were slaughtered at Shinka or if they even reached its bloodstained walls.""</em>
+<br>
+—Observations of the Kami War",4.5,9.58,96.95,4.02,,Foil
+12283,Indebted Samurai,Indebted Samurai,https://tcgplayer-cdn.tcgplayer.com/product/12283_200w.jpg,1,18,https://cpt.tcgcsv.com/HW6,2024-08-13T16:37:42.213,1,U,9,Creature — Human Samurai,2,3,"Bushido 1 <em>(When this blocks or becomes blocked, it gets +1/+1 until end of turn.)</em>
+<br>
+Whenever a Samurai you control is put into a graveyard from play, you may put a +1/+1 counter on Indebted Samurai.","<em>""Forgive me, Saburo. I could not save you. But your blade will not rest in my hand.""</em>",0.14,0.68,5.0,0.83,0.19,Normal
+12283,Indebted Samurai,Indebted Samurai,https://tcgplayer-cdn.tcgplayer.com/product/12283_200w.jpg,1,18,https://cpt.tcgcsv.com/HW6,2024-08-13T16:37:42.213,1,U,9,Creature — Human Samurai,2,3,"Bushido 1 <em>(When this blocks or becomes blocked, it gets +1/+1 until end of turn.)</em>
+<br>
+Whenever a Samurai you control is put into a graveyard from play, you may put a +1/+1 counter on Indebted Samurai.","<em>""Forgive me, Saburo. I could not save you. But your blade will not rest in my hand.""</em>",1.45,4.35,96.95,3.49,3.03,Foil
+12284,"Ink-Eyes, Servant of Oni",Ink Eyes Servant of Oni,https://tcgplayer-cdn.tcgplayer.com/product/12284_200w.jpg,1,18,https://cpt.tcgcsv.com/JW6,2024-08-13T16:59:37.143,1,R,71,Legendary Creature — Rat Ninja,5,4,"Ninjutsu 3BB <em>(3BB, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Ink-Eyes, Servant of Oni deals combat damage to a player, you may put target creature card from that player's graveyard into play under your control.
+<br>
+1B: Regenerate Ink-Eyes.",,9.43,11.97,74.89,11.31,,Normal
+12284,"Ink-Eyes, Servant of Oni",Ink Eyes Servant of Oni,https://tcgplayer-cdn.tcgplayer.com/product/12284_200w.jpg,1,18,https://cpt.tcgcsv.com/JW6,2024-08-13T16:59:37.143,1,R,71,Legendary Creature — Rat Ninja,5,4,"Ninjutsu 3BB <em>(3BB, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Ink-Eyes, Servant of Oni deals combat damage to a player, you may put target creature card from that player's graveyard into play under your control.
+<br>
+1B: Regenerate Ink-Eyes.",,50.0,57.26,79.4,65.53,,Foil
+12285,Ire of Kaminari,Ire of Kaminari,https://tcgplayer-cdn.tcgplayer.com/product/12285_200w.jpg,1,18,https://cpt.tcgcsv.com/KW6,2024-08-13T17:00:55.47,1,C,109,Instant — Arcane,,,Ire of Kaminari deals damage to target creature or player equal to the number of Arcane cards in your graveyard.,"<em>""Thunder broke the brittle silence over the Araba. A surge of raw energy lifted the soldier's body into the air and briefly, in the heart of the flash, he saw the face of a god.""</em>
+<br>
+—Great Battles of Kamigawa",0.03,0.25,20.0,0.19,0.14,Normal
+12285,Ire of Kaminari,Ire of Kaminari,https://tcgplayer-cdn.tcgplayer.com/product/12285_200w.jpg,1,18,https://cpt.tcgcsv.com/KW6,2024-08-13T17:00:55.47,1,C,109,Instant — Arcane,,,Ire of Kaminari deals damage to target creature or player equal to the number of Arcane cards in your graveyard.,"<em>""Thunder broke the brittle silence over the Araba. A surge of raw energy lifted the soldier's body into the air and briefly, in the heart of the flash, he saw the face of a god.""</em>
+<br>
+—Great Battles of Kamigawa",0.24,0.47,7.17,0.47,1.0,Foil
+12286,"Isao, Enlightened Bushi",Isao Enlightened Bushi,https://tcgplayer-cdn.tcgplayer.com/product/12286_200w.jpg,1,18,https://cpt.tcgcsv.com/LW6,2024-08-13T17:01:26.397,1,R,129,Legendary Creature — Human Samurai,2,1,"Isao, Enlightened Bushi can't be countered.
+<br>
+Bushido 2 <em>(When this blocks or becomes blocked, it gets +2/+2 until end of turn.)</em>
+<br>
+2: Regenerate target Samurai.","<em>""I do not care if he claims no allegiance in this war. Find him, Takeno.""
+<br>
+—Lord Konda</em>",0.54,1.0,23.49,0.77,1.09,Normal
+12286,"Isao, Enlightened Bushi",Isao Enlightened Bushi,https://tcgplayer-cdn.tcgplayer.com/product/12286_200w.jpg,1,18,https://cpt.tcgcsv.com/LW6,2024-08-13T17:01:26.397,1,R,129,Legendary Creature — Human Samurai,2,1,"Isao, Enlightened Bushi can't be countered.
+<br>
+Bushido 2 <em>(When this blocks or becomes blocked, it gets +2/+2 until end of turn.)</em>
+<br>
+2: Regenerate target Samurai.","<em>""I do not care if he claims no allegiance in this war. Find him, Takeno.""
+<br>
+—Lord Konda</em>",14.5,20.0,46.38,10.6,,Foil
+12287,"Ishi-Ishi, Akki Crackshot",Ishi Ishi Akki Crackshot,https://tcgplayer-cdn.tcgplayer.com/product/12287_200w.jpg,1,18,https://cpt.tcgcsv.com/MW6,2024-08-13T17:03:08.387,1,R,110,Legendary Creature — Goblin Warrior,1,1,"Whenever an opponent plays a Spirit or Arcane spell, Ishi-Ishi, Akki Crackshot deals 2 damage to that player.","<em>""Here fell Ishi-Ishi, King of the Flaming Pebbles, Scourge of the Mountain Kami, Lover of Goats. May his shell never burn.""
+<br>
+—Cave inscription</em>",0.19,0.5,47.59,0.45,0.25,Normal
+12287,"Ishi-Ishi, Akki Crackshot",Ishi Ishi Akki Crackshot,https://tcgplayer-cdn.tcgplayer.com/product/12287_200w.jpg,1,18,https://cpt.tcgcsv.com/MW6,2024-08-13T17:03:08.387,1,R,110,Legendary Creature — Goblin Warrior,1,1,"Whenever an opponent plays a Spirit or Arcane spell, Ishi-Ishi, Akki Crackshot deals 2 damage to that player.","<em>""Here fell Ishi-Ishi, King of the Flaming Pebbles, Scourge of the Mountain Kami, Lover of Goats. May his shell never burn.""
+<br>
+—Cave inscription</em>",12.0,14.43,29.99,5.81,14.41,Foil
+12288,Iwamori of the Open Fist,Iwamori of the Open Fist,https://tcgplayer-cdn.tcgplayer.com/product/12288_200w.jpg,1,18,https://cpt.tcgcsv.com/NW6,2024-08-13T17:03:34.513,1,R,130,Legendary Creature — Human Monk,5,5,"Trample
+<br>
+When Iwamori of the Open Fist comes into play, each opponent may put a legendary creature card from his or her hand into play.",,0.13,0.55,37.89,0.7,,Normal
+12288,Iwamori of the Open Fist,Iwamori of the Open Fist,https://tcgplayer-cdn.tcgplayer.com/product/12288_200w.jpg,1,18,https://cpt.tcgcsv.com/NW6,2024-08-13T17:03:34.513,1,R,130,Legendary Creature — Human Monk,5,5,"Trample
+<br>
+When Iwamori of the Open Fist comes into play, each opponent may put a legendary creature card from his or her hand into play.",,0.84,1.57,5.6,1.05,,Foil
+12289,Jetting Glasskite,Jetting Glasskite,https://tcgplayer-cdn.tcgplayer.com/product/12289_200w.jpg,1,18,https://cpt.tcgcsv.com/PW6,2024-08-13T17:04:46.487,1,U,38,Creature — Spirit,4,4,"Flying
+<br>
+Whenever Jetting Glasskite becomes the target of a spell or ability for the first time in a turn, counter that spell or ability.","<em>The bolt struck with a flash and there was a terrible sound, as of glass shattering, but the creature was unharmed.</em>",0.06,0.28,7.99,0.1,,Normal
+12289,Jetting Glasskite,Jetting Glasskite,https://tcgplayer-cdn.tcgplayer.com/product/12289_200w.jpg,1,18,https://cpt.tcgcsv.com/PW6,2024-08-13T17:04:46.487,1,U,38,Creature — Spirit,4,4,"Flying
+<br>
+Whenever Jetting Glasskite becomes the target of a spell or ability for the first time in a turn, counter that spell or ability.","<em>The bolt struck with a flash and there was a terrible sound, as of glass shattering, but the creature was unharmed.</em>",0.39,0.69,7.17,0.69,0.4,Foil
+12290,Kaijin of the Vanishing Touch,Kaijin of the Vanishing Touch,https://tcgplayer-cdn.tcgplayer.com/product/12290_200w.jpg,1,18,https://cpt.tcgcsv.com/QW6,2026-05-06T17:56:19.957,1,U,39,Creature — Spirit,0,3,"Defender <em>(This creature can't attack.)</em>
+<br>
+Whenever Kaijin of the Vanishing Touch blocks a creature, return that creature to its owner's hand at end of combat. <em>(Return it only if it's in play.)</em>","<em>When it's finished, all that's left of you is a ripple on a still pond.</em>",0.1,0.35,7.99,0.28,0.14,Normal
+12290,Kaijin of the Vanishing Touch,Kaijin of the Vanishing Touch,https://tcgplayer-cdn.tcgplayer.com/product/12290_200w.jpg,1,18,https://cpt.tcgcsv.com/QW6,2026-05-06T17:56:19.957,1,U,39,Creature — Spirit,0,3,"Defender <em>(This creature can't attack.)</em>
+<br>
+Whenever Kaijin of the Vanishing Touch blocks a creature, return that creature to its owner's hand at end of combat. <em>(Return it only if it's in play.)</em>","<em>When it's finished, all that's left of you is a ripple on a still pond.</em>",0.65,1.5,5.0,1.9,,Foil
+12291,Kami of False Hope,Kami of False Hope,https://tcgplayer-cdn.tcgplayer.com/product/12291_200w.jpg,1,18,https://cpt.tcgcsv.com/RW6,2025-12-11T01:05:07.33,1,C,10,Creature — Spirit,1,1,Sacrifice Kami of False Hope: Prevent all combat damage that would be dealt this turn.,"<em>""Across the rift of battle, a bridge of gossamer. And for one moment, it holds.""
+<br>
+—Snow-Fur, kitsune poet</em>",0.25,1.01,96.95,0.93,0.49,Normal
+12291,Kami of False Hope,Kami of False Hope,https://tcgplayer-cdn.tcgplayer.com/product/12291_200w.jpg,1,18,https://cpt.tcgcsv.com/RW6,2025-12-11T01:05:07.33,1,C,10,Creature — Spirit,1,1,Sacrifice Kami of False Hope: Prevent all combat damage that would be dealt this turn.,"<em>""Across the rift of battle, a bridge of gossamer. And for one moment, it holds.""
+<br>
+—Snow-Fur, kitsune poet</em>",10.99,14.5,25.48,11.96,,Foil
+12292,Kami of Tattered Shoji,Kami of Tattered Shoji,https://tcgplayer-cdn.tcgplayer.com/product/12292_200w.jpg,1,18,https://cpt.tcgcsv.com/SW6,2026-01-19T21:00:24.35,1,C,11,Creature — Spirit,2,5,"Whenever you play a Spirit or Arcane spell, Kami of Tattered Shoji gains flying until end of turn.","<em>It remembered all the shadows lantern-cast upon its paper wings, and sometimes those silhouettes played across its shape again, acting out silent tragedies.</em>",0.01,0.25,20.0,0.2,0.02,Normal
+12292,Kami of Tattered Shoji,Kami of Tattered Shoji,https://tcgplayer-cdn.tcgplayer.com/product/12292_200w.jpg,1,18,https://cpt.tcgcsv.com/SW6,2026-01-19T21:00:24.35,1,C,11,Creature — Spirit,2,5,"Whenever you play a Spirit or Arcane spell, Kami of Tattered Shoji gains flying until end of turn.","<em>It remembered all the shadows lantern-cast upon its paper wings, and sometimes those silhouettes played across its shape again, acting out silent tragedies.</em>",0.19,0.43,7.17,0.33,0.23,Foil
+12293,Kami of the Honored Dead,Kami of the Honored Dead,https://tcgplayer-cdn.tcgplayer.com/product/12293_200w.jpg,1,18,https://cpt.tcgcsv.com/TW6,2024-08-13T17:07:43.89,1,U,12,Creature — Spirit,3,5,"Flying
+<br>
+Whenever Kami of the Honored Dead is dealt damage, you gain that much life.
+<br>
+Soulshift 6 <em>(When this is put into a graveyard from play, you may return target Spirit card with converted mana cost 6 or less from your graveyard to your hand.)</em>",,0.11,0.28,7.72,0.21,,Normal
+12293,Kami of the Honored Dead,Kami of the Honored Dead,https://tcgplayer-cdn.tcgplayer.com/product/12293_200w.jpg,1,18,https://cpt.tcgcsv.com/TW6,2024-08-13T17:07:43.89,1,U,12,Creature — Spirit,3,5,"Flying
+<br>
+Whenever Kami of the Honored Dead is dealt damage, you gain that much life.
+<br>
+Soulshift 6 <em>(When this is put into a graveyard from play, you may return target Spirit card with converted mana cost 6 or less from your graveyard to your hand.)</em>",,0.44,0.94,2.7,0.85,,Foil
+12294,"Kentaro, the Smiling Cat",Kentaro the Smiling Cat,https://tcgplayer-cdn.tcgplayer.com/product/12294_200w.jpg,1,18,https://cpt.tcgcsv.com/VW6,2024-08-13T17:08:01.51,1,R,13,Legendary Creature — Human Samurai,2,1,"Bushido 1 <em>(When this blocks or becomes blocked, it gets +1/+1 until end of turn.)</em>
+<br>
+You may pay Variable Colorless rather than pay the mana cost for Samurai spells you play, where X is that spell's converted mana cost.","<em>""The bonds of bushido will draw the dishonored back someday, and I will be there waiting.""</em>",0.93,2.24,14.96,2.24,,Normal
+12294,"Kentaro, the Smiling Cat",Kentaro the Smiling Cat,https://tcgplayer-cdn.tcgplayer.com/product/12294_200w.jpg,1,18,https://cpt.tcgcsv.com/VW6,2024-08-13T17:08:01.51,1,R,13,Legendary Creature — Human Samurai,2,1,"Bushido 1 <em>(When this blocks or becomes blocked, it gets +1/+1 until end of turn.)</em>
+<br>
+You may pay Variable Colorless rather than pay the mana cost for Samurai spells you play, where X is that spell's converted mana cost.","<em>""The bonds of bushido will draw the dishonored back someday, and I will be there waiting.""</em>",11.25,16.6,78.53,17.75,,Foil
+12295,"Kira, Great Glass-Spinner",Kira Great Glass Spinner,https://tcgplayer-cdn.tcgplayer.com/product/12295_200w.jpg,1,18,https://cpt.tcgcsv.com/WW6,2024-08-13T17:09:44.917,1,R,40,Legendary Creature — Spirit,2,2,"Flying
+<br>
+Creatures you control have Whenever this creature becomes the target of a spell or ability for the first time in a turn, counter that spell or ability.","<em>Each spell is an intricate tapestry, and Kira is the great unraveler.</em>",4.61,6.24,31.35,5.86,7.61,Normal
+12295,"Kira, Great Glass-Spinner",Kira Great Glass Spinner,https://tcgplayer-cdn.tcgplayer.com/product/12295_200w.jpg,1,18,https://cpt.tcgcsv.com/WW6,2024-08-13T17:09:44.917,1,R,40,Legendary Creature — Spirit,2,2,"Flying
+<br>
+Creatures you control have Whenever this creature becomes the target of a spell or ability for the first time in a turn, counter that spell or ability.","<em>Each spell is an intricate tapestry, and Kira is the great unraveler.</em>",48.49,52.49,100.62,49.49,,Foil
+12296,Kitsune Palliator,Kitsune Palliator,https://tcgplayer-cdn.tcgplayer.com/product/12296_200w.jpg,1,18,https://cpt.tcgcsv.com/XW6,2024-08-13T17:10:02.45,1,U,14,Creature — Fox Cleric,0,2,T: Prevent the next 1 damage that would be dealt to each creature and each player this turn.,"<em>""Who am I to judge who is deserving and who is not? That is a question for lords, not healers.""</em>",0.12,0.32,2.99,0.31,,Normal
+12296,Kitsune Palliator,Kitsune Palliator,https://tcgplayer-cdn.tcgplayer.com/product/12296_200w.jpg,1,18,https://cpt.tcgcsv.com/XW6,2024-08-13T17:10:02.45,1,U,14,Creature — Fox Cleric,0,2,T: Prevent the next 1 damage that would be dealt to each creature and each player this turn.,"<em>""Who am I to judge who is deserving and who is not? That is a question for lords, not healers.""</em>",0.48,1.0,4.94,,,Foil
+12297,Kodama of the Center Tree,Kodama of the Center Tree,https://tcgplayer-cdn.tcgplayer.com/product/12297_200w.jpg,1,18,https://cpt.tcgcsv.com/ZW6,2024-08-13T17:12:57.643,1,R,131,Legendary Creature — Spirit,*,*,"Kodama of the Center Tree's power and toughness are each equal to the number of Spirits you control.
+<br>
+Kodama of the Center Tree has soulshift X, where X is the number of Spirits you control.",,0.1,0.5,37.49,0.45,0.3,Normal
+12297,Kodama of the Center Tree,Kodama of the Center Tree,https://tcgplayer-cdn.tcgplayer.com/product/12297_200w.jpg,1,18,https://cpt.tcgcsv.com/ZW6,2024-08-13T17:12:57.643,1,R,131,Legendary Creature — Spirit,*,*,"Kodama of the Center Tree's power and toughness are each equal to the number of Spirits you control.
+<br>
+Kodama of the Center Tree has soulshift X, where X is the number of Spirits you control.",,3.32,5.49,8.4,5.94,,Foil
+12298,Kumano's Blessing,Kumanos Blessing,https://tcgplayer-cdn.tcgplayer.com/product/12298_200w.jpg,1,18,https://cpt.tcgcsv.com/-W6,2024-08-13T17:13:12.953,1,C,111,Enchant Creature,,,"You may play Kumano's Blessing any time you could play an instant.
+<br>
+If a creature dealt damage by enchanted creature this turn would be put into a graveyard, remove it from the game instead.",,0.01,0.25,3.0,0.06,,Normal
+12298,Kumano's Blessing,Kumanos Blessing,https://tcgplayer-cdn.tcgplayer.com/product/12298_200w.jpg,1,18,https://cpt.tcgcsv.com/-W6,2024-08-13T17:13:12.953,1,C,111,Enchant Creature,,,"You may play Kumano's Blessing any time you could play an instant.
+<br>
+If a creature dealt damage by enchanted creature this turn would be put into a graveyard, remove it from the game instead.",,0.23,0.49,7.17,0.36,0.4,Foil
+12299,"Kyoki, Sanity's Eclipse",Kyoki Sanitys Eclipse,https://tcgplayer-cdn.tcgplayer.com/product/12299_200w.jpg,1,18,https://cpt.tcgcsv.com/_W6,2024-08-13T17:13:29.137,1,R,72,Legendary Creature — Demon Spirit,6,4,"Whenever you play a Spirit or Arcane spell, target opponent removes a card in his or her hand from the game.","<em>""Kyoki, Eater of Minds, Corrupter of Thoughts, Bringer of Madness, Lord of Fear. Return, by our blood, and walk again.""
+<br>
+—Ogre chant</em>",0.45,1.0,4.99,1.19,,Normal
+12299,"Kyoki, Sanity's Eclipse",Kyoki Sanitys Eclipse,https://tcgplayer-cdn.tcgplayer.com/product/12299_200w.jpg,1,18,https://cpt.tcgcsv.com/_W6,2024-08-13T17:13:29.137,1,R,72,Legendary Creature — Demon Spirit,6,4,"Whenever you play a Spirit or Arcane spell, target opponent removes a card in his or her hand from the game.","<em>""Kyoki, Eater of Minds, Corrupter of Thoughts, Bringer of Madness, Lord of Fear. Return, by our blood, and walk again.""
+<br>
+—Ogre chant</em>",7.24,9.49,17.16,8.89,,Foil
+12300,Lifegift,Lifegift,https://tcgplayer-cdn.tcgplayer.com/product/12300_200w.jpg,1,18,https://cpt.tcgcsv.com/0X6,2026-03-21T00:38:48.617,1,R,132,Enchantment,,,"Whenever a land comes into play, you may gain 1 life.","<em>""Walk the world and you'll find your soul; search your soul and you'll discover the world.""
+<br>
+—Diary of Azusa</em>",29.6,51.68,301.0,39.51,46.85,Normal
+12300,Lifegift,Lifegift,https://tcgplayer-cdn.tcgplayer.com/product/12300_200w.jpg,1,18,https://cpt.tcgcsv.com/0X6,2026-03-21T00:38:48.617,1,R,132,Enchantment,,,"Whenever a land comes into play, you may gain 1 life.","<em>""Walk the world and you'll find your soul; search your soul and you'll discover the world.""
+<br>
+—Diary of Azusa</em>",135.0,199.95,258.83,50.49,,Foil
+12301,Lifespinner,Lifespinner,https://tcgplayer-cdn.tcgplayer.com/product/12301_200w.jpg,1,18,https://cpt.tcgcsv.com/2X6,2024-08-13T17:15:45.72,1,U,133,Creature — Spirit,3,3,"T, Sacrifice three Spirits: Search your library for a legendary Spirit card and put it into play. Then shuffle your library.","<em>""The husk splits like a madman's smile And mystery steps forth.""
+<br>
+—Snow-Fur, kitsune poet</em>",0.07,0.34,8.99,0.27,,Normal
+12301,Lifespinner,Lifespinner,https://tcgplayer-cdn.tcgplayer.com/product/12301_200w.jpg,1,18,https://cpt.tcgcsv.com/2X6,2024-08-13T17:15:45.72,1,U,133,Creature — Spirit,3,3,"T, Sacrifice three Spirits: Search your library for a legendary Spirit card and put it into play. Then shuffle your library.","<em>""The husk splits like a madman's smile And mystery steps forth.""
+<br>
+—Snow-Fur, kitsune poet</em>",1.4,2.27,12.25,1.11,1.89,Foil
+12302,Loam Dweller,Loam Dweller,https://tcgplayer-cdn.tcgplayer.com/product/12302_200w.jpg,1,18,https://cpt.tcgcsv.com/3X6,2024-12-20T11:35:22.797,1,U,134,Creature — Spirit,2,2,"Whenever you play a Spirit or Arcane spell, you may put a land card from your hand into play tapped.","<em>""You know its mood by the plants that spring up around it. When it is placid, fields of lilies flow in its wake; when it is angry, every stem has a thorn.""
+<br>
+—Isao, Enlightened Bushi</em>",0.1,0.26,3.12,0.23,,Normal
+12302,Loam Dweller,Loam Dweller,https://tcgplayer-cdn.tcgplayer.com/product/12302_200w.jpg,1,18,https://cpt.tcgcsv.com/3X6,2024-12-20T11:35:22.797,1,U,134,Creature — Spirit,2,2,"Whenever you play a Spirit or Arcane spell, you may put a land card from your hand into play tapped.","<em>""You know its mood by the plants that spring up around it. When it is placid, fields of lilies flow in its wake; when it is angry, every stem has a thorn.""
+<br>
+—Isao, Enlightened Bushi</em>",1.49,1.61,9.0,1.58,,Foil
+12303,"Mannichi, the Fevered Dream",Mannichi the Fevered Dream,https://tcgplayer-cdn.tcgplayer.com/product/12303_200w.jpg,1,18,https://cpt.tcgcsv.com/5X6,2024-08-13T17:17:55.373,1,R,112,Legendary Creature — Spirit,1,2,1R: Switch each creature's power and toughness until end of turn.,"<em>""Early in his reign, Konda fell ill. His head burned with fever, and he saw visions of his future. In them, he saw a spirit-child, and, in that child's eyes, a way to make his empire last forever.""</em>
+<br>
+—The History of Kamigawa",0.15,0.65,39.99,0.66,,Normal
+12303,"Mannichi, the Fevered Dream",Mannichi the Fevered Dream,https://tcgplayer-cdn.tcgplayer.com/product/12303_200w.jpg,1,18,https://cpt.tcgcsv.com/5X6,2024-08-13T17:17:55.373,1,R,112,Legendary Creature — Spirit,1,2,1R: Switch each creature's power and toughness until end of turn.,"<em>""Early in his reign, Konda fell ill. His head burned with fever, and he saw visions of his future. In them, he saw a spirit-child, and, in that child's eyes, a way to make his empire last forever.""</em>
+<br>
+—The History of Kamigawa",6.09,8.81,12.99,6.09,,Foil
+12304,Mark of Sakiko,Mark of Sakiko,https://tcgplayer-cdn.tcgplayer.com/product/12304_200w.jpg,1,18,https://cpt.tcgcsv.com/6X6,2026-05-06T17:57:00.027,1,U,135,Enchant Creature,,,"Enchanted creature has Whenever this creature deals combat damage to a player, add that much G to your mana pool. This mana doesn't cause mana burn. Until end of turn, this mana doesn't empty from your mana pool as phases end.",,0.99,3.0,20.0,3.01,3.01,Normal
+12304,Mark of Sakiko,Mark of Sakiko,https://tcgplayer-cdn.tcgplayer.com/product/12304_200w.jpg,1,18,https://cpt.tcgcsv.com/6X6,2026-05-06T17:57:00.027,1,U,135,Enchant Creature,,,"Enchanted creature has Whenever this creature deals combat damage to a player, add that much G to your mana pool. This mana doesn't cause mana burn. Until end of turn, this mana doesn't empty from your mana pool as phases end.",,22.48,24.99,49.4,25.73,,Foil
+12305,Mark of the Oni,Mark of the Oni,https://tcgplayer-cdn.tcgplayer.com/product/12305_200w.jpg,1,18,https://cpt.tcgcsv.com/7X6,2026-05-06T17:57:50.937,1,U,73,Enchant Creature,,,"You control enchanted creature.
+<br>
+At end of turn, if you control no Demons, sacrifice Mark of the Oni.","<em>""As more oni walked Kamigawa, more darkness infested its inhabitants' souls.""</em>
+<br>
+—The History of Kamigawa",0.1,0.4,4.98,0.26,0.14,Normal
+12305,Mark of the Oni,Mark of the Oni,https://tcgplayer-cdn.tcgplayer.com/product/12305_200w.jpg,1,18,https://cpt.tcgcsv.com/7X6,2026-05-06T17:57:50.937,1,U,73,Enchant Creature,,,"You control enchanted creature.
+<br>
+At end of turn, if you control no Demons, sacrifice Mark of the Oni.","<em>""As more oni walked Kamigawa, more darkness infested its inhabitants' souls.""</em>
+<br>
+—The History of Kamigawa",2.99,4.77,8.37,5.84,,Foil
+12306,Matsu-Tribe Sniper,Matsu Tribe Sniper,https://tcgplayer-cdn.tcgplayer.com/product/12306_200w.jpg,1,18,https://cpt.tcgcsv.com/8X6,2024-08-13T17:22:13.947,1,C,136,Creature — Snake Warrior Archer,1,1,"T: Matsu-Tribe Sniper deals 1 damage to target creature with flying.
+<br>
+Whenever Matsu-Tribe Sniper deals damage to a creature, tap that creature and it doesn't untap during its controller's next untap step.",,0.06,0.25,20.0,0.12,,Normal
+12306,Matsu-Tribe Sniper,Matsu Tribe Sniper,https://tcgplayer-cdn.tcgplayer.com/product/12306_200w.jpg,1,18,https://cpt.tcgcsv.com/8X6,2024-08-13T17:22:13.947,1,C,136,Creature — Snake Warrior Archer,1,1,"T: Matsu-Tribe Sniper deals 1 damage to target creature with flying.
+<br>
+Whenever Matsu-Tribe Sniper deals damage to a creature, tap that creature and it doesn't untap during its controller's next untap step.",,0.4,0.99,16.86,0.85,,Foil
+12307,Mending Hands,Mending Hands,https://tcgplayer-cdn.tcgplayer.com/product/12307_200w.jpg,1,18,https://cpt.tcgcsv.com/9X6,2024-08-13T17:23:10.523,1,C,15,Instant,,,Prevent the next 4 damage that would be dealt to target creature or player this turn.,"<em>""I can staunch their blood, mend their flesh, and knit their bones. But I cannot restore their hope.""
+<br>
+—Tender-Hand, kitsune healer</em>",0.02,0.25,20.0,0.09,,Normal
+12307,Mending Hands,Mending Hands,https://tcgplayer-cdn.tcgplayer.com/product/12307_200w.jpg,1,18,https://cpt.tcgcsv.com/9X6,2024-08-13T17:23:10.523,1,C,15,Instant,,,Prevent the next 4 damage that would be dealt to target creature or player this turn.,"<em>""I can staunch their blood, mend their flesh, and knit their bones. But I cannot restore their hope.""
+<br>
+—Tender-Hand, kitsune healer</em>",0.2,0.48,2.25,0.48,,Foil
+12308,Minamo Sightbender,Minamo Sightbender,https://tcgplayer-cdn.tcgplayer.com/product/12308_200w.jpg,1,18,https://cpt.tcgcsv.com/bX6,2024-08-13T17:24:12.373,1,U,41,Creature — Human Wizard,1,2,"X, T: Target creature with power X or less is unblockable this turn.","<em>Woven from threads of the spirit world, the mistcloak rendered its wearer invisible, but quickly fell to tatters.</em>",0.01,0.25,3.0,0.11,,Normal
+12308,Minamo Sightbender,Minamo Sightbender,https://tcgplayer-cdn.tcgplayer.com/product/12308_200w.jpg,1,18,https://cpt.tcgcsv.com/bX6,2024-08-13T17:24:12.373,1,U,41,Creature — Human Wizard,1,2,"X, T: Target creature with power X or less is unblockable this turn.","<em>Woven from threads of the spirit world, the mistcloak rendered its wearer invisible, but quickly fell to tatters.</em>",0.36,0.75,7.17,0.4,0.39,Foil
+12309,Minamo's Meddling,Minamos Meddling,https://tcgplayer-cdn.tcgplayer.com/product/12309_200w.jpg,1,18,https://cpt.tcgcsv.com/cX6,2024-08-13T17:24:38.597,1,C,42,Instant,,,"Counter target spell. That spell's controller reveals his or her hand, then discards each card with the same name as a card spliced onto that spell.","<em>Like storm water through the segments of bamboo, the spell followed the links of magic. Then it destroyed them.</em>",0.01,0.24,999.0,0.06,,Normal
+12309,Minamo's Meddling,Minamos Meddling,https://tcgplayer-cdn.tcgplayer.com/product/12309_200w.jpg,1,18,https://cpt.tcgcsv.com/cX6,2024-08-13T17:24:38.597,1,C,42,Instant,,,"Counter target spell. That spell's controller reveals his or her hand, then discards each card with the same name as a card spliced onto that spell.","<em>Like storm water through the segments of bamboo, the spell followed the links of magic. Then it destroyed them.</em>",0.24,0.42,7.17,0.37,0.25,Foil
+12310,Mirror Gallery,Mirror Gallery,https://tcgplayer-cdn.tcgplayer.com/product/12310_200w.jpg,1,18,https://cpt.tcgcsv.com/dX6,2025-12-29T20:47:11.633,1,R,154,Artifact,,,"The ""legend rule"" doesn't apply.",<em>Only in mirrors do heroes find their equal.</em>,8.11,11.35,56.39,9.4,9.95,Normal
+12310,Mirror Gallery,Mirror Gallery,https://tcgplayer-cdn.tcgplayer.com/product/12310_200w.jpg,1,18,https://cpt.tcgcsv.com/dX6,2025-12-29T20:47:11.633,1,R,154,Artifact,,,"The ""legend rule"" doesn't apply.",<em>Only in mirrors do heroes find their equal.</em>,44.8,60.04,287.12,104.54,,Foil
+12311,Mistblade Shinobi,Mistblade Shinobi,https://tcgplayer-cdn.tcgplayer.com/product/12311_200w.jpg,1,18,https://cpt.tcgcsv.com/fX6,2026-09-02T16:23:00.077,1,C,43,Creature — Human Ninja,1,1,"Ninjutsu U <em>(U, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Mistblade Shinobi deals combat damage to a player, you may return target creature that player controls to its owner's hand.",,0.45,1.87,11111.0,1.9,1.47,Normal
+12311,Mistblade Shinobi,Mistblade Shinobi,https://tcgplayer-cdn.tcgplayer.com/product/12311_200w.jpg,1,18,https://cpt.tcgcsv.com/fX6,2026-09-02T16:23:00.077,1,C,43,Creature — Human Ninja,1,1,"Ninjutsu U <em>(U, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Mistblade Shinobi deals combat damage to a player, you may return target creature that player controls to its owner's hand.",,18.99,34.4,85.15,39.97,,Foil
+12312,Moonlit Strider,Moonlit Strider,https://tcgplayer-cdn.tcgplayer.com/product/12312_200w.jpg,1,18,https://cpt.tcgcsv.com/gX6,2024-08-13T17:26:07.003,1,C,16,Creature — Spirit,1,4,"Sacrifice Moonlit Strider: Target creature you control gains protection from the color of your choice until end of turn.
+<br>
+Soulshift 3 <em>(When this is put into a graveyard from play, you may return target Spirit card with converted mana cost 3 or less from your graveyard to your hand.)</em>",,0.01,0.25,20.0,0.04,0.01,Normal
+12312,Moonlit Strider,Moonlit Strider,https://tcgplayer-cdn.tcgplayer.com/product/12312_200w.jpg,1,18,https://cpt.tcgcsv.com/gX6,2024-08-13T17:26:07.003,1,C,16,Creature — Spirit,1,4,"Sacrifice Moonlit Strider: Target creature you control gains protection from the color of your choice until end of turn.
+<br>
+Soulshift 3 <em>(When this is put into a graveyard from play, you may return target Spirit card with converted mana cost 3 or less from your graveyard to your hand.)</em>",,0.24,0.4,7.17,0.4,0.28,Foil
+12313,Neko-Te,Neko Te,https://tcgplayer-cdn.tcgplayer.com/product/12313_200w.jpg,1,18,https://cpt.tcgcsv.com/hX6,2024-10-23T04:39:49.843,1,R,155,Artifact — Equipment,,,"Whenever equipped creature deals damage to a creature, tap that creature. As long as Neko-Te remains in play, that creature doesn't untap during its controller's 
+untap step.
+<br>
+Whenever equipped creature deals damage to a player, that player loses 1 life. 
+<br>
+Equip 2",,3.46,5.0,30.66,5.31,3.89,Normal
+12313,Neko-Te,Neko Te,https://tcgplayer-cdn.tcgplayer.com/product/12313_200w.jpg,1,18,https://cpt.tcgcsv.com/hX6,2024-10-23T04:39:49.843,1,R,155,Artifact — Equipment,,,"Whenever equipped creature deals damage to a creature, tap that creature. As long as Neko-Te remains in play, that creature doesn't untap during its controller's 
+untap step.
+<br>
+Whenever equipped creature deals damage to a player, that player loses 1 life. 
+<br>
+Equip 2",,13.33,18.2,24.01,20.0,,Foil
+12314,Nezumi Shadow-Watcher,Nezumi Shadow Watcher,https://tcgplayer-cdn.tcgplayer.com/product/12314_200w.jpg,1,18,https://cpt.tcgcsv.com/jX6,2025-02-24T05:51:58.857,1,U,74,Creature — Rat Warrior,1,1,Sacrifice Nezumi Shadow-Watcher: Destroy target Ninja.,"<em>""The Okiba Gang! Night-cursed thieves and assassins! I've had enough of their meddling! Triple the guard!""
+<br>
+—Marrow-Gnawer</em>",0.06,0.3,7.17,0.21,0.09,Normal
+12314,Nezumi Shadow-Watcher,Nezumi Shadow Watcher,https://tcgplayer-cdn.tcgplayer.com/product/12314_200w.jpg,1,18,https://cpt.tcgcsv.com/jX6,2025-02-24T05:51:58.857,1,U,74,Creature — Rat Warrior,1,1,Sacrifice Nezumi Shadow-Watcher: Destroy target Ninja.,"<em>""The Okiba Gang! Night-cursed thieves and assassins! I've had enough of their meddling! Triple the guard!""
+<br>
+—Marrow-Gnawer</em>",0.5,1.04,9.93,0.42,0.64,Foil
+12315,Ninja of the Deep Hours,Ninja of the Deep Hours,https://tcgplayer-cdn.tcgplayer.com/product/12315_200w.jpg,1,18,https://cpt.tcgcsv.com/kX6,2025-10-31T19:19:40.027,1,C,44,Creature — Human Ninja,2,2,"Ninjutsu 1U <em>(1U, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Ninja of the Deep Hours deals combat damage to a player, you may draw a card.",,1.0,1.9,96.95,1.9,1.55,Normal
+12315,Ninja of the Deep Hours,Ninja of the Deep Hours,https://tcgplayer-cdn.tcgplayer.com/product/12315_200w.jpg,1,18,https://cpt.tcgcsv.com/kX6,2025-10-31T19:19:40.027,1,C,44,Creature — Human Ninja,2,2,"Ninjutsu 1U <em>(1U, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Ninja of the Deep Hours deals combat damage to a player, you may draw a card.",,19.29,25.75,75.0,21.45,22.4,Foil
+12316,Nourishing Shoal,Nourishing Shoal,https://tcgplayer-cdn.tcgplayer.com/product/12316_200w.jpg,1,18,https://cpt.tcgcsv.com/lX6,2024-08-13T17:30:20.28,1,R,137,Instant — Arcane,,,"You may remove a green card with converted mana cost X in your hand from the game rather than pay Nourishing Shoal's mana cost.
+<br>
+You gain X life.",,0.7,1.65,13.99,1.88,4.09,Normal
+12316,Nourishing Shoal,Nourishing Shoal,https://tcgplayer-cdn.tcgplayer.com/product/12316_200w.jpg,1,18,https://cpt.tcgcsv.com/lX6,2024-08-13T17:30:20.28,1,R,137,Instant — Arcane,,,"You may remove a green card with converted mana cost X in your hand from the game rather than pay Nourishing Shoal's mana cost.
+<br>
+You gain X life.",,24.05,39.17,79.99,17.1,,Foil
+12317,Ogre Marauder,Ogre Marauder,https://tcgplayer-cdn.tcgplayer.com/product/12317_200w.jpg,1,18,https://cpt.tcgcsv.com/mX6,2024-08-13T17:30:51.743,1,U,75,Creature — Ogre Warrior,3,1,"Whenever Ogre Marauder attacks, it can't be blocked this turn unless defending player sacrifices a creature.","<em>Once freed, the oni demanded more and more sacrifices to appease them. The ogres happily obliged.</em>",0.08,0.34,8.99,0.34,0.25,Normal
+12317,Ogre Marauder,Ogre Marauder,https://tcgplayer-cdn.tcgplayer.com/product/12317_200w.jpg,1,18,https://cpt.tcgcsv.com/mX6,2024-08-13T17:30:51.743,1,U,75,Creature — Ogre Warrior,3,1,"Whenever Ogre Marauder attacks, it can't be blocked this turn unless defending player sacrifices a creature.","<em>Once freed, the oni demanded more and more sacrifices to appease them. The ogres happily obliged.</em>",0.4,1.13,4.35,4.33,,Foil
+12318,Ogre Recluse,Ogre Recluse,https://tcgplayer-cdn.tcgplayer.com/product/12318_200w.jpg,1,18,https://cpt.tcgcsv.com/nX6,2024-08-13T17:31:15.88,1,U,113,Creature — Ogre Warrior,5,4,"Whenever a player plays a spell, tap Ogre Recluse.","<em>""Those ogres who did not embrace oni worship were cast out, cursed, and forced into hermitage, waiting for the day the oni would come for them.""</em>
+<br>
+—The History of Kamigawa",0.03,0.28,7.17,0.07,0.03,Normal
+12318,Ogre Recluse,Ogre Recluse,https://tcgplayer-cdn.tcgplayer.com/product/12318_200w.jpg,1,18,https://cpt.tcgcsv.com/nX6,2024-08-13T17:31:15.88,1,U,113,Creature — Ogre Warrior,5,4,"Whenever a player plays a spell, tap Ogre Recluse.","<em>""Those ogres who did not embrace oni worship were cast out, cursed, and forced into hermitage, waiting for the day the oni would come for them.""</em>
+<br>
+—The History of Kamigawa",0.27,0.47,7.17,,0.32,Foil
+12319,Okiba-Gang Shinobi,Okiba Gang Shinobi,https://tcgplayer-cdn.tcgplayer.com/product/12319_200w.jpg,1,18,https://cpt.tcgcsv.com/pX6,2024-08-13T17:32:12.83,1,C,76,Creature — Rat Ninja,3,2,"Ninjutsu 3B <em>(3B, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Okiba-Gang Shinobi deals combat damage to a player, that player discards two cards.",,0.27,1.15,20.0,1.31,0.55,Normal
+12319,Okiba-Gang Shinobi,Okiba Gang Shinobi,https://tcgplayer-cdn.tcgplayer.com/product/12319_200w.jpg,1,18,https://cpt.tcgcsv.com/pX6,2024-08-13T17:32:12.83,1,C,76,Creature — Rat Ninja,3,2,"Ninjutsu 3B <em>(3B, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Okiba-Gang Shinobi deals combat damage to a player, that player discards two cards.",,10.0,21.89,55.4,21.32,12.28,Foil
+12320,"Opal-Eye, Konda's Yojimbo",Opal Eye Kondas Yojimbo,https://tcgplayer-cdn.tcgplayer.com/product/12320_200w.jpg,1,18,https://cpt.tcgcsv.com/qX6,2024-08-13T17:34:02.877,1,R,17,Legendary Creature — Fox Samurai,1,4,"Bushido 1; defender <em>(This creature can't attack.)</em>
+<br>
+T: The next time a source of your choice would deal damage this turn, that damage is dealt to Opal-Eye, Konda's Yojimbo instead. 
+<br>
+1W: Prevent the next 1 damage that would be dealt to Opal-Eye this turn.",,2.36,4.06,21.07,4.69,3.58,Normal
+12320,"Opal-Eye, Konda's Yojimbo",Opal Eye Kondas Yojimbo,https://tcgplayer-cdn.tcgplayer.com/product/12320_200w.jpg,1,18,https://cpt.tcgcsv.com/qX6,2024-08-13T17:34:02.877,1,R,17,Legendary Creature — Fox Samurai,1,4,"Bushido 1; defender <em>(This creature can't attack.)</em>
+<br>
+T: The next time a source of your choice would deal damage this turn, that damage is dealt to Opal-Eye, Konda's Yojimbo instead. 
+<br>
+1W: Prevent the next 1 damage that would be dealt to Opal-Eye this turn.",,15.76,17.44,51.5,17.85,,Foil
+12321,Orb of Dreams,Orb of Dreams,https://tcgplayer-cdn.tcgplayer.com/product/12321_200w.jpg,1,18,https://cpt.tcgcsv.com/rX6,2024-08-13T17:36:22.963,1,R,156,Artifact,,,Permanents come into play tapped.,"<em>Behind the eyelids, a flickering flame.
+<br>
+Beneath the dream, a flickering sorrow.
+<br>
+Can peace find you in this sleep
+<br>
+When all the world is tossed by war?""
+<br>
+—Snow-Fur, kitsune poet</em>",1.98,3.09,15.71,3.07,3.06,Normal
+12321,Orb of Dreams,Orb of Dreams,https://tcgplayer-cdn.tcgplayer.com/product/12321_200w.jpg,1,18,https://cpt.tcgcsv.com/rX6,2024-08-13T17:36:22.963,1,R,156,Artifact,,,Permanents come into play tapped.,"<em>Behind the eyelids, a flickering flame.
+<br>
+Beneath the dream, a flickering sorrow.
+<br>
+Can peace find you in this sleep
+<br>
+When all the world is tossed by war?""
+<br>
+—Snow-Fur, kitsune poet</em>",15.0,34.49,46.9,18.43,,Foil
+12322,Ornate Kanzashi,Ornate Kanzashi,https://tcgplayer-cdn.tcgplayer.com/product/12322_200w.jpg,1,18,https://cpt.tcgcsv.com/sX6,2024-08-13T17:36:34.063,1,R,157,Artifact,,,"2, T: Target opponent removes the top card of his or her library from the game. You may play that card this turn.",,0.18,0.5,54.89,0.4,0.18,Normal
+12322,Ornate Kanzashi,Ornate Kanzashi,https://tcgplayer-cdn.tcgplayer.com/product/12322_200w.jpg,1,18,https://cpt.tcgcsv.com/sX6,2024-08-13T17:36:34.063,1,R,157,Artifact,,,"2, T: Target opponent removes the top card of his or her library from the game. You may play that card this turn.",,2.27,4.87,8.0,3.2,,Foil
+12323,Overblaze,Overblaze,https://tcgplayer-cdn.tcgplayer.com/product/12323_200w.jpg,1,18,https://cpt.tcgcsv.com/tX6,2026-09-11T22:47:56.983,1,U,114,Instant — Arcane,,,"Each time target permanent would deal damage to a creature or player this turn, it deals double that damage to that creature or player instead.
+<br>
+Splice onto Arcane 2RR <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,0.19,0.4,25.0,0.33,,Normal
+12323,Overblaze,Overblaze,https://tcgplayer-cdn.tcgplayer.com/product/12323_200w.jpg,1,18,https://cpt.tcgcsv.com/tX6,2026-09-11T22:47:56.983,1,U,114,Instant — Arcane,,,"Each time target permanent would deal damage to a creature or player this turn, it deals double that damage to that creature or player instead.
+<br>
+Splice onto Arcane 2RR <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,2.62,4.95,6.78,4.97,,Foil
+12324,"Oyobi, Who Split the Heavens",Oyobi Who Split the Heavens,https://tcgplayer-cdn.tcgplayer.com/product/12324_200w.jpg,1,18,https://cpt.tcgcsv.com/vX6,2024-08-13T17:38:25.813,1,R,18,Legendary Creature — Spirit,3,6,"Flying
+<br>
+Whenever you play a Spirit or Arcane spell, put a 3/3 white Spirit creature token with flying into play.",<em>Her angry call split the sky. From that rift descended her champions.</em>,0.18,0.49,3.0,0.34,,Normal
+12324,"Oyobi, Who Split the Heavens",Oyobi Who Split the Heavens,https://tcgplayer-cdn.tcgplayer.com/product/12324_200w.jpg,1,18,https://cpt.tcgcsv.com/vX6,2024-08-13T17:38:25.813,1,R,18,Legendary Creature — Spirit,3,6,"Flying
+<br>
+Whenever you play a Spirit or Arcane spell, put a 3/3 white Spirit creature token with flying into play.",<em>Her angry call split the sky. From that rift descended her champions.</em>,7.11,8.25,15.34,7.99,,Foil
+12325,Patron of the Akki,Patron of the Akki,https://tcgplayer-cdn.tcgplayer.com/product/12325_200w.jpg,1,18,https://cpt.tcgcsv.com/wX6,2024-08-13T17:38:54.573,1,R,115,Legendary Creature — Spirit,5,5,"Goblin offering <em>(You may play this card any time you could play an instant by sacrificing a Goblin and paying the difference in mana costs between this and the sacrificed Goblin. Mana cost includes color.)</em>
+<br>
+Whenever Patron of the Akki attacks, creatures you control get +2/+0 until end of turn.",,0.1,0.5,54.49,0.44,0.25,Normal
+12325,Patron of the Akki,Patron of the Akki,https://tcgplayer-cdn.tcgplayer.com/product/12325_200w.jpg,1,18,https://cpt.tcgcsv.com/wX6,2024-08-13T17:38:54.573,1,R,115,Legendary Creature — Spirit,5,5,"Goblin offering <em>(You may play this card any time you could play an instant by sacrificing a Goblin and paying the difference in mana costs between this and the sacrificed Goblin. Mana cost includes color.)</em>
+<br>
+Whenever Patron of the Akki attacks, creatures you control get +2/+0 until end of turn.",,1.44,3.0,8.76,1.42,,Foil
+12326,Patron of the Kitsune,Patron of the Kitsune,https://tcgplayer-cdn.tcgplayer.com/product/12326_200w.jpg,1,18,https://cpt.tcgcsv.com/xX6,2024-08-13T17:39:10.01,1,R,19,Legendary Creature — Spirit,5,6,"Fox offering <em>(You may play this card any time you could play an instant by sacrificing a Fox and paying the difference in mana costs between this and the sacrificed Fox. Mana cost includes color.)</em>
+<br>
+Whenever a creature attacks, you may gain 1 life.",,0.9,1.69,4.03,1.85,,Normal
+12326,Patron of the Kitsune,Patron of the Kitsune,https://tcgplayer-cdn.tcgplayer.com/product/12326_200w.jpg,1,18,https://cpt.tcgcsv.com/xX6,2024-08-13T17:39:10.01,1,R,19,Legendary Creature — Spirit,5,6,"Fox offering <em>(You may play this card any time you could play an instant by sacrificing a Fox and paying the difference in mana costs between this and the sacrificed Fox. Mana cost includes color.)</em>
+<br>
+Whenever a creature attacks, you may gain 1 life.",,14.84,21.74,47.62,19.99,,Foil
+12327,Patron of the Moon,Patron of the Moon,https://tcgplayer-cdn.tcgplayer.com/product/12327_200w.jpg,1,18,https://cpt.tcgcsv.com/zX6,2024-08-13T17:39:31.27,1,R,45,Legendary Creature — Spirit,5,4,"Moonfolk offering <em>(You may play this card any time you could play an instant by sacrificing a Moonfolk and paying the difference in mana costs between this and the sacrificed Moonfolk. Mana cost includes color.)</em>
+<br>
+Flying
+<br>
+1: Put up to two land cards from your hand into play tapped.",,1.25,3.75,19.98,5.16,1.92,Normal
+12327,Patron of the Moon,Patron of the Moon,https://tcgplayer-cdn.tcgplayer.com/product/12327_200w.jpg,1,18,https://cpt.tcgcsv.com/zX6,2024-08-13T17:39:31.27,1,R,45,Legendary Creature — Spirit,5,4,"Moonfolk offering <em>(You may play this card any time you could play an instant by sacrificing a Moonfolk and paying the difference in mana costs between this and the sacrificed Moonfolk. Mana cost includes color.)</em>
+<br>
+Flying
+<br>
+1: Put up to two land cards from your hand into play tapped.",,27.41,39.99,67.21,35.0,,Foil
+12328,Patron of the Nezumi,Patron of the Nezumi,https://tcgplayer-cdn.tcgplayer.com/product/12328_200w.jpg,1,18,https://cpt.tcgcsv.com/BX6,2026-09-11T22:50:25.243,1,R,77,Legendary Creature — Spirit,6,6,"Rat offering <em>(You may play this card any time you could play an instant by sacrificing a Rat and paying the difference in mana costs between this and the sacrificed Rat. Mana cost includes color.)</em>
+<br>
+Whenever a permanent is put into an opponent's graveyard, that player loses 1 life.",,0.18,0.54,7.3,0.45,0.35,Normal
+12328,Patron of the Nezumi,Patron of the Nezumi,https://tcgplayer-cdn.tcgplayer.com/product/12328_200w.jpg,1,18,https://cpt.tcgcsv.com/BX6,2026-09-11T22:50:25.243,1,R,77,Legendary Creature — Spirit,6,6,"Rat offering <em>(You may play this card any time you could play an instant by sacrificing a Rat and paying the difference in mana costs between this and the sacrificed Rat. Mana cost includes color.)</em>
+<br>
+Whenever a permanent is put into an opponent's graveyard, that player loses 1 life.",,10.0,15.76,38.35,17.98,,Foil
+12329,Patron of the Orochi,Patron of the Orochi,https://tcgplayer-cdn.tcgplayer.com/product/12329_200w.jpg,1,18,https://cpt.tcgcsv.com/CX6,2024-08-14T17:10:57.3,1,R,138,Legendary Creature — Spirit,7,7,"Snake offering <em>(You may play this card any time you could play an instant by sacrificing a Snake and paying the difference in mana costs between this and the sacrificed Snake. Mana cost includes color.)</em>
+<br>
+T: Untap all Forests and all green creatures. Play this ability only once each turn.",,4.75,11.08,39.93,12.78,8.0,Normal
+12329,Patron of the Orochi,Patron of the Orochi,https://tcgplayer-cdn.tcgplayer.com/product/12329_200w.jpg,1,18,https://cpt.tcgcsv.com/CX6,2024-08-14T17:10:57.3,1,R,138,Legendary Creature — Spirit,7,7,"Snake offering <em>(You may play this card any time you could play an instant by sacrificing a Snake and paying the difference in mana costs between this and the sacrificed Snake. Mana cost includes color.)</em>
+<br>
+T: Untap all Forests and all green creatures. Play this ability only once each turn.",,80.99,95.6,116.9,42.63,,Foil
+12330,Petalmane Baku,Petalmane Baku,https://tcgplayer-cdn.tcgplayer.com/product/12330_200w.jpg,1,18,https://cpt.tcgcsv.com/DX6,2024-08-14T17:38:09.89,1,C,139,Creature — Spirit,1,2,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Petalmane Baku.
+<br>
+1, Remove X ki counters from Petalmane Baku: Add X mana of any one color to your mana pool.",,0.04,0.25,3.03,0.09,,Normal
+12330,Petalmane Baku,Petalmane Baku,https://tcgplayer-cdn.tcgplayer.com/product/12330_200w.jpg,1,18,https://cpt.tcgcsv.com/DX6,2024-08-14T17:38:09.89,1,C,139,Creature — Spirit,1,2,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Petalmane Baku.
+<br>
+1, Remove X ki counters from Petalmane Baku: Add X mana of any one color to your mana pool.",,0.55,0.97,3.0,1.23,,Foil
+12331,Phantom Wings,Phantom Wings,https://tcgplayer-cdn.tcgplayer.com/product/12331_200w.jpg,1,18,https://cpt.tcgcsv.com/FX6,2024-08-14T17:41:50.697,1,C,46,Enchant Creature,,,"Enchanted creature has flying.
+<br>
+Sacrifice Phantom Wings: Return enchanted creature to its owner's hand.","<em>Many kami could fly, which put some warriors at a distinct disadvantage. The mages of Minamo took it upon themselves to correct that imbalance.</em>",0.01,0.25,7.17,0.06,0.02,Normal
+12331,Phantom Wings,Phantom Wings,https://tcgplayer-cdn.tcgplayer.com/product/12331_200w.jpg,1,18,https://cpt.tcgcsv.com/FX6,2024-08-14T17:41:50.697,1,C,46,Enchant Creature,,,"Enchanted creature has flying.
+<br>
+Sacrifice Phantom Wings: Return enchanted creature to its owner's hand.","<em>Many kami could fly, which put some warriors at a distinct disadvantage. The mages of Minamo took it upon themselves to correct that imbalance.</em>",0.23,0.44,7.17,,0.4,Foil
+12332,Psychic Spear,Psychic Spear,https://tcgplayer-cdn.tcgplayer.com/product/12332_200w.jpg,1,18,https://cpt.tcgcsv.com/GX6,2024-08-14T17:42:31.307,1,C,78,Sorcery,,,Target player reveals his or her hand. Choose a Spirit or Arcane card from it. That player discards that card.,"<em>""The wizards of Takenuma Swamp faced the horrors of humanity every day. It's no wonder they fared so well against the kami.""</em>
+<br>
+—Observations of the Kami War",0.01,0.25,20.0,0.06,,Normal
+12332,Psychic Spear,Psychic Spear,https://tcgplayer-cdn.tcgplayer.com/product/12332_200w.jpg,1,18,https://cpt.tcgcsv.com/GX6,2024-08-14T17:42:31.307,1,C,78,Sorcery,,,Target player reveals his or her hand. Choose a Spirit or Arcane card from it. That player discards that card.,"<em>""The wizards of Takenuma Swamp faced the horrors of humanity every day. It's no wonder they fared so well against the kami.""</em>
+<br>
+—Observations of the Kami War",0.12,0.4,1.77,0.25,,Foil
+12333,Pus Kami,Pus Kami,https://tcgplayer-cdn.tcgplayer.com/product/12333_200w.jpg,1,18,https://cpt.tcgcsv.com/HX6,2024-08-14T17:42:54.967,1,U,79,Creature — Spirit,3,3,"B, Sacrifice Pus Kami: Destroy target nonblack creature.
+<br>
+Soulshift 6 <em>(When this is put into a graveyard from play, you may return target Spirit card with converted mana cost 6 or less from your graveyard to your hand.)</em>",,0.08,0.3,8.99,0.29,0.16,Normal
+12333,Pus Kami,Pus Kami,https://tcgplayer-cdn.tcgplayer.com/product/12333_200w.jpg,1,18,https://cpt.tcgcsv.com/HX6,2024-08-14T17:42:54.967,1,U,79,Creature — Spirit,3,3,"B, Sacrifice Pus Kami: Destroy target nonblack creature.
+<br>
+Soulshift 6 <em>(When this is put into a graveyard from play, you may return target Spirit card with converted mana cost 6 or less from your graveyard to your hand.)</em>",,0.49,0.69,4.99,0.49,,Foil
+12334,Quash,Quash,https://tcgplayer-cdn.tcgplayer.com/product/12334_200w.jpg,1,18,https://cpt.tcgcsv.com/JX6,2024-08-14T17:43:34.64,1,U,47,Instant,,,"Counter target instant or sorcery spell. Search its controller's graveyard, hand, and library for all cards with the same name as that spell and remove them from the game. That player then shuffles his or her library.",,0.03,0.3,3.02,0.09,,Normal
+12334,Quash,Quash,https://tcgplayer-cdn.tcgplayer.com/product/12334_200w.jpg,1,18,https://cpt.tcgcsv.com/JX6,2024-08-14T17:43:34.64,1,U,47,Instant,,,"Counter target instant or sorcery spell. Search its controller's graveyard, hand, and library for all cards with the same name as that spell and remove them from the game. That player then shuffles his or her library.",,0.23,0.68,2.08,0.5,,Foil
+12335,Quillmane Baku,Quillmane Baku,https://tcgplayer-cdn.tcgplayer.com/product/12335_200w.jpg,1,18,https://cpt.tcgcsv.com/KX6,2024-08-14T17:44:23.69,1,C,48,Creature — Spirit,3,3,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Quillmane Baku.
+<br>
+1, T, Remove X ki counters from Quillmane Baku: Return target creature with converted mana cost X or less to its owner's hand.",,0.01,0.25,7.17,0.17,0.14,Normal
+12335,Quillmane Baku,Quillmane Baku,https://tcgplayer-cdn.tcgplayer.com/product/12335_200w.jpg,1,18,https://cpt.tcgcsv.com/KX6,2024-08-14T17:44:23.69,1,C,48,Creature — Spirit,3,3,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Quillmane Baku.
+<br>
+1, T, Remove X ki counters from Quillmane Baku: Return target creature with converted mana cost X or less to its owner's hand.",,0.16,0.44,7.17,0.27,0.22,Foil
+12336,Reduce to Dreams,Reduce to Dreams,https://tcgplayer-cdn.tcgplayer.com/product/12336_200w.jpg,1,18,https://cpt.tcgcsv.com/LX6,2024-08-14T17:45:01.687,1,R,49,Sorcery,,,Return all artifacts and enchantments to their owners' hands.,"<em>""This world is a dream. We cling to our toys like children, but sooner or later we must learn to live without them.""
+<br>
+—Sensei Hisoka</em>",0.25,0.65,18.99,0.62,,Normal
+12336,Reduce to Dreams,Reduce to Dreams,https://tcgplayer-cdn.tcgplayer.com/product/12336_200w.jpg,1,18,https://cpt.tcgcsv.com/LX6,2024-08-14T17:45:01.687,1,R,49,Sorcery,,,Return all artifacts and enchantments to their owners' hands.,"<em>""This world is a dream. We cling to our toys like children, but sooner or later we must learn to live without them.""
+<br>
+—Sensei Hisoka</em>",2.94,4.44,8.45,3.28,,Foil
+12337,Ribbons of the Reikai,Ribbons of the Reikai,https://tcgplayer-cdn.tcgplayer.com/product/12337_200w.jpg,1,18,https://cpt.tcgcsv.com/MX6,2026-04-04T04:01:54.38,1,C,50,Sorcery — Arcane,,,Draw a card for each Spirit you control.,"<em>""If wisdom is a river, then we cup our hands, reach in, and drink from it in sips. The kami, however, are like fish, swimming, breathing, surrounded in its presence.""
+<br>
+—Dosan the Falling Leaf</em>",0.04,0.28,7.17,0.29,0.28,Normal
+12337,Ribbons of the Reikai,Ribbons of the Reikai,https://tcgplayer-cdn.tcgplayer.com/product/12337_200w.jpg,1,18,https://cpt.tcgcsv.com/MX6,2026-04-04T04:01:54.38,1,C,50,Sorcery — Arcane,,,Draw a card for each Spirit you control.,"<em>""If wisdom is a river, then we cup our hands, reach in, and drink from it in sips. The kami, however, are like fish, swimming, breathing, surrounded in its presence.""
+<br>
+—Dosan the Falling Leaf</em>",1.29,3.0,29.44,3.61,2.26,Foil
+12338,Roar of Jukai,Roar of Jukai,https://tcgplayer-cdn.tcgplayer.com/product/12338_200w.jpg,1,18,https://cpt.tcgcsv.com/NX6,2026-05-05T17:35:07.167,1,C,140,Instant — Arcane,,,"If you control a Forest, each blocked creature gets +2/+2 until end of turn.
+<br>
+Splice onto Arcane—An opponent gains 5 life. <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,0.01,0.24,20.0,0.07,,Normal
+12338,Roar of Jukai,Roar of Jukai,https://tcgplayer-cdn.tcgplayer.com/product/12338_200w.jpg,1,18,https://cpt.tcgcsv.com/NX6,2026-05-05T17:35:07.167,1,C,140,Instant — Arcane,,,"If you control a Forest, each blocked creature gets +2/+2 until end of turn.
+<br>
+Splice onto Arcane—An opponent gains 5 life. <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,0.5,0.69,8.59,0.55,0.52,Foil
+12339,Ronin Cliffrider,Ronin Cliffrider,https://tcgplayer-cdn.tcgplayer.com/product/12339_200w.jpg,1,18,https://cpt.tcgcsv.com/PX6,2024-08-14T18:01:00.827,1,U,116,Creature — Human Samurai,2,2,"Bushido 1 <em>(When this blocks or becomes blocked, it gets +1/+1 until end of turn.)</em>
+<br>
+Whenever Ronin Cliffrider attacks, you may have it deal 1 damage to each creature defending player controls.",,0.18,0.36,20.0,0.35,,Normal
+12339,Ronin Cliffrider,Ronin Cliffrider,https://tcgplayer-cdn.tcgplayer.com/product/12339_200w.jpg,1,18,https://cpt.tcgcsv.com/PX6,2024-08-14T18:01:00.827,1,U,116,Creature — Human Samurai,2,2,"Bushido 1 <em>(When this blocks or becomes blocked, it gets +1/+1 until end of turn.)</em>
+<br>
+Whenever Ronin Cliffrider attacks, you may have it deal 1 damage to each creature defending player controls.",,0.57,2.48,5.71,2.48,,Foil
+12340,Ronin Warclub,Ronin Warclub,https://tcgplayer-cdn.tcgplayer.com/product/12340_200w.jpg,1,18,https://cpt.tcgcsv.com/QX6,2026-03-27T20:03:08.63,1,U,158,Artifact — Equipment,,,"Equipped creature gets +2/+1.
+<br>
+Whenever a creature comes into play under your control, attach Ronin Warclub to that creature.
+<br>
+Equip 5 <em>(5: Attach to target creature you control. Equip only as a sorcery.)</em>",,0.14,0.38,7.3,0.35,,Normal
+12340,Ronin Warclub,Ronin Warclub,https://tcgplayer-cdn.tcgplayer.com/product/12340_200w.jpg,1,18,https://cpt.tcgcsv.com/QX6,2026-03-27T20:03:08.63,1,U,158,Artifact — Equipment,,,"Equipped creature gets +2/+1.
+<br>
+Whenever a creature comes into play under your control, attach Ronin Warclub to that creature.
+<br>
+Equip 5 <em>(5: Attach to target creature you control. Equip only as a sorcery.)</em>",,2.99,4.95,13.99,2.87,11.19,Foil
+12341,"Sakiko, Mother of Summer",Sakiko Mother of Summer,https://tcgplayer-cdn.tcgplayer.com/product/12341_200w.jpg,1,18,https://cpt.tcgcsv.com/RX6,2024-08-14T18:03:26.273,1,R,141,Legendary Creature — Snake Shaman,3,3,"Whenever a creature you control deals combat damage to a player, add that much G to your mana pool. This mana doesn't cause mana burn. Until end of turn, this mana doesn't empty from your mana pool as phases end.",,0.5,1.72,20.0,1.6,0.67,Normal
+12341,"Sakiko, Mother of Summer",Sakiko Mother of Summer,https://tcgplayer-cdn.tcgplayer.com/product/12341_200w.jpg,1,18,https://cpt.tcgcsv.com/RX6,2024-08-14T18:03:26.273,1,R,141,Legendary Creature — Snake Shaman,3,3,"Whenever a creature you control deals combat damage to a player, add that much G to your mana pool. This mana doesn't cause mana burn. Until end of turn, this mana doesn't empty from your mana pool as phases end.",,19.56,25.6,41.73,19.0,,Foil
+12342,Sakura-Tribe Springcaller,Sakura Tribe Springcaller,https://tcgplayer-cdn.tcgplayer.com/product/12342_200w.jpg,1,18,https://cpt.tcgcsv.com/SX6,2024-08-14T18:03:58.133,1,C,142,Creature — Snake Shaman,2,4,"At the beginning of your upkeep, add G to your mana pool. This mana doesn't cause mana burn. Until end of turn, this mana doesn't empty from your mana pool as phases end.",,0.04,0.25,20.0,0.18,0.1,Normal
+12342,Sakura-Tribe Springcaller,Sakura Tribe Springcaller,https://tcgplayer-cdn.tcgplayer.com/product/12342_200w.jpg,1,18,https://cpt.tcgcsv.com/SX6,2024-08-14T18:03:58.133,1,C,142,Creature — Snake Shaman,2,4,"At the beginning of your upkeep, add G to your mana pool. This mana doesn't cause mana burn. Until end of turn, this mana doesn't empty from your mana pool as phases end.",,0.22,0.66,2.49,0.16,0.4,Foil
+12343,Scaled Hulk,Scaled Hulk,https://tcgplayer-cdn.tcgplayer.com/product/12343_200w.jpg,1,18,https://cpt.tcgcsv.com/TX6,2024-08-14T18:05:32.983,1,C,143,Creature — Spirit,4,4,"Whenever you play a Spirit or Arcane spell, Scaled Hulk gets +2/+2 until end of turn.","<em>""Say, what rhymes with ‘run for your lives'?""
+<br>
+—Ku-Ku, akki poet</em>",0.01,0.24,20.0,0.14,0.04,Normal
+12343,Scaled Hulk,Scaled Hulk,https://tcgplayer-cdn.tcgplayer.com/product/12343_200w.jpg,1,18,https://cpt.tcgcsv.com/TX6,2024-08-14T18:05:32.983,1,C,143,Creature — Spirit,4,4,"Whenever you play a Spirit or Arcane spell, Scaled Hulk gets +2/+2 until end of turn.","<em>""Say, what rhymes with ‘run for your lives'?""
+<br>
+—Ku-Ku, akki poet</em>",0.19,0.44,7.17,0.25,0.31,Foil
+12344,Scour,Scour,https://tcgplayer-cdn.tcgplayer.com/product/12344_200w.jpg,1,18,https://cpt.tcgcsv.com/VX6,2024-08-14T18:05:53.607,1,U,20,Instant,,,"Remove target enchantment from the game. Search its controller's graveyard, hand, and library for all cards with the same name as that enchantment and remove them from the game. That player then shuffles his or her library.",,0.04,0.29,3.0,0.16,,Normal
+12344,Scour,Scour,https://tcgplayer-cdn.tcgplayer.com/product/12344_200w.jpg,1,18,https://cpt.tcgcsv.com/VX6,2024-08-14T18:05:53.607,1,U,20,Instant,,,"Remove target enchantment from the game. Search its controller's graveyard, hand, and library for all cards with the same name as that enchantment and remove them from the game. That player then shuffles his or her library.",,0.24,0.69,5.0,5.0,,Foil
+12345,Scourge of Numai,Scourge of Numai,https://tcgplayer-cdn.tcgplayer.com/product/12345_200w.jpg,1,18,https://cpt.tcgcsv.com/WX6,2024-08-14T18:06:17.84,1,U,80,Creature — Demon Spirit,4,4,"At the beginning of your upkeep, you lose 2 life if you don't control an Ogre.","<em>""Where a once-proud human city stood, only the ruins of Numai remain, deep amid rotting bamboo and plagued by oni.""</em>
+<br>
+—The History of Kamigawa",0.02,0.27,7.99,0.25,0.2,Normal
+12345,Scourge of Numai,Scourge of Numai,https://tcgplayer-cdn.tcgplayer.com/product/12345_200w.jpg,1,18,https://cpt.tcgcsv.com/WX6,2024-08-14T18:06:17.84,1,U,80,Creature — Demon Spirit,4,4,"At the beginning of your upkeep, you lose 2 life if you don't control an Ogre.","<em>""Where a once-proud human city stood, only the ruins of Numai remain, deep amid rotting bamboo and plagued by oni.""</em>
+<br>
+—The History of Kamigawa",0.3,0.73,7.17,0.73,0.57,Foil
+12346,Shimmering Glasskite,Shimmering Glasskite,https://tcgplayer-cdn.tcgplayer.com/product/12346_200w.jpg,1,18,https://cpt.tcgcsv.com/XX6,2024-08-14T18:06:48.287,1,C,51,Creature — Spirit,2,3,"Flying
+<br>
+Whenever Shimmering Glasskite becomes the target of a spell or ability for the first time each turn, counter that spell or ability.","<em>A child's whisper could crack its shell, but not even an oni's scream could penetrate it.</em>",0.01,0.25,7.17,0.24,0.15,Normal
+12346,Shimmering Glasskite,Shimmering Glasskite,https://tcgplayer-cdn.tcgplayer.com/product/12346_200w.jpg,1,18,https://cpt.tcgcsv.com/XX6,2024-08-14T18:06:48.287,1,C,51,Creature — Spirit,2,3,"Flying
+<br>
+Whenever Shimmering Glasskite becomes the target of a spell or ability for the first time each turn, counter that spell or ability.","<em>A child's whisper could crack its shell, but not even an oni's scream could penetrate it.</em>",0.19,0.69,7.17,,0.25,Foil
+12347,Shining Shoal,Shining Shoal,https://tcgplayer-cdn.tcgplayer.com/product/12347_200w.jpg,1,18,https://cpt.tcgcsv.com/ZX6,2025-05-05T08:49:53.377,1,R,21,Instant,,,"You may remove a white card with converted mana cost X in your hand from the game rather than pay Shining Shoal's mana cost.
+<br>
+The next X damage that a source of your choice would deal to you or a creature you control this turn is dealt to target creature or player instead.",,1.0,2.38,54.89,2.18,3.09,Normal
+12347,Shining Shoal,Shining Shoal,https://tcgplayer-cdn.tcgplayer.com/product/12347_200w.jpg,1,18,https://cpt.tcgcsv.com/ZX6,2025-05-05T08:49:53.377,1,R,21,Instant,,,"You may remove a white card with converted mana cost X in your hand from the game rather than pay Shining Shoal's mana cost.
+<br>
+The next X damage that a source of your choice would deal to you or a creature you control this turn is dealt to target creature or player instead.",,7.99,16.07,48.94,11.86,19.33,Foil
+12348,Shinka Gatekeeper,Shinka Gatekeeper,https://tcgplayer-cdn.tcgplayer.com/product/12348_200w.jpg,1,18,https://cpt.tcgcsv.com/-X6,2024-08-14T18:08:53.483,1,C,117,Creature — Ogre Warrior,3,2,"Whenever Shinka Gatekeeper is dealt damage, it deals that much damage to you.","<em> ""Understanding is not a virtue of the ogre. Do not seek to reason your way into Shinka Keep.""
+<br>
+—Kiku, Night's Flower</em>",0.01,0.25,20.0,0.07,,Normal
+12348,Shinka Gatekeeper,Shinka Gatekeeper,https://tcgplayer-cdn.tcgplayer.com/product/12348_200w.jpg,1,18,https://cpt.tcgcsv.com/-X6,2024-08-14T18:08:53.483,1,C,117,Creature — Ogre Warrior,3,2,"Whenever Shinka Gatekeeper is dealt damage, it deals that much damage to you.","<em> ""Understanding is not a virtue of the ogre. Do not seek to reason your way into Shinka Keep.""
+<br>
+—Kiku, Night's Flower</em>",0.15,0.4,4.99,0.15,,Foil
+12349,"Shirei, Shizo's Caretaker",Shirei Shizos Caretaker,https://tcgplayer-cdn.tcgplayer.com/product/12349_200w.jpg,1,18,https://cpt.tcgcsv.com/_X6,2026-11-12T18:25:25.92,1,R,81,Legendary Creature — Spirit,2,2,"Whenever a creature with power 1 or less is put into your graveyard from play, you may return that creature card to play under your control at end of turn if Shirei, Shizo's Caretaker is still in play.",,0.47,1.0,5.0,1.05,,Normal
+12349,"Shirei, Shizo's Caretaker",Shirei Shizos Caretaker,https://tcgplayer-cdn.tcgplayer.com/product/12349_200w.jpg,1,18,https://cpt.tcgcsv.com/_X6,2026-11-12T18:25:25.92,1,R,81,Legendary Creature — Spirit,2,2,"Whenever a creature with power 1 or less is put into your graveyard from play, you may return that creature card to play under your control at end of turn if Shirei, Shizo's Caretaker is still in play.",,28.02,64.02,134.29,70.0,32.0,Foil
+12350,"Shizuko, Caller of Autumn",Shizuko Caller of Autumn,https://tcgplayer-cdn.tcgplayer.com/product/12350_200w.jpg,1,18,https://cpt.tcgcsv.com/0Z6,2026-05-04T23:11:10.417,1,R,144,Legendary Creature — Snake Shaman,2,3,"At the beginning of each player's upkeep, that player adds GGG to his or her mana pool. This mana doesn't cause mana burn. Until end of turn, this mana doesn't empty from that player's mana pool as phases end.",,1.8,3.58,19.98,3.9,2.4,Normal
+12350,"Shizuko, Caller of Autumn",Shizuko Caller of Autumn,https://tcgplayer-cdn.tcgplayer.com/product/12350_200w.jpg,1,18,https://cpt.tcgcsv.com/0Z6,2026-05-04T23:11:10.417,1,R,144,Legendary Creature — Snake Shaman,2,3,"At the beginning of each player's upkeep, that player adds GGG to his or her mana pool. This mana doesn't cause mana burn. Until end of turn, this mana doesn't empty from that player's mana pool as phases end.",,13.14,14.25,26.52,13.8,,Foil
+12351,Shuko,Shuko,https://tcgplayer-cdn.tcgplayer.com/product/12351_200w.jpg,1,18,https://cpt.tcgcsv.com/2Z6,2025-04-05T04:54:54.833,1,U,159,Artifact — Equipment,,,"Equipped creature gets +1/+0.
+<br>
+Equip 0 <em>(0: Attach to target creature you control. Equip only as a sorcery.)</em>","<em>""One scratch on a wall meant safe passage, two that the target had already been raided, and three warned of a trap.""</em>
+<br>
+—Weaponry of Kamigawa",0.5,1.98,99.99,2.01,,Normal
+12351,Shuko,Shuko,https://tcgplayer-cdn.tcgplayer.com/product/12351_200w.jpg,1,18,https://cpt.tcgcsv.com/2Z6,2025-04-05T04:54:54.833,1,U,159,Artifact — Equipment,,,"Equipped creature gets +1/+0.
+<br>
+Equip 0 <em>(0: Attach to target creature you control. Equip only as a sorcery.)</em>","<em>""One scratch on a wall meant safe passage, two that the target had already been raided, and three warned of a trap.""</em>
+<br>
+—Weaponry of Kamigawa",33.51,46.55,103.35,48.49,,Foil
+12352,Shuriken,Shuriken,https://tcgplayer-cdn.tcgplayer.com/product/12352_200w.jpg,1,18,https://cpt.tcgcsv.com/3Z6,2026-05-06T17:59:07.413,1,U,160,Artifact,,,"Equipped creature has ""T, Unattach Shuriken: Shuriken deals 2 damage to target creature. That creature's controller gains control of Shuriken unless it was
+unattached from a Ninja.
+<br>
+Equip 2 <em>(2: Attach to target creature you control. Equip only as a sorcery.)</em>",,0.09,0.34,9.99,0.31,0.17,Normal
+12352,Shuriken,Shuriken,https://tcgplayer-cdn.tcgplayer.com/product/12352_200w.jpg,1,18,https://cpt.tcgcsv.com/3Z6,2026-05-06T17:59:07.413,1,U,160,Artifact,,,"Equipped creature has ""T, Unattach Shuriken: Shuriken deals 2 damage to target creature. That creature's controller gains control of Shuriken unless it was
+unattached from a Ninja.
+<br>
+Equip 2 <em>(2: Attach to target creature you control. Equip only as a sorcery.)</em>",,1.7,2.88,10.0,2.83,2.07,Foil
+12353,Sickening Shoal,Sickening Shoal,https://tcgplayer-cdn.tcgplayer.com/product/12353_200w.jpg,1,18,https://cpt.tcgcsv.com/5Z6,2026-09-11T22:54:00.457,1,R,82,Instant — Arcane,,,"You may exile a black card with converted mana cost X from your hand rather than pay Sickening Shoal's mana cost.
+<br>
+Target creature gets -X/-X until end of turn.",,4.71,8.64,79.92,8.26,5.59,Normal
+12353,Sickening Shoal,Sickening Shoal,https://tcgplayer-cdn.tcgplayer.com/product/12353_200w.jpg,1,18,https://cpt.tcgcsv.com/5Z6,2026-09-11T22:54:00.457,1,R,82,Instant — Arcane,,,"You may exile a black card with converted mana cost X from your hand rather than pay Sickening Shoal's mana cost.
+<br>
+Target creature gets -X/-X until end of turn.",,94.09,120.18,299.98,119.67,,Foil
+12354,Silverstorm Samurai,Silverstorm Samurai,https://tcgplayer-cdn.tcgplayer.com/product/12354_200w.jpg,1,18,https://cpt.tcgcsv.com/6Z6,2024-08-14T18:28:12.92,1,C,22,Creature — Fox Samurai,3,3,"You may play Silverstorm Samurai any time you could play an instant. 
+<br>
+Bushido 1 <em>(When this blocks or becomes blocked, it gets +1/+1 until end of turn.)</em>",,0.04,0.25,1.75,0.25,0.15,Normal
+12354,Silverstorm Samurai,Silverstorm Samurai,https://tcgplayer-cdn.tcgplayer.com/product/12354_200w.jpg,1,18,https://cpt.tcgcsv.com/6Z6,2024-08-14T18:28:12.92,1,C,22,Creature — Fox Samurai,3,3,"You may play Silverstorm Samurai any time you could play an instant. 
+<br>
+Bushido 1 <em>(When this blocks or becomes blocked, it gets +1/+1 until end of turn.)</em>",,0.45,0.6,2.31,0.49,,Foil
+12355,Skullmane Baku,Skullmane Baku,https://tcgplayer-cdn.tcgplayer.com/product/12355_200w.jpg,1,18,https://cpt.tcgcsv.com/7Z6,2024-08-14T18:29:08.623,1,C,83,Creature — Spirit,2,1,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Skullmane Baku.
+<br>
+1, T, Remove X ki counters from Skullmane Baku: Target creature gets -X/-X until end of turn.",,0.01,0.25,2.99,0.07,,Normal
+12355,Skullmane Baku,Skullmane Baku,https://tcgplayer-cdn.tcgplayer.com/product/12355_200w.jpg,1,18,https://cpt.tcgcsv.com/7Z6,2024-08-14T18:29:08.623,1,C,83,Creature — Spirit,2,1,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Skullmane Baku.
+<br>
+1, T, Remove X ki counters from Skullmane Baku: Target creature gets -X/-X until end of turn.",,0.22,0.6,2.13,0.6,,Foil
+12356,Skullsnatcher,Skullsnatcher,https://tcgplayer-cdn.tcgplayer.com/product/12356_200w.jpg,1,18,https://cpt.tcgcsv.com/8Z6,2026-03-23T18:36:28.47,1,C,84,Creature — Rat Ninja,2,1,"Ninjutsu B <em>(B, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Skullsnatcher deals combat damage to a player, remove up to two target cards in that player's graveyard from the game.",,0.2,0.49,9.99,0.41,0.38,Normal
+12356,Skullsnatcher,Skullsnatcher,https://tcgplayer-cdn.tcgplayer.com/product/12356_200w.jpg,1,18,https://cpt.tcgcsv.com/8Z6,2026-03-23T18:36:28.47,1,C,84,Creature — Rat Ninja,2,1,"Ninjutsu B <em>(B, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Skullsnatcher deals combat damage to a player, remove up to two target cards in that player's graveyard from the game.",,10.82,16.19,86.03,16.16,11.13,Foil
+12357,Slumbering Tora,Slumbering Tora,https://tcgplayer-cdn.tcgplayer.com/product/12357_200w.jpg,1,18,https://cpt.tcgcsv.com/9Z6,2024-08-15T14:18:14.05,1,R,161,Artifact,,,"2, Discard a Spirit or Arcane card: Slumbering Tora becomes an X/X artifact creature until end of turn, where X is the discarded card's converted mana cost.",,0.1,0.47,38.99,0.28,0.25,Normal
+12357,Slumbering Tora,Slumbering Tora,https://tcgplayer-cdn.tcgplayer.com/product/12357_200w.jpg,1,18,https://cpt.tcgcsv.com/9Z6,2024-08-15T14:18:14.05,1,R,161,Artifact,,,"2, Discard a Spirit or Arcane card: Slumbering Tora becomes an X/X artifact creature until end of turn, where X is the discarded card's converted mana cost.",,0.5,0.97,2.27,0.98,,Foil
+12358,Soratami Mindsweeper,Soratami Mindsweeper,https://tcgplayer-cdn.tcgplayer.com/product/12358_200w.jpg,1,18,https://cpt.tcgcsv.com/bZ6,2026-05-06T17:59:53.303,1,U,52,Creature — Moonfolk Wizard,1,4,"Flying
+<br>
+2, Return a land you control to its owner's hand: Target player puts the top two cards of his or her library into his or her graveyard.",,0.11,0.39,7.29,0.31,0.25,Normal
+12358,Soratami Mindsweeper,Soratami Mindsweeper,https://tcgplayer-cdn.tcgplayer.com/product/12358_200w.jpg,1,18,https://cpt.tcgcsv.com/bZ6,2026-05-06T17:59:53.303,1,U,52,Creature — Moonfolk Wizard,1,4,"Flying
+<br>
+2, Return a land you control to its owner's hand: Target player puts the top two cards of his or her library into his or her graveyard.",,0.9,6.72,96.95,1.92,7.17,Foil
+12359,Sosuke's Summons,Sosukes Summons,https://tcgplayer-cdn.tcgplayer.com/product/12359_200w.jpg,1,18,https://cpt.tcgcsv.com/cZ6,2026-09-11T22:55:59.08,1,U,145,Sorcery,,,"Put two 1/1 green Snake creature tokens into play.
+<br>
+Whenever a nontoken Snake comes into play under your control, you may return Sosuke's Summons from your graveyard to your hand.",,0.25,1.06,18.99,1.23,0.29,Normal
+12359,Sosuke's Summons,Sosukes Summons,https://tcgplayer-cdn.tcgplayer.com/product/12359_200w.jpg,1,18,https://cpt.tcgcsv.com/cZ6,2026-09-11T22:55:59.08,1,U,145,Sorcery,,,"Put two 1/1 green Snake creature tokens into play.
+<br>
+Whenever a nontoken Snake comes into play under your control, you may return Sosuke's Summons from your graveyard to your hand.",,2.41,6.39,17.42,8.12,,Foil
+12360,Sowing Salt,Sowing Salt,https://tcgplayer-cdn.tcgplayer.com/product/12360_200w.jpg,1,18,https://cpt.tcgcsv.com/dZ6,2024-08-15T14:20:10.36,1,U,118,Sorcery,,,"Remove target nonbasic land from the game. Search its controller's graveyard, hand, and library for all cards with the same name as that land and remove them from the game. That player then shuffles his or her library.",,0.04,0.3,7.3,0.11,,Normal
+12360,Sowing Salt,Sowing Salt,https://tcgplayer-cdn.tcgplayer.com/product/12360_200w.jpg,1,18,https://cpt.tcgcsv.com/dZ6,2024-08-15T14:20:10.36,1,U,118,Sorcery,,,"Remove target nonbasic land from the game. Search its controller's graveyard, hand, and library for all cards with the same name as that land and remove them from the game. That player then shuffles his or her library.",,0.45,0.74,8.54,0.5,0.5,Foil
+12361,Splinter,Splinter,https://tcgplayer-cdn.tcgplayer.com/product/12361_200w.jpg,1,18,https://cpt.tcgcsv.com/fZ6,2026-06-24T04:36:21.9,1,U,146,Sorcery,,,"Remove target artifact from the game. Search its controller's graveyard, hand, and library for all cards with the same name as that artifact and remove them from the game. That player then shuffles his or her library.",,0.21,0.55,7.17,0.55,0.43,Normal
+12361,Splinter,Splinter,https://tcgplayer-cdn.tcgplayer.com/product/12361_200w.jpg,1,18,https://cpt.tcgcsv.com/fZ6,2026-06-24T04:36:21.9,1,U,146,Sorcery,,,"Remove target artifact from the game. Search its controller's graveyard, hand, and library for all cards with the same name as that artifact and remove them from the game. That player then shuffles his or her library.",,0.89,2.52,9.12,7.58,,Foil
+12362,Split-Tail Miko,Split Tail Miko,https://tcgplayer-cdn.tcgplayer.com/product/12362_200w.jpg,1,18,https://cpt.tcgcsv.com/gZ6,2024-08-15T14:20:53.253,1,C,23,Creature — Fox Cleric,1,1,"W, T: Prevent the next 2 damage that would be dealt to target creature or player this turn.","<em> ""I wish there were no use for those with my talents. I wish that I could walk Kamigawa forgotten and unneeded, with no war wounds to heal and no broken bones to mend.""</em>",0.05,0.25,20.0,0.09,,Normal
+12362,Split-Tail Miko,Split Tail Miko,https://tcgplayer-cdn.tcgplayer.com/product/12362_200w.jpg,1,18,https://cpt.tcgcsv.com/gZ6,2024-08-15T14:20:53.253,1,C,23,Creature — Fox Cleric,1,1,"W, T: Prevent the next 2 damage that would be dealt to target creature or player this turn.","<em> ""I wish there were no use for those with my talents. I wish that I could walk Kamigawa forgotten and unneeded, with no war wounds to heal and no broken bones to mend.""</em>",0.31,0.77,1.19,0.61,,Foil
+12363,Stir the Grave,Stir the Grave,https://tcgplayer-cdn.tcgplayer.com/product/12363_200w.jpg,1,18,https://cpt.tcgcsv.com/hZ6,2024-08-15T14:21:52.007,1,C,85,Sorcery,,,Return target creature card with converted mana cost X or less from your graveyard to play.,"<em>""Your lungs may not draw breath, but while your hands can grip a sword, you will be useful to me.""
+<br>
+—Nighteyes, nezumi necromancer</em>",0.05,0.25,20.0,0.15,,Normal
+12363,Stir the Grave,Stir the Grave,https://tcgplayer-cdn.tcgplayer.com/product/12363_200w.jpg,1,18,https://cpt.tcgcsv.com/hZ6,2024-08-15T14:21:52.007,1,C,85,Sorcery,,,Return target creature card with converted mana cost X or less from your graveyard to play.,"<em>""Your lungs may not draw breath, but while your hands can grip a sword, you will be useful to me.""
+<br>
+—Nighteyes, nezumi necromancer</em>",0.99,1.76,6.84,1.25,,Foil
+12364,Stream of Consciousness,Stream of Consciousness,https://tcgplayer-cdn.tcgplayer.com/product/12364_200w.jpg,1,18,https://cpt.tcgcsv.com/jZ6,2024-08-15T14:22:15.75,1,U,53,Instant — Arcane,,,Target player shuffles up to four target cards from his or her graveyard into his or her library.,"<em>""All things return to their beginnings. The waters that spill across the Kamitaki Falls flow to sea, only to be returned to her as the rain that joins the mighty river.""
+<br>
+—Dosan the Falling Leaf</em>",0.09,0.29,20.0,0.23,,Normal
+12364,Stream of Consciousness,Stream of Consciousness,https://tcgplayer-cdn.tcgplayer.com/product/12364_200w.jpg,1,18,https://cpt.tcgcsv.com/jZ6,2024-08-15T14:22:15.75,1,U,53,Instant — Arcane,,,Target player shuffles up to four target cards from his or her graveyard into his or her library.,"<em>""All things return to their beginnings. The waters that spill across the Kamitaki Falls flow to sea, only to be returned to her as the rain that joins the mighty river.""
+<br>
+—Dosan the Falling Leaf</em>",0.4,0.59,1.8,0.52,,Foil
+12365,Sway of the Stars,Sway of the Stars,https://tcgplayer-cdn.tcgplayer.com/product/12365_200w.jpg,1,18,https://cpt.tcgcsv.com/kZ6,2024-08-15T14:22:55.427,1,R,54,Sorcery,,,"Each player shuffles his or her hand, graveyard, and permanents he or she owns into his or her library, then draws seven cards. Each player's life total becomes 7.",,0.53,4.49,96.95,4.54,2.48,Normal
+12365,Sway of the Stars,Sway of the Stars,https://tcgplayer-cdn.tcgplayer.com/product/12365_200w.jpg,1,18,https://cpt.tcgcsv.com/kZ6,2024-08-15T14:22:55.427,1,R,54,Sorcery,,,"Each player shuffles his or her hand, graveyard, and permanents he or she owns into his or her library, then draws seven cards. Each player's life total becomes 7.",,18.51,35.99,244.99,42.8,,Foil
+12366,Takeno's Cavalry,Takenos Cavalry,https://tcgplayer-cdn.tcgplayer.com/product/12366_200w.jpg,1,18,https://cpt.tcgcsv.com/lZ6,2024-08-15T14:25:01.817,1,C,24,Creature — Human Samurai Archer,1,1,"Bushido 1 <em>(When this blocks or becomes blocked, it gets +1/+1 until end of turn.)</em>
+<br>
+T: Takeno's Cavalry deals 1 damage to target attacking or blocking Spirit.","<em>At night he perfected his aim, shooting spiderwebs by starlight.</em>",0.02,0.25,20.0,0.1,,Normal
+12366,Takeno's Cavalry,Takenos Cavalry,https://tcgplayer-cdn.tcgplayer.com/product/12366_200w.jpg,1,18,https://cpt.tcgcsv.com/lZ6,2024-08-15T14:25:01.817,1,C,24,Creature — Human Samurai Archer,1,1,"Bushido 1 <em>(When this blocks or becomes blocked, it gets +1/+1 until end of turn.)</em>
+<br>
+T: Takeno's Cavalry deals 1 damage to target attacking or blocking Spirit.","<em>At night he perfected his aim, shooting spiderwebs by starlight.</em>",0.14,0.5,9.64,,,Foil
+12367,Takenuma Bleeder,Takenuma Bleeder,https://tcgplayer-cdn.tcgplayer.com/product/12367_200w.jpg,1,18,https://cpt.tcgcsv.com/mZ6,2024-08-15T14:25:40.52,1,C,86,Creature — Ogre Shaman,3,3,"Whenever Takenuma Bleeder attacks or blocks, you lose 1 life if you don't control a Demon.","<em>""I prefer to weave my magic through oni blood, but yours will do in a pinch.""</em>",0.01,0.25,7.17,0.09,0.04,Normal
+12367,Takenuma Bleeder,Takenuma Bleeder,https://tcgplayer-cdn.tcgplayer.com/product/12367_200w.jpg,1,18,https://cpt.tcgcsv.com/mZ6,2024-08-15T14:25:40.52,1,C,86,Creature — Ogre Shaman,3,3,"Whenever Takenuma Bleeder attacks or blocks, you lose 1 life if you don't control a Demon.","<em>""I prefer to weave my magic through oni blood, but yours will do in a pinch.""</em>",0.2,0.47,7.17,0.47,0.25,Foil
+12368,Tallowisp,Tallowisp,https://tcgplayer-cdn.tcgplayer.com/product/12368_200w.jpg,1,18,https://cpt.tcgcsv.com/nZ6,2024-08-15T14:26:29.037,1,U,25,Creature — Spirit,1,3,"Whenever you play a Spirit or Arcane spell, you may search your library for an enchant creature card, reveal it, and put it into your hand. If you do, shuffle your library.","<em>Isolated on its little candlewick, the kami never heard of the crime that drove its comrades to war.</em>",0.14,0.4,7.17,0.33,0.14,Normal
+12368,Tallowisp,Tallowisp,https://tcgplayer-cdn.tcgplayer.com/product/12368_200w.jpg,1,18,https://cpt.tcgcsv.com/nZ6,2024-08-15T14:26:29.037,1,U,25,Creature — Spirit,1,3,"Whenever you play a Spirit or Arcane spell, you may search your library for an enchant creature card, reveal it, and put it into your hand. If you do, shuffle your library.","<em>Isolated on its little candlewick, the kami never heard of the crime that drove its comrades to war.</em>",2.6,5.88,89.96,6.05,89.96,Foil
+12369,Teardrop Kami,Teardrop Kami,https://tcgplayer-cdn.tcgplayer.com/product/12369_200w.jpg,1,18,https://cpt.tcgcsv.com/pZ6,2024-08-15T14:27:19.937,1,C,55,Creature — Spirit,1,1,Sacrifice Teardrop Kami: Tap or untap target creature.,,0.07,0.25,3.06,0.16,,Normal
+12369,Teardrop Kami,Teardrop Kami,https://tcgplayer-cdn.tcgplayer.com/product/12369_200w.jpg,1,18,https://cpt.tcgcsv.com/pZ6,2024-08-15T14:27:19.937,1,C,55,Creature — Spirit,1,1,Sacrifice Teardrop Kami: Tap or untap target creature.,,1.82,4.22,9.54,3.48,,Foil
+12370,Tendo Ice Bridge,Tendo Ice Bridge,https://tcgplayer-cdn.tcgplayer.com/product/12370_200w.jpg,1,18,https://cpt.tcgcsv.com/qZ6,2024-08-15T14:28:01.613,1,R,165,Land,,,"Tendo Ice Bridge comes into play with a charge counter on it.
+<br>
+T: Add 1 to your mana pool. 
+<br>
+T, Remove a charge counter from Tendo Ice Bridge: Add one mana of any color to your mana pool.",,0.5,1.74,82.34,1.74,0.8,Normal
+12370,Tendo Ice Bridge,Tendo Ice Bridge,https://tcgplayer-cdn.tcgplayer.com/product/12370_200w.jpg,1,18,https://cpt.tcgcsv.com/qZ6,2024-08-15T14:28:01.613,1,R,165,Land,,,"Tendo Ice Bridge comes into play with a charge counter on it.
+<br>
+T: Add 1 to your mana pool. 
+<br>
+T, Remove a charge counter from Tendo Ice Bridge: Add one mana of any color to your mana pool.",,9.99,18.0,35.0,11.59,,Foil
+12371,Terashi's Grasp,Terashis Grasp,https://tcgplayer-cdn.tcgplayer.com/product/12371_200w.jpg,1,18,https://cpt.tcgcsv.com/rZ6,2024-08-15T14:28:52.337,1,C,26,Sorcery,,,Destroy target artifact or enchantment. You gain life equal to its converted mana cost.,"<em>""The jeweler, the potter, the smith . . . They all imbue a bit of their souls into their creations. The kami destroy that crafted mortal shell and absorb the soul within.""
+<br>
+—Noboru, master kitemaker</em>",0.02,0.25,20.0,0.08,,Normal
+12371,Terashi's Grasp,Terashis Grasp,https://tcgplayer-cdn.tcgplayer.com/product/12371_200w.jpg,1,18,https://cpt.tcgcsv.com/rZ6,2024-08-15T14:28:52.337,1,C,26,Sorcery,,,Destroy target artifact or enchantment. You gain life equal to its converted mana cost.,"<em>""The jeweler, the potter, the smith . . . They all imbue a bit of their souls into their creations. The kami destroy that crafted mortal shell and absorb the soul within.""
+<br>
+—Noboru, master kitemaker</em>",0.11,0.6,5.12,0.47,,Foil
+12372,Terashi's Verdict,Terashis Verdict,https://tcgplayer-cdn.tcgplayer.com/product/12372_200w.jpg,1,18,https://cpt.tcgcsv.com/sZ6,2024-08-15T14:29:09.213,1,U,27,Instant — Arcane,,,Destroy target attacking creature with power 3 or less.,<em>It was as though the sky opened its eyes and found what it saw displeasing.</em>,0.04,0.29,7.17,0.09,0.06,Normal
+12372,Terashi's Verdict,Terashis Verdict,https://tcgplayer-cdn.tcgplayer.com/product/12372_200w.jpg,1,18,https://cpt.tcgcsv.com/sZ6,2024-08-15T14:29:09.213,1,U,27,Instant — Arcane,,,Destroy target attacking creature with power 3 or less.,<em>It was as though the sky opened its eyes and found what it saw displeasing.</em>,0.24,0.65,7.17,,0.4,Foil
+12373,That Which Was Taken,That Which Was Taken,https://tcgplayer-cdn.tcgplayer.com/product/12373_200w.jpg,1,18,https://cpt.tcgcsv.com/tZ6,2024-08-15T14:29:33.953,1,R,162,Legendary Artifact,,,"4, T: Put a divinity counter on target permanent other than That Which Was Taken.
+<br>
+Each permanent with a divinity counter on it is indestructible.","<em>""This god held prisoner in human hands has put all humanity in the hands of angry gods.""
+<br>
+—Masako the Humorless</em>",1.03,3.0,42.75,2.8,,Normal
+12373,That Which Was Taken,That Which Was Taken,https://tcgplayer-cdn.tcgplayer.com/product/12373_200w.jpg,1,18,https://cpt.tcgcsv.com/tZ6,2024-08-15T14:29:33.953,1,R,162,Legendary Artifact,,,"4, T: Put a divinity counter on target permanent other than That Which Was Taken.
+<br>
+Each permanent with a divinity counter on it is indestructible.","<em>""This god held prisoner in human hands has put all humanity in the hands of angry gods.""
+<br>
+—Masako the Humorless</em>",15.17,16.69,23.99,15.48,,Foil
+12374,Threads of Disloyalty,Threads of Disloyalty,https://tcgplayer-cdn.tcgplayer.com/product/12374_200w.jpg,1,18,https://cpt.tcgcsv.com/vZ6,2024-08-15T14:30:32.497,1,R,56,Enchant Creature,,,"Threads of Disloyalty can enchant only a creature with converted mana cost 2 or less.
+<br>You control enchanted creature.","<em>""Over time, Konda grew ever more suspicious, fearing even his most loyal allies were being manipulated by unseen hands.""</em>
+<br>
+—The History of Kamigawa",0.25,0.74,5.29,0.73,,Normal
+12374,Threads of Disloyalty,Threads of Disloyalty,https://tcgplayer-cdn.tcgplayer.com/product/12374_200w.jpg,1,18,https://cpt.tcgcsv.com/vZ6,2024-08-15T14:30:32.497,1,R,56,Enchant Creature,,,"Threads of Disloyalty can enchant only a creature with converted mana cost 2 or less.
+<br>You control enchanted creature.","<em>""Over time, Konda grew ever more suspicious, fearing even his most loyal allies were being manipulated by unseen hands.""</em>
+<br>
+—The History of Kamigawa",7.79,8.98,26.68,7.8,,Foil
+12375,Three Tragedies,Three Tragedies,https://tcgplayer-cdn.tcgplayer.com/product/12375_200w.jpg,1,18,https://cpt.tcgcsv.com/wZ6,2024-08-15T14:31:00.597,1,U,87,Sorcery — Arcane,,,Target player discards three cards.,"<em>""As the kami passed over the village of Mita, the inhabitants relived their three most grievous tragedies. Some cried. Some raged. Some were driven to madness. But the next morning, none possessed the will to fight.""</em>
+<br>
+—Observations of the Kami War",0.01,0.25,3.0,0.11,,Normal
+12375,Three Tragedies,Three Tragedies,https://tcgplayer-cdn.tcgplayer.com/product/12375_200w.jpg,1,18,https://cpt.tcgcsv.com/wZ6,2024-08-15T14:31:00.597,1,U,87,Sorcery — Arcane,,,Target player discards three cards.,"<em>""As the kami passed over the village of Mita, the inhabitants relived their three most grievous tragedies. Some cried. Some raged. Some were driven to madness. But the next morning, none possessed the will to fight.""</em>
+<br>
+—Observations of the Kami War",0.24,0.44,1.49,,,Foil
+12376,Throat Slitter,Throat Slitter,https://tcgplayer-cdn.tcgplayer.com/product/12376_200w.jpg,1,18,https://cpt.tcgcsv.com/xZ6,2026-06-16T04:17:00.573,1,U,88,Creature — Rat Ninja,2,2,"Ninjutsu 2B <em>(2B, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Throat Slitter deals combat damage to a player, destroy target nonblack creature that player controls.",,1.3,3.64,36.89,3.64,4.2,Normal
+12376,Throat Slitter,Throat Slitter,https://tcgplayer-cdn.tcgplayer.com/product/12376_200w.jpg,1,18,https://cpt.tcgcsv.com/xZ6,2026-06-16T04:17:00.573,1,U,88,Creature — Rat Ninja,2,2,"Ninjutsu 2B <em>(2B, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Throat Slitter deals combat damage to a player, destroy target nonblack creature that player controls.",,20.43,30.0,126.53,28.61,30.99,Foil
+12377,Toils of Night and Day,Toils of Night and Day,https://tcgplayer-cdn.tcgplayer.com/product/12377_200w.jpg,1,18,https://cpt.tcgcsv.com/zZ6,2024-08-15T14:32:07.62,1,C,57,Instant — Arcane,,,"Tap or untap target permanent, then tap or untap another target permanent.","<em>""The war sent Kamigawa into turmoil. Here it was spring and there winter. For some, time stood still, while for others, moments flashed past like minnows in a pond.""</em>
+<br>
+—Observations of the Kami War",0.08,0.25,7.39,0.18,,Normal
+12377,Toils of Night and Day,Toils of Night and Day,https://tcgplayer-cdn.tcgplayer.com/product/12377_200w.jpg,1,18,https://cpt.tcgcsv.com/zZ6,2024-08-15T14:32:07.62,1,C,57,Instant — Arcane,,,"Tap or untap target permanent, then tap or untap another target permanent.","<em>""The war sent Kamigawa into turmoil. Here it was spring and there winter. For some, time stood still, while for others, moments flashed past like minnows in a pond.""</em>
+<br>
+—Observations of the Kami War",1.12,1.29,2.0,1.17,,Foil
+12378,"Tomorrow, Azami's Familiar",Tomorrow Azamis Familiar,https://tcgplayer-cdn.tcgplayer.com/product/12378_200w.jpg,1,18,https://cpt.tcgcsv.com/BZ6,2024-08-15T14:33:01.453,1,R,58,Legendary Creature — Spirit,1,5,"If you would draw a card, look at the top three cards of your library instead. Put one of those cards into your hand and the rest on the bottom of your library
+in any order.",,0.49,1.0,7.77,0.96,0.61,Normal
+12378,"Tomorrow, Azami's Familiar",Tomorrow Azamis Familiar,https://tcgplayer-cdn.tcgplayer.com/product/12378_200w.jpg,1,18,https://cpt.tcgcsv.com/BZ6,2024-08-15T14:33:01.453,1,R,58,Legendary Creature — Spirit,1,5,"If you would draw a card, look at the top three cards of your library instead. Put one of those cards into your hand and the rest on the bottom of your library
+in any order.",,10.0,18.01,38.48,18.01,,Foil
+12379,Torrent of Stone,Torrent of Stone,https://tcgplayer-cdn.tcgplayer.com/product/12379_200w.jpg,1,18,https://cpt.tcgcsv.com/CZ6,2024-08-15T14:34:05.053,1,C,119,Instant — Arcane,,,"Torrent of Stone deals 4 damage to target creature.
+<br>
+Splice onto Arcane—Sacrifice two mountains. <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,0.02,0.25,20.0,0.06,,Normal
+12379,Torrent of Stone,Torrent of Stone,https://tcgplayer-cdn.tcgplayer.com/product/12379_200w.jpg,1,18,https://cpt.tcgcsv.com/CZ6,2024-08-15T14:34:05.053,1,C,119,Instant — Arcane,,,"Torrent of Stone deals 4 damage to target creature.
+<br>
+Splice onto Arcane—Sacrifice two mountains. <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,0.18,0.48,7.17,0.29,0.24,Foil
+12380,Toshiro Umezawa,Toshiro Umezawa,https://tcgplayer-cdn.tcgplayer.com/product/12380_200w.jpg,1,18,https://cpt.tcgcsv.com/DZ6,2024-08-15T14:34:22.663,1,R,89,Legendary Creature — Human Samurai,2,2,"Bushido 1 <em>(When this blocks or becomes blocked, it gets +1/+1 until end of turn.)</em>
+<br>
+Whenever a creature an opponent controls is put into a graveyard from play, you may play target instant card in your graveyard. If that card would be put into a graveyard this turn, remove it from the game instead.",,4.0,5.49,57.99,5.51,,Normal
+12380,Toshiro Umezawa,Toshiro Umezawa,https://tcgplayer-cdn.tcgplayer.com/product/12380_200w.jpg,1,18,https://cpt.tcgcsv.com/DZ6,2024-08-15T14:34:22.663,1,R,89,Legendary Creature — Human Samurai,2,2,"Bushido 1 <em>(When this blocks or becomes blocked, it gets +1/+1 until end of turn.)</em>
+<br>
+Whenever a creature an opponent controls is put into a graveyard from play, you may play target instant card in your graveyard. If that card would be put into a graveyard this turn, remove it from the game instead.",,31.95,75.28,166.53,86.84,,Foil
+12381,Traproot Kami,Traproot Kami,https://tcgplayer-cdn.tcgplayer.com/product/12381_200w.jpg,1,18,https://cpt.tcgcsv.com/FZ6,2024-08-15T14:34:40.43,1,C,147,Creature — Spirit,0,*,"Defender <em>(This creature can't attack.)</em>
+<br>
+Traproot Kami's toughness is equal to the number of Forests in play.
+<br>
+Traproot Kami may block as though it had flying.",,0.09,0.28,20.0,0.28,,Normal
+12381,Traproot Kami,Traproot Kami,https://tcgplayer-cdn.tcgplayer.com/product/12381_200w.jpg,1,18,https://cpt.tcgcsv.com/FZ6,2024-08-15T14:34:40.43,1,C,147,Creature — Spirit,0,*,"Defender <em>(This creature can't attack.)</em>
+<br>
+Traproot Kami's toughness is equal to the number of Forests in play.
+<br>
+Traproot Kami may block as though it had flying.",,2.11,2.63,5.6,3.75,,Foil
+12382,Twist Allegiance,Twist Allegiance,https://tcgplayer-cdn.tcgplayer.com/product/12382_200w.jpg,1,18,https://cpt.tcgcsv.com/GZ6,2024-08-15T14:35:29.543,1,R,120,Sorcery,,,You and target opponent each gain control of all creatures the other controls until end of turn. Untap those creatures. Those creatures gain haste until end of turn.,,0.25,0.49,37.89,0.41,,Normal
+12382,Twist Allegiance,Twist Allegiance,https://tcgplayer-cdn.tcgplayer.com/product/12382_200w.jpg,1,18,https://cpt.tcgcsv.com/GZ6,2024-08-15T14:35:29.543,1,R,120,Sorcery,,,You and target opponent each gain control of all creatures the other controls until end of turn. Untap those creatures. Those creatures gain haste until end of turn.,,1.35,1.8,3.0,1.71,,Foil
+12383,Umezawa's Jitte,Umezawas Jitte,https://tcgplayer-cdn.tcgplayer.com/product/12383_200w.jpg,1,18,https://cpt.tcgcsv.com/HZ6,2026-09-11T22:58:16.713,1,R,163,Legendary Artifact — Equipment,,,"Whenever equipped creature deals combat damage, put two charge counters on Umezawa's Jitte.
+<br>
+Remove a charge counter from Umezawa's Jitte: Choose one — Equipped creature gets +2/+2 until end of turn; or target creature gets -1/-1 until end of turn; or you gain 2 life.
+<br>
+Equip 2",,7.9,16.99,128.95,17.77,11.99,Normal
+12383,Umezawa's Jitte,Umezawas Jitte,https://tcgplayer-cdn.tcgplayer.com/product/12383_200w.jpg,1,18,https://cpt.tcgcsv.com/HZ6,2026-09-11T22:58:16.713,1,R,163,Legendary Artifact — Equipment,,,"Whenever equipped creature deals combat damage, put two charge counters on Umezawa's Jitte.
+<br>
+Remove a charge counter from Umezawa's Jitte: Choose one — Equipped creature gets +2/+2 until end of turn; or target creature gets -1/-1 until end of turn; or you gain 2 life.
+<br>
+Equip 2",,139.0,313.26,505.36,499.99,505.36,Foil
+12384,Unchecked Growth,Unchecked Growth,https://tcgplayer-cdn.tcgplayer.com/product/12384_200w.jpg,1,18,https://cpt.tcgcsv.com/JZ6,2024-08-15T14:37:05.073,1,U,148,Instant — Arcane,,,"Target creature gets +4/+4 until end of turn. If it's a Spirit, it gains trample until end of turn.","<em>""That energy was once granted to growing things. Now the kami keep it for themselves, releasing it in sudden floods that overwhelm flesh and foliage alike.""
+<br>
+—Sakiko, Mother of Summer</em>",0.05,0.27,25.0,0.17,0.06,Normal
+12384,Unchecked Growth,Unchecked Growth,https://tcgplayer-cdn.tcgplayer.com/product/12384_200w.jpg,1,18,https://cpt.tcgcsv.com/JZ6,2024-08-15T14:37:05.073,1,U,148,Instant — Arcane,,,"Target creature gets +4/+4 until end of turn. If it's a Spirit, it gains trample until end of turn.","<em>""That energy was once granted to growing things. Now the kami keep it for themselves, releasing it in sudden floods that overwhelm flesh and foliage alike.""
+<br>
+—Sakiko, Mother of Summer</em>",0.39,0.72,7.17,0.41,0.4,Foil
+12385,Uproot,Uproot,https://tcgplayer-cdn.tcgplayer.com/product/12385_200w.jpg,1,18,https://cpt.tcgcsv.com/KZ6,2024-08-15T14:38:03.903,1,C,149,Sorcery — Arcane,,,Put target land on top of its owner's library.,"<em>""We arrived at the battlefield too late. Again. Another error on your part, and you will have to answer to me personally.""
+<br>
+—General Takeno,
+<br>
+letter to the imperial mapmaker</em>",0.01,0.24,7.17,0.06,0.02,Normal
+12385,Uproot,Uproot,https://tcgplayer-cdn.tcgplayer.com/product/12385_200w.jpg,1,18,https://cpt.tcgcsv.com/KZ6,2024-08-15T14:38:03.903,1,C,149,Sorcery — Arcane,,,Put target land on top of its owner's library.,"<em>""We arrived at the battlefield too late. Again. Another error on your part, and you will have to answer to me personally.""
+<br>
+—General Takeno,
+<br>
+letter to the imperial mapmaker</em>",0.19,0.47,7.17,,0.25,Foil
+12386,Veil of Secrecy,Veil of Secrecy,https://tcgplayer-cdn.tcgplayer.com/product/12386_200w.jpg,1,18,https://cpt.tcgcsv.com/LZ6,2024-08-15T14:38:50.57,1,C,59,Instant — Arcane,,,"Target creature is unblockable and can't be the target of spells or abilities this turn.
+<br>
+Splice onto Arcane—Return a blue creature you control to its owner's hand. <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,0.1,0.27,3.13,0.2,,Normal
+12386,Veil of Secrecy,Veil of Secrecy,https://tcgplayer-cdn.tcgplayer.com/product/12386_200w.jpg,1,18,https://cpt.tcgcsv.com/LZ6,2024-08-15T14:38:50.57,1,C,59,Instant — Arcane,,,"Target creature is unblockable and can't be the target of spells or abilities this turn.
+<br>
+Splice onto Arcane—Return a blue creature you control to its owner's hand. <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,1.36,2.79,4.29,2.79,,Foil
+12387,Vital Surge,Vital Surge,https://tcgplayer-cdn.tcgplayer.com/product/12387_200w.jpg,1,18,https://cpt.tcgcsv.com/MZ6,2024-08-15T14:39:02.733,1,C,150,Instant — Arcane,,,"You gain 3 life.
+<br>
+Splice onto Arcane 1G <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,0.03,0.25,20.0,0.22,,Normal
+12387,Vital Surge,Vital Surge,https://tcgplayer-cdn.tcgplayer.com/product/12387_200w.jpg,1,18,https://cpt.tcgcsv.com/MZ6,2024-08-15T14:39:02.733,1,C,150,Instant — Arcane,,,"You gain 3 life.
+<br>
+Splice onto Arcane 1G <em>(As you play an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)</em>",,0.4,0.64,7.17,0.65,0.44,Foil
+12388,Walker of Secret Ways,Walker of Secret Ways,https://tcgplayer-cdn.tcgplayer.com/product/12388_200w.jpg,1,18,https://cpt.tcgcsv.com/NZ6,2024-08-15T14:39:45.68,1,U,60,Creature — Human Ninja,1,2,"Ninjutsu 1U <em>(1U, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Walker of Secret Ways deals combat damage to a player, look at that player's hand.
+<br>
+1U: Return target Ninja you control to its owner's hand. Play this ability only during your turn.",,0.48,1.65,20.0,1.58,1.62,Normal
+12388,Walker of Secret Ways,Walker of Secret Ways,https://tcgplayer-cdn.tcgplayer.com/product/12388_200w.jpg,1,18,https://cpt.tcgcsv.com/NZ6,2024-08-15T14:39:45.68,1,U,60,Creature — Human Ninja,1,2,"Ninjutsu 1U <em>(1U, Return an unblocked attacker you control to hand: Put this card into play from your hand tapped and attacking.)</em>
+<br>
+Whenever Walker of Secret Ways deals combat damage to a player, look at that player's hand.
+<br>
+1U: Return target Ninja you control to its owner's hand. Play this ability only during your turn.",,11.86,17.42,96.95,26.0,36.99,Foil
+12389,Ward of Piety,Ward of Piety,https://tcgplayer-cdn.tcgplayer.com/product/12389_200w.jpg,1,18,https://cpt.tcgcsv.com/PZ6,2024-08-15T14:40:17.8,1,U,28,Enchant Creature,,,1W: The next 1 damage that would be dealt to enchanted creature this turn is dealt to target creature or player instead.,"<em>Reluctant to strike at the kami directly, some kitsune trained in more passive fighting techniques.</em>",0.03,0.26,3.0,0.24,0.13,Normal
+12389,Ward of Piety,Ward of Piety,https://tcgplayer-cdn.tcgplayer.com/product/12389_200w.jpg,1,18,https://cpt.tcgcsv.com/PZ6,2024-08-15T14:40:17.8,1,U,28,Enchant Creature,,,1W: The next 1 damage that would be dealt to enchanted creature this turn is dealt to target creature or player instead.,"<em>Reluctant to strike at the kami directly, some kitsune trained in more passive fighting techniques.</em>",0.24,0.55,7.17,,0.4,Foil
+12390,Waxmane Baku,Waxmane Baku,https://tcgplayer-cdn.tcgplayer.com/product/12390_200w.jpg,1,18,https://cpt.tcgcsv.com/QZ6,2024-08-15T14:40:33.467,1,C,29,Creature — Spirit,2,2,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Waxmane Baku.
+<br>
+1, Remove X ki counters from Waxmane Baku: Tap X target creatures.",,0.01,0.25,3.0,0.11,,Normal
+12390,Waxmane Baku,Waxmane Baku,https://tcgplayer-cdn.tcgplayer.com/product/12390_200w.jpg,1,18,https://cpt.tcgcsv.com/QZ6,2024-08-15T14:40:33.467,1,C,29,Creature — Spirit,2,2,"Whenever you play a Spirit or Arcane spell, you may put a ki counter on Waxmane Baku.
+<br>
+1, Remove X ki counters from Waxmane Baku: Tap X target creatures.",,0.23,0.63,9.99,0.57,0.75,Foil
+12391,"Yomiji, Who Bars the Way",Yomiji Who Bars the Way,https://tcgplayer-cdn.tcgplayer.com/product/12391_200w.jpg,1,18,https://cpt.tcgcsv.com/RZ6,2024-08-15T14:42:03.513,1,R,30,Legendary Creature — Spirit,4,4,"Whenever a legendary permanent other than Yomiji, Who Bars the Way is put into a graveyard from play, return that card to its owner's hand.","<em> ""As I died, I rejoiced. I would see my family again. But then I woke up back on the battlefield. Back in Kamigawa. Back in hell.""
+<br>
+—Kenzo the Hardhearted</em>",0.65,1.74,19.98,1.74,2.53,Normal
+12391,"Yomiji, Who Bars the Way",Yomiji Who Bars the Way,https://tcgplayer-cdn.tcgplayer.com/product/12391_200w.jpg,1,18,https://cpt.tcgcsv.com/RZ6,2024-08-15T14:42:03.513,1,R,30,Legendary Creature — Spirit,4,4,"Whenever a legendary permanent other than Yomiji, Who Bars the Way is put into a graveyard from play, return that card to its owner's hand.","<em> ""As I died, I rejoiced. I would see my family again. But then I woke up back on the battlefield. Back in Kamigawa. Back in hell.""
+<br>
+—Kenzo the Hardhearted</em>",8.57,10.05,76.77,10.25,,Foil
+12392,"Yukora, the Prisoner",Yukora the Prisoner,https://tcgplayer-cdn.tcgplayer.com/product/12392_200w.jpg,1,18,https://cpt.tcgcsv.com/SZ6,2024-08-15T14:42:15.837,1,R,90,Legendary Creature — Demon Spirit,5,5,"When Yukora, the Prisoner leaves play, sacrifice all non-Ogre creatures you control.","<em>It took ninety-nine monks to weave the spell that trapped Yukora. Upon the death of the ninety-nine, the spell was broken, and the demon returned to the mortal world seeking vengeance for its imprisonment.</em>",0.18,0.54,50.0,0.46,,Normal
+12392,"Yukora, the Prisoner",Yukora the Prisoner,https://tcgplayer-cdn.tcgplayer.com/product/12392_200w.jpg,1,18,https://cpt.tcgcsv.com/SZ6,2024-08-15T14:42:15.837,1,R,90,Legendary Creature — Demon Spirit,5,5,"When Yukora, the Prisoner leaves play, sacrifice all non-Ogre creatures you control.","<em>It took ninety-nine monks to weave the spell that trapped Yukora. Upon the death of the ninety-nine, the spell was broken, and the demon returned to the mortal world seeking vengeance for its imprisonment.</em>",3.96,7.55,14.99,5.39,,Foil
+27267,Betrayers of Kamigawa - Booster Box,Betrayers of Kamigawa Booster Box,https://tcgplayer-cdn.tcgplayer.com/product/27267_200w.jpg,1,18,https://cpt.tcgcsv.com/mWd,2013-05-09T12:13:41.653,1,,,,,,,,838.85,1190.0,1499.99,,,Normal
+27329,Betrayers of Kamigawa - Booster Pack,Betrayers of Kamigawa Booster Pack,https://tcgplayer-cdn.tcgplayer.com/product/27329_200w.jpg,1,18,https://cpt.tcgcsv.com/CXd,2013-05-09T12:13:41.653,1,,,,,,,,44.99,47.49,49.99,27.44,,Normal
+78304,Betrayers of Kamigawa - Fat Pack,Betrayers of Kamigawa Fat Pack,https://tcgplayer-cdn.tcgplayer.com/product/78304_200w.jpg,1,18,https://cpt.tcgcsv.com/6lF,2020-08-20T12:27:51.693,0,,,,,,,,537.45,558.71,579.96,,,Normal
+136939,Betrayers of Kamigawa Theme Deck - Ninjutsu,Betrayers of Kamigawa Theme Deck Ninjutsu,https://tcgplayer-cdn.tcgplayer.com/product/136939_200w.jpg,1,18,https://cpt.tcgcsv.com/PN62,2017-07-06T13:48:39.217,1,,,,,,,,75.0,75.0,75.0,,,Normal
+136940,Betrayers of Kamigawa Theme Deck - Dark Devotion,Betrayers of Kamigawa Theme Deck Dark Devotion,https://tcgplayer-cdn.tcgplayer.com/product/136940_200w.jpg,1,18,https://cpt.tcgcsv.com/QN62,2017-07-06T13:49:02.167,1,,,,,,,,142.49,146.24,149.99,,,Normal
+136941,Betrayers of Kamigawa Theme Deck - Rats' Nest,Betrayers of Kamigawa Theme Deck Rats Nest,https://tcgplayer-cdn.tcgplayer.com/product/136941_200w.jpg,1,18,https://cpt.tcgcsv.com/RN62,2017-07-06T13:49:23.047,1,,,,,,,,,,,,,
+136942,Betrayers of Kamigawa Theme Deck - Spiritcraft,Betrayers of Kamigawa Theme Deck Spiritcraft,https://tcgplayer-cdn.tcgplayer.com/product/136942_200w.jpg,1,18,https://cpt.tcgcsv.com/SN62,2019-06-21T13:38:25.347,1,,,,,,,,,,,,,

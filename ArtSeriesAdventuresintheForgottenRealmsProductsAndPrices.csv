@@ -1,0 +1,649 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName
+243371,Flumph Art Card,Flumph Art Card,https://tcgplayer-cdn.tcgplayer.com/product/243371_200w.jpg,1,2869,https://cpt.tcgcsv.com/rmZ2,2024-05-31T18:29:47.563,2,S,12,"<em>Small aberration, Challenge 1/8</em>
+<br><strong>Armor Class</strong> 12, <strong>Hit Points</strong> 7
+<br><strong>Speed</strong> 5ft., fly 30 ft.
+<br><strong>Attacks</strong> <em>Telepathic Shroud, Tendrils, Stench Spray</em>
+<br><strong>STR</strong> 6 (-2)
+<br><strong>DEX</strong> 15 (+2)
+<br><strong>CON</strong> 10 (+0)
+<br><strong>INT</strong> 14 (+2)
+<br><strong>WIS</strong> 14 (+2)
+<br><strong>CHA</strong> 11 (+0)",0.14,0.25,7.17,0.25,0.14,Normal
+243372,Beholder Art Card,Beholder Art Card,https://tcgplayer-cdn.tcgplayer.com/product/243372_200w.jpg,1,2869,https://cpt.tcgcsv.com/smZ2,2024-05-31T17:47:10.303,2,S,1,"<em>Large aberration, Challenge 13</em>
+<br><strong>Armor Class</strong> 18, <strong>Hit Points</strong> 180
+<br><strong>Speed</strong> 0ft., fly 20 ft. (hover)
+<br><strong>Attacks</strong> <em>Antimagic Cone, Bite, Eye Rays</em>
+<br><strong>STR</strong> 10 (+0)
+<br><strong>DEX</strong> 14 (+2)
+<br><strong>CON</strong> 18 (+4)
+<br><strong>INT</strong> 17 (+3)
+<br><strong>WIS</strong> 15 (+2)
+<br><strong>CHA</strong> 17 (+3)",0.15,0.29,1.69,0.25,,Normal
+243373,Owlbear Art Card,Owlbear Art Card,https://tcgplayer-cdn.tcgplayer.com/product/243373_200w.jpg,1,2869,https://cpt.tcgcsv.com/tmZ2,2024-05-31T18:43:55.16,2,S,15,"<em>Large monstrosity, Challenge 3</em>
+<br><strong>Armor Class</strong> 13, <strong>Hit Points</strong> 59
+<br><strong>Speed</strong> 40 ft.
+<br><strong>Attacks</strong> <em>Beak, Claws</em>
+<br><strong>STR</strong> 20 (+5)
+<br><strong>DEX</strong> 12 (+1)
+<br><strong>CON</strong> 17 (+3)
+<br><strong>INT</strong> 3 (-4)
+<br><strong>WIS</strong> 12 (+1)
+<br><strong>CHA</strong> 7 (-2)",0.15,0.51,999.0,0.53,0.31,Normal
+244021,Hobgoblin Bandit Lord Art Card,Hobgoblin Bandit Lord Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244021_200w.jpg,1,2869,https://cpt.tcgcsv.com/rDZ2,2024-05-31T18:37:51,1,S,30,,0.05,0.27,7.17,0.27,0.25,Normal
+244022,Hobgoblin Bandit Lord Art Card (Gold-Stamped Signature),Hobgoblin Bandit Lord Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244022_200w.jpg,1,2869,https://cpt.tcgcsv.com/sDZ2,2022-07-17T07:15:07.743,1,S,30,,3.99,4.45,26.54,4.44,4.44,Normal
+244023,True Polymorph Art Card,True Polymorph Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244023_200w.jpg,1,2869,https://cpt.tcgcsv.com/tDZ2,2024-05-31T19:46:11.207,1,S,43,,0.01,0.25,7.17,0.23,0.16,Normal
+244024,True Polymorph Art Card (Gold-Stamped Signature),True Polymorph Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244024_200w.jpg,1,2869,https://cpt.tcgcsv.com/vDZ2,2021-07-23T04:03:22.823,1,S,43,,0.29,1.05,4.95,0.9,,Normal
+244025,Long Rest Art Card,Long Rest Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244025_200w.jpg,1,2869,https://cpt.tcgcsv.com/wDZ2,2024-05-31T18:40:11.95,1,S,51,,0.05,0.25,7.17,0.2,0.16,Normal
+244026,Long Rest Art Card (Gold-Stamped Signature),Long Rest Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244026_200w.jpg,1,2869,https://cpt.tcgcsv.com/xDZ2,2026-03-16T12:03:39.597,1,S,51,,1.3,1.51,8.14,1.51,1.51,Normal
+244027,Hall of Storm Giants Art Card,Hall of Storm Giants Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244027_200w.jpg,1,2869,https://cpt.tcgcsv.com/zDZ2,2024-05-31T18:36:23.27,1,S,54,,0.05,0.26,7.17,0.26,0.16,Normal
+244028,Hall of Storm Giants Art Card (Gold-Stamped Signature),Hall of Storm Giants Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244028_200w.jpg,1,2869,https://cpt.tcgcsv.com/BDZ2,2021-07-23T04:03:22.823,1,S,54,,0.22,1.15,9.1,0.74,2.86,Normal
+244029,You Find the Villains' Lair Art Card,You Find the Villains Lair Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244029_200w.jpg,1,2869,https://cpt.tcgcsv.com/CDZ2,2024-05-31T19:50:22.727,1,S,40,,0.08,0.25,1.55,0.15,,Normal
+244030,You Find the Villains' Lair Art Card (Gold-Stamped Signature),You Find the Villains Lair Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244030_200w.jpg,1,2869,https://cpt.tcgcsv.com/DDZ2,2021-07-23T04:03:22.823,1,S,40,,2.5,4.97,20.61,3.54,4.97,Normal
+244031,You Come to the Gnoll Camp Art Card,You Come to the Gnoll Camp Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244031_200w.jpg,1,2869,https://cpt.tcgcsv.com/FDZ2,2024-05-31T19:49:52.897,1,S,42,,0.09,0.25,7.21,0.25,0.2,Normal
+244032,You Come to the Gnoll Camp Art Card (Gold-Stamped Signature),You Come to the Gnoll Camp Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244032_200w.jpg,1,2869,https://cpt.tcgcsv.com/GDZ2,2021-07-23T04:03:22.823,1,S,42,,0.4,0.69,7.17,0.4,0.4,Normal
+244033,Veteran Dungeoneer Art Card,Veteran Dungeoneer Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244033_200w.jpg,1,2869,https://cpt.tcgcsv.com/HDZ2,2024-05-31T19:46:55.933,1,S,36,,0.03,0.24,7.17,0.21,0.16,Normal
+244034,Veteran Dungeoneer Art Card (Gold-Stamped Signature),Veteran Dungeoneer Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244034_200w.jpg,1,2869,https://cpt.tcgcsv.com/JDZ2,2021-07-23T04:03:22.823,1,S,36,,0.43,0.68,2.0,0.51,,Normal
+244035,Bar the Gate Art Card,Bar the Gate Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244035_200w.jpg,1,2869,https://cpt.tcgcsv.com/KDZ2,2024-05-31T17:44:35.163,1,S,45,,0.05,0.25,1.0,0.21,,Normal
+244036,Bar the Gate Art Card (Gold-Stamped Signature),Bar the Gate Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244036_200w.jpg,1,2869,https://cpt.tcgcsv.com/LDZ2,2021-07-23T04:03:22.823,1,S,45,,0.69,2.23,96.95,1.88,1.99,Normal
+244037,Plains (265) Art Card,Plains 265 Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244037_200w.jpg,1,2869,https://cpt.tcgcsv.com/MDZ2,2024-05-31T18:44:21.913,1,S,63,,0.15,0.29,7.17,0.15,0.15,Normal
+244038,Plains (265) Art Card (Gold-Stamped Signature),Plains 265 Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244038_200w.jpg,1,2869,https://cpt.tcgcsv.com/NDZ2,2022-04-14T10:46:29.69,1,S,63,,0.91,2.62,88.63,1.87,86.97,Normal
+244039,"Delina, Wild Mage Art Card",Delina Wild Mage Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244039_200w.jpg,1,2869,https://cpt.tcgcsv.com/PDZ2,2024-05-31T18:23:55.72,1,S,31,,0.05,0.31,7.17,0.31,0.31,Normal
+244040,"Delina, Wild Mage Art Card (Gold-Stamped Signature)",Delina Wild Mage Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244040_200w.jpg,1,2869,https://cpt.tcgcsv.com/QDZ2,2021-07-23T04:03:22.823,1,S,31,,3.3,5.6,12.24,7.0,,Normal
+244041,Pixie Guide (Showcase) Art Card,Pixie Guide Showcase Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244041_200w.jpg,1,2869,https://cpt.tcgcsv.com/RDZ2,2022-04-11T04:35:14.6,1,S,78,,0.2,0.32,96.95,0.26,0.2,Normal
+244042,Pixie Guide (Showcase) Art Card (Gold-Stamped Signature),Pixie Guide Showcase Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244042_200w.jpg,1,2869,https://cpt.tcgcsv.com/SDZ2,2021-07-23T04:03:22.823,1,S,78,,2.89,3.52,7.17,2.75,5.05,Normal
+244043,Iron Golem (Showcase) Art Card,Iron Golem Showcase Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244043_200w.jpg,1,2869,https://cpt.tcgcsv.com/TDZ2,2021-07-23T04:03:22.823,1,S,80,,0.05,0.24,7.17,0.22,0.22,Normal
+244044,Iron Golem (Showcase) Art Card (Gold-Stamped Signature),Iron Golem Showcase Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244044_200w.jpg,1,2869,https://cpt.tcgcsv.com/VDZ2,2021-07-23T04:03:22.823,1,S,80,,2.24,3.49,17.68,3.81,3.0,Normal
+244045,Gelatinous Cube (Showcase) Art Card,Gelatinous Cube Showcase Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244045_200w.jpg,1,2869,https://cpt.tcgcsv.com/WDZ2,2021-07-23T04:03:22.823,1,S,71,,0.11,0.25,7.3,0.18,,Normal
+244046,Gelatinous Cube (Showcase) Art Card (Gold-Stamped Signature),Gelatinous Cube Showcase Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244046_200w.jpg,1,2869,https://cpt.tcgcsv.com/XDZ2,2021-07-23T04:03:22.823,1,S,71,,1.79,2.37,12.94,1.96,12.94,Normal
+244047,Cave of the Frost Dragon Art Card,Cave of the Frost Dragon Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244047_200w.jpg,1,2869,https://cpt.tcgcsv.com/ZDZ2,2024-05-31T17:48:56.52,1,S,46,,0.04,0.26,1.62,0.24,0.24,Normal
+244048,Cave of the Frost Dragon Art Card (Gold-Stamped Signature),Cave of the Frost Dragon Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244048_200w.jpg,1,2869,https://cpt.tcgcsv.com/-DZ2,2021-07-23T04:03:22.823,1,S,46,,0.54,0.74,5.59,0.55,,Normal
+244049,"Farideh, Devil's Chosen Art Card",Farideh Devils Chosen Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244049_200w.jpg,1,2869,https://cpt.tcgcsv.com/_DZ2,2024-05-31T18:26:49.507,1,S,32,,0.1,0.25,96.95,0.24,0.15,Normal
+244050,"Farideh, Devil's Chosen Art Card (Gold-Stamped Signature)",Farideh Devils Chosen Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244050_200w.jpg,1,2869,https://cpt.tcgcsv.com/0FZ2,2021-07-23T04:03:22.823,1,S,32,,0.5,1.63,11.35,1.68,1.68,Normal
+244051,Neverwinter Dryad Art Card,Neverwinter Dryad Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244051_200w.jpg,1,2869,https://cpt.tcgcsv.com/2FZ2,2024-05-31T18:43:36.217,1,S,69,,0.08,0.27,1.6,0.25,,Normal
+244052,Neverwinter Dryad Art Card (Gold-Stamped Signature),Neverwinter Dryad Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244052_200w.jpg,1,2869,https://cpt.tcgcsv.com/3FZ2,2023-02-25T14:20:06.737,1,S,69,,0.26,1.0,7.17,0.53,4.95,Normal
+244053,Fly Art Card,Fly Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244053_200w.jpg,1,2869,https://cpt.tcgcsv.com/5FZ2,2024-05-31T18:30:18.587,1,S,56,,0.05,0.25,7.17,0.22,0.16,Normal
+244054,Fly Art Card (Gold-Stamped Signature),Fly Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244054_200w.jpg,1,2869,https://cpt.tcgcsv.com/6FZ2,2021-07-23T04:03:22.823,1,S,56,,9.83,12.32,96.79,12.51,17.99,Normal
+244055,Jaded Sell-Sword Art Card,Jaded Sell Sword Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244055_200w.jpg,1,2869,https://cpt.tcgcsv.com/7FZ2,2024-05-31T18:38:20.937,1,S,47,,0.1,0.25,1.0,0.24,,Normal
+244056,Jaded Sell-Sword Art Card (Gold-Stamped Signature),Jaded Sell Sword Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244056_200w.jpg,1,2869,https://cpt.tcgcsv.com/8FZ2,2021-07-23T04:03:22.823,1,S,47,,1.02,1.37,9.7,1.0,9.7,Normal
+244057,Adult Gold Dragon Art Card,Adult Gold Dragon Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244057_200w.jpg,1,2869,https://cpt.tcgcsv.com/9FZ2,2024-05-31T17:45:09.857,1,S,58,,0.05,0.29,7.17,0.29,0.26,Normal
+244058,Adult Gold Dragon Art Card (Gold-Stamped Signature),Adult Gold Dragon Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244058_200w.jpg,1,2869,https://cpt.tcgcsv.com/bFZ2,2024-01-12T08:16:17.43,1,S,58,,1.8,4.0,7.99,4.0,,Normal
+244059,Half-Elf Monk Art Card,Half Elf Monk Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244059_200w.jpg,1,2869,https://cpt.tcgcsv.com/cFZ2,2024-05-31T18:35:43.99,1,S,28,,0.05,0.25,1.0,0.24,0.16,Normal
+244060,Half-Elf Monk Art Card (Gold-Stamped Signature),Half Elf Monk Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244060_200w.jpg,1,2869,https://cpt.tcgcsv.com/dFZ2,2021-07-23T04:03:22.823,1,S,28,,0.2,1.91,7.24,1.0,3.6,Normal
+244061,Djinni Windseer (Showcase) Art Card,Djinni Windseer Showcase Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244061_200w.jpg,1,2869,https://cpt.tcgcsv.com/fFZ2,2021-07-23T04:03:22.823,1,S,74,,0.07,0.25,1.0,0.2,,Normal
+244062,Djinni Windseer (Showcase) Art Card (Gold-Stamped Signature),Djinni Windseer Showcase Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244062_200w.jpg,1,2869,https://cpt.tcgcsv.com/gFZ2,2021-07-23T04:03:22.823,1,S,74,,1.39,1.5,2.21,2.01,2.0,Normal
+244063,Den of the Bugbear (34/81) Art Card,Den of the Bugbear 34 81 Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244063_200w.jpg,1,2869,https://cpt.tcgcsv.com/hFZ2,2025-08-26T12:03:30.893,1,S,34,,0.1,0.25,7.17,0.24,0.24,Normal
+244064,Den of the Bugbear (34/81) Art Card (Gold-Stamped),Den of the Bugbear 34 81 Art Card Gold Stamped,https://tcgplayer-cdn.tcgplayer.com/product/244064_200w.jpg,1,2869,https://cpt.tcgcsv.com/jFZ2,2025-08-26T12:03:49.427,1,S,34,,0.64,2.77,14.63,2.75,3.22,Normal
+244065,You Meet in a Tavern Art Card,You Meet in a Tavern Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244065_200w.jpg,1,2869,https://cpt.tcgcsv.com/kFZ2,2024-05-31T19:51:57.793,1,S,49,,0.12,0.31,7.17,0.31,0.25,Normal
+244066,You Meet in a Tavern Art Card (Gold-Stamped Signature),You Meet in a Tavern Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244066_200w.jpg,1,2869,https://cpt.tcgcsv.com/lFZ2,2021-07-23T04:03:22.823,1,S,49,,0.25,1.19,7.17,0.42,3.87,Normal
+244067,Wish Art Card,Wish Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244067_200w.jpg,1,2869,https://cpt.tcgcsv.com/mFZ2,2024-05-31T19:48:14.44,1,S,50,,0.05,0.25,7.17,0.23,0.22,Normal
+244068,Wish Art Card (Gold-Stamped Signature),Wish Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244068_200w.jpg,1,2869,https://cpt.tcgcsv.com/nFZ2,2021-07-23T04:03:22.823,1,S,50,,1.5,1.7,2.03,1.89,,Normal
+244069,Power Word Kill Art Card,Power Word Kill Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244069_200w.jpg,1,2869,https://cpt.tcgcsv.com/pFZ2,2024-05-31T19:16:26.427,1,S,35,,0.07,0.25,7.17,0.24,0.24,Normal
+244070,Power Word Kill Art Card (Gold-Stamped Signature),Power Word Kill Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244070_200w.jpg,1,2869,https://cpt.tcgcsv.com/qFZ2,2021-07-23T04:03:22.823,1,S,35,,0.91,1.5,4.99,1.45,,Normal
+244071,"Minsc, Beloved Ranger Art Card",Minsc Beloved Ranger Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244071_200w.jpg,1,2869,https://cpt.tcgcsv.com/rFZ2,2026-03-16T12:03:00.017,1,S,33,,0.06,0.27,7.17,0.27,0.16,Normal
+244072,"Minsc, Beloved Ranger Art Card (Gold-Stamped Signature)",Minsc Beloved Ranger Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244072_200w.jpg,1,2869,https://cpt.tcgcsv.com/sFZ2,2021-07-23T04:03:22.823,1,S,33,,3.28,5.1,21.87,5.3,5.21,Normal
+244073,Wandering Troubadour Art Card,Wandering Troubadour Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244073_200w.jpg,1,2869,https://cpt.tcgcsv.com/tFZ2,2024-05-31T19:47:37.993,1,S,64,,0.1,0.28,7.17,0.26,0.2,Normal
+244074,Wandering Troubadour Art Card (Gold-Stamped Signature),Wandering Troubadour Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244074_200w.jpg,1,2869,https://cpt.tcgcsv.com/vFZ2,2021-07-23T04:03:22.823,1,S,64,,1.51,2.66,3.57,2.43,,Normal
+244075,Circle of Dreams Druid Art Card,Circle of Dreams Druid Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244075_200w.jpg,1,2869,https://cpt.tcgcsv.com/wFZ2,2024-05-31T17:49:17.007,1,S,66,,0.15,0.3,7.17,0.29,0.28,Normal
+244076,Circle of Dreams Druid Art Card (Gold-Stamped Signature),Circle of Dreams Druid Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244076_200w.jpg,1,2869,https://cpt.tcgcsv.com/xFZ2,2021-07-23T04:03:22.823,1,S,66,,0.7,1.15,15.2,,,Normal
+244077,Hive of the Eye Tyrant Art Card,Hive of the Eye Tyrant Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244077_200w.jpg,1,2869,https://cpt.tcgcsv.com/zFZ2,2026-03-16T12:01:51.193,1,S,53,,0.1,0.27,7.17,0.26,0.16,Normal
+244078,Hive of the Eye Tyrant Art Card (Gold-Stamped Signature),Hive of the Eye Tyrant Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244078_200w.jpg,1,2869,https://cpt.tcgcsv.com/BFZ2,2021-07-23T04:03:22.823,1,S,53,,1.03,2.65,13.29,2.61,,Normal
+244079,Cloister Gargoyle (Showcase) Art Card,Cloister Gargoyle Showcase Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244079_200w.jpg,1,2869,https://cpt.tcgcsv.com/CFZ2,2021-07-23T04:03:22.823,1,S,65,,0.09,0.29,7.17,0.29,0.25,Normal
+244080,Cloister Gargoyle (Showcase) Art Card (Gold-Stamped),Cloister Gargoyle Showcase Art Card Gold Stamped,https://tcgplayer-cdn.tcgplayer.com/product/244080_200w.jpg,1,2869,https://cpt.tcgcsv.com/DFZ2,2022-02-01T09:22:51.86,1,S,65,,0.6,1.0,7.89,0.81,,Normal
+244081,Mountain (62/81) Art Card,Mountain 62 81 Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244081_200w.jpg,1,2869,https://cpt.tcgcsv.com/FFZ2,2024-05-31T18:43:03.617,1,S,62,,0.12,0.25,5.0,0.17,,Normal
+244082,Mountain (62/81) Art Card (Gold-Stamped Signature),Mountain 62 81 Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244082_200w.jpg,1,2869,https://cpt.tcgcsv.com/GFZ2,2021-08-09T12:17:11.91,1,S,62,,8.3,8.3,12.99,7.69,,Normal
+244083,Critical Hit Art Card,Critical Hit Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244083_200w.jpg,1,2869,https://cpt.tcgcsv.com/HFZ2,2024-05-31T18:24:19.833,1,S,38,,0.05,0.25,7.17,0.2,0.16,Normal
+244084,Critical Hit Art Card (Gold-Stamped Signature),Critical Hit Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244084_200w.jpg,1,2869,https://cpt.tcgcsv.com/JFZ2,2021-07-23T04:03:22.823,1,S,38,,0.85,1.2,7.17,0.9,4.98,Normal
+244085,Baleful Beholder (Showcase) Art Card,Baleful Beholder Showcase Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244085_200w.jpg,1,2869,https://cpt.tcgcsv.com/KFZ2,2021-07-23T04:03:22.823,1,S,68,,0.08,0.25,1.66,0.21,0.21,Normal
+244086,Baleful Beholder (Showcase) Art Card (Gold-Stamped Signature),Baleful Beholder Showcase Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244086_200w.jpg,1,2869,https://cpt.tcgcsv.com/LFZ2,2021-07-23T04:03:22.823,1,S,68,,2.75,8.07,16.19,2.92,2.92,Normal
+244087,Hoard Robber Art Card,Hoard Robber Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244087_200w.jpg,1,2869,https://cpt.tcgcsv.com/MFZ2,2024-05-31T18:37:26.683,1,S,41,,0.05,0.3,7.17,0.21,0.21,Normal
+244088,Hoard Robber Art Card (Gold-Stamped Signature),Hoard Robber Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244088_200w.jpg,1,2869,https://cpt.tcgcsv.com/NFZ2,2021-07-23T04:03:22.823,1,S,41,,1.05,1.48,4.99,1.26,,Normal
+244089,Blue Dragon Art Card,Blue Dragon Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244089_200w.jpg,1,2869,https://cpt.tcgcsv.com/PFZ2,2022-04-15T08:27:31.763,1,S,73,,0.25,0.37,96.93,0.27,29.57,Normal
+244090,Blue Dragon Art Card (Gold-Stamped Signature),Blue Dragon Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244090_200w.jpg,1,2869,https://cpt.tcgcsv.com/QFZ2,2022-04-20T20:08:17.427,1,S,73,,14.98,16.7,25.19,16.5,,Normal
+244091,Sudden Insight Art Card,Sudden Insight Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244091_200w.jpg,1,2869,https://cpt.tcgcsv.com/RFZ2,2024-05-31T19:20:39.627,1,S,39,,0.1,0.25,7.17,0.21,0.16,Normal
+244092,Sudden Insight Art Card (Gold-Stamped Signature),Sudden Insight Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244092_200w.jpg,1,2869,https://cpt.tcgcsv.com/SFZ2,2021-07-23T04:03:22.823,1,S,39,,0.5,1.99,7.17,1.5,6.97,Normal
+244093,Red Dragon Art Card,Red Dragon Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244093_200w.jpg,1,2869,https://cpt.tcgcsv.com/TFZ2,2021-07-23T04:03:22.823,1,S,81,,0.2,0.4,1.25,0.4,,Normal
+244094,Red Dragon Art Card (Gold-Stamped Signature),Red Dragon Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244094_200w.jpg,1,2869,https://cpt.tcgcsv.com/VFZ2,2021-07-23T04:03:22.823,1,S,81,,4.0,5.05,5.69,5.02,,Normal
+244095,Mountain (59/81) Art Card,Mountain 59 81 Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244095_200w.jpg,1,2869,https://cpt.tcgcsv.com/WFZ2,2024-05-31T18:42:39.203,1,S,59,,0.01,0.25,1.0,0.22,,Normal
+244096,Mountain (59/81) Art Card (Gold-Stamped Signature),Mountain 59 81 Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244096_200w.jpg,1,2869,https://cpt.tcgcsv.com/XFZ2,2021-08-09T12:16:57.82,1,S,59,,3.68,4.87,21.75,4.38,4.87,Normal
+244097,Grim Bounty Art Card,Grim Bounty Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244097_200w.jpg,1,2869,https://cpt.tcgcsv.com/ZFZ2,2024-05-31T18:35:19.763,1,S,72,,0.05,0.25,1.0,0.21,,Normal
+244098,Grim Bounty Art Card (Gold-Stamped Signature),Grim Bounty Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244098_200w.jpg,1,2869,https://cpt.tcgcsv.com/-FZ2,2021-07-23T04:03:22.823,1,S,72,,0.9,2.15,9.99,0.83,6.64,Normal
+244099,Feywild Trickster Art Card,Feywild Trickster Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244099_200w.jpg,1,2869,https://cpt.tcgcsv.com/_FZ2,2024-05-31T18:29:02.663,1,S,70,,0.1,0.31,7.17,0.28,0.25,Normal
+244100,Feywild Trickster Art Card (Gold-Stamped Signature),Feywild Trickster Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244100_200w.jpg,1,2869,https://cpt.tcgcsv.com/0GZ2,2022-08-16T08:00:23.207,1,S,70,,1.66,2.22,52.5,1.75,2.25,Normal
+244101,Mordenkainen Art Card,Mordenkainen Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244101_200w.jpg,1,2869,https://cpt.tcgcsv.com/2GZ2,2021-07-23T04:03:22.823,1,S,75,,0.12,0.25,7.17,0.23,0.22,Normal
+244102,Mordenkainen Art Card (Gold-Stamped Signature),Mordenkainen Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244102_200w.jpg,1,2869,https://cpt.tcgcsv.com/3GZ2,2021-07-23T04:03:22.823,1,S,75,,1.25,3.08,4.33,1.48,,Normal
+244103,Contact Other Plane Art Card,Contact Other Plane Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244103_200w.jpg,1,2869,https://cpt.tcgcsv.com/5GZ2,2024-05-31T17:49:38.65,1,S,37,,0.05,0.29,7.17,0.26,0.25,Normal
+244104,Contact Other Plane Art Card (Gold-Stamped Signature),Contact Other Plane Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244104_200w.jpg,1,2869,https://cpt.tcgcsv.com/6GZ2,2026-03-04T23:15:52.9,1,S,37,,0.47,0.95,9.99,0.9,0.9,Normal
+244105,Dungeon Map Art Card,Dungeon Map Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244105_200w.jpg,1,2869,https://cpt.tcgcsv.com/7GZ2,2024-05-31T18:25:48.19,1,S,57,,0.12,0.25,5.0,0.2,0.18,Normal
+244106,Dungeon Map Art Card (Gold-Stamped Signature),Dungeon Map Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244106_200w.jpg,1,2869,https://cpt.tcgcsv.com/8GZ2,2021-07-23T04:03:22.823,1,S,57,,1.56,2.11,13.18,2.11,2.24,Normal
+244107,Forest (61/81) Art Card,Forest 61 81 Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244107_200w.jpg,1,2869,https://cpt.tcgcsv.com/9GZ2,2024-05-31T18:31:27.577,1,S,61,,0.01,0.25,1.0,0.18,,Normal
+244108,Forest (61/81) Art Card (Gold-Stamped Signature),Forest 61 81 Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244108_200w.jpg,1,2869,https://cpt.tcgcsv.com/bGZ2,2021-08-09T12:15:55.74,1,S,61,,1.94,3.15,5.86,3.13,,Normal
+244109,"Zariel, Archduke of Avernus Art Card",Zariel Archduke of Avernus Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244109_200w.jpg,1,2869,https://cpt.tcgcsv.com/cGZ2,2021-07-23T04:03:22.823,1,S,77,,0.15,0.38,2.0,0.38,,Normal
+244110,"Zariel, Archduke of Avernus Art Card (Gold-Stamped Signature)",Zariel Archduke of Avernus Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244110_200w.jpg,1,2869,https://cpt.tcgcsv.com/dGZ2,2021-10-08T15:27:18.477,1,S,77,,4.88,5.46,28.99,4.89,4.9,Normal
+244111,Bag of Holding Art Card,Bag of Holding Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244111_200w.jpg,1,2869,https://cpt.tcgcsv.com/fGZ2,2024-05-31T17:45:44.69,1,S,44,,0.05,0.25,7.17,0.25,0.15,Normal
+244112,Bag of Holding Art Card (Gold-Stamped Signature),Bag of Holding Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244112_200w.jpg,1,2869,https://cpt.tcgcsv.com/gGZ2,2021-07-23T04:03:22.823,1,S,44,,2.25,7.89,96.95,9.87,7.86,Normal
+244114,Grand Master of Flowers Art Card,Grand Master of Flowers Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244114_200w.jpg,1,2869,https://cpt.tcgcsv.com/jGZ2,2021-07-23T04:03:22.823,1,S,79,,0.11,0.25,1.0,0.23,0.16,Normal
+244115,Grand Master of Flowers Art Card (Gold-Stamped Signature),Grand Master of Flowers Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244115_200w.jpg,1,2869,https://cpt.tcgcsv.com/kGZ2,2021-07-23T04:03:22.823,1,S,79,,3.5,3.98,21.75,3.5,3.98,Normal
+244117,"Xanathar, Guild Kingpin Art Card",Xanathar Guild Kingpin Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244117_200w.jpg,1,2869,https://cpt.tcgcsv.com/mGZ2,2024-05-31T19:49:00.8,1,S,29,,0.15,0.29,1.0,0.27,0.25,Normal
+244118,"Xanathar, Guild Kingpin Art Card (Gold-Stamped Signature)",Xanathar Guild Kingpin Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244118_200w.jpg,1,2869,https://cpt.tcgcsv.com/nGZ2,2021-07-23T04:03:22.823,1,S,29,,6.5,17.99,96.75,,96.75,Normal
+244119,Lair of the Hydra Art Card,Lair of the Hydra Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244119_200w.jpg,1,2869,https://cpt.tcgcsv.com/pGZ2,2024-05-31T18:39:52.89,1,S,67,,0.15,0.28,7.17,0.27,0.23,Normal
+244121,Lair of the Hydra Art Card (Gold-Stamped Signature),Lair of the Hydra Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244121_200w.jpg,1,2869,https://cpt.tcgcsv.com/rGZ2,2021-07-23T04:03:22.823,1,S,67,,1.5,4.98,5.0,1.5,,Normal
+244123,Drizzt Do'Urden Art Card,Drizzt DoUrden Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244123_200w.jpg,1,2869,https://cpt.tcgcsv.com/tGZ2,2024-05-31T18:09:39.437,1,S,52,,0.2,0.4,7.3,0.39,,Normal
+244124,Drizzt Do'Urden Art Card (Gold-Stamped Signature),Drizzt DoUrden Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244124_200w.jpg,1,2869,https://cpt.tcgcsv.com/vGZ2,2021-10-05T12:38:42.743,1,S,52,,34.5,46.88,236.03,43.46,49.99,Normal
+244126,Magic Missile Art Card,Magic Missile Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244126_200w.jpg,1,2869,https://cpt.tcgcsv.com/xGZ2,2024-05-31T18:40:57.07,1,S,48,,0.05,0.25,7.17,0.21,0.16,Normal
+244127,Magic Missile Art Card (Gold-Stamped),Magic Missile Art Card Gold Stamped,https://tcgplayer-cdn.tcgplayer.com/product/244127_200w.jpg,1,2869,https://cpt.tcgcsv.com/zGZ2,2021-07-23T04:03:22.823,1,S,48,,0.49,0.6,7.17,0.5,0.49,Normal
+244129,Forest (55/81) Art Card,Forest 55 81 Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244129_200w.jpg,1,2869,https://cpt.tcgcsv.com/CGZ2,2024-05-31T18:30:57.627,1,S,55,,0.15,0.27,7.17,0.23,0.23,Normal
+244130,Forest (55/81) Art Card (Gold-Stamped Signature),Forest 55 81 Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244130_200w.jpg,1,2869,https://cpt.tcgcsv.com/DGZ2,2021-08-09T12:16:09.113,1,S,55,,0.97,1.28,1.47,1.28,,Normal
+244132,Den of the Bugbear (60/81) Art Card,Den of the Bugbear 60 81 Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244132_200w.jpg,1,2869,https://cpt.tcgcsv.com/GGZ2,2025-08-26T12:02:55.273,1,S,60,,0.1,0.25,7.17,0.22,0.18,Normal
+244133,Den of the Bugbear (60/81) Art Card (Gold-Stamped Signature),Den of the Bugbear 60 81 Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244133_200w.jpg,1,2869,https://cpt.tcgcsv.com/HGZ2,2025-08-26T12:03:15.323,1,S,60,,0.3,1.12,9.99,1.6,,Normal
+244135,Owlbear (Showcase) Art Card,Owlbear Showcase Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244135_200w.jpg,1,2869,https://cpt.tcgcsv.com/KGZ2,2021-07-23T04:03:22.823,1,S,76,,0.12,0.32,7.17,0.32,0.25,Normal
+244136,Owlbear (Showcase) Art Card (Gold-Stamped Signature),Owlbear Showcase Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244136_200w.jpg,1,2869,https://cpt.tcgcsv.com/LGZ2,2021-07-23T04:03:22.823,1,S,76,,0.47,3.81,4.75,3.84,,Normal
+244144,Beholder Art Card (Gold-Stamped Signature),Beholder Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244144_200w.jpg,1,2869,https://cpt.tcgcsv.com/VGZ2,2022-01-06T19:56:45.51,2,S,1,"<em>Large aberration, Challenge 13</em>
+<br><strong>Armor Class</strong> 18, <strong>Hit Points</strong> 180
+<br><strong>Speed</strong> 0ft., fly 20 ft. (hover)
+<br><strong>Attacks</strong> <em>Antimagic Cone, Bite, Eye Rays</em>
+<br><strong>STR</strong> 10 (+0)
+<br><strong>DEX</strong> 14 (+2)
+<br><strong>CON</strong> 18 (+4)
+<br><strong>INT</strong> 17 (+3)
+<br><strong>WIS</strong> 15 (+2)
+<br><strong>CHA</strong> 17 (+3)",0.99,1.51,7.84,1.42,1.48,Normal
+244145,Flumph Art Card (Gold-Stamped Signature),Flumph Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244145_200w.jpg,1,2869,https://cpt.tcgcsv.com/WGZ2,2022-02-04T06:37:12.053,2,S,12,"<em>Small aberration, Challenge 1/8</em>
+<br><strong>Armor Class</strong> 12, <strong>Hit Points</strong> 7
+<br><strong>Speed</strong> 5ft., fly 30 ft.
+<br><strong>Attacks</strong> <em>Telepathic Shroud, Tendrils, Stench Spray</em>
+<br><strong>STR</strong> 6 (-2)
+<br><strong>DEX</strong> 15 (+2)
+<br><strong>CON</strong> 10 (+0)
+<br><strong>INT</strong> 14 (+2)
+<br><strong>WIS</strong> 14 (+2)
+<br><strong>CHA</strong> 11 (+0)",2.5,4.3,5.25,4.3,,Normal
+244146,Owlbear Art Card (Gold-Stamped Signature),Owlbear Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244146_200w.jpg,1,2869,https://cpt.tcgcsv.com/XGZ2,2022-10-16T07:49:24.9,2,S,15,"<em>Large monstrosity, Challenge 3</em>
+<br><strong>Armor Class</strong> 13, <strong>Hit Points</strong> 59
+<br><strong>Speed</strong> 40 ft.
+<br><strong>Attacks</strong> <em>Beak, Claws</em>
+<br><strong>STR</strong> 20 (+5)
+<br><strong>DEX</strong> 12 (+1)
+<br><strong>CON</strong> 17 (+3)
+<br><strong>INT</strong> 3 (-4)
+<br><strong>WIS</strong> 12 (+1)
+<br><strong>CHA</strong> 7 (-2)",10.99,13.07,96.95,12.82,12.99,Normal
+244147,Basilisk Art Card,Basilisk Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244147_200w.jpg,1,2869,https://cpt.tcgcsv.com/ZGZ2,2024-05-31T17:46:47.353,2,S,9,"<em>Medium monstrosity, Challenge 3</em>
+<br><strong>Armor Class</strong> 15, <strong>Hit Points</strong> 52
+<br><strong>Speed</strong> 20 ft.
+<br><strong>Attacks</strong> <em>Petrifying Gaze, Bite</em>
+<br><strong>STR</strong> 16 (+3)
+<br><strong>DEX</strong> 8 (-1)
+<br><strong>CON</strong> 15 (+2)
+<br><strong>INT</strong> 2 (-4)
+<br><strong>WIS</strong> 8 (-1)
+<br><strong>CHA</strong> 7 (-2)",0.2,0.29,2.5,0.23,,Normal
+244148,Basilisk Art Card (Gold-Stamped Signature),Basilisk Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244148_200w.jpg,1,2869,https://cpt.tcgcsv.com/-GZ2,2021-07-23T04:03:22.823,2,S,9,"<em>Medium monstrosity, Challenge 3</em>
+<br><strong>Armor Class</strong> 15, <strong>Hit Points</strong> 52
+<br><strong>Speed</strong> 20 ft.
+<br><strong>Attacks</strong> <em>Petrifying Gaze, Bite</em>
+<br><strong>STR</strong> 16 (+3)
+<br><strong>DEX</strong> 8 (-1)
+<br><strong>CON</strong> 15 (+2)
+<br><strong>INT</strong> 2 (-4)
+<br><strong>WIS</strong> 8 (-1)
+<br><strong>CHA</strong> 7 (-2)",3.79,4.79,169.06,4.88,4.46,Normal
+244149,Blink Dog Art Card,Blink Dog Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244149_200w.jpg,1,2869,https://cpt.tcgcsv.com/_GZ2,2024-05-31T17:47:34.713,2,S,20,"<em>Medium fey, Challenge 1/4</em>
+<br><strong>Armor Class</strong> 13, <strong>Hit Points</strong> 22
+<br><strong>Speed</strong> 40 ft.
+<br><strong>Attacks</strong> <em>Bite, Teleport</em>
+<br><strong>STR</strong> 12 (+1)
+<br><strong>DEX</strong> 17 (+3)
+<br><strong>CON</strong> 12 (+1)
+<br><strong>INT</strong> 10 (+0)
+<br><strong>WIS</strong> 13 (+1)
+<br><strong>CHA</strong> 11 (+0)",0.2,0.26,7.17,0.25,0.25,Normal
+244150,Blink Dog Art Card (Gold-Stamped Signature),Blink Dog Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244150_200w.jpg,1,2869,https://cpt.tcgcsv.com/0HZ2,2021-07-23T04:03:22.823,2,S,20,"<em>Medium fey, Challenge 1/4</em>
+<br><strong>Armor Class</strong> 13, <strong>Hit Points</strong> 22
+<br><strong>Speed</strong> 40 ft.
+<br><strong>Attacks</strong> <em>Bite, Teleport</em>
+<br><strong>STR</strong> 12 (+1)
+<br><strong>DEX</strong> 17 (+3)
+<br><strong>CON</strong> 12 (+1)
+<br><strong>INT</strong> 10 (+0)
+<br><strong>WIS</strong> 13 (+1)
+<br><strong>CHA</strong> 11 (+0)",0.79,2.65,3.15,2.38,,Normal
+244151,Bulette Art Card,Bulette Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244151_200w.jpg,1,2869,https://cpt.tcgcsv.com/2HZ2,2024-05-31T17:48:04.177,2,S,16,"<em>Large monstrosity, Challenge 5</em>
+<br><strong>Armor Class</strong> 17, <strong>Hit Points</strong> 94
+<br><strong>Speed</strong> 40 ft., burrow 40 ft.
+<br><strong>Attacks</strong> <em>Bite, Deadly Leap</em>
+<br><strong>STR</strong> 19 (+4)
+<br><strong>DEX</strong> 11 (+0)
+<br><strong>CON</strong> 21 (+5)
+<br><strong>INT</strong> 2 (-4)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 5 (-3)",0.09,0.25,1.0,0.24,,Normal
+244152,Bulette Art Card (Gold-Stamped Signature),Bulette Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244152_200w.jpg,1,2869,https://cpt.tcgcsv.com/3HZ2,2021-07-23T04:03:22.823,2,S,16,"<em>Large monstrosity, Challenge 5</em>
+<br><strong>Armor Class</strong> 17, <strong>Hit Points</strong> 94
+<br><strong>Speed</strong> 40 ft., burrow 40 ft.
+<br><strong>Attacks</strong> <em>Bite, Deadly Leap</em>
+<br><strong>STR</strong> 19 (+4)
+<br><strong>DEX</strong> 11 (+0)
+<br><strong>CON</strong> 21 (+5)
+<br><strong>INT</strong> 2 (-4)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 5 (-3)",1.36,2.39,13.42,1.74,1.73,Normal
+244153,Demilich Art Card,Demilich Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244153_200w.jpg,1,2869,https://cpt.tcgcsv.com/5HZ2,2024-05-31T17:53:15.543,2,S,4,"<em>Tiny undead, Challenge 18</em>
+<br><strong>Armor Class</strong> 20, <strong>Hit Points</strong> 80
+<br><strong>Speed</strong> 0 ft., fly 30 ft. (hover)
+<br><strong>Attacks</strong> <em>Howl, Life Drain, Vile Curse</em>
+<br><strong>STR</strong> 1 (-5)
+<br><strong>DEX</strong> 20 (+5)
+<br><strong>CON</strong> 10 (+0)
+<br><strong>INT</strong> 20 (+5)
+<br><strong>WIS</strong> 17 (+3)
+<br><strong>CHA</strong> 20 (+5)",0.15,0.4,7.29,0.27,0.42,Normal
+244154,Demilich Art Card (Gold-Stamped Signature),Demilich Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244154_200w.jpg,1,2869,https://cpt.tcgcsv.com/6HZ2,2021-07-23T04:03:22.823,2,S,4,"<em>Tiny undead, Challenge 18</em>
+<br><strong>Armor Class</strong> 20, <strong>Hit Points</strong> 80
+<br><strong>Speed</strong> 0 ft., fly 30 ft. (hover)
+<br><strong>Attacks</strong> <em>Howl, Life Drain, Vile Curse</em>
+<br><strong>STR</strong> 1 (-5)
+<br><strong>DEX</strong> 20 (+5)
+<br><strong>CON</strong> 10 (+0)
+<br><strong>INT</strong> 20 (+5)
+<br><strong>WIS</strong> 17 (+3)
+<br><strong>CHA</strong> 20 (+5)",1.29,1.8,7.48,1.54,6.32,Normal
+244155,Displacer Beast Art Card,Displacer Beast Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244155_200w.jpg,1,2869,https://cpt.tcgcsv.com/7HZ2,2024-05-31T18:06:26.9,2,S,8,"<em>Large monstrosity, Challenge 3</em>
+<br><strong>Armor Class</strong> 13, <strong>Hit Points</strong> 85
+<br><strong>Speed</strong> 40 ft.
+<br><strong>Attacks</strong> <em>Avoidance, Displacement, Tentacle</em>
+<br><strong>STR</strong> 18 (+4)
+<br><strong>DEX</strong> 15 (+2)
+<br><strong>CON</strong> 16 (+3)
+<br><strong>INT</strong> 6 (-2)
+<br><strong>WIS</strong> 12 (+1)
+<br><strong>CHA</strong> 8 (-1)",0.15,0.29,1.0,0.23,,Normal
+244156,Displacer Beast Art Card (Gold-Stamped Signature),Displacer Beast Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244156_200w.jpg,1,2869,https://cpt.tcgcsv.com/8HZ2,2021-07-23T04:03:22.823,2,S,8,"<em>Large monstrosity, Challenge 3</em>
+<br><strong>Armor Class</strong> 13, <strong>Hit Points</strong> 85
+<br><strong>Speed</strong> 40 ft.
+<br><strong>Attacks</strong> <em>Avoidance, Displacement, Tentacle</em>
+<br><strong>STR</strong> 18 (+4)
+<br><strong>DEX</strong> 15 (+2)
+<br><strong>CON</strong> 16 (+3)
+<br><strong>INT</strong> 6 (-2)
+<br><strong>WIS</strong> 12 (+1)
+<br><strong>CHA</strong> 8 (-1)",0.99,1.99,5.0,1.32,4.99,Normal
+244157,Dragon Turtle Art Card,Dragon Turtle Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244157_200w.jpg,1,2869,https://cpt.tcgcsv.com/9HZ2,2024-05-31T18:07:01.923,2,S,10,"<em>Gargantuan dragon, Challenge 17</em>
+<br><strong>Armor Class</strong> 20, <strong>Hit Points</strong> 341
+<br><strong>Speed</strong> 20 ft., swim 40 ft.
+<br><strong>Attacks</strong> <em>Bite, Claw, Tail, Steam Breath</em>
+<br><strong>STR</strong> 25 (+7)
+<br><strong>DEX</strong> 10 (+0)
+<br><strong>CON</strong> 20 (+5)
+<br><strong>INT</strong> 10 (+0)
+<br><strong>WIS</strong> 12 (+1)
+<br><strong>CHA</strong> 12 (+1)",0.2,0.31,1.67,0.28,0.25,Normal
+244158,Dragon Turtle Art Card (Gold-Stamped Signature),Dragon Turtle Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244158_200w.jpg,1,2869,https://cpt.tcgcsv.com/bHZ2,2021-08-08T14:13:15.57,2,S,10,"<em>Gargantuan dragon, Challenge 17</em>
+<br><strong>Armor Class</strong> 20, <strong>Hit Points</strong> 341
+<br><strong>Speed</strong> 20 ft., swim 40 ft.
+<br><strong>Attacks</strong> <em>Bite, Claw, Tail, Steam Breath</em>
+<br><strong>STR</strong> 25 (+7)
+<br><strong>DEX</strong> 10 (+0)
+<br><strong>CON</strong> 20 (+5)
+<br><strong>INT</strong> 10 (+0)
+<br><strong>WIS</strong> 12 (+1)
+<br><strong>CHA</strong> 12 (+1)",5.49,8.09,19.99,7.22,8.08,Normal
+244159,Drider Art Card,Drider Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244159_200w.jpg,1,2869,https://cpt.tcgcsv.com/cHZ2,2024-05-31T18:08:44.467,2,S,17,"<em>Large monstrosity, Challenge 6</em>
+<br><strong>Armor Class</strong> 19, <strong>Hit Points</strong> 123
+<br><strong>Speed</strong> 30 ft., climb 30 ft.
+<br><strong>Attacks</strong> <em>Innate Spellcasting, Spider Climb, Bite</em>
+<br><strong>STR</strong> 16 (+3)
+<br><strong>DEX</strong> 16 (+3)
+<br><strong>CON</strong> 18 (+4)
+<br><strong>INT</strong> 13 (+1)
+<br><strong>WIS</strong> 14 (+2)
+<br><strong>CHA</strong> 12 (+1)",0.15,0.29,1.0,0.24,,Normal
+244160,Drider Art Card (Gold-Stamped Signature),Drider Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244160_200w.jpg,1,2869,https://cpt.tcgcsv.com/dHZ2,2021-07-23T04:03:22.823,2,S,17,"<em>Large monstrosity, Challenge 6</em>
+<br><strong>Armor Class</strong> 19, <strong>Hit Points</strong> 123
+<br><strong>Speed</strong> 30 ft., climb 30 ft.
+<br><strong>Attacks</strong> <em>Innate Spellcasting, Spider Climb, Bite</em>
+<br><strong>STR</strong> 16 (+3)
+<br><strong>DEX</strong> 16 (+3)
+<br><strong>CON</strong> 18 (+4)
+<br><strong>INT</strong> 13 (+1)
+<br><strong>WIS</strong> 14 (+2)
+<br><strong>CHA</strong> 12 (+1)",3.0,5.12,29.32,8.65,29.32,Normal
+244161,Ettin Art Card,Ettin Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244161_200w.jpg,1,2869,https://cpt.tcgcsv.com/fHZ2,2024-05-31T18:25:25.707,2,S,13,"<em>Large giant, Challenge 4</em>
+<br><strong>Armor Class</strong> 12, <strong>Hit Points</strong> 85
+<br><strong>Speed</strong> 40 ft.
+<br><strong>Attacks</strong> <em>Two Heads, Battleaxe, Morningstar</em>
+<br><strong>STR</strong> 21 (+5)
+<br><strong>DEX</strong> 8 (-1)
+<br><strong>CON</strong> 17 (+3)
+<br><strong>INT</strong> 6 (-2)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 8 (-1)",0.05,0.29,7.17,0.19,0.19,Normal
+244162,Ettin Art Card (Gold-Stamped Signature),Ettin Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244162_200w.jpg,1,2869,https://cpt.tcgcsv.com/gHZ2,2021-07-23T04:03:22.823,2,S,13,"<em>Large giant, Challenge 4</em>
+<br><strong>Armor Class</strong> 12, <strong>Hit Points</strong> 85
+<br><strong>Speed</strong> 40 ft.
+<br><strong>Attacks</strong> <em>Two Heads, Battleaxe, Morningstar</em>
+<br><strong>STR</strong> 21 (+5)
+<br><strong>DEX</strong> 8 (-1)
+<br><strong>CON</strong> 17 (+3)
+<br><strong>INT</strong> 6 (-2)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 8 (-1)",0.75,2.26,4.99,1.11,,Normal
+244163,Flameskull Art Card,Flameskull Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244163_200w.jpg,1,2869,https://cpt.tcgcsv.com/hHZ2,2024-05-31T18:29:26.9,2,S,14,"<em>Tiny undead, Challenge 4</em>
+<br><strong>Armor Class</strong> 13, <strong>Hit Points</strong> 40
+<br><strong>Speed</strong> 0 ft., fly 40 ft. (hover)
+<br><strong>Attacks</strong> <em>Rejuvenation, Spellcasting Fire Ray</em>
+<br><strong>STR</strong> 1 (-5)
+<br><strong>DEX</strong>17 (+3)
+<br><strong>CON</strong> 14 (+2)
+<br><strong>INT</strong> 16 (+3)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 11 (+0)",0.11,0.3,7.17,0.24,0.24,Normal
+244164,Flameskull Art Card (Gold-Stamped Signature),Flameskull Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244164_200w.jpg,1,2869,https://cpt.tcgcsv.com/jHZ2,2022-05-28T12:34:08.193,2,S,14,"<em>Tiny undead, Challenge 4</em>
+<br><strong>Armor Class</strong> 13, <strong>Hit Points</strong> 40
+<br><strong>Speed</strong> 0 ft., fly 40 ft. (hover)
+<br><strong>Attacks</strong> <em>Rejuvenation, Spellcasting Fire Ray</em>
+<br><strong>STR</strong> 1 (-5)
+<br><strong>DEX</strong>17 (+3)
+<br><strong>CON</strong> 14 (+2)
+<br><strong>INT</strong> 16 (+3)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 11 (+0)",0.79,1.5,1.67,1.25,,Normal
+244165,Frost Giant Art Card,Frost Giant Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244165_200w.jpg,1,2869,https://cpt.tcgcsv.com/kHZ2,2024-05-31T18:32:00.39,2,S,5,"<em>Huge giant, Challenge 8</em>
+<br><strong>Armor Class</strong> 15, <strong>Hit Points</strong> 138
+<br><strong>Speed</strong> 40 ft.
+<br><strong>Attacks</strong> <em>Greataxe, Rock</em>
+<br><strong>STR</strong> 23 (+6)
+<br><strong>DEX</strong>9 (-1)
+<br><strong>CON</strong> 21 (+5)
+<br><strong>INT</strong> 9 (-1)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 12 (+1)",0.09,0.3,7.17,0.25,0.25,Normal
+244166,Frost Giant Art Card (Gold-Stamped Signature),Frost Giant Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244166_200w.jpg,1,2869,https://cpt.tcgcsv.com/lHZ2,2021-12-13T19:42:52.117,2,S,5,"<em>Huge giant, Challenge 8</em>
+<br><strong>Armor Class</strong> 15, <strong>Hit Points</strong> 138
+<br><strong>Speed</strong> 40 ft.
+<br><strong>Attacks</strong> <em>Greataxe, Rock</em>
+<br><strong>STR</strong> 23 (+6)
+<br><strong>DEX</strong>9 (-1)
+<br><strong>CON</strong> 21 (+5)
+<br><strong>INT</strong> 9 (-1)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 12 (+1)",0.88,3.11,4.98,3.25,,Normal
+244167,Gelatinous Cube Art Card,Gelatinous Cube Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244167_200w.jpg,1,2869,https://cpt.tcgcsv.com/mHZ2,2024-05-31T18:32:20.58,2,S,7,"<em>Large ooze, Challenge 2</em>
+<br><strong>Armor Class</strong> 6, <strong>Hit Points</strong> 84
+<br><strong>Speed</strong> 15 ft.
+<br><strong>Attacks</strong> <em>Pseudopod, Engulf</em>
+<br><strong>STR</strong> 14 (+2)
+<br><strong>DEX</strong>3 (-4)
+<br><strong>CON</strong> 20 (+5)
+<br><strong>INT</strong> 1 (-5)
+<br><strong>WIS</strong> 6 (-2)
+<br><strong>CHA</strong> 1 (-5)",0.2,0.31,1.0,0.28,,Normal
+244168,Gelatinous Cube Art Card (Gold-Stamped Signature),Gelatinous Cube Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244168_200w.jpg,1,2869,https://cpt.tcgcsv.com/nHZ2,2021-07-23T04:03:22.823,2,S,7,"<em>Large ooze, Challenge 2</em>
+<br><strong>Armor Class</strong> 6, <strong>Hit Points</strong> 84
+<br><strong>Speed</strong> 15 ft.
+<br><strong>Attacks</strong> <em>Pseudopod, Engulf</em>
+<br><strong>STR</strong> 14 (+2)
+<br><strong>DEX</strong>3 (-4)
+<br><strong>CON</strong> 20 (+5)
+<br><strong>INT</strong> 1 (-5)
+<br><strong>WIS</strong> 6 (-2)
+<br><strong>CHA</strong> 1 (-5)",6.5,25.29,32.25,24.08,,Normal
+244169,Ghoul Art Card,Ghoul Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244169_200w.jpg,1,2869,https://cpt.tcgcsv.com/pHZ2,2024-05-31T18:32:42.62,2,S,18,"<em>Medium undead, Challenge 1</em>
+<br><strong>Armor Class</strong> 12, <strong>Hit Points</strong> 22
+<br><strong>Speed</strong> 30 ft.
+<br><strong>Attacks</strong> <em>Bite, Claws</em>
+<br><strong>STR</strong> 13 (+1)
+<br><strong>DEX</strong>15 (+2)
+<br><strong>CON</strong> 10 (+0)
+<br><strong>INT</strong> 7 (-2)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 6 (-2)",0.02,0.25,1.0,0.17,,Normal
+244170,Ghoul Art Card (Gold-Stamped Signature),Ghoul Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244170_200w.jpg,1,2869,https://cpt.tcgcsv.com/qHZ2,2021-07-23T04:03:22.823,2,S,18,"<em>Medium undead, Challenge 1</em>
+<br><strong>Armor Class</strong> 12, <strong>Hit Points</strong> 22
+<br><strong>Speed</strong> 30 ft.
+<br><strong>Attacks</strong> <em>Bite, Claws</em>
+<br><strong>STR</strong> 13 (+1)
+<br><strong>DEX</strong>15 (+2)
+<br><strong>CON</strong> 10 (+0)
+<br><strong>INT</strong> 7 (-2)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 6 (-2)",0.92,1.98,3.49,1.98,,Normal
+244171,Gnoll Art Card,Gnoll Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244171_200w.jpg,1,2869,https://cpt.tcgcsv.com/rHZ2,2024-05-31T18:33:03.103,2,S,11,"<em>Medium humanoid (gnoll), Challenge 1/2</em>
+<br><strong>Armor Class</strong> 15, <strong>Hit Points</strong> 22
+<br><strong>Speed</strong> 30 ft.
+<br><strong>Attacks</strong> <em>Rampage, Bite, Spear, Longbow</em>
+<br><strong>STR</strong> 14 (+2)
+<br><strong>DEX</strong>12 (+1)
+<br><strong>CON</strong> 11 (+0)
+<br><strong>INT</strong> 6 (-2)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 7 (-2)",0.2,0.25,1.0,0.21,,Normal
+244172,Gnoll Art Card (Gold-Stamped Signature),Gnoll Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244172_200w.jpg,1,2869,https://cpt.tcgcsv.com/sHZ2,2021-07-23T04:03:22.823,2,S,11,"<em>Medium humanoid (gnoll), Challenge 1/2</em>
+<br><strong>Armor Class</strong> 15, <strong>Hit Points</strong> 22
+<br><strong>Speed</strong> 30 ft.
+<br><strong>Attacks</strong> <em>Rampage, Bite, Spear, Longbow</em>
+<br><strong>STR</strong> 14 (+2)
+<br><strong>DEX</strong>12 (+1)
+<br><strong>CON</strong> 11 (+0)
+<br><strong>INT</strong> 6 (-2)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 7 (-2)",0.5,1.92,8.86,0.7,8.86,Normal
+244173,Goblin Art Card,Goblin Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244173_200w.jpg,1,2869,https://cpt.tcgcsv.com/tHZ2,2021-07-23T04:03:22.823,2,S,24,"<em>Small humanoid (goblinoid), Challenge 1/4</em>
+<br><strong>Armor Class</strong> 15, <strong>Hit Points</strong> 7
+<br><strong>Speed</strong> 30 ft.
+<br><strong>Attacks</strong> <em>Nimble Escape, Scimitar, Shortbow</em>
+<br><strong>STR</strong> 8 (-1)
+<br><strong>DEX</strong>14 (+2)
+<br><strong>CON</strong> 10 (+0)
+<br><strong>INT</strong> 10 (+0)
+<br><strong>WIS</strong> 8 (-1)
+<br><strong>CHA</strong> 8 (-1)",0.15,0.31,7.17,0.26,0.26,Normal
+244174,Goblin Art Card (Gold-Stamped),Goblin Art Card Gold Stamped,https://tcgplayer-cdn.tcgplayer.com/product/244174_200w.jpg,1,2869,https://cpt.tcgcsv.com/vHZ2,2021-07-23T04:03:22.823,2,S,24,"<em>Small humanoid (goblinoid), Challenge 1/4</em>
+<br><strong>Armor Class</strong> 15, <strong>Hit Points</strong> 7
+<br><strong>Speed</strong> 30 ft.
+<br><strong>Attacks</strong> <em>Nimble Escape, Scimitar, Shortbow</em>
+<br><strong>STR</strong> 8 (-1)
+<br><strong>DEX</strong>14 (+2)
+<br><strong>CON</strong> 10 (+0)
+<br><strong>INT</strong> 10 (+0)
+<br><strong>WIS</strong> 8 (-1)
+<br><strong>CHA</strong> 8 (-1)",2.63,4.55,26.72,3.97,4.55,Normal
+244175,Kobold Art Card,Kobold Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244175_200w.jpg,1,2869,https://cpt.tcgcsv.com/wHZ2,2024-05-31T18:39:23.467,2,S,22,"<em>Small humanoid (kobold), Challenge 1/8</em>
+<br><strong>Armor Class</strong> 12, <strong>Hit Points</strong> 5
+<br><strong>Speed</strong> 30 ft.
+<br><strong>Attacks</strong> <em>Dagger, Sling</em>
+<br><strong>STR</strong> 7 (-2)
+<br><strong>DEX</strong>15 (+2)
+<br><strong>CON</strong> 9 (-1)
+<br><strong>INT</strong> 8 (-1)
+<br><strong>WIS</strong> 7 (-2)
+<br><strong>CHA</strong> 8 (-1)",0.18,0.31,1.72,0.3,0.3,Normal
+244176,Kobold Art Card (Gold-Stamped Signature),Kobold Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244176_200w.jpg,1,2869,https://cpt.tcgcsv.com/xHZ2,2021-07-23T04:03:22.823,2,S,22,"<em>Small humanoid (kobold), Challenge 1/8</em>
+<br><strong>Armor Class</strong> 12, <strong>Hit Points</strong> 5
+<br><strong>Speed</strong> 30 ft.
+<br><strong>Attacks</strong> <em>Dagger, Sling</em>
+<br><strong>STR</strong> 7 (-2)
+<br><strong>DEX</strong>15 (+2)
+<br><strong>CON</strong> 9 (-1)
+<br><strong>INT</strong> 8 (-1)
+<br><strong>WIS</strong> 7 (-2)
+<br><strong>CHA</strong> 8 (-1)",7.6,8.56,71.4,8.3,8.06,Normal
+244177,Manticore Art Card,Manticore Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244177_200w.jpg,1,2869,https://cpt.tcgcsv.com/zHZ2,2024-05-31T18:41:42.5,2,S,6,"<em>Large monstrosity, Challenge 3</em>
+<br><strong>Armor Class</strong> 14, <strong>Hit Points</strong> 68
+<br><strong>Speed</strong> 30 ft., fly 50 ft.
+<br><strong>Attacks</strong> <em>Bite, Claw, Tail Spike</em>
+<br><strong>STR</strong> 17 (+3)
+<br><strong>DEX</strong>16 (+3)
+<br><strong>CON</strong> 17 (+3)
+<br><strong>INT</strong> 7 (-2)
+<br><strong>WIS</strong> 12 (+1)
+<br><strong>CHA</strong> 8 (-1)",0.05,0.25,7.3,0.23,0.18,Normal
+244178,Manticore Art Card (Gold-Stamped Signature),Manticore Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244178_200w.jpg,1,2869,https://cpt.tcgcsv.com/BHZ2,2021-08-08T14:13:21.61,2,S,6,"<em>Large monstrosity, Challenge 3</em>
+<br><strong>Armor Class</strong> 14, <strong>Hit Points</strong> 68
+<br><strong>Speed</strong> 30 ft., fly 50 ft.
+<br><strong>Attacks</strong> <em>Bite, Claw, Tail Spike</em>
+<br><strong>STR</strong> 17 (+3)
+<br><strong>DEX</strong>16 (+3)
+<br><strong>CON</strong> 17 (+3)
+<br><strong>INT</strong> 7 (-2)
+<br><strong>WIS</strong> 12 (+1)
+<br><strong>CHA</strong> 8 (-1)",1.74,2.63,11.14,2.63,3.49,Normal
+244179,Mimic Art Card,Mimic Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244179_200w.jpg,1,2869,https://cpt.tcgcsv.com/CHZ2,2024-05-31T18:41:58.743,2,S,27,"<em>Medium monstrosity (shapechanger), Challenge 2</em>
+<br><strong>Armor Class</strong> 12, <strong>Hit Points</strong> 58
+<br><strong>Speed</strong> 15 ft.
+<br><strong>Attacks</strong> <em>Shapechanger, Adhesive, Pseudopod</em>
+<br><strong>STR</strong> 17 (+3)
+<br><strong>DEX</strong>12 (+1)
+<br><strong>CON</strong> 15 (+2)
+<br><strong>INT</strong> 5 (-3)
+<br><strong>WIS</strong> 13 (+1)
+<br><strong>CHA</strong> 8 (-1)",0.1,0.27,7.17,0.26,0.26,Normal
+244180,Mimic Art Card (Gold-Stamped Signature),Mimic Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244180_200w.jpg,1,2869,https://cpt.tcgcsv.com/DHZ2,2021-10-03T10:19:41.253,2,S,27,"<em>Medium monstrosity (shapechanger), Challenge 2</em>
+<br><strong>Armor Class</strong> 12, <strong>Hit Points</strong> 58
+<br><strong>Speed</strong> 15 ft.
+<br><strong>Attacks</strong> <em>Shapechanger, Adhesive, Pseudopod</em>
+<br><strong>STR</strong> 17 (+3)
+<br><strong>DEX</strong>12 (+1)
+<br><strong>CON</strong> 15 (+2)
+<br><strong>INT</strong> 5 (-3)
+<br><strong>WIS</strong> 13 (+1)
+<br><strong>CHA</strong> 8 (-1)",2.5,4.42,99.99,3.81,92.77,Normal
+244181,Mind Flayer Art Card,Mind Flayer Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244181_200w.jpg,1,2869,https://cpt.tcgcsv.com/FHZ2,2024-05-31T18:42:16.843,2,S,2,"<em>Medium aberration, Challenge 7</em>
+<br><strong>Armor Class</strong> 15, <strong>Hit Points</strong> 71
+<br><strong>Speed</strong> 30 ft.
+<br><strong>Attacks</strong> <em>Innate Spellcasting (Psionics), Tentacles, Extract Brain, Mind Blast</em>
+<br><strong>STR</strong> 11 (+0)
+<br><strong>DEX</strong>12 (+1)
+<br><strong>CON</strong> 12 (+1)
+<br><strong>INT</strong> 19 (+4)
+<br><strong>WIS</strong> 17 (+3)
+<br><strong>CHA</strong> 17 (+3)",0.15,0.29,1.0,0.23,,Normal
+244182,Mind Flayer Art Card (Gold-Stamped Signature),Mind Flayer Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244182_200w.jpg,1,2869,https://cpt.tcgcsv.com/GHZ2,2021-07-23T04:03:22.823,2,S,2,"<em>Medium aberration, Challenge 7</em>
+<br><strong>Armor Class</strong> 15, <strong>Hit Points</strong> 71
+<br><strong>Speed</strong> 30 ft.
+<br><strong>Attacks</strong> <em>Innate Spellcasting (Psionics), Tentacles, Extract Brain, Mind Blast</em>
+<br><strong>STR</strong> 11 (+0)
+<br><strong>DEX</strong>12 (+1)
+<br><strong>CON</strong> 12 (+1)
+<br><strong>INT</strong> 19 (+4)
+<br><strong>WIS</strong> 17 (+3)
+<br><strong>CHA</strong> 17 (+3)",0.5,0.97,7.17,0.9,4.97,Normal
+244183,Purple Worm Art Card,Purple Worm Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244183_200w.jpg,1,2869,https://cpt.tcgcsv.com/HHZ2,2024-05-31T19:16:48.307,2,S,3,"<em>Gargantuan monstrosity, Challenge 15</em>
+<br><strong>Armor Class</strong> 18, <strong>Hit Points</strong> 247
+<br><strong>Speed</strong> 50 ft., burrow 30 ft.
+<br><strong>Attacks</strong> <em>Bite, Tail Stinger</em>
+<br><strong>STR</strong> 28 (+9)
+<br><strong>DEX</strong>7 (-2)
+<br><strong>CON</strong> 22 (+6)
+<br><strong>INT</strong> 1 (-5)
+<br><strong>WIS</strong> 8 (-1)
+<br><strong>CHA</strong> 4 (-3)",0.11,0.3,7.17,0.27,0.26,Normal
+244184,Purple Worm Art Card (Gold-Stamped Signature),Purple Worm Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244184_200w.jpg,1,2869,https://cpt.tcgcsv.com/JHZ2,2021-07-23T04:03:22.823,2,S,3,"<em>Gargantuan monstrosity, Challenge 15</em>
+<br><strong>Armor Class</strong> 18, <strong>Hit Points</strong> 247
+<br><strong>Speed</strong> 50 ft., burrow 30 ft.
+<br><strong>Attacks</strong> <em>Bite, Tail Stinger</em>
+<br><strong>STR</strong> 28 (+9)
+<br><strong>DEX</strong>7 (-2)
+<br><strong>CON</strong> 22 (+6)
+<br><strong>INT</strong> 1 (-5)
+<br><strong>WIS</strong> 8 (-1)
+<br><strong>CHA</strong> 4 (-3)",2.49,3.49,17.62,3.5,3.67,Normal
+244185,Roper Art Card,Roper Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244185_200w.jpg,1,2869,https://cpt.tcgcsv.com/KHZ2,2024-05-31T19:18:00.3,2,S,25,"<em>Large monstrosity, Challenge 5</em>
+<br><strong>Armor Class</strong> 20, <strong>Hit Points</strong> 93
+<br><strong>Speed</strong> 10 ft., climb 10 ft.
+<br><strong>Attacks</strong> <em>Grasping Tendrils, Bite, Reel</em>
+<br><strong>STR</strong> 18 (+4)
+<br><strong>DEX</strong>8 (-1)
+<br><strong>CON</strong> 17 (+3)
+<br><strong>INT</strong> 7 (-2)
+<br><strong>WIS</strong> 16 (+3)
+<br><strong>CHA</strong> 6 (-2)",0.15,0.25,1.0,0.18,,Normal
+244186,Roper Art Card (Gold-Stamped),Roper Art Card Gold Stamped,https://tcgplayer-cdn.tcgplayer.com/product/244186_200w.jpg,1,2869,https://cpt.tcgcsv.com/LHZ2,2024-09-22T09:14:07.907,2,S,25,"<em>Large monstrosity, Challenge 5</em>
+<br><strong>Armor Class</strong> 20, <strong>Hit Points</strong> 93
+<br><strong>Speed</strong> 10 ft., climb 10 ft.
+<br><strong>Attacks</strong> <em>Grasping Tendrils, Bite, Reel</em>
+<br><strong>STR</strong> 18 (+4)
+<br><strong>DEX</strong>8 (-1)
+<br><strong>CON</strong> 17 (+3)
+<br><strong>INT</strong> 7 (-2)
+<br><strong>WIS</strong> 16 (+3)
+<br><strong>CHA</strong> 6 (-2)",0.99,1.58,8.32,1.38,1.43,Normal
+244187,Tarrasque Art Card,Tarrasque Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244187_200w.jpg,1,2869,https://cpt.tcgcsv.com/MHZ2,2024-05-31T19:44:32.773,2,S,19,"<em>Gargantuan monstrosity (titan), Challenge 30</em>
+<br><strong>Armor Class</strong> 25, <strong>Hit Points</strong> 676
+<br><strong>Speed</strong> 40 ft.
+<br><strong>Attacks</strong> <em>Reflective Carapace, Bite, Claw, Horns, Tail, Frightful Presence, Swallow, Chomp</em>
+<br><strong>STR</strong> 30 (+10)
+<br><strong>DEX</strong>11 (+0)
+<br><strong>CON</strong> 30 (+10)
+<br><strong>INT</strong> 3 (-4)
+<br><strong>WIS</strong> 11 (+0)
+<br><strong>CHA</strong> 11 (+0)",0.2,0.29,7.17,0.27,0.27,Normal
+244188,Tarrasque Art Card (Gold-Stamped Signature),Tarrasque Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244188_200w.jpg,1,2869,https://cpt.tcgcsv.com/NHZ2,2021-07-23T04:03:22.823,2,S,19,"<em>Gargantuan monstrosity (titan), Challenge 30</em>
+<br><strong>Armor Class</strong> 25, <strong>Hit Points</strong> 676
+<br><strong>Speed</strong> 40 ft.
+<br><strong>Attacks</strong> <em>Reflective Carapace, Bite, Claw, Horns, Tail, Frightful Presence, Swallow, Chomp</em>
+<br><strong>STR</strong> 30 (+10)
+<br><strong>DEX</strong>11 (+0)
+<br><strong>CON</strong> 30 (+10)
+<br><strong>INT</strong> 3 (-4)
+<br><strong>WIS</strong> 11 (+0)
+<br><strong>CHA</strong> 11 (+0)",0.75,3.21,7.17,0.92,3.21,Normal
+244189,Tiamat Art Card,Tiamat Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244189_200w.jpg,1,2869,https://cpt.tcgcsv.com/PHZ2,2024-05-31T19:45:17.697,2,S,26,"<em>Gargantuan fiend, Challenge 30</em>
+<br><strong>Armor Class</strong> 25, <strong>Hit Points</strong> 615
+<br><strong>Speed</strong> 60 ft., fly 120 ft.
+<br><strong>Attacks</strong> <em>Innate Spellcasting, Limited Magic Immunity, Multiple Heads, Regeneration, Claw, Tail</em>
+<br><strong>STR</strong> 30 (+10)
+<br><strong>DEX</strong>10 (+0)
+<br><strong>CON</strong> 30 (+10)
+<br><strong>INT</strong> 26 (+8)
+<br><strong>WIS</strong> 26 (+8)
+<br><strong>CHA</strong> 28 (+9)",0.4,1.51,7.17,1.44,1.44,Normal
+244190,Tiamat Art Card (Gold-Stamped Signature),Tiamat Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244190_200w.jpg,1,2869,https://cpt.tcgcsv.com/QHZ2,2021-07-23T04:03:22.823,2,S,26,"<em>Gargantuan fiend, Challenge 30</em>
+<br><strong>Armor Class</strong> 25, <strong>Hit Points</strong> 615
+<br><strong>Speed</strong> 60 ft., fly 120 ft.
+<br><strong>Attacks</strong> <em>Innate Spellcasting, Limited Magic Immunity, Multiple Heads, Regeneration, Claw, Tail</em>
+<br><strong>STR</strong> 30 (+10)
+<br><strong>DEX</strong>10 (+0)
+<br><strong>CON</strong> 30 (+10)
+<br><strong>INT</strong> 26 (+8)
+<br><strong>WIS</strong> 26 (+8)
+<br><strong>CHA</strong> 28 (+9)",8.0,11.28,67.21,11.27,13.78,Normal
+244192,Troll Art Card,Troll Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244192_200w.jpg,1,2869,https://cpt.tcgcsv.com/SHZ2,2024-05-31T19:45:45.387,2,S,21,"<em>Large giant, Challenge 5</em>
+<br><strong>Armor Class</strong> 15, <strong>Hit Points</strong> 84
+<br><strong>Speed</strong> 30 ft.
+<br><strong>Attacks</strong> <em>Regeneration, Bite, Claw</em>
+<br><strong>STR</strong> 18 (+4)
+<br><strong>DEX</strong>13 (+1)
+<br><strong>CON</strong> 20 (+5)
+<br><strong>INT</strong> 7 (-2)
+<br><strong>WIS</strong> 9 (-1)
+<br><strong>CHA</strong> 7 (-2)",0.1,0.25,1.0,0.19,0.19,Normal
+244193,Troll Art Card (Gold-Stamped Signature),Troll Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244193_200w.jpg,1,2869,https://cpt.tcgcsv.com/THZ2,2021-08-20T12:58:17.13,2,S,21,"<em>Large giant, Challenge 5</em>
+<br><strong>Armor Class</strong> 15, <strong>Hit Points</strong> 84
+<br><strong>Speed</strong> 30 ft.
+<br><strong>Attacks</strong> <em>Regeneration, Bite, Claw</em>
+<br><strong>STR</strong> 18 (+4)
+<br><strong>DEX</strong>13 (+1)
+<br><strong>CON</strong> 20 (+5)
+<br><strong>INT</strong> 7 (-2)
+<br><strong>WIS</strong> 9 (-1)
+<br><strong>CHA</strong> 7 (-2)",0.99,1.9,2.79,2.27,,Normal
+244194,Xorn Art Card,Xorn Art Card,https://tcgplayer-cdn.tcgplayer.com/product/244194_200w.jpg,1,2869,https://cpt.tcgcsv.com/VHZ2,2024-05-31T19:49:22.927,2,S,23,"<em>Medium elemental, Challenge 5</em>
+<br><strong>Armor Class</strong> 19, <strong>Hit Points</strong> 73
+<br><strong>Speed</strong> 20 ft., burrow 20 ft.
+<br><strong>Attacks</strong> <em>Earth Glide, Treasure Sense, Claw, Bite</em>
+<br><strong>STR</strong> 17 (+3)
+<br><strong>DEX</strong>10 (+0)
+<br><strong>CON</strong> 22 (+6)
+<br><strong>INT</strong> 11 (+0)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 11 (+0)",0.15,0.28,1.5,0.27,0.23,Normal
+244195,Xorn Art Card (Gold-Stamped Signature),Xorn Art Card Gold Stamped Signature,https://tcgplayer-cdn.tcgplayer.com/product/244195_200w.jpg,1,2869,https://cpt.tcgcsv.com/WHZ2,2021-07-23T04:03:22.823,2,S,23,"<em>Medium elemental, Challenge 5</em>
+<br><strong>Armor Class</strong> 19, <strong>Hit Points</strong> 73
+<br><strong>Speed</strong> 20 ft., burrow 20 ft.
+<br><strong>Attacks</strong> <em>Earth Glide, Treasure Sense, Claw, Bite</em>
+<br><strong>STR</strong> 17 (+3)
+<br><strong>DEX</strong>10 (+0)
+<br><strong>CON</strong> 22 (+6)
+<br><strong>INT</strong> 11 (+0)
+<br><strong>WIS</strong> 10 (+0)
+<br><strong>CHA</strong> 11 (+0)",0.37,2.12,7.17,0.3,2.13,Normal

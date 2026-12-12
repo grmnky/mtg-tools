@@ -1,0 +1,188 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extSubType,extOracleText,extP,extT,extFlavorText,extNumber
+77302,Anthologies Box Set,Anthologies Box Set,https://tcgplayer-cdn.tcgplayer.com/product/77302_200w.jpg,1,1275,https://cpt.tcgcsv.com/3XD,2014-01-06T17:52:21.233,1,229.99,244.94,249.95,231.97,,Normal,,,,,,,
+79529,Nevinyrral's Disk,Nevinyrrals Disk,https://tcgplayer-cdn.tcgplayer.com/product/79529_200w.jpg,1,1275,https://cpt.tcgcsv.com/CQF,2026-02-05T21:55:12.69,1,2.09,3.13,7.08,3.18,,Normal,R,Artifact,"Nevinyrral's Disk comes into play tapped.
+<br>1, T: Destroy all artifacts, creatures, and enchantments.",,,,
+79530,Goblin King,Goblin King,https://tcgplayer-cdn.tcgplayer.com/product/79530_200w.jpg,1,1275,https://cpt.tcgcsv.com/DQF,2026-03-19T04:28:44.403,1,3.71,5.21,499.99,5.49,,Normal,R,Summon Lord,"All Goblins get +1/+1 and gain mountainwalk. <em>(If defending player controls a mountain, those creatures are unblockable.)</em>",2,2,"<em>To be king, Numsgil did in Blog, who did in Unkful, who did in Viddle, who did in Loll, who did in Alrok . . . .</em>",
+79531,Goblin Warrens,Goblin Warrens,https://tcgplayer-cdn.tcgplayer.com/product/79531_200w.jpg,1,1275,https://cpt.tcgcsv.com/FQF,2026-02-05T21:48:12.347,1,0.6,0.75,3.79,0.68,,Normal,R,Enchantment,"2R, Sacrifice two Goblins: Put three Goblin tokens into play. Treat these tokens as 1/1 red creatures.",,,"<em>“Goblins bred underground, their numbers hidden from the enemy until it was too late.”</em>
+<br>
+—Sarpadian Empires, <em>vol. IV</em>",
+79532,Volcanic Dragon,Volcanic Dragon,https://tcgplayer-cdn.tcgplayer.com/product/79532_200w.jpg,1,1275,https://cpt.tcgcsv.com/GQF,2026-02-05T22:06:37.82,1,0.2,0.48,7.17,0.31,0.27,Normal,R,Summon Dragon,"Flying
+<br>Volcanic Dragon is unaffected by summoning sickness.",4,4,<em>Speed and fire are always a deadly combination.</em>,
+79533,Strip Mine,Strip Mine,https://tcgplayer-cdn.tcgplayer.com/product/79533_200w.jpg,1,1275,https://cpt.tcgcsv.com/HQF,2026-06-01T21:28:12.327,1,14.2,19.1,95.01,18.92,,Normal,R,Land,"T: Add one colorless mana to your mana pool.
+<br>T, Sacrifice Strip Mine: Destroy target land.",,,"<em>Unlike previous conflicts, the war between Urza and Mishra made Dominia itself a casualty of war.</em>",
+79534,Lady Orca,Lady Orca,https://tcgplayer-cdn.tcgplayer.com/product/79534_200w.jpg,1,1275,https://cpt.tcgcsv.com/JQF,2026-02-05T21:52:37.333,1,0.18,0.44,3.0,0.46,,Normal,U,Summon Legend,,7,4,"<em>“I do not remember what he said to her. I remember her fiery eyes, fixed upon him for an instant. I remember a flash, and the hot breath of sudden flames made me turn away. When I looked again, Angus was gone.”
+<br>
+—A Wayfarer, on meeting Lady Orca</em>",
+79535,Black Knight,Black Knight,https://tcgplayer-cdn.tcgplayer.com/product/79535_200w.jpg,1,1275,https://cpt.tcgcsv.com/KQF,2026-02-05T21:36:18.397,1,0.21,0.4,7.17,0.42,0.3,Normal,U,Summon Knight,"First strike, protection from white",2,2,"<em>""Battle doesn’t need a purpose; the battle is its own purpose. You don’t ask why a plague spreads or a field burns. Don’t ask why I fight.""</em>",
+79536,Hypnotic Specter,Hypnotic Specter,https://tcgplayer-cdn.tcgplayer.com/product/79536_200w.jpg,1,1275,https://cpt.tcgcsv.com/LQF,2026-02-05T21:50:04.103,1,2.7,6.01,12.87,6.01,4.49,Normal,U,Summon Specter,"Flying
+<br>Whenever Hypnotic Specter successfully deals damage to an opponent, that player discards a card at random from his or her hand.",2,2,,
+79537,Knight of Stromgald,Knight of Stromgald,https://tcgplayer-cdn.tcgplayer.com/product/79537_200w.jpg,1,1275,https://cpt.tcgcsv.com/MQF,2026-02-05T21:52:31.413,1,0.36,0.47,45.29,0.44,,Normal,U,Summon Knight,"Protection from white
+<br>B: Knight of Stromgald gains first strike until end of turn.
+<br>BB: Knight of Stromgald gets +1/+0 until end of turn.",2,1,,
+79538,Ihsan's Shade,Ihsans Shade,https://tcgplayer-cdn.tcgplayer.com/product/79538_200w.jpg,1,1275,https://cpt.tcgcsv.com/NQF,2026-02-05T21:50:43.797,1,0.11,0.4,45.29,0.23,,Normal,U,Summon Legend,Protection from white,5,5,"<em>“Ihsan, the weak. Ihsan, the fallen. Ihsan, the betrayer. He has brought shame to the Serra Paladins where none existed before. May his suffering equal his betrayal.”
+<br>
+—Baris, Serra inquisitor</em>",
+79539,Goblin Balloon Brigade,Goblin Balloon Brigade,https://tcgplayer-cdn.tcgplayer.com/product/79539_200w.jpg,1,1275,https://cpt.tcgcsv.com/PQF,2026-05-06T20:24:42.67,1,0.21,0.39,7.17,0.35,0.34,Normal,U,Summon Goblins,R: Goblin Balloon Brigade gains flying until end of turn,1,1,"<em>“From up here we can drop rocks and arrows and more rocks!”<br>“Uh, yeah boss, but how do we get down?”</em>",
+79540,Goblin Mutant,Goblin Mutant,https://tcgplayer-cdn.tcgplayer.com/product/79540_200w.jpg,1,1275,https://cpt.tcgcsv.com/QQF,2026-02-05T21:45:09.51,1,0.1,0.25,3.0,0.19,,Normal,U,Summon Goblin,"Trample
+<br>Goblin Mutant cannot attack if defending player controls an untapped creature with power 3 or more.
+<br>Goblin Mutant cannot block a creature with power 3 or more.",5,3,,
+79541,Goblin Offensive,Goblin Offensive,https://tcgplayer-cdn.tcgplayer.com/product/79541_200w.jpg,1,1275,https://cpt.tcgcsv.com/RQF,2026-02-05T22:09:40.863,1,1.21,1.9,5.33,2.01,,Normal,U,Sorcery,Put X Goblin tokens into play. Treat these tokens as 1/1 red creatures.,,,<em>They certainly are.</em>,192
+79542,Goblin Recruiter,Goblin Recruiter,https://tcgplayer-cdn.tcgplayer.com/product/79542_200w.jpg,1,1275,https://cpt.tcgcsv.com/SQF,2026-05-18T20:13:42.213,1,5.99,9.81,46.31,10.76,,Normal,U,Summon Goblin,"When Goblin Recruiter comes into play, search your library for any number of Goblin cards and reveal them to all players. Shuffle your library, then put the revealed cards on top of it in any order.",1,1,<em>“Next!”</em>,
+79543,Goblin Snowman,Goblin Snowman,https://tcgplayer-cdn.tcgplayer.com/product/79543_200w.jpg,1,1275,https://cpt.tcgcsv.com/TQF,2026-02-05T21:46:30.393,1,0.35,0.45,7.3,0.34,,Normal,U,Summon Goblins,"When Goblin Snowman blocks, it does not deal or receive combat damage that turn.
+<br>T: Goblin Snowman deals 1 damage to target creature it is blocking.",1,1,"<em>“Strength in numbers? Right.”
+<br>
+—Ib Halfheart, Goblin Tactician</em>",
+79544,Pyrokinesis,Pyrokinesis,https://tcgplayer-cdn.tcgplayer.com/product/79544_200w.jpg,1,1275,https://cpt.tcgcsv.com/VQF,2026-02-05T21:59:15.773,1,2.0,4.54,25.88,4.76,3.36,Normal,U,Instant,"You may remove a red card in your hand from the game instead of paying Pyrokinesis's casting cost.
+<br>Pyrokinesis deals 4 damage, divided any way you choose among any number of target creatures.",,,,
+79545,Uthden Troll,Uthden Troll,https://tcgplayer-cdn.tcgplayer.com/product/79545_200w.jpg,1,1275,https://cpt.tcgcsv.com/WQF,2026-02-05T22:06:16.043,1,0.15,0.3,7.17,0.18,0.18,Normal,U,Summon Troll,R: Regenerate Uthden Troll.,2,2,"<em>“Oi oi oi, me gotta hurt in ‘ere,
+<br>
+Oi oi oi, me smell a ting is near,
+<br>
+Gonna bosh ‘n gonna nosh
+<br>
+‘n da hurt’ll disappear.”
+<br>
+—Troll chant</em>",
+79546,Aesthir Glider,Aesthir Glider,https://tcgplayer-cdn.tcgplayer.com/product/79546_200w.jpg,1,1275,https://cpt.tcgcsv.com/XQF,2026-02-05T21:35:31.573,1,0.1,0.3,7.17,0.3,0.2,Normal,C,Artifact Creature,"Flying
+<br>
+Aesthir Glider cannot block.",2,1,"<em>“A fine example of the rewards of artifice: a thoroughly obedient steed with wings of Soldevi steel.”
+<br>
+—Arcum Dagsson, Soldevi Machinist</em>",
+79547,Polluted Mire,Polluted Mire,https://tcgplayer-cdn.tcgplayer.com/product/79547_200w.jpg,1,1275,https://cpt.tcgcsv.com/ZQF,2023-06-29T16:26:37.45,1,0.15,0.38,18.0,0.32,,Normal,L,Land,"Polluted Mire comes into play tapped.
+<br>T: Add B to your mana pool. 
+<br>Cycling 2 <em>(You may pay 2 and discard this card from your hand to draw a card. Play this ability as an instant.)</em>",,,,323
+79548,Smoldering Crater,Smoldering Crater,https://tcgplayer-cdn.tcgplayer.com/product/79548_200w.jpg,1,1275,https://cpt.tcgcsv.com/-QF,2026-02-05T22:03:53.907,1,0.16,0.5,1.69,0.43,,Normal,C,Land,"Smoldering Crater comes into play tapped.
+<br>T: Add R to your mana pool.
+<br>Cycling 2 <em>(You may pay 2 and discard this card from your hand to draw a card. Play this ability as an instant.)</em>",,,,328
+79549,Cuombajj Witches,Cuombajj Witches,https://tcgplayer-cdn.tcgplayer.com/product/79549_200w.jpg,1,1275,https://cpt.tcgcsv.com/_QF,2026-02-05T21:39:01.42,1,0.15,0.41,9.99,0.36,,Normal,C,Summon Witches,T: Cuombajj Witches deals 1 damage to target creature or player and 1 damage to target creature or player of an opponent's choice. <em>(Choose your target first.)</em>,1,3,,
+79550,Feast of the Unicorn,Feast of the Unicorn,https://tcgplayer-cdn.tcgplayer.com/product/79550_200w.jpg,1,1275,https://cpt.tcgcsv.com/0RF,2026-02-05T22:08:09.203,1,0.1,0.27,7.3,0.36,,Normal,C,Enchant Creature,Target creature gets +4/+0.,,,"<em>“Could there be a fouler act? No doubt the baron knows of one.”
+<br>
+—Autumn Willow</em>",
+79551,Hymn to Tourach,Hymn to Tourach,https://tcgplayer-cdn.tcgplayer.com/product/79551_200w.jpg,1,1275,https://cpt.tcgcsv.com/2RF,2026-02-17T16:26:25.127,1,0.95,1.5,99.99,3.44,,Normal,C,Sorcery,"Target player discards two cards at random from his or her hand. <em>(If that player has only one card, he or she discards it.)</em>",,,,
+79552,Terror,Terror,https://tcgplayer-cdn.tcgplayer.com/product/79552_200w.jpg,1,1275,https://cpt.tcgcsv.com/3RF,2026-02-05T22:05:34.127,1,0.1,0.3,249.99,0.35,0.2,Normal,C,Instant,"Destroy target nonartifact, nonblack creature. That creature cannot be regenerated this turn.",,,,
+79553,Unholy Strength,Unholy Strength,https://tcgplayer-cdn.tcgplayer.com/product/79553_200w.jpg,1,1275,https://cpt.tcgcsv.com/5RF,2026-02-05T22:05:48.09,1,0.09,0.34,49.99,0.15,,Normal,C,Enchant Creature,Enchanted creature gets +2/+1.,,,,
+79554,Fireball,Fireball,https://tcgplayer-cdn.tcgplayer.com/product/79554_200w.jpg,1,1275,https://cpt.tcgcsv.com/6RF,2026-02-05T21:40:52.293,1,0.1,0.33,1.82,0.16,,Normal,C,Sorcery,"At the time you play Fireball, pay an additional 1 for each target beyond the first.
+<br>Fireball deals X damage divided evenly, rounded down, among any number of target creatures and/or players.",,,,
+79555,Goblin Digging Team,Goblin Digging Team,https://tcgplayer-cdn.tcgplayer.com/product/79555_200w.jpg,1,1275,https://cpt.tcgcsv.com/7RF,2026-02-05T21:42:55.48,1,0.1,0.3,1.7,0.35,,Normal,C,Summon Goblins,T: Sacrifice Goblin Digging Team: Destroy target Wall.,1,1,"<em>“From down here we can make the whole wall collapse!”<br>“Uh, yeah, boss, but how do we get out?”</em>",
+79556,Goblin Grenade,Goblin Grenade,https://tcgplayer-cdn.tcgplayer.com/product/79556_200w.jpg,1,1275,https://cpt.tcgcsv.com/8RF,2026-02-17T16:22:54.987,1,0.95,2.09,4.99,2.29,,Normal,C,Sorcery,"At the time you play Goblin Grenade, sacrifice a Goblin.
+<br>Goblin Grenade deals 5 damage to target creature or player.",,,"<em>""I don't suppose we could teach them to</em> throw <em>the cursed things?""
+<br>
+—Ivra Jursdotter</em>",
+79557,Goblin Hero,Goblin Hero,https://tcgplayer-cdn.tcgplayer.com/product/79557_200w.jpg,1,1275,https://cpt.tcgcsv.com/9RF,2026-06-17T20:18:36.6,1,0.12,0.34,7.17,0.34,0.13,Normal,C,Summon Goblin,,2,2,"<em>“When you’re a goblin, you don’t have to step forward to be a hero—everyone else just has to step back!”
+<br>
+—Biggum Flodrot, goblin veteran</em>",
+79558,Goblin Matron,Goblin Matron,https://tcgplayer-cdn.tcgplayer.com/product/79558_200w.jpg,1,1275,https://cpt.tcgcsv.com/bRF,2026-02-05T21:44:52.793,1,1.01,3.04,20.39,2.9,4.99,Normal,U,Creature — Goblin,"When Goblin Matron comes into play, you may search your library for a Goblin card. If you do, reveal that card, put it into your hand, and shuffle your library afterward.",1,1,,
+79559,Goblin Tinkerer,Goblin Tinkerer,https://tcgplayer-cdn.tcgplayer.com/product/79559_200w.jpg,1,1275,https://cpt.tcgcsv.com/cRF,2026-02-05T21:46:58.193,1,0.17,0.46,4.99,0.42,,Normal,C,Summon Goblin,"R, T: Destroy target artifact. That artifact deals damage equal to its total casting cost to Goblin Tinkerer.",1,2,"<em>“Can they</em> do <em>that?”
+<br>
+—Imwita, Zhalfirin artificer, last words</em>",
+79560,Goblin Vandal,Goblin Vandal,https://tcgplayer-cdn.tcgplayer.com/product/79560_200w.jpg,1,1275,https://cpt.tcgcsv.com/dRF,2026-02-05T21:47:11.663,1,0.12,0.42,4.99,0.35,0.42,Normal,C,Summon Goblin,R: Destroy target artifact defending player controls. Goblin Vandal deals no combat damage this turn. Use this ability only if Goblin Vandal is attacking and unblocked and only once each turn.,1,1,,
+79561,Lightning Bolt,Lightning Bolt,https://tcgplayer-cdn.tcgplayer.com/product/79561_200w.jpg,1,1275,https://cpt.tcgcsv.com/fRF,2026-03-25T02:01:39.62,1,1.66,3.42,499.99,3.29,,Normal,C,Instant,Lightning Bolt deals 3 damage to target creature or player.,,,,
+79562,Mogg Fanatic,Mogg Fanatic,https://tcgplayer-cdn.tcgplayer.com/product/79562_200w.jpg,1,1275,https://cpt.tcgcsv.com/gRF,2026-11-12T14:33:34.47,1,0.48,0.9,16.08,4.29,,Normal,C,Summon Goblin,Sacrifice Mogg Fanatic: Mogg Fanatic deals 1 damage to target creature or player.,1,1,<em>“I got it! I got it! I—”</em>,
+79563,Mogg Flunkies,Mogg Flunkies,https://tcgplayer-cdn.tcgplayer.com/product/79563_200w.jpg,1,1275,https://cpt.tcgcsv.com/hRF,2026-02-05T21:54:11.813,1,0.1,0.3,7.17,0.2,0.25,Normal,C,Summon Goblins,Mogg Flunkies cannot attack or block unless another creature you control attacks or blocks the same turn.,3,3,<em>They’ll attack whatever’s in front of them—as long as you tell them where that is.</em>,
+79564,Mogg Raider,Mogg Raider,https://tcgplayer-cdn.tcgplayer.com/product/79564_200w.jpg,1,1275,https://cpt.tcgcsv.com/jRF,2026-02-10T14:31:51.667,1,0.2,0.43,7.17,0.42,0.66,Normal,C,Summon Goblin,Sacrifice a Goblin: Target creature gets +1/+1 until end of turn.,1,1,<em>The evisceration of one mogg always cheers up the rest.</em>,
+79565,Pyrotechnics,Pyrotechnics,https://tcgplayer-cdn.tcgplayer.com/product/79565_200w.jpg,1,1275,https://cpt.tcgcsv.com/kRF,2026-02-05T21:59:44.507,1,0.1,0.3,1.6,0.3,,Normal,C,Sorcery,Pyrotechnics deals 4 damage divided any way you choose among any number of target creatures and/or players.,,,"<em>“Hi! ni! ya! Behold the man of flint, that’s me! | Four lightnings zigzag from me, strike and return.”
+<br>
+—Navajo war chant</em>",
+79566,Raging Goblin,Raging Goblin,https://tcgplayer-cdn.tcgplayer.com/product/79566_200w.jpg,1,1275,https://cpt.tcgcsv.com/lRF,2026-02-05T22:00:26.297,1,0.1,0.25,4.99,0.14,,Normal,C,Summon Goblin,Raging Goblin is unaffected by summoning sickness.,1,1,<em>Charging alone takes uncommon daring or uncommon stupidity. Or both.</em>,96
+79567,Mountain (Arabian Nights),Mountain Arabian Nights,https://tcgplayer-cdn.tcgplayer.com/product/79567_200w.jpg,1,1275,https://cpt.tcgcsv.com/mRF,2026-02-05T21:54:53.21,1,0.45,1.03,99.99,1.11,,Normal,L,Land,T: Add R to your mana pool.,,,,
+79568,Mountain (Mirage),Mountain Mirage,https://tcgplayer-cdn.tcgplayer.com/product/79568_200w.jpg,1,1275,https://cpt.tcgcsv.com/nRF,2026-02-05T21:55:02.1,1,0.29,0.5,49.99,0.47,,Normal,L,Land,T: Add R to your mana pool.,,,,
+79569,Swamp (Ice Age),Swamp Ice Age,https://tcgplayer-cdn.tcgplayer.com/product/79569_200w.jpg,1,1275,https://cpt.tcgcsv.com/pRF,2026-03-10T21:47:08.793,1,0.2,0.49,49.99,0.44,0.2,Normal,L,Land,T: Add B to your mana pool.,,,,
+79570,Swamp (Tempest),Swamp Tempest,https://tcgplayer-cdn.tcgplayer.com/product/79570_200w.jpg,1,1275,https://cpt.tcgcsv.com/qRF,2026-02-05T22:05:09.45,1,0.23,0.49,49.99,0.48,0.4,Normal,L,Land,T: Add B to your mana pool.,,,,
+79571,Brushland,Brushland,https://tcgplayer-cdn.tcgplayer.com/product/79571_200w.jpg,1,1275,https://cpt.tcgcsv.com/rRF,2026-03-26T23:59:00.56,1,2.36,3.45,24.57,3.04,,Normal,R,Land,"T: Add one colorless mana to your mana pool.
+<br>
+T: Add W or G to your mana pool. Brushland deals 1 damage to you.",,,,
+79572,"Mirri, Cat Warrior",Mirri Cat Warrior,https://tcgplayer-cdn.tcgplayer.com/product/79572_200w.jpg,1,1275,https://cpt.tcgcsv.com/sRF,2026-07-24T11:17:43.003,1,2.24,4.25,19.18,4.3,4.0,Normal,R,Summon Legend,"Mirri, Cat Warrior counts as a Cat Warrior.
+<br>First strike; forestwalk <em>(If defending player controls a forest, this creature is unblockable.)</em>
+<br>Attacking does not cause Mirri to tap.",2,2,,114
+79573,Armageddon,Armageddon,https://tcgplayer-cdn.tcgplayer.com/product/79573_200w.jpg,1,1275,https://cpt.tcgcsv.com/tRF,2026-02-05T21:35:36.03,1,6.95,11.46,67.81,13.39,,Normal,R,Sorcery,Destroy all lands.,,,,
+79574,Sacred Mesa,Sacred Mesa,https://tcgplayer-cdn.tcgplayer.com/product/79574_200w.jpg,1,1275,https://cpt.tcgcsv.com/vRF,2026-02-05T22:01:59.387,1,0.15,0.52,149.99,0.52,,Normal,R,Enchantment,"During your upkeep, sacrifice a Pegasus or sacrifice Sacred Mesa.
+<br>1W: Put a Pegasus token into play. Treat this token as a 1/1 white creature with flying.",,,"<em>“Do not go there, do not go | unless you rise on wings, unless you walk on hooves.”
+<br>
+—“Song to the Sun,” Femeref song</em>",
+79575,Pendelhaven,Pendelhaven,https://tcgplayer-cdn.tcgplayer.com/product/79575_200w.jpg,1,1275,https://cpt.tcgcsv.com/wRF,2026-02-05T21:58:05.967,1,2.46,3.39,20.64,3.39,3.89,Normal,U,Legendary Land,"T: Add G to your mana pool
+<br>T: Target 1/1 creature gains +1/+2 until end of turn.",,,,
+79576,Jalum Tome,Jalum Tome,https://tcgplayer-cdn.tcgplayer.com/product/79576_200w.jpg,1,1275,https://cpt.tcgcsv.com/xRF,2026-05-06T20:25:20.727,1,0.17,0.43,250.0,0.38,0.17,Normal,R,Artifact,"2, T: Draw a card, then choose and discard a card.",,,"<em>This timeworn relic was responsible for many of Urza’s victories, though he never fully comprehended its mystic runes.</em>",
+79577,Ranger en-Vec,Ranger en Vec,https://tcgplayer-cdn.tcgplayer.com/product/79577_200w.jpg,1,1275,https://cpt.tcgcsv.com/zRF,2026-02-05T22:01:12.433,1,0.08,0.26,3.0,0.13,,Normal,U,Summon Soldier,"First strike
+<br>G: Regenerate Ranger <em>en</em>-Vec.",2,2,"<em>“The path of least resistance will seldom lead you beyond your doorstep.”
+<br>
+—Oracle</em> en-<em>Vec</em>",
+79578,Erhnam Djinn,Erhnam Djinn,https://tcgplayer-cdn.tcgplayer.com/product/79578_200w.jpg,1,1275,https://cpt.tcgcsv.com/BRF,2026-02-05T21:40:10.74,1,0.2,0.5,149.99,1.37,2.99,Normal,U,Summon Djinn,"During your upkeep, target non-Wall creature an opponent controls gains forestwalk until your next turn. <em>(If defending player controls a forest, that creature is unblockable.)</em>",4,5,,
+79579,Hurricane,Hurricane,https://tcgplayer-cdn.tcgplayer.com/product/79579_200w.jpg,1,1275,https://cpt.tcgcsv.com/CRF,2026-03-19T03:52:21.173,1,0.22,0.55,9.98,0.56,0.66,Normal,U,Sorcery,Hurricane deals X damage to each creature with flying and each player.,,,"<em>""The raging winds . . . , settling on the sea, the surges, the sweep, | Raise liquid mountains, and disclose the deep.""
+<br>
+—Virgil,</em> Aeneid, <em>Book I, trans. Dryden</em>",
+79580,Spectral Bears,Spectral Bears,https://tcgplayer-cdn.tcgplayer.com/product/79580_200w.jpg,1,1275,https://cpt.tcgcsv.com/DRF,2026-02-05T22:04:25.62,1,0.3,0.49,49.99,0.51,,Normal,U,Summon Bears,"When Spectral Bears attacks, if defending player controls no black cards, Spectral Bears does not untap during your next untap phase.",3,3,"<em>“I hear there are bears—or spirits—that guard caravans passing through the forest.”
+<br>
+—Grulsen, Abbey Matron</em>",
+79581,Overrun,Overrun,https://tcgplayer-cdn.tcgplayer.com/product/79581_200w.jpg,1,1275,https://cpt.tcgcsv.com/FRF,2026-02-05T21:55:47.34,1,0.49,0.79,3.0,1.05,,Normal,U,Sorcery,All creatures you control get +3/+3 and gain trample until end of turn.,,,"<em>“You want to know your enemy? Look at your feet while you trample him.”
+<br>
+—Tahngarth of the Weatherlight</em>",
+79582,Order of the White Shield,Order of the White Shield,https://tcgplayer-cdn.tcgplayer.com/product/79582_200w.jpg,1,1275,https://cpt.tcgcsv.com/GRF,2026-02-05T21:55:31.82,1,0.2,0.49,49.99,0.54,0.21,Normal,U,Summon Knight,"Protection from black
+<br>W: Order of the White Shield gains first strike until end of turn.
+<br>WW: Order of the White Shield gets +1/+0 until end of turn.",2,1,<em>A shield of light admits no shadow.</em>,
+79583,Pegasus Charger,Pegasus Charger,https://tcgplayer-cdn.tcgplayer.com/product/79583_200w.jpg,1,1275,https://cpt.tcgcsv.com/HRF,2026-02-05T21:57:29.727,1,0.1,0.29,12.49,0.1,,Normal,C,Summon Pegasus,"Flying, first strike",2,1,"<em>“The clouds came alive and dove to the earth! Hooves flashed among the dark army, who fled before the spectacle of fury.”</em>
+<br>
+—Song of All, <em>canto 211</em>",30
+79584,Serra Angel,Serra Angel,https://tcgplayer-cdn.tcgplayer.com/product/79584_200w.jpg,1,1275,https://cpt.tcgcsv.com/JRF,2026-02-05T22:02:51.577,1,0.5,1.35,249.99,1.48,,Normal,U,Summon Angel,"Flying
+<br>Attacking does not cause Serra Angel to tap.",4,4,"<em>Born with wings of light and a sword of faith, this heavenly incarnation embodies both fury and purity.</em>",
+79585,Swords to Plowshares,Swords to Plowshares,https://tcgplayer-cdn.tcgplayer.com/product/79585_200w.jpg,1,1275,https://cpt.tcgcsv.com/KRF,2026-02-05T22:05:22.917,1,3.54,5.87,249.99,5.01,8.99,Normal,U,Instant,Remove target creature from the game. That creature’s controller gains life equal to its power.,,,,
+79586,White Knight,White Knight,https://tcgplayer-cdn.tcgplayer.com/product/79586_200w.jpg,1,1275,https://cpt.tcgcsv.com/LRF,2026-02-05T22:07:14.05,1,0.2,0.42,7.17,0.45,0.4,Normal,U,Summon Knight,"First strike, protection from black",2,2,<em>Out of the blackness and stench of the engulfing swamp emerged a shimmering figure. Only the splattered armor and ichor-stained sword hinted at the unfathomable evil the Knight had just laid waste.</em>,
+79587,Pegasus Stampede,Pegasus Stampede,https://tcgplayer-cdn.tcgplayer.com/product/79587_200w.jpg,1,1275,https://cpt.tcgcsv.com/MRF,2021-09-14T12:25:22.747,1,0.2,0.37,3.0,0.36,,Normal,U,Sorcery,"Buyback—Sacrifice a land. <em>(You may sacrifice a land in addition to any other costs when you play this spell. If you do, put Pegasus Stampede into your hand instead of your graveyard as part of the spell’s effect.)</em> 
+<br>Put a Pegasus token into play. Treat this token as a 1/1 white creature with flying.",,,,14
+79588,Drifting Meadow,Drifting Meadow,https://tcgplayer-cdn.tcgplayer.com/product/79588_200w.jpg,1,1275,https://cpt.tcgcsv.com/NRF,2026-06-23T18:16:29.467,1,0.1,0.38,7.17,0.38,0.37,Normal,C,Land,"Drifting Meadow comes into play tapped.
+<br>T: Add W to your mana pool.
+<br>Cycling 2 <em>(You may pay 2 and discard this card from your hand to draw a card. Play this ability as an instant.)</em>",,,,320
+79589,Slippery Karst,Slippery Karst,https://tcgplayer-cdn.tcgplayer.com/product/79589_200w.jpg,1,1275,https://cpt.tcgcsv.com/PRF,2026-03-23T22:41:10.25,1,0.16,0.38,7.17,0.25,0.24,Normal,C,Land,"Slippery Karst comes into play tapped.
+<br>T: Add G to your mana pool.
+<br>Cycling 2 <em>(You may pay 2 and discard this card from your hand to draw a card. Play this ability as an instant.)</em>",,,,327
+79590,Serrated Arrows,Serrated Arrows,https://tcgplayer-cdn.tcgplayer.com/product/79590_200w.jpg,1,1275,https://cpt.tcgcsv.com/QRF,2026-05-06T19:52:01.173,1,0.21,0.48,49.99,0.36,,Normal,U,Artifact,"Serrated Arrows comes into play with three arrowhead counters on it.
+<br>When there are no arrowhead counters on Serrated Arrows, destroy it.
+<br>T, Remove an arrowhead counter from Serrated Arrows: Put a -1/-1 counter on target creature.",,,,
+79591,Canopy Spider,Canopy Spider,https://tcgplayer-cdn.tcgplayer.com/product/79591_200w.jpg,1,1275,https://cpt.tcgcsv.com/RRF,2026-02-05T21:37:57.307,1,0.1,0.32,3.0,0.21,,Normal,C,Summon Spider,Canopy Spider can block creatures with flying.,1,3,"<em>“We know our place in the cycle of life—and it is not as flies.”
+<br>
+—Eladamri, Lord of Leaves</em>",
+79592,Carnivorous Plant,Carnivorous Plant,https://tcgplayer-cdn.tcgplayer.com/product/79592_200w.jpg,1,1275,https://cpt.tcgcsv.com/SRF,2026-02-05T21:38:17.06,1,0.1,0.43,14.59,0.53,,Normal,C,Summon Wall,,4,5,"<em>“It had a mouth like that of a great beast, and gnashed its teeth as it strained to reach us. I am thankful it possessed no means of locomotion.”
+<br>
+—Vervamon the Elder</em>",
+79593,Giant Growth,Giant Growth,https://tcgplayer-cdn.tcgplayer.com/product/79593_200w.jpg,1,1275,https://cpt.tcgcsv.com/TRF,2026-06-18T20:21:21.373,1,0.29,0.5,49.99,0.3,0.3,Normal,C,Instant,Target creature gets +3/+3 until end of turn.,,,,
+79594,Giant Spider,Giant Spider,https://tcgplayer-cdn.tcgplayer.com/product/79594_200w.jpg,1,1275,https://cpt.tcgcsv.com/VRF,2026-02-05T21:42:06.957,1,0.09,0.29,7.17,0.28,0.16,Normal,C,Summon Spider,Giant Spider can block creatures with flying.,2,4,"<em>While it possesses potent venom, the giant spider often chooses not to paralyze its victims. Perhaps the creature enjoys the gentle rocking motion caused by its captives’ struggles to escape its web.</em>",
+79595,Gorilla Chieftain,Gorilla Chieftain,https://tcgplayer-cdn.tcgplayer.com/product/79595_200w.jpg,1,1275,https://cpt.tcgcsv.com/WRF,2026-02-05T21:48:28.68,1,0.1,0.38,1.88,0.18,,Normal,C,Summon Gorilla,1G: Regenerate Gorilla Chieftain.,3,3,"<em>“Oh, no—not</em> you <em>again?!”
+<br>
+—Jaya Ballard, task mage</em>",
+79596,Llanowar Elves,Llanowar Elves,https://tcgplayer-cdn.tcgplayer.com/product/79596_200w.jpg,1,1275,https://cpt.tcgcsv.com/XRF,2026-05-06T19:29:46.7,1,0.25,0.44,2.01,0.36,,Normal,C,Summon Elves,T: Add G to your mana pool. Play this ability as a mana source.,1,1,"<em>One bone broken for every twig snapped underfoot.
+<br>
+—Llanowar penalty for trespassing</em>",
+79597,Scavenger Folk,Scavenger Folk,https://tcgplayer-cdn.tcgplayer.com/product/79597_200w.jpg,1,1275,https://cpt.tcgcsv.com/ZRF,2026-02-05T22:02:39.56,1,0.1,0.26,16.89,0.25,,Normal,C,Summon Scavenger Folk,"G, T, Sacrifice Scavenger Folk: Destroy target artifact.",1,1,"<em>String, weapons, wax, or jewels—it makes no difference. Leave nothing unguarded in Scarwood.</em>",
+79598,Woolly Spider,Woolly Spider,https://tcgplayer-cdn.tcgplayer.com/product/79598_200w.jpg,1,1275,https://cpt.tcgcsv.com/-RF,2026-03-10T21:47:41.36,1,0.13,0.5,16.89,1.24,2.73,Normal,C,Summon Spider,"Woolly Spider can block creatures with flying.
+<br>When Woolly Spider blocks a creature with flying, Woolly Spider gets +0/+2 until end of turn.",2,3,"<em>“We need not fear the forces of the air; I’ve yet to see a spider without an appetite.”
+<br>
+—Taaveti of Kelsinko, elvish hunter</em>",
+79599,Armored Pegasus,Armored Pegasus,https://tcgplayer-cdn.tcgplayer.com/product/79599_200w.jpg,1,1275,https://cpt.tcgcsv.com/_RF,2026-02-05T21:35:38.923,1,0.12,0.39,7.17,0.34,0.3,Normal,C,Creature — Pegasus,Flying,1,2,"<em>Asked how it survived a run-in with a bog imp, the pegasus just shook its mane and burped.</em>",
+79600,Benalish Knight,Benalish Knight,https://tcgplayer-cdn.tcgplayer.com/product/79600_200w.jpg,1,1275,https://cpt.tcgcsv.com/0SF,2026-02-05T21:36:02.263,1,0.1,0.44,6.99,0.17,,Normal,C,Summon Knight,"First strike
+<br>
+You may play Benalish Knight whenever you could play an instant.",2,2,"<em>“We called them ‘armored lightning.’”
+<br>
+—Gerrard of the</em> Weatherlight",
+79601,Combat Medic,Combat Medic,https://tcgplayer-cdn.tcgplayer.com/product/79601_200w.jpg,1,1275,https://cpt.tcgcsv.com/2SF,2026-02-12T14:42:58.41,1,0.14,0.3,7.17,0.3,0.2,Normal,C,Summon Soldier,1W: Prevent 1 damage to a creature or player.,0,2,"<em>""Without combat medics, Icatia would probably not have withstood the forces of chaos as long as it did.""</em>
+<br>
+—Sarpadian Empires, <em>vol. VI</em>",
+79602,Disenchant,Disenchant,https://tcgplayer-cdn.tcgplayer.com/product/79602_200w.jpg,1,1275,https://cpt.tcgcsv.com/3SF,2026-02-05T21:39:14.093,1,0.2,0.5,149.99,0.56,,Normal,C,Instant,Destroy target artifact or enchantment.,,,,
+79603,Freewind Falcon,Freewind Falcon,https://tcgplayer-cdn.tcgplayer.com/product/79603_200w.jpg,1,1275,https://cpt.tcgcsv.com/5SF,2026-02-05T21:41:37.673,1,0.1,0.42,14.89,0.49,,Normal,C,Summon Falcon,"Flying, protection from red",1,1,"<em>“That does it! I’m going back to hunting chickens!”
+<br>
+—Rhirhok, goblin archer</em>",
+79604,Icatian Javelineers,Icatian Javelineers,https://tcgplayer-cdn.tcgplayer.com/product/79604_200w.jpg,1,1275,https://cpt.tcgcsv.com/6SF,2026-02-05T21:50:25.233,1,0.18,0.49,14.59,0.66,0.56,Normal,C,Summon Soldiers,"When Icatian Javelineers comes into play, put a javelin counter on it.
+<br>T, Remove a javelin counter from Icatian Javelineers: Icatian Javelineers deals 1 damage to target creature or player.",1,1,,
+79605,Infantry Veteran,Infantry Veteran,https://tcgplayer-cdn.tcgplayer.com/product/79605_200w.jpg,1,1275,https://cpt.tcgcsv.com/7SF,2026-02-05T21:50:59.227,1,0.05,0.29,14.59,,0.19,Normal,C,Summon Soldier,T: Target attacking creature gets +1/+1 until end of turn.,1,1,"<em>“The true dishonor for a soldier is surviving the war.”
+<br>
+—Telim’Tor</em>",
+79606,Pacifism,Pacifism,https://tcgplayer-cdn.tcgplayer.com/product/79606_200w.jpg,1,1275,https://cpt.tcgcsv.com/8SF,2026-02-05T21:57:04.27,1,0.05,0.28,39.99,0.36,0.2,Normal,C,Enchant Creature,Enchanted creature cannot attack or block.,,,"<em>For the first time in his life, Grakk felt a little warm and fuzzy inside.</em>",
+79607,Samite Healer,Samite Healer,https://tcgplayer-cdn.tcgplayer.com/product/79607_200w.jpg,1,1275,https://cpt.tcgcsv.com/9SF,2026-02-05T22:02:10.387,1,0.1,0.39,49.99,0.35,0.2,Normal,C,Summon Cleric,T: Prevent 1 damage to a creature or player.,1,1,<em>Healers ultimately acquire the divine gifts of spiritual and physical wholeness. The most devout are also granted the ability to pass physical wholeness on to others.</em>,
+79608,Warrior's Honor,Warriors Honor,https://tcgplayer-cdn.tcgplayer.com/product/79608_200w.jpg,1,1275,https://cpt.tcgcsv.com/bSF,2026-02-05T22:06:57.327,1,0.1,0.26,16.89,0.19,,Normal,C,Instant,All creatures you control get +1/+1 until end of turn.,,,"<em>“We are to be bound together as the reeds of a basket.”
+<br>
+—Asmira, Rashida, and Jabari, unity chant</em>",
+79609,Youthful Knight,Youthful Knight,https://tcgplayer-cdn.tcgplayer.com/product/79609_200w.jpg,1,1275,https://cpt.tcgcsv.com/cSF,2026-02-05T22:08:09.573,1,0.1,0.4,9.99,0.4,0.4,Normal,C,Summon Knight,First strike,2,1,"<em>“Let no child be without a sword. We will all fight, for if we fail, we will certainly all die.”
+<br>
+—Oracle</em> en-<em>Vec</em>",
+79610,Forest (Arena),Forest Arena,https://tcgplayer-cdn.tcgplayer.com/product/79610_200w.jpg,1,1275,https://cpt.tcgcsv.com/dSF,2026-02-05T21:41:01.527,1,0.44,0.61,9.99,0.61,0.52,Normal,L,Land,T: Add G to your mana pool.,,,,
+79611,Forest (Portal Second Age),Forest Portal Second Age,https://tcgplayer-cdn.tcgplayer.com/product/79611_200w.jpg,1,1275,https://cpt.tcgcsv.com/fSF,2026-05-26T15:22:40.957,1,0.24,0.5,7.17,0.54,0.37,Normal,L,Land,,,,,
+79612,Plains (Mirage),Plains Mirage,https://tcgplayer-cdn.tcgplayer.com/product/79612_200w.jpg,1,1275,https://cpt.tcgcsv.com/gSF,2026-02-05T21:58:22.54,1,0.35,0.69,7.3,0.68,,Normal,L,Land,T: Add W to your mana pool.,,,,
+79613,Plains (Portal),Plains Portal,https://tcgplayer-cdn.tcgplayer.com/product/79613_200w.jpg,1,1275,https://cpt.tcgcsv.com/hSF,2026-03-24T00:52:59.637,1,0.15,0.47,45.29,0.48,0.15,Normal,L,Land,,,,,

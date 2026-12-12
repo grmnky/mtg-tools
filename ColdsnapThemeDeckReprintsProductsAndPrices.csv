@@ -1,0 +1,125 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extOracleText,extFlavorText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extP,extT
+82369,Disenchant,Disenchant,https://tcgplayer-cdn.tcgplayer.com/product/82369_200w.jpg,1,1348,https://cpt.tcgcsv.com/pZG,2023-07-27T12:27:44.017,1,C,20,Instant,Destroy target artifact or enchantment.,"<em>""I implore you not to forget the horrors of the past. You would have us start the Brothers' War anew!""<br>—Sorine Relicbane, Soldevi heretic</em>",0.28,0.65,5.0,0.96,,Normal,,
+82370,Kjeldoran Elite Guard,Kjeldoran Elite Guard,https://tcgplayer-cdn.tcgplayer.com/product/82370_200w.jpg,1,1348,https://cpt.tcgcsv.com/qZG,2025-01-10T09:50:57.997,1,U,34,Creature — Human Soldier,"T: Target creature gets +2/+2 until end of turn. When that creature leaves play this turn, sacrifice Kjeldoran Elite Guard. Play this ability only during combat.",<em>The winged helms of the guard are put on for pageants—but taken off for war.</em>,0.07,0.25,7.17,0.21,0.1,Normal,2,2
+82371,Kjeldoran Home Guard,Kjeldoran Home Guard,https://tcgplayer-cdn.tcgplayer.com/product/82371_200w.jpg,1,1348,https://cpt.tcgcsv.com/rZG,2023-07-27T14:45:23.21,1,U,8,Creature — Human Soldier,"Whenever Kjeldoran Home Guard attacks or blocks, put a -0/-1 counter on it at end of combat. If you do, put a 0/1 white Deserter creature token into play.",,0.04,0.25,5.0,0.06,,Normal,1,6
+82372,Kjeldoran Pride,Kjeldoran Pride,https://tcgplayer-cdn.tcgplayer.com/product/82372_200w.jpg,1,1348,https://cpt.tcgcsv.com/sZG,2023-07-27T14:52:54.117,1,C,9b,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets +1/+2.
+<br>
+2U: Attach Kjeldoran Pride to target creature.",,0.05,0.25,1.59,0.08,,Normal,,
+82373,Reinforcements (Version 2),Reinforcements Version 2,https://tcgplayer-cdn.tcgplayer.com/product/82373_200w.jpg,1,1348,https://cpt.tcgcsv.com/tZG,2026-05-04T19:57:35.647,1,C,12b,Instant,Put up to three target creature cards from your graveyard on top of your library.,"<em>""Let them send their legions! I will show them that my truth is stronger than their swords.""<br>—General Varchild</em>",0.53,1.47,10.69,1.59,2.0,Normal,,
+82374,Scars of the Veteran,Scars of the Veteran,https://tcgplayer-cdn.tcgplayer.com/product/82374_200w.jpg,1,1348,https://cpt.tcgcsv.com/vZG,2026-06-01T22:04:44.22,1,U,16,Instant,"You may remove a white card in your hand from the game rather than pay Scars of the Veteran's mana cost.
+<br>
+Prevent the next 7 damage that would be dealt to target creature or player this turn. For each 1 damage to a creature prevented this way, put a +0/+1 counter on that creature at end of turn.",,0.13,0.43,7.3,0.44,0.25,Normal,,
+82375,Swords to Plowshares,Swords to Plowshares,https://tcgplayer-cdn.tcgplayer.com/product/82375_200w.jpg,1,1348,https://cpt.tcgcsv.com/wZG,2024-02-15T15:02:57.797,1,U,54,Instant,Remove target creature from the game. Its controller gains life equal to its power.,"<em>“The so-called barbarians will not respect us for our military might—they will respect us for our honor.”<br>—Lucilde Fiksdotter,<br>leader of the Order of the White Shield</em>",4.9,7.43,13.99,7.08,,Normal,,
+82376,Binding Grasp,Binding Grasp,https://tcgplayer-cdn.tcgplayer.com/product/82376_200w.jpg,1,1348,https://cpt.tcgcsv.com/xZG,2023-07-26T20:35:18.233,1,U,60,Enchantment — Aura,"Enchant creature
+<br>
+At the beginning of your upkeep, sacrifice Binding Grasp unless you pay 1U.
+<br>
+You control enchanted creature.
+<br>
+Enchanted creature gets +0/+1.","<em>“What I want, I take.”<br>—Gustha Ebbasdotter, Kjeldoran royal mage</em>",0.18,0.38,7.17,0.4,0.2,Normal,,
+82377,Brainstorm,Brainstorm,https://tcgplayer-cdn.tcgplayer.com/product/82377_200w.jpg,1,1348,https://cpt.tcgcsv.com/zZG,2025-10-22T23:07:32.477,1,C,61,Instant,"Draw three cards, then put two cards from your hand on top of your library.","<em>""I reeled from the blow, and then suddenly, I knew exactly what to do. Within moments, victory was mine.""<br>—Gustha Ebbasdotter, Kjeldoran royal mage</em>",1.0,1.5,6.99,1.59,,Normal,,
+82378,Browse,Browse,https://tcgplayer-cdn.tcgplayer.com/product/82378_200w.jpg,1,1348,https://cpt.tcgcsv.com/BZG,2023-07-26T20:51:38.723,1,U,25,Enchantment,2UU: Look at the top five cards of your library and put one of them into your hand. Remove the rest from the game.,"<em>”Once great literature—now great litter.”<br>—Jaya Ballard, task mage</em>",0.05,0.25,17.99,,,Normal,,
+82379,Essence Flare,Essence Flare,https://tcgplayer-cdn.tcgplayer.com/product/82379_200w.jpg,1,1348,https://cpt.tcgcsv.com/CZG,2023-07-27T12:32:14.603,1,C,69,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets +2/+0.
+<br>
+At the beginning of the upkeep of enchanted creature's controller, put a -0/-1 counter on that creature.",<em>Never underestimate the power of the soul unleashed.</em>,0.05,0.25,1.19,0.23,,Normal,,
+82380,Iceberg,Iceberg,https://tcgplayer-cdn.tcgplayer.com/product/82380_200w.jpg,1,1348,https://cpt.tcgcsv.com/DZG,2023-07-27T14:09:28.33,1,U,73,Enchantment,"Iceberg comes into play with X ice counters on it.
+<br>
+3: Put an ice counter on Iceberg.
+<br>
+Remove an ice counter from Iceberg: Add 1 to your mana pool.",,0.15,0.4,17.99,0.2,,Normal,,
+82381,Lat-Nam's Legacy,Lat Nams Legacy,https://tcgplayer-cdn.tcgplayer.com/product/82381_200w.jpg,1,1348,https://cpt.tcgcsv.com/FZG,2026-09-11T03:16:40.39,1,C,30b,Instant,"Shuffle a card from your hand into your library. If you do, draw two cards at the beginning of the next turn's upkeep.","<em>""All the knowledge of Lat-Nam could not protect the sages from the Brothers' War.""<br>—Gerda Äagesdotter, Archmage of the Unseen</em>",0.4,0.89,12.99,1.02,,Normal,,
+82382,Mistfolk,Mistfolk,https://tcgplayer-cdn.tcgplayer.com/product/82382_200w.jpg,1,1348,https://cpt.tcgcsv.com/GZG,2023-07-27T18:56:09.74,1,C,84,Creature — Illusion,U: Counter target spell that targets Mistfolk.,"<em>“Although my official log will state there is no evidence pointing to the existence of the Mistfolk, my certainty is lessened by the cursed consistency of the expedition’s eyewitness accounts.”<br>—Disa the Restless, journal entry</em>",0.08,0.22,5.0,0.17,,Normal,1,2
+82383,Portent,Portent,https://tcgplayer-cdn.tcgplayer.com/product/82383_200w.jpg,1,1348,https://cpt.tcgcsv.com/HZG,2023-07-27T19:53:56.063,1,C,90,Sorcery,"Look at the top three cards of target player’s library, then put them back in any order. You may have that player shuffle his or her library.
+<br>
+Draw a card at the beginning of the next turn's upkeep.",,0.25,0.7,2.99,0.86,,Normal,,
+82384,Snow Devil,Snow Devil,https://tcgplayer-cdn.tcgplayer.com/product/82384_200w.jpg,1,1348,https://cpt.tcgcsv.com/JZG,2023-07-27T20:30:26.237,1,C,100,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature has flying.
+<br>
+Enchanted creature has first strike as long as it's blocking and you control a snow land.","<em>“Give me wings to fly and speed to strike. In return, the glory I earn shall be yours.”—Steinar Icefist, Balduvian Shaman</em>",0.1,0.27,1.69,0.24,,Normal,,
+82385,Storm Elemental,Storm Elemental,https://tcgplayer-cdn.tcgplayer.com/product/82385_200w.jpg,1,1348,https://cpt.tcgcsv.com/KZG,2023-07-27T20:38:39.873,1,U,37,Creature — Elemental,"Flying
+<br>
+U, Remove the top card of your library from the game: Tap target creature with flying.
+<br>
+U, Remove the top card of your library from the game: If the removed card is a snow land, Storm Elemental gets +1/+1 until end of turn.",,0.07,0.25,5.0,0.15,,Normal,3,4
+82386,Viscerid Drone,Viscerid Drone,https://tcgplayer-cdn.tcgplayer.com/product/82386_200w.jpg,1,1348,https://cpt.tcgcsv.com/LZG,2023-07-27T20:59:56.927,1,U,42,Creature — Homarid Drone,"T, Sacrifice a creature and a Swamp: Destroy target nonartifact creature. It can't be regenerated.
+<br>
+T, Sacrifice a creature and a snow Swamp: Destroy target creature. It can't be regenerated.",<em>Not all of Terisiare's flooding was natural . . . .</em>,0.12,0.35,5.0,0.19,,Normal,1,2
+82387,Zuran Spellcaster,Zuran Spellcaster,https://tcgplayer-cdn.tcgplayer.com/product/82387_200w.jpg,1,1348,https://cpt.tcgcsv.com/MZG,2023-07-29T17:25:13.74,1,C,112,Creature — Human Wizard,T: Zuran Spellcaster deals 1 damage to target creature or player.,"<em>“A mage must be precise as well as potent; cautious, as well as clever.”<br>—Zur the Enchanter",0.13,0.3,5.0,0.26,,Normal,1,1
+82388,Ashen Ghoul,Ashen Ghoul,https://tcgplayer-cdn.tcgplayer.com/product/82388_200w.jpg,1,1348,https://cpt.tcgcsv.com/NZG,2023-07-26T20:25:16.087,1,U,114,Creature — Zombie,"Haste
+<br>
+B: Return Ashen Ghoul from your graveyard to play. Play this ability only during your upkeep and only if three or more creature cards are above Ashen Ghoul.",,0.21,0.5,5.0,0.5,,Normal,3,1
+82389,Balduvian Dead,Balduvian Dead,https://tcgplayer-cdn.tcgplayer.com/product/82389_200w.jpg,1,1348,https://cpt.tcgcsv.com/PZG,2023-07-26T20:28:25.903,1,U,43,Creature — Zombie,"2R, Remove a creature card in your graveyard from the game: Put a 3/1 black and red Graveborn creature token with haste into play. Sacrifice it at end of turn.",,0.08,0.31,7.17,0.3,0.1,Normal,2,3
+82390,Casting of Bones,Casting of Bones,https://tcgplayer-cdn.tcgplayer.com/product/82390_200w.jpg,1,1348,https://cpt.tcgcsv.com/QZG,2023-07-26T20:56:24.56,1,C,44b,Enchantment — Aura,"Enchant creature
+<br>
+When enchanted creature is put into a graveyard, draw three cards, then discard one of them.","<em>""Only a necromancer would create such a foul form of divination.""<br>—Gerda Âagesdotter, Archmage of the Unseen</em>",0.14,0.3,5.0,0.27,,Normal,,
+82391,Dark Banishing,Dark Banishing,https://tcgplayer-cdn.tcgplayer.com/product/82391_200w.jpg,1,1348,https://cpt.tcgcsv.com/RZG,2023-07-27T12:16:02.787,1,C,119,Instant,Destroy target nonblack creature. It can't be regenerated.,"<em>""Will not the mountains quake and hills melt at the coming of the darkness? Share this vision with your enemies, Lim-Dûl, and they shall wither.""<br>—Leshrac, Walker of Night</em>",0.05,0.25,5.0,0.07,,Normal,,
+82392,Dark Ritual,Dark Ritual,https://tcgplayer-cdn.tcgplayer.com/product/82392_200w.jpg,1,1348,https://cpt.tcgcsv.com/SZG,2023-07-27T12:18:22.157,1,C,120,Instant,Add BBB to your mana pool.,"<em>“Leshrac, my liege, grant me the power I am due.”<br>—Lim-Dûl, the Necromancer</em>",3.98,5.34,39.99,5.34,,Normal,,
+82393,Drift of the Dead,Drift of the Dead,https://tcgplayer-cdn.tcgplayer.com/product/82393_200w.jpg,1,1348,https://cpt.tcgcsv.com/TZG,2023-07-27T12:30:13.567,1,U,123,Creature — Wall,"Defender
+<br>
+Drift of the Dead's power and toughness are each equal to the number of snow lands you control.","<em>""Take their dead, and entomb them in the snow. Risen, they shall serve a new purpose.""<br>—Lim-Dûl the Necromancer</em>",0.1,0.3,5.0,0.23,,Normal,*,*
+82394,Gangrenous Zombies,Gangrenous Zombies,https://tcgplayer-cdn.tcgplayer.com/product/82394_200w.jpg,1,1348,https://cpt.tcgcsv.com/VZG,2024-10-27T06:21:52.017,1,C,127,Creature — Zombie,"T, Sacrifice Gangrenous Zombies: Gangrenous Zombies deals 1 damage to each creature and each player. If you control a snow Swamp, Gangrenous Zombies deals 2 damage to each creature and each player instead.",,0.19,0.35,7.3,0.34,,Normal,2,2
+82395,Insidious Bookworms,Insidious Bookworms,https://tcgplayer-cdn.tcgplayer.com/product/82395_200w.jpg,1,1348,https://cpt.tcgcsv.com/WZG,2024-11-18T09:35:34.79,1,C,51a,Creature — Worm,"When Insidious Bookworms is put into a graveyard from play, you may pay 1B. If you do, target player discards a card at random.",,0.08,0.3,5.0,0.12,,Normal,1,1
+82396,Kjeldoran Dead,Kjeldoran Dead,https://tcgplayer-cdn.tcgplayer.com/product/82396_200w.jpg,1,1348,https://cpt.tcgcsv.com/XZG,2024-01-30T06:43:21.423,1,C,137,Creature — Skeleton,"When Kjeldoran Dead comes into play, sacrifice a creature.
+<br>
+B: Regenerate Kjeldoran Dead.","<em>“They shall kill those whom once they loved.”<br>—Lim-Dûl, the Necromancer</em>",0.15,0.3,1.8,0.2,,Normal,3,1
+82397,Legions of Lim-Dul,Legions of Lim Dul,https://tcgplayer-cdn.tcgplayer.com/product/82397_200w.jpg,1,1348,https://cpt.tcgcsv.com/ZZG,2023-07-27T17:22:21.983,1,C,142,Creature — Zombie,Snow swampwalk,"<em>“I have seen the faces of my dead friends among that grim band, and I can bear no more.”<br>—Lucilde Fiksdotter, Leader of the Order of the White Shield.</em>",0.1,0.25,5.0,0.15,,Normal,2,3
+82398,Phantasmal Fiend,Phantasmal Fiend,https://tcgplayer-cdn.tcgplayer.com/product/82398_200w.jpg,1,1348,https://cpt.tcgcsv.com/-ZG,2023-07-27T19:42:21.543,1,C,57a,Creature — Illusion,"B: +1/-1 until end of turn
+<br>
+1U: Switch Phantasmal Fiend's power and toughness until end of turn.",,0.05,0.25,5.0,0.06,,Normal,1,5
+82399,Soul Burn,Soul Burn,https://tcgplayer-cdn.tcgplayer.com/product/82399_200w.jpg,1,1348,https://cpt.tcgcsv.com/_ZG,2023-07-27T20:31:33.893,1,C,161,Sorcery,"Spend only black and/or red mana on X.
+<br>
+Soul Burn deals X damage to target creature or player. You gain life equal to the damage dealt, but not more than the amount of B spent on X, the player's life total before Soul Burn dealt damage, or the creature's toughness.",,0.12,0.35,7.29,0.3,,Normal,,
+82400,Death Spark,Death Spark,https://tcgplayer-cdn.tcgplayer.com/product/82400_200w.jpg,1,1348,https://cpt.tcgcsv.com/0-G,2025-01-19T09:09:41.69,1,U,70,Instant,"Death Spark deals 1 damage to target creature or player.
+<br>
+At the beginning of your upkeep, if Death Spark is in your graveyard with a creature card directly above it, you may pay 1. If you do, return Death Spark to your hand.",,0.15,0.31,6.99,0.17,,Normal,,
+82401,Gorilla Shaman,Gorilla Shaman,https://tcgplayer-cdn.tcgplayer.com/product/82401_200w.jpg,1,1348,https://cpt.tcgcsv.com/2-G,2023-07-27T13:55:27.247,1,C,72a,Creature — Ape Shaman,XX1: Destroy target non-creature artifact with converted mana cost X.,"<em>""Frankly, destruction is best left to professionals.""<br>—Jaya Ballard, task mage</em>",0.35,1.47,96.95,1.56,1.94,Normal,1,1
+82402,Incinerate,Incinerate,https://tcgplayer-cdn.tcgplayer.com/product/82402_200w.jpg,1,1348,https://cpt.tcgcsv.com/3-G,2024-10-16T05:26:03.223,1,C,194,Instant,Incinerate deals 3 damage to target creature or player. A creature dealt damage this way can't be regenerated this turn.,"<em>""Yes, I think 'toast' is an appropriate description.""<br>—Jaya Ballard, task mage</em>",0.15,0.35,17.99,0.35,0.35,Normal,,
+82403,Orcish Healer,Orcish Healer,https://tcgplayer-cdn.tcgplayer.com/product/82403_200w.jpg,1,1348,https://cpt.tcgcsv.com/5-G,2026-03-18T04:18:18.24,1,U,208,Creature — Orc Cleric,"RR, T: Target creature cannot regenerate this turn.
+<br>
+BBR, T: Regenerate target black or green creature.
+<br>
+RGG, T: Regenerate target black or green creature.",,0.07,0.39,7.17,0.4,0.15,Normal,1,1
+82404,Orcish Lumberjack,Orcish Lumberjack,https://tcgplayer-cdn.tcgplayer.com/product/82404_200w.jpg,1,1348,https://cpt.tcgcsv.com/6-G,2023-07-27T19:08:57.747,1,C,210,Creature — Orc,"T, Sacrifice a Forest: Add three mana of any combination of red and/or green to your mana pool.","<em>""How did I ever let myself get talked into this project?""<br>—Toothlicker Harj, orcish captain</em>",1.0,1.79,18.99,1.79,,Normal,1,1
+82405,Aurochs,Aurochs,https://tcgplayer-cdn.tcgplayer.com/product/82405_200w.jpg,1,1348,https://cpt.tcgcsv.com/7-G,2024-08-14T15:50:31.073,1,C,225,Creature — Aurochs,"Trample
+<br>
+Whenever Aurochs attacks, it gets +1/+0 until end of turn for each other attacking Aurochs.","<em>One aurochs may feed a village, but a herd will flatten it.</em>",0.05,0.25,1.74,0.1,,Normal,2,3
+82406,Bounty of the Hunt,Bounty of the Hunt,https://tcgplayer-cdn.tcgplayer.com/product/82406_200w.jpg,1,1348,https://cpt.tcgcsv.com/8-G,2023-07-26T20:44:38.837,1,U,85,Instant,"You may remove a green card in your hand from the game rather than pay Bounty of the Hunt's mana cost.
+<br>
+Until end of turn, target creature gets +1/+1, target creature gets +1/+1, and target creature gets +1/+1.",,0.25,0.66,5.0,0.67,0.77,Normal,,
+82407,Deadly Insect,Deadly Insect,https://tcgplayer-cdn.tcgplayer.com/product/82407_200w.jpg,1,1348,https://cpt.tcgcsv.com/9-G,2023-07-27T12:19:42.747,1,C,65,Creature — Insect,Deadly Insect can't be the target of spells or abilities.,"<em>""There is no time for pain when this beast leaves its terrible sting.""<br>—Jaeuhl Carthalion,<br>Juniper Order advocate</em>",0.13,0.5,7.17,1.42,0.2,Normal,6,1
+82408,Tinder Wall,Tinder Wall,https://tcgplayer-cdn.tcgplayer.com/product/82408_200w.jpg,1,1348,https://cpt.tcgcsv.com/b-G,2023-07-27T20:54:58.283,1,C,270,Creature — Plant Wall,"Defender
+<br>
+Sacrifice Tinder Wall: Add RR to your mana pool.
+<br>
+R, Sacrifice Tinder Wall: Tinder Wall deals 2 damage to target creature it's blocking.",,1.91,2.88,5.06,2.89,,Normal,0,3
+82409,Woolly Mammoths,Woolly Mammoths,https://tcgplayer-cdn.tcgplayer.com/product/82409_200w.jpg,1,1348,https://cpt.tcgcsv.com/c-G,2026-02-18T13:05:28.773,1,C,278,Creature — Elephant,Woolly Mammoths has trample as long as you control a snow land.,"<em>""Mammoths may be good to ride on, but they're certainly bad to fall off of!""<br>—Disa the Restless, journal entry</em>",0.13,0.38,9.99,0.38,0.13,Normal,3,2
+82410,Giant Trap Door Spider,Giant Trap Door Spider,https://tcgplayer-cdn.tcgplayer.com/product/82410_200w.jpg,1,1348,https://cpt.tcgcsv.com/d-G,2023-07-27T13:49:06.49,1,U,293,Creature — Spider,"1RG, T: Remove from the game Giant Trap Door Spider and target creature without flying that's attacking you.","<em>""So large and so quiet—a combination best avoided.""<br>—Disa the Restless, journal entry</em>",0.19,0.35,5.0,0.2,,Normal,2,3
+82411,Wings of Aesthir,Wings of Aesthir,https://tcgplayer-cdn.tcgplayer.com/product/82411_200w.jpg,1,1348,https://cpt.tcgcsv.com/f-G,2023-07-29T17:32:08.323,1,U,305,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets +1/+0 and has flying and first strike.","<em>""For those of courage, even the sky holds no limit.""<br>—Arnjlot Olasson, sky mage</em>",0.01,0.3,7.17,0.13,0.12,Normal,,
+82412,Arcum's Weathervane,Arcums Weathervane,https://tcgplayer-cdn.tcgplayer.com/product/82412_200w.jpg,1,1348,https://cpt.tcgcsv.com/g-G,2023-07-26T20:24:29.167,1,U,310,Artifact,"2, T: Target snow-covered land becomes a non-snow-covered land of the same type. Mark the changed land with a counter.
+<br>
+2, T: Target non-snow-covered basic land becomes a snow-covered land of the same type. Mark the changed land with a counter.",,0.09,0.3,5.0,0.2,,Normal,,
+82413,Barbed Sextant,Barbed Sextant,https://tcgplayer-cdn.tcgplayer.com/product/82413_200w.jpg,1,1348,https://cpt.tcgcsv.com/h-G,2023-07-26T20:33:48.33,1,C,312,Artifact,"1, T, Sacrifice Barbed Sextant: Add one mana of any color to your mana pool. Draw a card at the beginning of the next turn's upkeep.",,0.16,0.3,5.0,0.23,0.2,Normal,,
+82414,Skull Catapult,Skull Catapult,https://tcgplayer-cdn.tcgplayer.com/product/82414_200w.jpg,1,1348,https://cpt.tcgcsv.com/j-G,2023-07-27T20:26:37.01,1,U,311,Artifact,"1, T, Sacrifice a creature: Skull Catapult deals 2 damage to target creature or player.","<em>“Let any who doubt the evil of using the ancient devices look at this infernal machine. What manner of fiend would design such a sadistic device?”<br>—Sorine Relicbane, Soldevi Heretic",0.09,0.33,7.3,0.34,,Normal,,
+82415,Whalebone Glider,Whalebone Glider,https://tcgplayer-cdn.tcgplayer.com/product/82415_200w.jpg,1,1348,https://cpt.tcgcsv.com/k-G,2023-07-29T17:28:20.127,1,U,349,Artifact,"2, T: Target creature with power no greater than 3 gains flying until end of turn.","<em>“It’s no Ornithopter, but then I’m no Urza.”<br>—Arcum Dagsson, Soldevi Machinist</em>",0.13,0.38,7.3,0.4,,Normal,,
+82416,Plains (369),Plains 369,https://tcgplayer-cdn.tcgplayer.com/product/82416_200w.jpg,1,1348,https://cpt.tcgcsv.com/l-G,2024-07-26T16:52:06.463,1,L,369,Basic Land — Plains,,,0.15,0.3,7.17,0.25,0.19,Normal,,
+82417,Plains (370),Plains 370,https://tcgplayer-cdn.tcgplayer.com/product/82417_200w.jpg,1,1348,https://cpt.tcgcsv.com/m-G,2026-06-03T14:20:49.2,1,L,370,Basic Land — Plains,,,0.08,0.3,7.17,0.3,0.25,Normal,,
+82418,Plains (371),Plains 371,https://tcgplayer-cdn.tcgplayer.com/product/82418_200w.jpg,1,1348,https://cpt.tcgcsv.com/n-G,2023-07-27T19:53:11.207,1,L,371,Basic Land — Plains,,,0.2,0.41,7.17,0.37,0.3,Normal,,
+82419,Island (372),Island 372,https://tcgplayer-cdn.tcgplayer.com/product/82419_200w.jpg,1,1348,https://cpt.tcgcsv.com/p-G,2024-07-26T16:52:06.557,1,L,372,Basic Land — Island,,,0.15,0.34,7.17,0.23,0.18,Normal,,
+82420,Island (373),Island 373,https://tcgplayer-cdn.tcgplayer.com/product/82420_200w.jpg,1,1348,https://cpt.tcgcsv.com/q-G,2026-02-16T20:41:25.603,1,L,373,Basic Land — Island,,,0.15,0.39,7.17,0.24,0.18,Normal,,
+82421,Island (374),Island 374,https://tcgplayer-cdn.tcgplayer.com/product/82421_200w.jpg,1,1348,https://cpt.tcgcsv.com/r-G,2023-07-27T14:17:16.387,1,L,374,Basic Land — Island,,,0.48,1.61,7.33,1.61,1.59,Normal,,
+82422,Swamp (375),Swamp 375,https://tcgplayer-cdn.tcgplayer.com/product/82422_200w.jpg,1,1348,https://cpt.tcgcsv.com/s-G,2023-07-27T20:49:00.16,1,L,375,Basic Land — Swamp,,,0.24,0.45,1.73,0.29,,Normal,,
+82423,Swamp (376),Swamp 376,https://tcgplayer-cdn.tcgplayer.com/product/82423_200w.jpg,1,1348,https://cpt.tcgcsv.com/t-G,2024-02-15T15:00:05.847,1,L,376,Basic Land — Swamp,,,0.16,0.32,7.17,0.25,0.18,Normal,,
+82424,Swamp (377),Swamp 377,https://tcgplayer-cdn.tcgplayer.com/product/82424_200w.jpg,1,1348,https://cpt.tcgcsv.com/v-G,2023-07-27T20:49:35.747,1,L,377,Basic Land — Swamp,,,0.3,0.46,7.17,0.4,0.31,Normal,,
+82425,Mountain (378),Mountain 378,https://tcgplayer-cdn.tcgplayer.com/product/82425_200w.jpg,1,1348,https://cpt.tcgcsv.com/w-G,2023-07-27T18:56:34.683,1,L,378,Basic Land — Mountain,,,0.25,0.56,5.0,0.56,,Normal,,
+82426,Mountain (379),Mountain 379,https://tcgplayer-cdn.tcgplayer.com/product/82426_200w.jpg,1,1348,https://cpt.tcgcsv.com/x-G,2023-07-27T18:56:59.97,1,L,379,Basic Land — Mountain,,,0.18,0.44,5.0,0.29,,Normal,,
+82427,Mountain (380),Mountain 380,https://tcgplayer-cdn.tcgplayer.com/product/82427_200w.jpg,1,1348,https://cpt.tcgcsv.com/z-G,2023-07-27T18:57:17.127,1,L,380,Basic Land — Mountain,,,0.3,0.65,5.0,0.64,,Normal,,
+82428,Forest (381),Forest 381,https://tcgplayer-cdn.tcgplayer.com/product/82428_200w.jpg,1,1348,https://cpt.tcgcsv.com/B-G,2023-07-27T12:42:03.607,1,L,381,Basic Land — Forest,,,0.74,1.0,2.66,0.4,,Normal,,
+82429,Forest (382),Forest 382,https://tcgplayer-cdn.tcgplayer.com/product/82429_200w.jpg,1,1348,https://cpt.tcgcsv.com/C-G,2023-07-27T12:42:29.98,1,L,382,Basic Land — Forest,,,1.95,2.95,4.73,3.29,,Normal,,
+82430,Forest (383),Forest 383,https://tcgplayer-cdn.tcgplayer.com/product/82430_200w.jpg,1,1348,https://cpt.tcgcsv.com/D-G,2023-07-27T12:42:40.713,1,L,383,Basic Land — Forest,,,1.1,2.65,3.6,2.8,,Normal,,

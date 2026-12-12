@@ -1,0 +1,33 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extP,extT,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName
+38007,Serra Avenger,Serra Avenger,https://tcgplayer-cdn.tcgplayer.com/product/38007_200w.jpg,1,21,https://cpt.tcgcsv.com/9dk,2023-07-15T18:16:32.823,1,P,6,Creature — Angel,3,3,"You can't cast Serra Avenger during your first, second, or third turns of the game.
+<br>
+Flying, vigilance",65.79,89.98,195.98,72.77,,Foil
+38047,Blood Knight,Blood Knight,https://tcgplayer-cdn.tcgplayer.com/product/38047_200w.jpg,1,21,https://cpt.tcgcsv.com/Zdk,2023-07-15T18:06:27.413,1,P,7,Creature — Human Knight,2,2,"First strike, protection from white",3.0,9.25,19.99,5.11,,Normal
+38048,Bramblewood Paragon,Bramblewood Paragon,https://tcgplayer-cdn.tcgplayer.com/product/38048_200w.jpg,1,21,https://cpt.tcgcsv.com/-dk,2023-07-15T18:07:06.71,1,P,11,Creature — Elf Warrior,2,2,"Each other Warrior creature you control enters the battlefield with an additional +1/+1 counter on it.
+<br>
+Each creature you control with a +1/+1 counter on it has trample.",46.35,59.45,67.81,68.31,,Normal
+38049,"Doran, the Siege Tower",Doran the Siege Tower,https://tcgplayer-cdn.tcgplayer.com/product/38049_200w.jpg,1,21,https://cpt.tcgcsv.com/_dk,2023-07-15T18:08:04.64,1,P,10,Legendary Creature — Treefolk Shaman,0,5,Each creature assigns combat damage equal to its toughness rather than its power.,210.15,233.0,249.99,243.97,210.15,Foil
+38050,Electrolyze,Electrolyze,https://tcgplayer-cdn.tcgplayer.com/product/38050_200w.jpg,1,21,https://cpt.tcgcsv.com/0fk,2023-08-21T05:11:44.437,1,P,1,Instant,,,"Electrolyze deals 2 damage divided as you choose among any number of target creatures and/or players.
+<br>
+Draw a card.",2.62,4.5,25.75,4.32,,Normal
+38051,Groundbreaker,Groundbreaker,https://tcgplayer-cdn.tcgplayer.com/product/38051_200w.jpg,1,21,https://cpt.tcgcsv.com/2fk,2023-07-15T18:09:16.3,1,P,8,Creature — Elemental,6,1,"Trample, haste
+<br>
+At end of turn, sacrifice Groundbreaker.",44.99,69.99,425.68,44.57,69.99,Foil
+38052,Imperious Perfect,Imperious Perfect,https://tcgplayer-cdn.tcgplayer.com/product/38052_200w.jpg,1,21,https://cpt.tcgcsv.com/3fk,2023-07-15T18:10:37.653,1,P,9,Creature — Elf,2,2,"Other Elf creatures you control get +1/+1.
+<br>
+G, T: Put a 1/1 green Elf Warrior creature token into play.",35.99,39.99,186.99,41.18,,Normal
+38053,Mutavault,Mutavault,https://tcgplayer-cdn.tcgplayer.com/product/38053_200w.jpg,1,21,https://cpt.tcgcsv.com/5fk,2023-07-15T18:12:03.467,1,P,12,Land,,,"T: Add 1 to your mana pool.
+<br>
+1: Mutavault becomes a 2/2 creature with all creature types until end of turn. It's still a land.",799.99,924.99,949.99,,,Foil
+38054,"Niv-Mizzet, the Firemind",Niv Mizzet the Firemind,https://tcgplayer-cdn.tcgplayer.com/product/38054_200w.jpg,1,21,https://cpt.tcgcsv.com/6fk,2026-06-10T13:15:15.557,1,P,2,Legendary Creature — Dragon Wizard,4,4,"Flying
+<br>
+Whenever you draw a card, Niv-Mizzet, the Firemind deals 1 damage to target creature or player.
+<br>
+T: Draw a card.",105.0,282.37,499.99,129.73,,Foil
+38055,Rakdos Guildmage,Rakdos Guildmage,https://tcgplayer-cdn.tcgplayer.com/product/38055_200w.jpg,1,21,https://cpt.tcgcsv.com/7fk,2023-07-15T18:15:30.203,1,P,3,Creature — Zombie Shaman,2,2,"3B, Discard a card: Target creature gets -2/-2 until end of turn.
+<br>
+3R: Put a 2/1 red Goblin creature token with haste into play. Remove it from the game at end of turn.",0.64,1.23,3.19,1.26,,Normal
+38056,Urza's Factory,Urzas Factory,https://tcgplayer-cdn.tcgplayer.com/product/38056_200w.jpg,1,21,https://cpt.tcgcsv.com/8fk,2023-07-15T18:17:19.82,1,P,5,Land — Urza's,,,"T: Add 1 to your mana pool.
+<br>
+7, T: Put a 2/2 Assembly-Worker artifact creature token into play.",13.95,17.95,33.46,18.1,,Normal
+38057,Voidslime,Voidslime,https://tcgplayer-cdn.tcgplayer.com/product/38057_200w.jpg,1,21,https://cpt.tcgcsv.com/9fk,2023-07-15T18:25:24.413,1,P,4,Instant,,,"Counter target spell, activated ability, or triggered ability.",38.17,79.47,249.6,117.15,,Foil

@@ -1,0 +1,905 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extP,extT,extOracleText,extFlavorText
+71511,Commander 2013 - Eternal Bargain Deck,Commander 2013 Eternal Bargain Deck,https://tcgplayer-cdn.tcgplayer.com/product/71511_200w.jpg,1,1164,https://cpt.tcgcsv.com/fDB,2017-04-06T19:38:54.057,1,151.98,179.95,439.99,173.87,,Normal,,,,,,,
+71512,Commander 2013 - Power Hungry Deck,Commander 2013 Power Hungry Deck,https://tcgplayer-cdn.tcgplayer.com/product/71512_200w.jpg,1,1164,https://cpt.tcgcsv.com/gDB,2017-04-06T19:39:09.527,1,133.89,158.99,249.98,160.44,,Normal,,,,,,,
+71513,Commander 2013 - Evasive Maneuvers Deck,Commander 2013 Evasive Maneuvers Deck,https://tcgplayer-cdn.tcgplayer.com/product/71513_200w.jpg,1,1164,https://cpt.tcgcsv.com/hDB,2017-10-27T16:41:37.037,1,71.99,83.33,149.99,76.1,,Normal,,,,,,,
+71514,Commander 2013 - Nature of the Beast Deck,Commander 2013 Nature of the Beast Deck,https://tcgplayer-cdn.tcgplayer.com/product/71514_200w.jpg,1,1164,https://cpt.tcgcsv.com/jDB,2017-04-06T19:39:05.887,1,80.0,87.54,99.99,82.83,,Normal,,,,,,,
+71515,Commander 2013 - Mind Seize Deck,Commander 2013 Mind Seize Deck,https://tcgplayer-cdn.tcgplayer.com/product/71515_200w.jpg,1,1164,https://cpt.tcgcsv.com/kDB,2017-04-06T19:39:02.623,1,74.99,84.99,119.99,79.23,,Normal,,,,,,,
+71516,Commander 2013 - Set of 5,Commander 2013 Set of 5,https://tcgplayer-cdn.tcgplayer.com/product/71516_200w.jpg,1,1164,https://cpt.tcgcsv.com/lDB,2016-10-21T13:33:50.003,1,422.5,499.5,699.99,399.99,,Normal,,,,,,,
+71518,"Derevi, Empyrial Tactician",Derevi Empyrial Tactician,https://tcgplayer-cdn.tcgplayer.com/product/71518_200w.jpg,1,1164,https://cpt.tcgcsv.com/nDB,2026-02-09T21:19:28.003,1,3.99,6.51,32.19,7.38,6.29,Normal,M,186,Legendary Creature — Bird Wizard,2,3,"Flying<br>
+Whenever Derevi, Empyrial Tactician enters the battlefield or a creature you control deals combat damage to a player, you may tap or untap target permanent.<br>
+1GWU: Put Derevi onto the battlefield from the command zone.",
+71519,"Jeleva, Nephalia's Scourge",Jeleva Nephalias Scourge,https://tcgplayer-cdn.tcgplayer.com/product/71519_200w.jpg,1,1164,https://cpt.tcgcsv.com/pDB,2026-09-09T20:08:49.41,1,1.21,2.45,8.42,2.69,1.5,Normal,M,194,Legendary Creature — Vampire Wizard,1,3,"Flying<br>
+When Jeleva, Nephalia's Scourge enters the battlefield, each player exiles the top X cards of his or her library, where X is the amount of mana spent to cast Jeleva.
+<br>Whenever Jeleva attacks, you may cast an instant or sorcery card exiled with it without paying its mana cost.",
+71520,"Marath, Will of the Wild",Marath Will of the Wild,https://tcgplayer-cdn.tcgplayer.com/product/71520_200w.jpg,1,1164,https://cpt.tcgcsv.com/qDB,2026-02-09T21:32:35.88,1,0.4,0.78,20.0,0.74,,Normal,M,198,Legendary Creature — Elemental Beast,0,0,"Marath, Will of the Wild enters the battlefield with a number of +1/+1 counters on it equal to the amount of mana spent to cast it.
+<br>X, Remove X +1/+1 counters from Marath: Choose one - Put X +1/+1 counters on target creature; or Marath deals X damage to target creature or player; or put an X/X green Elemental creature token onto the battlefield. X can't be zero.",
+71521,"Oloro, Ageless Ascetic",Oloro Ageless Ascetic,https://tcgplayer-cdn.tcgplayer.com/product/71521_200w.jpg,1,1164,https://cpt.tcgcsv.com/rDB,2026-08-10T22:14:17.403,1,14.24,17.68,368.81,17.19,15.72,Normal,M,203,Legendary Creature — Giant Soldier,4,5,"At the beginning of your upkeep, you gain 2 life.
+<br>
+Whenever you gain life, you may pay 1. If you do, draw a card and each opponent loses 1 life.
+<br>
+At the beginning of your upkeep, if Oloro, Ageless Ascetic is in the command zone, you gain 2 life.",
+71522,"Prossh, Skyraider of Kher",Prossh Skyraider of Kher,https://tcgplayer-cdn.tcgplayer.com/product/71522_200w.jpg,1,1164,https://cpt.tcgcsv.com/sDB,2024-07-28T17:22:46.7,1,0.29,0.82,9.45,0.78,0.83,Normal,M,204,Legendary Creature — Dragon,5,5,"Flying
+<br>
+When you cast Prossh, Skyraider of Kher, put X 0/1 red Kobold creature tokens named Kobolds of Kher Keep onto the battlefield, where X is the amount of mana spent to cast Prossh.
+<br>
+Sacrifice another creature: Prossh gets +1/+0 until end of turn.",
+71703,"Nekusar, the Mindrazer",Nekusar the Mindrazer,https://tcgplayer-cdn.tcgplayer.com/product/71703_200w.jpg,1,1164,https://cpt.tcgcsv.com/5JB,2024-07-28T16:57:20.217,1,2.42,3.61,46.51,3.48,4.14,Normal,M,201,Legendary Creature — Zombie Wizard,2,4,"At the beginning of each player's draw step, that player draws an additional card.
+<br>
+Whenever an opponent draws a card, Nekusar, the Mindrazer deals 1 damage to that player.",<em>His enemies wondered if the lich king's brutal death and unnatural rebirth had been his plan all along.</em>
+71848,Curse of Inertia,Curse of Inertia,https://tcgplayer-cdn.tcgplayer.com/product/71848_200w.jpg,1,1164,https://cpt.tcgcsv.com/-LB,2023-09-19T15:10:05.89,1,0.15,0.33,50.0,0.3,,Normal,U,36,Enchantment — Aura Curse,,,"Enchant player<br>Whenever a player attacks enchanted player with one or more creatures, that attacking player may tap or untap target permanent of his or her choice.","<em>""As long as I pull the strings, you will dance."" <br>—Tezzeret</em>"
+71849,Diviner Spirit,Diviner Spirit,https://tcgplayer-cdn.tcgplayer.com/product/71849_200w.jpg,1,1164,https://cpt.tcgcsv.com/_LB,2024-07-26T16:53:27.143,1,0.01,0.29,20.0,0.29,0.03,Normal,U,40,Creature — Spirit,2,4,"Whenever Diviner Spirit deals combat damage to a player, you and that player each draw that many cards.",<em>Sentience is its natural habitat.</em>
+71850,Djinn of Infinite Deceits,Djinn of Infinite Deceits,https://tcgplayer-cdn.tcgplayer.com/product/71850_200w.jpg,1,1164,https://cpt.tcgcsv.com/0MB,2023-09-19T17:38:58.083,1,0.3,0.75,20.0,0.68,,Normal,R,41,Creature — Djinn,2,7,Flying<br>T: Exchange control of two target nonlegendary creatures. You can't activate this ability during combat.,<em>The winds of change have a mind of their own.</em>
+71851,Illusionist's Gambit,Illusionists Gambit,https://tcgplayer-cdn.tcgplayer.com/product/71851_200w.jpg,1,1164,https://cpt.tcgcsv.com/2MB,2025-11-14T20:53:46.513,1,0.25,0.5,39.99,0.32,,Normal,R,47,Instant,,,"Cast Illusionist's Gambit only on the declare blockers step on an opponent's turn.
+<br>
+Remove all attacking creatures from combat and untap them. After this phase, there is an additional combat phase. Each of those creatures attacks that combat if able. They can't attack you or a planeswalker you control that combat.",
+71852,Baleful Force,Baleful Force,https://tcgplayer-cdn.tcgplayer.com/product/71852_200w.jpg,1,1164,https://cpt.tcgcsv.com/3MB,2023-12-27T19:34:34.163,1,0.5,0.75,15.0,0.54,,Normal,R,70,Creature — Elemental,7,7,"At the beginning of each upkeep, you draw a card and you lose 1 life.","<em>""As with any malevolent being, the trick is knowing how long you can afford to keep it in your service."" <br>—Liliana Vess</em>"
+71853,Tempt with Immortality,Tempt with Immortality,https://tcgplayer-cdn.tcgplayer.com/product/71853_200w.jpg,1,1164,https://cpt.tcgcsv.com/5MB,2024-01-02T20:08:09.287,1,1.3,1.76,14.83,1.63,,Normal,R,95,Sorcery,,,"<em>Tempting offer</em> — Return a creature card from your graveyard to the battlefield. Each opponent may return a creature card from his or her graveyard to the battlefield. For each player who does, return a creature card from your graveyard to the battlefield.",
+71854,Curse of Chaos,Curse of Chaos,https://tcgplayer-cdn.tcgplayer.com/product/71854_200w.jpg,1,1164,https://cpt.tcgcsv.com/6MB,2024-07-26T19:11:24.183,1,0.14,0.35,50.0,0.33,0.14,Normal,U,105,Enchantment — Aura Curse,,,"Enchant player
+<br>
+Whenever a player attacks enchanted player with one or more creatures, that attacking player may discard a card. If the player does, he or she draws a card.","<em>""Let them cry for mercy. The only one who can hear them is me.""
+<br>
+—Siglind the Conqueror</em>"
+71855,Bane of Progress,Bane of Progress,https://tcgplayer-cdn.tcgplayer.com/product/71855_200w.jpg,1,1164,https://cpt.tcgcsv.com/7MB,2026-02-09T21:14:56.533,1,0.39,1.52,15.88,1.43,,Normal,R,137,Creature — Elemental,2,2,"When Bane of Progress enters the battlefield, destroy all artifacts and enchantments. Put a +1/+1 counter on Bane of Progress for each permanent destroyed this way.",<em>It sees shaped stone and carved wood as mutilations.</em>
+71856,Curse of Predation,Curse of Predation,https://tcgplayer-cdn.tcgplayer.com/product/71856_200w.jpg,1,1164,https://cpt.tcgcsv.com/8MB,2023-09-19T15:12:52.417,1,0.1,0.31,20.0,0.26,,Normal,U,140,Enchantment — Aura Curse,,,"Enchant player<br>Whenever a creature attacks enchanted player, put a +1/+1 counter on it.","<em>""Hunters feed on the fear of their prey"" <br>—Garruk Wildspeaker</em>"
+71857,Primal Vigor,Primal Vigor,https://tcgplayer-cdn.tcgplayer.com/product/71857_200w.jpg,1,1164,https://cpt.tcgcsv.com/9MB,2026-03-26T00:24:39.187,1,9.38,13.66,100.0,13.39,14.63,Normal,R,162,Enchantment,,,"If one or more tokens would be put onto the battlefield, twice that many of those tokens are put onto the battlefield instead
+<br>
+If one or more +1/+1 counters are placed on a creature, twice that many +1/+1 counters are placed on that creature instead.",
+71858,"Gahiji, Honored One",Gahiji Honored One,https://tcgplayer-cdn.tcgplayer.com/product/71858_200w.jpg,1,1164,https://cpt.tcgcsv.com/bMB,2024-07-28T15:53:23.343,1,0.2,0.5,20.0,0.49,,Normal,M,191,Legendary Creature — Beast,4,4,"Whenever a creature attacks one of your opponents or a planeswalker an opponent controls, that creature gets +2/+0 until end of turn.",<em>He can stir the gentlest spirit to wild ferocity.</em>
+71859,"Sydri, Galvanic Genius",Sydri Galvanic Genius,https://tcgplayer-cdn.tcgplayer.com/product/71859_200w.jpg,1,1164,https://cpt.tcgcsv.com/cMB,2024-07-28T18:17:04.12,1,0.64,0.99,15.0,0.98,0.98,Normal,M,220,Legendary Creature — Human Artificer,2,2,"U: Target noncreature artifact becomes an artifact creature with power and toughness each equal to its converted mana cost until end of turn.
+<br>
+WB: Target artifact creature gains deathtouch and lifelink until end of turn.",
+71863,Act of Authority,Act of Authority,https://tcgplayer-cdn.tcgplayer.com/product/71863_200w.jpg,1,1164,https://cpt.tcgcsv.com/hMB,2024-07-25T20:51:43.75,1,0.2,0.96,7.99,0.91,0.67,Normal,R,1,Enchantment,,,"When Act of Authority enters the battlefield, you may exile target artifact or enchantment.
+<br>
+At the beginning of your upkeep, you may exile target artifact or enchantment. If you do, its controller gains control of Act of Authority.",
+71864,Angel of Finality,Angel of Finality,https://tcgplayer-cdn.tcgplayer.com/product/71864_200w.jpg,1,1164,https://cpt.tcgcsv.com/jMB,2023-09-19T12:43:41.467,1,0.15,0.52,20.0,0.5,0.4,Normal,R,4,Creature — Angel,3,4,"Flying<br>When Angel of Finality enters the battlefield, exile all cards from target player's graveyard.","<em>""Better the dead depart utterly than be enslaved.""</em>"
+71865,Curse of the Forsaken,Curse of the Forsaken,https://tcgplayer-cdn.tcgplayer.com/product/71865_200w.jpg,1,1164,https://cpt.tcgcsv.com/kMB,2026-02-07T01:26:41.86,1,0.09,0.33,20.0,0.24,0.15,Normal,U,8,Enchantment — Aura Curse,,,"Enchant player <br>Whenever a creature attacks enchanted player, its controller gains 1 life.","<em>""Purge the damned, for they have no place among the righteous!""<br>—Seeta of Thraben</em>"
+71866,Darksteel Mutation,Darksteel Mutation,https://tcgplayer-cdn.tcgplayer.com/product/71866_200w.jpg,1,1164,https://cpt.tcgcsv.com/lMB,2026-04-27T22:37:00.673,1,0.99,1.73,20.0,1.72,,Normal,U,9,Enchantment — Aura,,,"Enchant creature
+<br>
+Enchanted creature is a 0/1 Insect artifact creature with indestructible and loses all other abilities.",<em>Infinitely powerless.</em>
+71867,Mystic Barrier,Mystic Barrier,https://tcgplayer-cdn.tcgplayer.com/product/71867_200w.jpg,1,1164,https://cpt.tcgcsv.com/mMB,2026-04-28T00:39:54.38,1,0.75,1.86,8.71,1.81,1.43,Normal,R,18,Enchantment,,,"When Mystic Barrier enters the battlefield or at the beginning of your upkeep, choose left or right.
+<br>
+Each player may attack only the opponent seated nearest him or her in the last chosen direction and planeswalkers controlled by that player.",
+71868,Serene Master,Serene Master,https://tcgplayer-cdn.tcgplayer.com/product/71868_200w.jpg,1,1164,https://cpt.tcgcsv.com/nMB,2024-07-28T17:46:25.77,1,0.44,0.7,9.1,0.67,,Normal,R,20,Creature — Human Monk,0,2,"Whenever Serene Master blocks, exchange its power and the power of target creature it's blocking until end of combat.","<em>""A great warrior studies many different disciplines and takes the best from each.""
+<br>
+—Gideon Jura</em>"
+71869,Tempt with Glory,Tempt with Glory,https://tcgplayer-cdn.tcgplayer.com/product/71869_200w.jpg,1,1164,https://cpt.tcgcsv.com/pMB,2024-01-02T20:07:47.653,1,0.15,0.47,20.0,0.38,,Normal,R,24,Sorcery,,,"<em>Tempting offer</em> — Put a +1/+1 counter on each creature you control. Each opponent may put a +1/+1 counter on each creature he or she controls. For each opponent who does, put a +1/+1 counter on each creature you control.",
+71870,Unexpectedly Absent,Unexpectedly Absent,https://tcgplayer-cdn.tcgplayer.com/product/71870_200w.jpg,1,1164,https://cpt.tcgcsv.com/qMB,2024-01-02T20:41:35.393,1,0.1,0.45,20.0,0.35,,Normal,R,25,Instant,,,Put target nonland permanent into its owner's library just beneath the top X cards of that library.,"<em>Once you've been dragged down the currents of time, you'll never quite trust your own permanence again.</em>"
+71871,Order of Succession,Order of Succession,https://tcgplayer-cdn.tcgplayer.com/product/71871_200w.jpg,1,1164,https://cpt.tcgcsv.com/rMB,2023-12-29T16:54:17.507,1,0.35,0.52,3.0,0.43,,Normal,R,52,Sorcery,,,"Choose left or right. Starting with you and proceeding in the chosen direction, each player chooses a creature controlled by the next player in that direction. Each player gains control of the creature he or she chose.","<em>""Long live . . . me.""</em>"
+71872,Tempt with Reflections,Tempt with Reflections,https://tcgplayer-cdn.tcgplayer.com/product/71872_200w.jpg,1,1164,https://cpt.tcgcsv.com/sMB,2024-01-02T20:08:37.487,1,1.55,2.18,14.99,1.98,,Normal,R,60,Sorcery,,,"<em>Tempting offer</em> — Choose target creature you control. Put a token onto the battlefield that's a copy of that creature. Each opponent may put a token onto the battlefield that's a copy of that creature. For each opponent who does, put a token onto the battlefield that's a copy of that creature.",
+71873,Tidal Force,Tidal Force,https://tcgplayer-cdn.tcgplayer.com/product/71873_200w.jpg,1,1164,https://cpt.tcgcsv.com/tMB,2024-07-28T18:25:24.69,1,0.35,0.54,50.0,0.49,,Normal,R,62,Creature — Elemental,7,7,"At the beginning of each upkeep, you may tap or untap target permanent.","<em>""Do not speak the name of the sea, for if it should hear you and rise up, no fortress in the world could hide you.""
+<br>
+—Gimara of Halimar</em>"
+71874,True-Name Nemesis,True Name Nemesis,https://tcgplayer-cdn.tcgplayer.com/product/71874_200w.jpg,1,1164,https://cpt.tcgcsv.com/vMB,2024-07-28T18:31:53.517,1,1.75,2.69,39.99,2.51,2.82,Normal,R,63,Creature — Merfolk Rogue,3,1,"As True-Name Nemesis enters the battlefield, choose a player.
+<br>
+True-Name Nemesis has protection from that player. <em>(This creature can't be blocked, targeted, dealt damage, or enchanted by anything controlled by that player.)</em>",
+71875,Curse of Shallow Graves,Curse of Shallow Graves,https://tcgplayer-cdn.tcgplayer.com/product/71875_200w.jpg,1,1164,https://cpt.tcgcsv.com/wMB,2023-09-19T15:16:28.523,1,0.14,0.59,25.0,0.56,0.54,Normal,U,71,Enchantment —  Aura Curse,,,"Enchant player<br>Whenever a player attacks enchanted player with one or more creatures, that attacking player may put a 2/2 black Zombie creature token onto the battlefield tapped.",
+71876,Fell Shepherd,Fell Shepherd,https://tcgplayer-cdn.tcgplayer.com/product/71876_200w.jpg,1,1164,https://cpt.tcgcsv.com/xMB,2023-09-20T11:37:25.633,1,0.13,0.38,25.0,0.2,,Normal,R,78,Creature — Avatar,8,6,"Whenever Fell Shepherd deals combat damage to a player, you may return to your hand all creature cards that were put into your graveyard from the battlefield this turn.<br>B, Sacrifice another creature: Target creature gets -2/-2 until end of turn.",
+71877,Hooded Horror,Hooded Horror,https://tcgplayer-cdn.tcgplayer.com/product/71877_200w.jpg,1,1164,https://cpt.tcgcsv.com/zMB,2023-09-20T13:34:12.337,1,0.01,0.28,10.0,0.28,0.03,Normal,U,80,Creature — Horror,4,4,Hooded Horror can't be blocked if defending player controls the most creatures or is tied for the most.,<em>Insidious fear can be the undoing of the greatest of armies.</em>
+71878,Ophiomancer,Ophiomancer,https://tcgplayer-cdn.tcgplayer.com/product/71878_200w.jpg,1,1164,https://cpt.tcgcsv.com/BMB,2026-02-09T21:35:40.003,1,1.0,2.09,19.99,2.0,3.99,Normal,R,84,Creature — Human Shaman,2,2,"At the beginning of each upkeep, if you control no Snakes, put a 1/1 black Snake creature token with deathtouch onto the battlefield.","<em>""There are dark, ancient arts that fascinate even me.""
+<br>
+—Sorin Markov</em>"
+71879,Price of Knowledge,Price of Knowledge,https://tcgplayer-cdn.tcgplayer.com/product/71879_200w.jpg,1,1164,https://cpt.tcgcsv.com/CMB,2023-12-29T21:07:26.907,1,1.38,2.35,6.97,2.3,,Normal,R,89,Enchantment,,,"Players have no maximum hand size.
+<br>
+At the beginning of each opponent's upkeep, Price of Knowledge deals damage to that player equal to the number of cards in that player's hand.",
+71880,Toxic Deluge,Toxic Deluge,https://tcgplayer-cdn.tcgplayer.com/product/71880_200w.jpg,1,1164,https://cpt.tcgcsv.com/DMB,2024-07-28T18:29:02.21,1,4.75,7.49,96.95,6.31,7.98,Normal,R,96,Sorcery,,,"As an additional cost to cast Toxic Deluge, pay X life.
+<br>
+All creatures get -X/-X until end of turn.","<em>""It's a difficult task to quarantine a plague that moves with the clouds.""
+<br>
+—Esara, healer adept</em>"
+71881,From the Ashes,From the Ashes,https://tcgplayer-cdn.tcgplayer.com/product/71881_200w.jpg,1,1164,https://cpt.tcgcsv.com/FMB,2026-02-09T21:22:00.963,1,1.33,2.94,96.95,2.94,,Normal,R,108,Sorcery,,,"Destroy all nonbasic lands. For each land destroyed this way, its controller may search his or her library for a basic land card and put it onto the battlefield. Then each player who searched his or her library this way shuffles it.",
+71882,Sudden Demise,Sudden Demise,https://tcgplayer-cdn.tcgplayer.com/product/71882_200w.jpg,1,1164,https://cpt.tcgcsv.com/GMB,2024-01-02T19:18:34.677,1,0.18,0.43,50.0,0.32,,Normal,R,124,Sorcery,,,Choose a color. Sudden Demise deals X damage to each creature of the chosen color.,"<em>In the Skyfang Mountains, one misstep can mean the end of an entire clan.</em>"
+71883,Tempt with Vengeance,Tempt with Vengeance,https://tcgplayer-cdn.tcgplayer.com/product/71883_200w.jpg,1,1164,https://cpt.tcgcsv.com/HMB,2026-01-16T00:26:17.747,1,0.5,1.73,19.83,1.77,2.99,Normal,R,125,Sorcery,,,"<em>Tempting offer</em> — Put X 1/1 red Elemental creature tokens with haste onto the battlefield. Each opponent may put X 1/1 red Elemental creature tokens with haste onto the battlefield. For each player who does, put X 1/1 red Elemental creature tokens with haste onto the battlefield.",
+71884,Terra Ravager,Terra Ravager,https://tcgplayer-cdn.tcgplayer.com/product/71884_200w.jpg,1,1164,https://cpt.tcgcsv.com/JMB,2026-02-03T18:20:32.073,1,0.01,0.25,20.0,0.21,0.03,Normal,U,126,Creature — Elemental Beast,0,4,"Whenever Terra Ravager attacks, it gets +X/+0 until end of turn, where X is the number of lands defending player controls.","<em>It lives in the mountaintops, feeds at the mountains' feet, and kills anything it finds on the path between.</em>"
+71885,Widespread Panic,Widespread Panic,https://tcgplayer-cdn.tcgplayer.com/product/71885_200w.jpg,1,1164,https://cpt.tcgcsv.com/KMB,2024-07-28T18:47:17.17,1,0.13,0.4,50.0,0.32,,Normal,R,131,Enchantment,,,"Whenever a spell or ability causes its controller to shuffle his or her library, that player puts a card from his or her hand on top of his or her library.","<em>""How thin is the veneer of civilization! A modest measure of panic will wash it off completely.""
+<br>
+—Guard Erdrud of An Karras</em>"
+71886,Witch Hunt,Witch Hunt,https://tcgplayer-cdn.tcgplayer.com/product/71886_200w.jpg,1,1164,https://cpt.tcgcsv.com/LMB,2024-01-02T21:35:01.743,1,0.24,0.48,50.0,0.36,,Normal,R,133,Enchantment,,,"Players can't gain life.
+<br>
+At the beginning of your upkeep, Witch Hunt deals 4 damage to you.
+<br>
+At the beginning of your end step, target opponent chosen at random gains control of Witch Hunt.",<em>The accusations spread like hungry flames.</em>
+71887,Naya Soulbeast,Naya Soulbeast,https://tcgplayer-cdn.tcgplayer.com/product/71887_200w.jpg,1,1164,https://cpt.tcgcsv.com/MMB,2024-07-28T16:56:51.107,1,0.1,0.4,50.0,0.31,,Normal,R,157,Creature — Beast,0,0,"Trample
+<br>
+When you cast Naya Soulbeast, each player reveals the top card of his or her library. Naya Soulbeast enters the battlefield with X +1/+1 counters on it, where X is the total converted mana cost of all cards revealed this way.",
+71888,Restore,Restore,https://tcgplayer-cdn.tcgplayer.com/product/71888_200w.jpg,1,1164,https://cpt.tcgcsv.com/NMB,2024-07-28T17:31:45.697,1,0.1,0.26,90.0,0.16,,Normal,U,167,Sorcery,,,Put target land card from a graveyard onto the battlefield under your control.,"<em>""See, the land itself raises an altar to the ascendancy of nature.""
+<br>
+— Mayael the Anima</em>"
+71889,Spawning Grounds,Spawning Grounds,https://tcgplayer-cdn.tcgplayer.com/product/71889_200w.jpg,1,1164,https://cpt.tcgcsv.com/PMB,2024-07-28T17:57:47.023,1,0.11,0.4,20.0,0.19,,Normal,R,171,Enchantment — Aura,,,"Enchant land
+<br>
+Enchanted land has ""T: Put a 5/5 green Beast creature token with trample onto the battlefield.""","<em>It's the only water source in miles of desert, but the local tribes avoid it at all costs.</em>"
+71890,Roon of the Hidden Realm,Roon of the Hidden Realm,https://tcgplayer-cdn.tcgplayer.com/product/71890_200w.jpg,1,1164,https://cpt.tcgcsv.com/QMB,2024-07-28T17:32:13.22,1,0.1,0.5,20.0,0.32,,Normal,M,206,Legendary Creature — Rhino Soldier,4,4,"Vigilance, trample
+<br>
+2, T: Exile another target creature. Return that card to the battlefield under its owner's control at the beginning of the next end step.","<em>""Time and space are just new battlefields to be mastered.""</em>"
+71891,Shattergang Brothers,Shattergang Brothers,https://tcgplayer-cdn.tcgplayer.com/product/71891_200w.jpg,1,1164,https://cpt.tcgcsv.com/RMB,2024-07-28T17:50:19.703,1,0.15,0.5,8.11,0.4,,Normal,M,213,Legendary Creature — Goblin Artificer,3,3,"2B, Sacrifice a creature: Each other player sacrifices a creature.
+<br>
+2R, Sacrifice an artifact: Each other player sacrifices an artifact.
+<br>
+2G, Sacrifice an enchantment: Each other player sacrifices an enchantment.",
+71892,Eye of Doom,Eye of Doom,https://tcgplayer-cdn.tcgplayer.com/product/71892_200w.jpg,1,1164,https://cpt.tcgcsv.com/SMB,2023-12-27T21:08:46.123,1,0.1,0.4,18.99,0.38,0.12,Normal,R,243,Artifact,,,"When Eye of Doom enters the battlefield, each player chooses a nonland permanent and puts a doom counter on it.<br>
+2, T, Sacrifice Eye of Doom: Destroy each permanent with a doom counter.",
+71893,Surveyor's Scope,Surveyors Scope,https://tcgplayer-cdn.tcgplayer.com/product/71893_200w.jpg,1,1164,https://cpt.tcgcsv.com/TMB,2024-01-02T19:21:48.76,1,0.78,2.83,23.01,2.8,,Normal,R,262,Artifact,,,"T, Exile Surveyor's Scope: Search your library for up to X basic land cards, where X is the number of players who control at least two more lands than you. Put those lands onto the battlefield, then shuffle your library.",
+71894,Opal Palace,Opal Palace,https://tcgplayer-cdn.tcgplayer.com/product/71894_200w.jpg,1,1164,https://cpt.tcgcsv.com/VMB,2026-07-15T17:30:01.3,1,0.05,0.3,20.0,0.29,0.12,Normal,C,310,Land,,,"T: Add 1 to your mana pool.
+<br>
+1, T: Add to your mana pool one mana of any color in your commander's color identity. If you spend this mana to cast your commander, it enters the battlefield with a number of +1/+1 counters on it equal to the number of times it's been cast from the command zone this game.",
+72015,Acidic Slime,Acidic Slime,https://tcgplayer-cdn.tcgplayer.com/product/72015_200w.jpg,1,1164,https://cpt.tcgcsv.com/kQB,2026-04-06T15:05:51.397,1,0.09,0.25,20.0,0.22,,Normal,U,134,Creature — Ooze,2,2,"Deathtouch <em>(Any amount of damage this deals to a creature is enough to destroy it.)</em><br>When Acidic Slime enters the battlefield, destroy target artifact, enchantment, or land.",
+72016,Aerie Mystics,Aerie Mystics,https://tcgplayer-cdn.tcgplayer.com/product/72016_200w.jpg,1,1164,https://cpt.tcgcsv.com/lQB,2026-01-28T15:28:46.9,1,0.07,0.32,20.0,0.26,0.07,Normal,U,2,Creature — Bird Wizard,3,3,Flying<br>1GB: Creatures you control gain shroud until end of turn.<em>(They can't be the targets of spells or abilities.)</em>,<em>They are cautious with their body language and facial expressions. Any stray movement could betray the positions of the troops they protect and cost many lives.</em>
+72017,Aethermage's Touch,Aethermages Touch,https://tcgplayer-cdn.tcgplayer.com/product/72017_200w.jpg,1,1164,https://cpt.tcgcsv.com/mQB,2023-09-19T12:34:02.283,1,0.03,0.4,20.0,0.16,,Normal,R,176,Instant,,,"Reveal the top four cards of your library. You may put a creature card from among them onto the battlefield. It gains ""At the beginning of your end step, return this creature to its owner's hand."" Then put the rest of the cards revealed this way on the bottom of your library in any order.",
+72018,Ajani's Pridemate,Ajanis Pridemate,https://tcgplayer-cdn.tcgplayer.com/product/72018_200w.jpg,1,1164,https://cpt.tcgcsv.com/nQB,2024-07-26T16:53:20.17,1,0.11,0.29,7.17,0.24,0.13,Normal,U,3,Creature — Cat Soldier,2,2,"Whenever you gain life, you may put a +1/+1 counter on Ajani's Pridemate. <em>(For example, if an effect causes you to gain 3 life, you may put one +1/+1 counter on this creature.)</em>","<em>""When one of us prospers, the pride prospers.""
+<br>
+—Jazal Goldmane</em>"
+72019,Akoum Refuge,Akoum Refuge,https://tcgplayer-cdn.tcgplayer.com/product/72019_200w.jpg,1,1164,https://cpt.tcgcsv.com/pQB,2024-07-26T16:54:18.057,1,0.05,0.29,9.99,0.17,,Normal,U,272,Land,,,"Akoum Refuge enters the battlefield tapped.
+<br>
+When Akoum Refuge enters the battlefield, you gain 1 life.
+<br>
+T: add B or R to your mana pool.",
+72021,Annihilate,Annihilate,https://tcgplayer-cdn.tcgplayer.com/product/72021_200w.jpg,1,1164,https://cpt.tcgcsv.com/rQB,2024-07-26T17:03:55.223,1,0.01,0.3,9.99,0.11,0.08,Normal,U,68,Instant,,,"Destroy target nonblack creature. It can't be regenerated.
+<br>
+Draw a card.","<em>""Whatever Yawgmoth marks, dies. There is no escape.""
+<br>
+—Tsabo Tavoc, Phyrexian general</em>"
+72024,Tempt with Discovery,Tempt with Discovery,https://tcgplayer-cdn.tcgplayer.com/product/72024_200w.jpg,1,1164,https://cpt.tcgcsv.com/vQB,2025-11-13T21:48:42.2,1,2.1,3.6,20.44,3.37,,Normal,R,174,Sorcery,,,"<em>Tempting offer</em> — Search your library for a land card and put it onto the battlefield. Each opponent may search his or her library for a land card and put it onto the battlefield. For each opponent who searches a library this way, search your library for a land card and put it onto the battlefield. Then each player who searched a library this way shuffles it.",
+72033,Arcane Denial,Arcane Denial,https://tcgplayer-cdn.tcgplayer.com/product/72033_200w.jpg,1,1164,https://cpt.tcgcsv.com/HQB,2024-07-26T17:04:17.03,1,1.72,2.26,27.17,2.15,,Normal,C,28,Instant,,,"Counter target spell. Its controller may draw up to two cards at the beginning of the next turn's upkeep.
+<br>
+You draw a card at the beginning of the next turn's upkeep.",
+72034,Arcane Melee,Arcane Melee,https://tcgplayer-cdn.tcgplayer.com/product/72034_200w.jpg,1,1164,https://cpt.tcgcsv.com/JQB,2026-02-09T21:11:36.243,1,0.2,0.47,50.0,0.37,0.35,Normal,R,29,Enchantment,,,Instant and sorcery spells cost 2 less to cast.,<em>Debates between wizards are never purely academic</em>
+72036,Arcane Sanctum,Arcane Sanctum,https://tcgplayer-cdn.tcgplayer.com/product/72036_200w.jpg,1,1164,https://cpt.tcgcsv.com/LQB,2024-07-26T17:06:41.547,1,0.29,0.57,18.99,0.57,,Normal,U,273,Land,,,"Arcane Sanctum enters the battlefield tapped.
+<br>
+T: Add W, U, or B to your mana pool.","<em>""We must rely on out own knowledge, not on the dogma of the seekers or the mutterings of the sphinxes.""
+<br>
+—Tullus of Palandius</em>"
+72037,Archangel,Archangel,https://tcgplayer-cdn.tcgplayer.com/product/72037_200w.jpg,1,1164,https://cpt.tcgcsv.com/MQB,2023-09-19T12:05:08.74,1,0.01,0.27,1.72,0.2,,Normal,U,5,Creature — Angel,5,5,"Flying, vigilance","<em>The sky rang with the cries of armored seraphs, and the darkness made a tactical retreat.</em>"
+72038,Armillary Sphere,Armillary Sphere,https://tcgplayer-cdn.tcgplayer.com/product/72038_200w.jpg,1,1164,https://cpt.tcgcsv.com/NQB,2023-12-27T18:30:04.463,1,0.07,0.25,90.0,0.25,,Normal,C,235,Artifact,,,"2, T, Sacrifice Armillary Sphere: Search your library for up to two basic land cards, reveal them, and put them into your hand. Then shuffle your library.",<em>The mysterious purpose of two of the rings had eluded Esper mages—until now.</em>
+72039,Army of the Damned,Army of the Damned,https://tcgplayer-cdn.tcgplayer.com/product/72039_200w.jpg,1,1164,https://cpt.tcgcsv.com/PQB,2026-04-29T22:28:31.793,1,0.88,1.67,20.0,1.64,,Normal,M,69,Sorcery,,,"Put thirteen 2/2 black Zombie creature tokens onto the battlefield tapped.
+<br>
+Flashback 7BBB<em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>",<em>Sometimes death comes knocking. Sometimes it tears down the walls.</em>
+72040,Augur of Bolas,Augur of Bolas,https://tcgplayer-cdn.tcgplayer.com/product/72040_200w.jpg,1,1164,https://cpt.tcgcsv.com/QQB,2023-12-27T19:12:34.89,1,0.05,0.29,9.99,0.16,,Normal,U,30,Creature — Merfolk Wizard,1,3,"When Augur of Bolas enters the battlefield, look at the top three cards of your library. You may reveal an instant or sorcery card from among them and put it into your hand. Put the rest on the bottom of your library in any order.",
+72041,Augury Adept,Augury Adept,https://tcgplayer-cdn.tcgplayer.com/product/72041_200w.jpg,1,1164,https://cpt.tcgcsv.com/RQB,2024-07-26T17:13:47.393,1,0.23,0.49,25.35,0.35,,Normal,R,227,Creature — Kithkin Wizard,2,2,"Whenever Augury Adept deals combat damage to a player, reveal the top card of your library and put that card into your hand. You gain life equal to its converted mana cost.",<em>Moonstones grant limited foresight but unlimited advantages.</em>
+72042,Avenger of Zendikar,Avenger of Zendikar,https://tcgplayer-cdn.tcgplayer.com/product/72042_200w.jpg,1,1164,https://cpt.tcgcsv.com/SQB,2024-07-26T17:15:01.097,1,0.5,1.2,20.0,1.12,1.3,Normal,M,135,Creature — Elemental,5,5,"When Avenger of Zendikar enters the battlefield, put a 0/1 green Plant creature token onto the battlefield for each land you control.
+<br>
+<em>Landfall</em> — Whenever a land enters the battlefield under your control, you may put a +1/+1 counter on each Plant creature you control.",
+72043,"Azami, Lady of Scrolls",Azami Lady of Scrolls,https://tcgplayer-cdn.tcgplayer.com/product/72043_200w.jpg,1,1164,https://cpt.tcgcsv.com/TQB,2023-12-27T19:18:03.353,1,0.15,0.5,20.0,0.34,,Normal,R,31,Legendary Creature — Human Wizard,0,2,Tap an untapped Wizard you control: Draw a card.,"<em>""Choices belong to those with the luxuries of time and distance. We have neither. I recommend we proceed with the plan to destroy all shrines of the kami.""<br> —Lady Azami, letter to Sensei Hisoka</em>"
+72044,Azorius Chancery,Azorius Chancery,https://tcgplayer-cdn.tcgplayer.com/product/72044_200w.jpg,1,1164,https://cpt.tcgcsv.com/VQB,2026-02-09T21:12:32.163,1,0.13,0.32,20.0,0.3,,Normal,C,274,Land,,,"Azorius Chancery enters the battlefield tapped.
+<br>
+When Azorius Chancery enters the battlefield, return a land you control to its owner's hand.
+<br>
+T: Add WU to your mana pool.",
+72045,Azorius Guildgate,Azorius Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/72045_200w.jpg,1,1164,https://cpt.tcgcsv.com/WQB,2026-02-09T21:13:28.657,1,0.09,0.3,20.0,0.15,,Normal,C,275,Land — Gate,,,"Azorius Guildgate enters the battlefield tapped.
+<br>
+T: Add W or U to your mana pool.","<em>Enter the Senate, the seat of justice and the foundation of Ravnican society.</em>"
+72046,Azorius Herald,Azorius Herald,https://tcgplayer-cdn.tcgplayer.com/product/72046_200w.jpg,1,1164,https://cpt.tcgcsv.com/XQB,2026-02-09T21:14:12.077,1,0.07,0.3,90.0,0.29,,Normal,U,6,Creature — Spirit,2,1,"Azorius Herald is unblockable.<br>When Azorius Herald comes into play, you gain 4 life. <br>When Azorius Herald comes into play, sacrifice it unless U was spent to play it.","<em>""As peace should be—gentle yet unstoppable."" —Augustin IV</em>"
+72047,Azorius Keyrune,Azorius Keyrune,https://tcgplayer-cdn.tcgplayer.com/product/72047_200w.jpg,1,1164,https://cpt.tcgcsv.com/ZQB,2023-09-19T12:20:42.663,1,0.06,0.34,90.0,0.34,,Normal,U,236,Artifact,,,T: Add W or U to your mana pool.<br>WU: Azorius Keyrune becomes a 2/2 blue and white Bird artifact creature with flying until end of turn.,"<em>""The higher the mind soars, the greater its understanding of the law."" <br>—Isperia</em>"
+72048,Baleful Strix,Baleful Strix,https://tcgplayer-cdn.tcgplayer.com/product/72048_200w.jpg,1,1164,https://cpt.tcgcsv.com/-QB,2023-09-20T18:24:22.637,1,4.89,7.17,21.86,5.86,,Normal,U,177,Artifact Creature — Bird,1,1,"Flying, deathtouch<br>When Baleful Strix enters the battlefield, draw a card.","<em>Its beak rends flesh and bone, exposing the tender marrow of dream.</em>"
+72049,Baloth Woodcrasher,Baloth Woodcrasher,https://tcgplayer-cdn.tcgplayer.com/product/72049_200w.jpg,1,1164,https://cpt.tcgcsv.com/_QB,2023-09-19T13:17:58.27,1,0.01,0.25,6.99,0.18,,Normal,U,136,Creature — Beast,4,4,"<em>Landfall</em> — Whenever a land enters the battlefield under your control, Baloth Woodcrasher gets +4/+4 and gains trample until end of turn.",<em>Its insatiable hunger quickly depletes a region of prey. It must migrate from place to place to feed its massive bulk.</em>
+72050,Bant Panorama,Bant Panorama,https://tcgplayer-cdn.tcgplayer.com/product/72050_200w.jpg,1,1164,https://cpt.tcgcsv.com/0RB,2024-07-26T17:18:51.39,1,0.15,0.4,20.0,0.32,,Normal,C,276,Land,,,"T: Add 1 to your mana pool.
+<br>
+1, T, Sacrifice Bant Panorama: Search your library for a basic Forest, Plains, or Island card and put it onto the battlefield tapped. Then shuffle your library.",<em>Bant's hearts are as pure as its air and as bright as its skies.</em>
+72051,Barren Moor,Barren Moor,https://tcgplayer-cdn.tcgplayer.com/product/72051_200w.jpg,1,1164,https://cpt.tcgcsv.com/2RB,2026-02-09T21:15:40.053,1,0.1,0.37,9.99,0.37,0.2,Normal,C,277,Land,,,"Barren Moor enters the battlefield tapped.
+<br>
+T: Add B to your mana pool.
+<br>
+Cycling B <em>(B, Discard this card: Draw a card.)</em>",
+72052,Basalt Monolith,Basalt Monolith,https://tcgplayer-cdn.tcgplayer.com/product/72052_200w.jpg,1,1164,https://cpt.tcgcsv.com/3RB,2024-07-26T17:19:58.033,1,3.97,5.0,16.69,4.21,,Normal,U,237,Artifact,,,"Basalt Monolith doesn't untap during your untap step.
+<br>
+T: Add 3 to your mana pool.
+<br>
+3: Untap Basalt Monolith.",
+72054,Behemoth Sledge,Behemoth Sledge,https://tcgplayer-cdn.tcgplayer.com/product/72054_200w.jpg,1,1164,https://cpt.tcgcsv.com/6RB,2023-09-19T13:28:00.693,1,0.12,0.33,20.0,0.31,0.15,Normal,U,178,Artifact — Equipment,,,Equipped creature gets +2/+2 and has lifelink and trample.<br>Equip 3,<em>Those who worship the great gargantuans could hardly be expected to fight with a subtle weapon.</em>
+72055,Blood Rites,Blood Rites,https://tcgplayer-cdn.tcgplayer.com/product/72055_200w.jpg,1,1164,https://cpt.tcgcsv.com/7RB,2023-09-19T13:30:23.947,1,0.03,0.25,9.99,0.11,,Normal,U,101,Enchantment,,,"1R, Sacrifice a creature: Blood Rites deals 2 damage to target creature or player.","<em>In war, the best leaders are open to all tactics.</em>"
+72056,Blue Sun's Zenith,Blue Suns Zenith,https://tcgplayer-cdn.tcgplayer.com/product/72056_200w.jpg,1,1164,https://cpt.tcgcsv.com/8RB,2024-07-26T17:21:32.08,1,0.9,2.56,7.5,2.56,,Normal,R,32,Instant,,,Target player draws X cards. Shuffle Blue Sun's Zenith into its owner's library.,"<em>""The Origin Query will wait. We must ensure we survive to return to it.""
+<br>
+—Pelyus, vedalken ordinar</em>"
+72057,Bojuka Bog,Bojuka Bog,https://tcgplayer-cdn.tcgplayer.com/product/72057_200w.jpg,1,1164,https://cpt.tcgcsv.com/9RB,2024-07-26T17:21:55.003,1,1.0,2.02,5.12,1.69,,Normal,C,278,Land,,,"Bojuka Bog enters the battlefield tapped.
+<br>
+When Bojuka Bog enters the battlefield, exile all cards from target player's graveyard.
+<br>
+T: Add B to your mana pool.",
+72058,Boros Garrison,Boros Garrison,https://tcgplayer-cdn.tcgplayer.com/product/72058_200w.jpg,1,1164,https://cpt.tcgcsv.com/bRB,2026-02-09T21:16:44.643,1,0.14,0.37,20.0,0.34,,Normal,C,279,Land,,,"Boros Garrison enters the battlefield tapped.
+<br>
+When Boros Garrison enters the battlefield, return a land you control to its owner's hand.
+<br>T: Add RW to your mana pool.",
+72059,Boros Guildgate,Boros Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/72059_200w.jpg,1,1164,https://cpt.tcgcsv.com/cRB,2024-07-26T17:28:12.74,1,0.05,0.25,90.0,0.12,,Normal,C,280,Land — Gate,,,"Boros Guildgate enters the battlefield tapped.
+<br>
+T: Add R or W to your mana pool.",<em>Enter with merciful hearts. Exit with battle cries.</em>
+72060,Boros Charm,Boros Charm,https://tcgplayer-cdn.tcgplayer.com/product/72060_200w.jpg,1,1164,https://cpt.tcgcsv.com/dRB,2026-02-19T12:40:49.327,1,3.49,5.0,96.95,4.78,5.84,Normal,U,179,Instant,,,Choose one — Boros Charm deals 4 damage to target player; or permanents you control gain indestructible until end of turn; or target creature gains double strike until end of turn.,"<em>""Practice compassion and mercy. But know when they must end.""
+<br>
+—Aurelia</em>"
+72061,"Borrowing 100,000 Arrows",Borrowing 100000 Arrows,https://tcgplayer-cdn.tcgplayer.com/product/72061_200w.jpg,1,1164,https://cpt.tcgcsv.com/fRB,2023-09-19T13:40:38.48,1,0.15,0.46,20.0,0.39,,Normal,U,33,Sorcery,,,Draw a card for each tapped creature target opponent controls.,"<em>Kongmin and Lu Su tricked Wei troops into shooting over 100,000 arrows at them to later use against the Wei at Red Cliffs.</em>"
+72062,Brilliant Plan,Brilliant Plan,https://tcgplayer-cdn.tcgplayer.com/product/72062_200w.jpg,1,1164,https://cpt.tcgcsv.com/gRB,2024-07-26T16:53:27.323,1,0.05,0.3,7.3,0.19,0.05,Normal,U,34,Sorcery,,,Draw three cards.,"<em>At Red Cliffs, Kongming and Zhou Yu each wrote his plan for defeating Wei on the palm of his hand. They laughed as they both revealed the same word, ""Fire.""</em>"
+72063,Brooding Saurian,Brooding Saurian,https://tcgplayer-cdn.tcgplayer.com/product/72063_200w.jpg,1,1164,https://cpt.tcgcsv.com/hRB,2023-09-19T13:34:14.95,1,0.1,0.4,50.0,0.19,,Normal,R,138,Creature — Lizard,4,4,"At the beginning of each end step, each player gains control of all nontoken permanents he or she owns.","<em>""I have been trapped in the lizard's lair for days. It seems to regard me as its child and will not let me leave."" <br>—Aevar Borg, northern guide, journal entry</em>"
+72064,Capricious Efreet,Capricious Efreet,https://tcgplayer-cdn.tcgplayer.com/product/72064_200w.jpg,1,1164,https://cpt.tcgcsv.com/jRB,2023-12-27T19:49:38.173,1,0.1,0.38,50.0,0.15,,Normal,R,102,Creature — Efreet,6,4,"At the beginning of your upkeep, choose target nonland permanent you control and up to two target nonland permanents you don't control. Destroy one of them at random.","<em""You wish for great destruction? It is done, my master.""</em>"
+72065,Carnage Altar,Carnage Altar,https://tcgplayer-cdn.tcgplayer.com/product/72065_200w.jpg,1,1164,https://cpt.tcgcsv.com/kRB,2024-07-26T17:30:17.673,1,0.12,0.3,20.0,0.21,,Normal,U,238,Artifact,,,"3, Sacrifice a creature: Draw a card.","<em>""In these bloodstains I will find the fingerprints of our oppressors.""
+<br>
+—Anowon, the Ruin Sage</em>"
+72066,Charmbreaker Devils,Charmbreaker Devils,https://tcgplayer-cdn.tcgplayer.com/product/72066_200w.jpg,1,1164,https://cpt.tcgcsv.com/lRB,2023-12-27T19:54:46.807,1,0.09,0.38,9.99,0.29,0.09,Normal,R,103,Creature — Devil,4,4,"At the beginning of your upkeep, return an instant or sorcery card at random from your graveyard to your hand.<br>Whenever you cast an instant or sorcery spell, Charmbreaker Devils gets +4/+0 until end of turn.",
+72067,Charnelhoard Wurm,Charnelhoard Wurm,https://tcgplayer-cdn.tcgplayer.com/product/72067_200w.jpg,1,1164,https://cpt.tcgcsv.com/mRB,2026-02-09T21:17:23.29,1,0.1,0.4,50.0,0.36,0.1,Normal,R,180,Creature — Wurm,6,6,"Trample
+<br>
+Whenever Charnelhoard Wurm deals damage to an opponent, you may return target card from your graveyard to your hand.",<em>Jund's dragons hoard only sangrite crystals. Its wurms aren't so picky.</em>
+72068,Command Tower,Command Tower,https://tcgplayer-cdn.tcgplayer.com/product/72068_200w.jpg,1,1164,https://cpt.tcgcsv.com/nRB,2024-07-26T17:31:49.483,1,0.25,0.4,50.0,0.34,0.51,Normal,C,281,Land,,,T: Add to your mana pool one mana of any color in your commander's color identity.,"<em>When defeat is near and guidance is scarce, all eyes look in one direction.</em>"
+72069,Conjurer's Closet,Conjurers Closet,https://tcgplayer-cdn.tcgplayer.com/product/72069_200w.jpg,1,1164,https://cpt.tcgcsv.com/pRB,2024-03-10T18:48:00.253,1,2.0,4.67,27.89,4.45,,Normal,R,239,Artifact,,,"At the beginning of your end step, you may exile target creature you control, then return that card to the battlefield under your control.","<em>""Tomorrow wears yesterday's face.""<br>—Kordel the Cryptic</em>"
+72070,Contested Cliffs,Contested Cliffs,https://tcgplayer-cdn.tcgplayer.com/product/72070_200w.jpg,1,1164,https://cpt.tcgcsv.com/qRB,2024-07-26T18:58:28.583,1,0.5,0.82,7.5,0.81,,Normal,R,282,Land,,,"T: Add 1 to your mana pool.
+<br>
+RG, T: Target Beast creature you control fights target creature an opponent controls. <em>(Each deals damage equal to its power to the other.)</em>",
+72071,Control Magic,Control Magic,https://tcgplayer-cdn.tcgplayer.com/product/72071_200w.jpg,1,1164,https://cpt.tcgcsv.com/rRB,2023-09-19T14:22:53.017,1,0.25,0.59,20.0,0.59,,Normal,U,35,Enchantment — Aura,,,"Enchant creature<br>
+You control enchanted creature.","<em>""Do as I think, not as I do."" <br>—Jace Beleren</em>"
+72072,Cradle of Vitality,Cradle of Vitality,https://tcgplayer-cdn.tcgplayer.com/product/72072_200w.jpg,1,1164,https://cpt.tcgcsv.com/sRB,2024-09-09T12:38:01.39,1,0.3,0.61,7.5,0.55,,Normal,R,7,Enchantment,,,"Whenever you gain life, you may pay 1W. If you do, put a +1/+1 counter on target creature for each 1 life you gained.","<em>Naya's trees grow tall and sturdy. Their foliage intertwines to form dewcups, rainwater pools where the elves gather to celebrate life.</em>"
+72073,Crater Hellion,Crater Hellion,https://tcgplayer-cdn.tcgplayer.com/product/72073_200w.jpg,1,1164,https://cpt.tcgcsv.com/tRB,2023-09-19T14:27:52.813,1,0.09,0.4,9.99,0.34,0.12,Normal,R,104,Creature — Hellion Beast,6,6,"Echo 4RR <em>(At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)</em>
+<br>When Crater Hellion enters the battlefield, it deals 4 damage to each other creature.",
+72074,Crawlspace,Crawlspace,https://tcgplayer-cdn.tcgplayer.com/product/72074_200w.jpg,1,1164,https://cpt.tcgcsv.com/vRB,2024-01-03T21:28:15.15,1,5.15,11.63,24.31,11.38,,Normal,R,240,Artifact,,,No more than two creatures can attack you each combat.,"<em>Lord Rondor arrived for the battle with sixty war elephants, ten catapults, and two hundred of his finest archers. Then he saw the battlefield . . .</em>"
+72075,Crosis's Charm,Crosiss Charm,https://tcgplayer-cdn.tcgplayer.com/product/72075_200w.jpg,1,1164,https://cpt.tcgcsv.com/wRB,2023-09-19T14:34:54.55,1,0.25,0.4,20.0,0.35,,Normal,U,181,Instant,,,"Choose one — Return target permanent to its owner’s hand; or destroy target nonblack creature, and it can’t be regenerated; or destroy target artifact.",<em>A pretty bauble of persecution.</em>
+72076,Cruel Ultimatum,Cruel Ultimatum,https://tcgplayer-cdn.tcgplayer.com/product/72076_200w.jpg,1,1164,https://cpt.tcgcsv.com/xRB,2023-09-19T15:02:17.843,1,0.2,0.45,9.99,0.36,,Normal,R,182,Sorcery,,,"Target opponent sacrifices a creature, discards three cards, then loses 5 life. You return a creature card from your graveyard to your hand, draw three cards, then gain 5 life.",<em>There is always a greater power.</em>
+72077,Crumbling Necropolis,Crumbling Necropolis,https://tcgplayer-cdn.tcgplayer.com/product/72077_200w.jpg,1,1164,https://cpt.tcgcsv.com/zRB,2026-03-24T22:50:05.93,1,0.25,0.75,7.3,0.81,1.03,Normal,U,283,Land,,,"Crumbling Necropolis enters the battlefield tapped.
+<br>
+T: Add U, B, or R to your mana pool.","<em>""They say the ruins of Sedraxis were once a shining capital in Vithia. Now it is a blight, a place to be avoided by the living.""
+<br>
+—Olcot, Rider of Joffik</em>"
+72078,Cultivate,Cultivate,https://tcgplayer-cdn.tcgplayer.com/product/72078_200w.jpg,1,1164,https://cpt.tcgcsv.com/BRB,2023-09-19T15:04:32.8,1,0.5,0.8,20.0,0.8,,Normal,C,139,Sorcery,,,"Search your library for up to two basic land cards, reveal those cards, and put one onto the battlefield tapped and the other into your hand. Then shuffle your library.","<em>All seeds share a common bond, calling to each other across infinity.</em>"
+72084,Darksteel Ingot,Darksteel Ingot,https://tcgplayer-cdn.tcgplayer.com/product/72084_200w.jpg,1,1164,https://cpt.tcgcsv.com/JRB,2026-02-09T21:18:04.07,1,0.16,0.35,90.0,0.22,,Normal,U,241,Artifact,,,Indestructible<br>T: Add one mana of any color to your mana pool.,"<em>""It reflects the purity of Mirrodin-that-was."" <br>—Koth of the Hammer</em>"
+72085,Deadwood Treefolk,Deadwood Treefolk,https://tcgplayer-cdn.tcgplayer.com/product/72085_200w.jpg,1,1164,https://cpt.tcgcsv.com/KRB,2024-08-05T10:19:49.413,1,0.05,0.25,8.99,0.1,,Normal,U,141,Creature — Treefolk,3,6,"Vanishing 3 <em>(This permanent enters the battlefield with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)</em><br>When Deadwood Treefolk enters the battlefield or leaves the battlefield, return another target creature card from your graveyard to your hand.",
+72086,Death Grasp,Death Grasp,https://tcgplayer-cdn.tcgplayer.com/product/72086_200w.jpg,1,1164,https://cpt.tcgcsv.com/LRB,2023-09-19T16:18:25.403,1,0.19,0.43,7.5,0.34,,Normal,R,183,Sorcery,,,Death Grasp deals X damage to target creature or player. You gain X life.,"<em>Plate mail, the skin of the chest, the rib cage, the heart—all useless against the mage who can reach directly for the soul.</em>"
+72087,Deathbringer Thoctar,Deathbringer Thoctar,https://tcgplayer-cdn.tcgplayer.com/product/72087_200w.jpg,1,1164,https://cpt.tcgcsv.com/MRB,2023-12-27T20:44:46.793,1,0.28,0.7,5.0,0.58,,Normal,R,184,Creature — Zombie Beast,3,3,"Whenever another creature dies, you may put a +1/+1 counter on Deathbringer Thoctar. <br>Remove a +1/+1 counter from Deathbringer Thoctar: Deathbringer Thoctar deals 1 damage to target creature or player.",
+72088,Deceiver Exarch,Deceiver Exarch,https://tcgplayer-cdn.tcgplayer.com/product/72088_200w.jpg,1,1164,https://cpt.tcgcsv.com/NRB,2024-07-26T19:43:07.61,1,0.1,0.36,50.0,0.21,,Normal,U,37,Creature — Cleric,1,4,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+When Deceiver Exarch enters the battlefield, choose one — Untap target permanent you control; or tap target permanent an opponent controls.",
+72089,Decree of Pain,Decree of Pain,https://tcgplayer-cdn.tcgplayer.com/product/72089_200w.jpg,1,1164,https://cpt.tcgcsv.com/PRB,2024-07-26T19:43:41.387,1,0.25,0.45,50.0,0.37,0.32,Normal,R,72,Sorcery,,,"Destroy all creatures. They can't be regenerated. Draw a card for each creature destroyed this way.
+<br>
+Cycling 3BB <em>(3BB, Discard this card: Draw a card.)</em>
+<br>
+When you cycle Decree of Pain, all creatures get -2/-2 until end of turn.",
+72090,Deep Analysis,Deep Analysis,https://tcgplayer-cdn.tcgplayer.com/product/72090_200w.jpg,1,1164,https://cpt.tcgcsv.com/QRB,2023-09-19T17:07:50.383,1,0.05,0.33,9.99,0.31,0.1,Normal,C,38,Sorcery,,,"Target player draws two cards.<br>Flashback—1U, Pay 3 life. <em>(You may cast this card from your graveyard for its flashback cost. Then exile it.)</em>","<em>""The specimen seems to be broken.""</em>"
+72091,Deepfire Elemental,Deepfire Elemental,https://tcgplayer-cdn.tcgplayer.com/product/72091_200w.jpg,1,1164,https://cpt.tcgcsv.com/RRB,2024-07-26T19:45:12.003,1,0.04,0.25,9.99,0.08,,Normal,U,185,Creature — Elemental,4,4,XX1: Destroy target artifact or creature with converted mana cost X.,"<em>""There are deep, deep places in this world that have long burned hot with little regard for the whitening of the earth's thin skin.""
+<br>
+—Sek'Kuar, Deathkeeper</em>"
+72092,Dimir Guildgate,Dimir Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/72092_200w.jpg,1,1164,https://cpt.tcgcsv.com/SRB,2023-12-29T20:32:53.32,1,0.05,0.25,18.99,0.16,,Normal,C,284,Land — Gate,,,"Dimir Guildgate enters the battlefield tapped.<br>
+T: Add U or B to your mana pool.","<em>Enter and become a mastermind of spies, lies, and deception.</em>"
+72093,Dirge of Dread,Dirge of Dread,https://tcgplayer-cdn.tcgplayer.com/product/72093_200w.jpg,1,1164,https://cpt.tcgcsv.com/TRB,2023-09-19T17:17:08.223,1,0.09,0.25,3.09,0.2,,Normal,C,73,Sorcery,,,"All creatures gain fear until end of turn. <em>(They can't be blocked except by artifact creatures and/or black creatures.)</em> <br>Cycling 1B <em>(1B, Discard this card: Draw a card.)</em> <br>When you cycle Dirge of Dread, you may have target creature gain fear until end of turn.",
+72094,Disciple of Griselbrand,Disciple of Griselbrand,https://tcgplayer-cdn.tcgplayer.com/product/72094_200w.jpg,1,1164,https://cpt.tcgcsv.com/VRB,2024-07-26T19:47:26.887,1,0.1,0.32,2.51,0.32,,Normal,U,74,Creature — Human Cleric,1,1,"1, Sacrifice a creature: You gain life equal to the sacrificed creature's toughness.","<em>The demon Griselbrand dared to stand against Avacyn, earning him the loathing of thousands and the admiration of a few.</em>"
+72095,Dismiss,Dismiss,https://tcgplayer-cdn.tcgplayer.com/product/72095_200w.jpg,1,1164,https://cpt.tcgcsv.com/WRB,2023-09-19T17:31:37.18,1,0.09,0.35,90.0,0.34,,Normal,U,39,Instant,,,Counter target spell.<br>Draw a card.,"<em>""There is nothing you can do that I cannot simply deny.""<br> —Ertai, wizard adept</em>"
+72096,Divinity of Pride,Divinity of Pride,https://tcgplayer-cdn.tcgplayer.com/product/72096_200w.jpg,1,1164,https://cpt.tcgcsv.com/XRB,2024-07-26T19:49:00.923,1,0.73,1.64,7.5,1.52,,Normal,R,228,Creature — Spirit Avatar,4,4,"Flying, lifelink
+<br>
+Divinity of Pride gets +4/+4 as long as you have 25 or more life.","<em>""She spoke of mystery and portent, of such unfathomable things that my mind screamed for pity.""</em>
+<br>
+—The Seer's Parables"
+72097,Drifting Meadow,Drifting Meadow,https://tcgplayer-cdn.tcgplayer.com/product/72097_200w.jpg,1,1164,https://cpt.tcgcsv.com/ZRB,2024-07-26T19:51:10.467,1,0.05,0.25,90.0,0.15,,Normal,C,285,Land,,,"Drifting Meadow enters the battlefield tapped.
+<br>
+T: Add W to your mana pool.
+<br>
+Cycling 2 <em>(2, Discard this card: Draw a card.)",
+72098,Dromar's Charm,Dromars Charm,https://tcgplayer-cdn.tcgplayer.com/product/72098_200w.jpg,1,1164,https://cpt.tcgcsv.com/-RB,2023-09-19T17:37:55.233,1,0.25,0.47,3.0,0.47,,Normal,U,187,Instant,,,Choose one — You gain 5 life; or counter target spell; or target creature gets -2/-2 until end of turn.,"<em>""Wisdom can be summed up in two rules: Control what you can. Eliminate what you cannot."" <br>—Dromar, the Banisher</em>"
+72099,Druidic Satchel,Druidic Satchel,https://tcgplayer-cdn.tcgplayer.com/product/72099_200w.jpg,1,1164,https://cpt.tcgcsv.com/_RB,2023-09-19T17:36:26.577,1,0.25,0.45,8.29,0.34,,Normal,R,242,Artifact,,,"2, T: Reveal the top card of your library. If it's a creature card, put a 1/1 green Saproling creature token onto the battlefield. If it's a land card, put that card onto the battlefield under your control. If it's a noncreature, nonland card, you gain 2 life.",
+72100,Drumhunter,Drumhunter,https://tcgplayer-cdn.tcgplayer.com/product/72100_200w.jpg,1,1164,https://cpt.tcgcsv.com/0SB,2023-09-19T17:34:13.65,1,0.18,0.39,20.0,0.29,,Normal,U,142,Creature — Human Druid Warrior,2,2,"At the beginning of your end step, if you control a creature with power 5 or greater, you may draw a card. <br>T: Add 1 to your mana pool.","<em>""I feel the vine-rythm as my friends drive the beast to me. I will not miss my mark.""</em>"
+72101,Dungeon Geists,Dungeon Geists,https://tcgplayer-cdn.tcgplayer.com/product/72101_200w.jpg,1,1164,https://cpt.tcgcsv.com/2SB,2023-12-27T21:01:34.877,1,0.06,0.39,50.0,0.28,0.06,Normal,R,42,Creature — Spirit,3,3,"Flying<br>When Dungeon Geists enters the battlefield, tap target creature an opponent controls. That creature doesn't untap during its controller's untap step for as long as you control Dungeon Geists.",
+72102,Echo Mage,Echo Mage,https://tcgplayer-cdn.tcgplayer.com/product/72102_200w.jpg,1,1164,https://cpt.tcgcsv.com/3SB,2024-07-26T19:53:19.21,1,0.16,0.4,3.0,0.28,,Normal,R,43,Creature — Human Wizard,2,3,"Level up 1U <em>(1U: Put a level counter on this. Level up only as a sorcery.)</em>
+<br>
+[Level 2-3] UU, T: Copy target instant or sorcery spell. You may choose new targets for the copy. [2/4]
+<br>
+[Level 4+] UU, T: Copy target instant or sorcery spell twice. You may choose new targets for the copies. [2/5]",
+72103,Elvish Skysweeper,Elvish Skysweeper,https://tcgplayer-cdn.tcgplayer.com/product/72103_200w.jpg,1,1164,https://cpt.tcgcsv.com/5SB,2026-03-31T22:43:45.5,1,0.04,0.25,7.17,0.23,0.05,Normal,C,143,Creature — Elf Warrior,1,1,"4G, Sacrifice a creature: Destroy target creature with flying.",<em>The spires of Ravnica are no different from the tall trees of other planes. The elves navigate and protect them just the same.</em>
+72104,Endless Cockroaches,Endless Cockroaches,https://tcgplayer-cdn.tcgplayer.com/product/72104_200w.jpg,1,1164,https://cpt.tcgcsv.com/6SB,2023-09-19T18:30:14.097,1,0.14,0.49,50.0,0.38,,Normal,R,75,Creature — Insect,1,1,"When Endless Cockroaches dies, return it to its owner's hand.",<em>There is nothing more repulsive than a cockroach—except a cockroach and all its friends.</em>
+72105,"Endrek Sahr, Master Breeder",Endrek Sahr Master Breeder,https://tcgplayer-cdn.tcgplayer.com/product/72105_200w.jpg,1,1164,https://cpt.tcgcsv.com/7SB,2024-11-14T09:17:19.58,1,1.15,1.83,25.0,1.69,,Normal,R,76,Legendary Creature — Human Wizard,2,2,"Whenever you cast a creature spell, put X 1/1 black Thrull creature tokens onto the battlefield, where X is that spell's converted mana cost. <br>When you control seven or more Thrulls, sacrifice Endrek Sahr, Master Breeder.",
+72106,Esper Panorama,Esper Panorama,https://tcgplayer-cdn.tcgplayer.com/product/72106_200w.jpg,1,1164,https://cpt.tcgcsv.com/8SB,2024-07-26T19:55:16.87,1,0.2,0.35,90.0,0.27,,Normal,C,286,Land,,,"T: Add 1 to your mana pool. 
+<br>
+1, T, Sacrifice Esper Panorama: Search your library for a basic Plains, Island, or Swamp card and put it onto the battlefield tapped. Then shuffle your library.","<em>Esper is an expansive canvas painted by precise, controlling hands.</em>"
+72107,Eternal Dragon,Eternal Dragon,https://tcgplayer-cdn.tcgplayer.com/product/72107_200w.jpg,1,1164,https://cpt.tcgcsv.com/9SB,2023-09-19T18:36:08.72,1,0.25,0.55,7.5,0.49,,Normal,R,10,Creature — Dragon Spirit,5,5,"Flying
+<br>3WW: Return Eternal Dragon from your graveyard to your hand. Play this ability only during your upkeep.
+<br>Plainscycling 2 <em>(2, Discard this card: Search your library for a Plains card, reveal it, and put it into your hand. Then shuffle your library.)</em>",
+72108,Evolving Wilds,Evolving Wilds,https://tcgplayer-cdn.tcgplayer.com/product/72108_200w.jpg,1,1164,https://cpt.tcgcsv.com/bSB,2026-02-09T21:20:04.583,1,0.05,0.28,20.0,0.3,,Normal,C,287,Land,,,"T, Sacrifice Evolving Wilds: Search your library for a basic land card and put it onto the battlefield tapped. Then shuffle your library.","<em>Without the interfering hands of civilization, nature will always shape itself to its own needs.</em>"
+72109,Faerie Conclave,Faerie Conclave,https://tcgplayer-cdn.tcgplayer.com/product/72109_200w.jpg,1,1164,https://cpt.tcgcsv.com/cSB,2024-07-26T19:58:16.147,1,0.25,0.69,99.0,0.69,,Normal,U,288,Land,,,"Faerie Conclave enters the battlefield tapped.
+<br>
+T: Add U to your mana pool.
+<br>
+1U: Faerie Conclave becomes a 2/1 blue Faerie creature with flying until end of turn. It's still a land.",
+72110,Famine,Famine,https://tcgplayer-cdn.tcgplayer.com/product/72110_200w.jpg,1,1164,https://cpt.tcgcsv.com/dSB,2024-07-26T19:58:42.937,1,0.11,0.3,9.99,0.17,,Normal,U,77,Sorcery,,,Famine deals 3 damage to each creature and each player.,"<em>""Better to starve to death than be bored to death.""
+<br>
+—Liliana Vess</em>"
+72111,Farhaven Elf,Farhaven Elf,https://tcgplayer-cdn.tcgplayer.com/product/72111_200w.jpg,1,1164,https://cpt.tcgcsv.com/fSB,2026-02-09T21:20:44.863,1,0.1,0.39,20.0,0.26,,Normal,C,144,Creature — Elf Druid,1,1,"When Farhaven Elf enters the battlefield, you may search your library for a basic land card and put it onto the battlefield tapped. If you do, shuffle your library.","<em>""Verdant bloom does exist. It merely hides for its own safety.""</em>"
+72112,Fecundity,Fecundity,https://tcgplayer-cdn.tcgplayer.com/product/72112_200w.jpg,1,1164,https://cpt.tcgcsv.com/gSB,2023-09-20T11:35:07.46,1,0.5,0.67,42.99,0.64,,Normal,U,145,Enchantment,,,"Whenever a creature dies, that creature's controller may draw a card.",<em>Life is eternal. A lifetime is ephemeral.</em>
+72113,Fiend Hunter,Fiend Hunter,https://tcgplayer-cdn.tcgplayer.com/product/72113_200w.jpg,1,1164,https://cpt.tcgcsv.com/hSB,2023-09-20T11:38:58.577,1,0.1,0.29,20.0,0.23,,Normal,U,11,Creature — Human Cleric,1,3,"When Fiend Hunter enters the battlefield, you may exile another target creature.<br>When Fiend Hunter leaves the battlefield, return the exiled card to the battlefield under its owner's control.",
+72114,Fiery Justice,Fiery Justice,https://tcgplayer-cdn.tcgplayer.com/product/72114_200w.jpg,1,1164,https://cpt.tcgcsv.com/jSB,2023-09-20T11:51:53.713,1,0.04,0.37,50.0,0.2,0.04,Normal,R,188,Sorcery,,,Fiery Justice deals 5 damage divided as you choose among any number of target creatures and/or players. Target opponent gains 5 life.,"<em>When the rebels couldn't breach the castle to kill Lalor the Obstinate, they tried a more internal approach to depose the pretender king.</em>"
+72115,Filigree Angel,Filigree Angel,https://tcgplayer-cdn.tcgplayer.com/product/72115_200w.jpg,1,1164,https://cpt.tcgcsv.com/kSB,2026-02-09T21:21:21.65,1,0.15,0.45,25.28,0.38,,Normal,R,189,Artifact Creature — Angel,4,4,"Flying<br>When Filigree Angel enters the battlefield, you gain 3 life for each artifact you control.","<em>""I craved enlightenment, and Crucius's etherium opened my eyes. I would share my sight with you, but first you must believe.""</em>"
+72116,Fireball,Fireball,https://tcgplayer-cdn.tcgplayer.com/product/72116_200w.jpg,1,1164,https://cpt.tcgcsv.com/lSB,2026-04-22T00:38:28.683,1,0.09,0.34,99.99,0.33,,Normal,U,106,Sorcery,,,"Fireball deals X damage divided evenly, rounded down, among any number of target creatures and/or players.<br>Fireball costs 1 more to cast for each target beyond the first.",
+72117,Fires of Yavimaya,Fires of Yavimaya,https://tcgplayer-cdn.tcgplayer.com/product/72117_200w.jpg,1,1164,https://cpt.tcgcsv.com/mSB,2023-09-20T12:15:26.91,1,0.23,0.58,99.99,0.48,,Normal,U,190,Enchantment,,,Creatures you control have haste.<br>Sacrifice Fires of Yavimaya: Target creature gets +2/+2 until end of turn.,<em>Yavimaya lights the quickest path to battle.</em>
+72118,Fissure Vent,Fissure Vent,https://tcgplayer-cdn.tcgplayer.com/product/72118_200w.jpg,1,1164,https://cpt.tcgcsv.com/nSB,2023-09-20T12:16:18.587,1,0.01,0.3,7.17,0.09,0.06,Normal,C,107,Sorcery,,,Choose one or both — Destroy target artifact; and/or destroy target nonbasic land.,"<em>""Something down there has an appetite for what we're standing on. Let's hope it doesn't want seconds."" <br>—Samila, Murasa Expeditionary House</em>"
+72119,Flickerform,Flickerform,https://tcgplayer-cdn.tcgplayer.com/product/72119_200w.jpg,1,1164,https://cpt.tcgcsv.com/pSB,2024-07-26T20:56:18.603,1,0.85,1.96,96.95,1.96,,Normal,R,12,Enchantment — Aura,,,"Enchant creature
+<br>
+2WW: Exile enchanted creature and all Auras attached to it. At the beginning of the next step, return that card to the battlefield under its owner’s control. If you do, return the other cards exiled this way to the battlefield under their owners’ control attached to that creature.",
+72120,Flickerwisp,Flickerwisp,https://tcgplayer-cdn.tcgplayer.com/product/72120_200w.jpg,1,1164,https://cpt.tcgcsv.com/qSB,2024-07-26T20:57:31.343,1,0.22,0.48,20.0,0.48,,Normal,U,13,Creature — Elemental,3,1,"Flying
+<br>
+When Flickerwisp enters the battlefield, exile another target permanent. Return that card to the battlefield under its owner's control at the beginning of the next end step.",<em>Its wings disturb more than air.</em>
+72121,Fog Bank,Fog Bank,https://tcgplayer-cdn.tcgplayer.com/product/72121_200w.jpg,1,1164,https://cpt.tcgcsv.com/rSB,2023-09-20T11:47:11.69,1,0.14,0.33,90.0,0.24,,Normal,U,44,Creature — Wall,0,2,"Defender, flying<br>Prevent all combat damage that would be dealt to and dealt by Fog Bank.","<em>""The union of sea and sky makes a perfect cover."" <br>—Talrand, sky summoner</em>"
+72122,Forest (353),Forest 353,https://tcgplayer-cdn.tcgplayer.com/product/72122_200w.jpg,1,1164,https://cpt.tcgcsv.com/sSB,2024-07-28T15:49:59.157,1,0.1,0.3,7.17,0.2,0.19,Normal,L,353,Basic Land — Forest,,,,
+72123,Forest (354),Forest 354,https://tcgplayer-cdn.tcgplayer.com/product/72123_200w.jpg,1,1164,https://cpt.tcgcsv.com/tSB,2024-07-28T15:50:10.213,1,0.07,0.21,7.17,0.19,0.07,Normal,L,354,Basic Land — Forest,,,,
+72124,Forest (355),Forest 355,https://tcgplayer-cdn.tcgplayer.com/product/72124_200w.jpg,1,1164,https://cpt.tcgcsv.com/vSB,2026-01-02T19:47:07.447,1,0.09,0.25,1.0,0.15,,Normal,L,355,Basic Land — Forest,,,,
+72125,Forest (356),Forest 356,https://tcgplayer-cdn.tcgplayer.com/product/72125_200w.jpg,1,1164,https://cpt.tcgcsv.com/wSB,2024-07-28T15:51:19.2,1,0.09,0.3,7.29,0.31,,Normal,L,356,Basic Land — Forest,,,,
+72126,Forgotten Cave,Forgotten Cave,https://tcgplayer-cdn.tcgplayer.com/product/72126_200w.jpg,1,1164,https://cpt.tcgcsv.com/xSB,2024-07-28T15:51:45.87,1,0.1,0.27,90.0,0.26,,Normal,C,289,Land,,,"Forgotten Cave enters the battlefield tapped.
+<br>
+T: Add R to your mana pool.
+<br>
+Cycling R <em>(R, Discard this card: Draw a card.)</em>",
+72127,Foster,Foster,https://tcgplayer-cdn.tcgplayer.com/product/72127_200w.jpg,1,1164,https://cpt.tcgcsv.com/zSB,2023-09-20T11:50:03.837,1,0.11,0.4,50.0,0.29,,Normal,R,146,Enchantment,,,"Whenever a creature you control dies, you may pay 1. If you do, reveal cards from the top of your library until you reveal a creature card. Put that card into your hand and the rest into your graveyard.",
+72128,Furnace Celebration,Furnace Celebration,https://tcgplayer-cdn.tcgplayer.com/product/72128_200w.jpg,1,1164,https://cpt.tcgcsv.com/BSB,2024-07-28T15:52:55.927,1,0.02,0.25,18.99,0.05,,Normal,U,109,Enchantment,,,"Whenever you sacrifice another permanent, you may pay 2. If you do, Furnace Celebration deals 2 damage to target creature or player.",<em>Nothing impresses goblins more than something that's bound to kill them.</em>
+72129,Goblin Bombardment,Goblin Bombardment,https://tcgplayer-cdn.tcgplayer.com/product/72129_200w.jpg,1,1164,https://cpt.tcgcsv.com/CSB,2023-12-27T21:45:50.69,1,2.5,3.93,50.0,3.45,,Normal,U,110,Enchantment,,,Sacrifice a creature: Goblin Bombardment deals 1 damage to target creature or player.,"<em>One mogg to aim the catapult, one mogg to steer the rock.</em>"
+72130,Goblin Sharpshooter,Goblin Sharpshooter,https://tcgplayer-cdn.tcgplayer.com/product/72130_200w.jpg,1,1164,https://cpt.tcgcsv.com/DSB,2023-09-20T12:54:20.653,1,18.49,24.14,128.92,25.4,25.99,Normal,R,111,Creature — Goblin,1,1,"Goblin Sharpshooter doesn't untap during your untap step.<br>Whenever a creature dies, untap Goblin Sharpshooter.<br>T: Goblin Sharpshooter deals 1 damage to target creature or player.",
+72131,Golgari Guildgate,Golgari Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/72131_200w.jpg,1,1164,https://cpt.tcgcsv.com/FSB,2026-02-09T21:22:44.76,1,0.1,0.35,9.99,0.34,,Normal,C,290,Land — Gate,,,"Golgari Guildgate enters the battlefield tapped.
+<br>
+T: Add B or G to your mana pool.",<em>Enter those who are starving and sick. You are welcome among the Swarm when the rest of Ravnica rejects you.</em>
+72132,Golgari Guildmage,Golgari Guildmage,https://tcgplayer-cdn.tcgplayer.com/product/72132_200w.jpg,1,1164,https://cpt.tcgcsv.com/GSB,2023-09-20T12:56:47.157,1,0.05,0.35,18.99,0.35,0.06,Normal,U,229,Creature — Elf Shaman,2,2,"4B, Sacrifice a creature: Return target creature card from your graveyard to your hand.<br>4G: Put a +1/+1 counter on target creature.",
+72133,Golgari Rot Farm,Golgari Rot Farm,https://tcgplayer-cdn.tcgplayer.com/product/72133_200w.jpg,1,1164,https://cpt.tcgcsv.com/HSB,2024-07-28T16:00:50.643,1,0.14,0.38,9.99,0.33,,Normal,C,291,Land,,,"Golgari Rot Farm enters the battlefield tapped.
+<br>
+When Golgari Rot Farm enters the battlefield, return a land you control to its owner's hand.
+<br>
+T: Add BG to your mana pool.",
+72134,Grazing Gladehart,Grazing Gladehart,https://tcgplayer-cdn.tcgplayer.com/product/72134_200w.jpg,1,1164,https://cpt.tcgcsv.com/JSB,2023-09-20T13:09:14.95,1,0.1,0.25,2.99,0.19,,Normal,C,147,Creature — Antelope,2,2,"<em>Landfall</em> -— Whenever a land enters the battlefield under your control, you may gain 2 life.","<em>""Don't be fooled. If it were as docile as it looks, it would've died off long ago."" <br>—Yon Basrel, Oran-Rief survivalist</em>"
+72135,Greed,Greed,https://tcgplayer-cdn.tcgplayer.com/product/72135_200w.jpg,1,1164,https://cpt.tcgcsv.com/KSB,2026-02-09T21:23:13.15,1,0.3,0.61,8.76,0.62,,Normal,R,79,Enchantment,,,"B, Pay 2 life: Draw a card",<em>What is a sliver of one's soul compared to unimaginable wealth?</em>
+72136,Grim Backwoods,Grim Backwoods,https://tcgplayer-cdn.tcgplayer.com/product/72136_200w.jpg,1,1164,https://cpt.tcgcsv.com/LSB,2024-07-28T16:01:45.53,1,0.14,0.4,50.0,0.26,0.18,Normal,R,292,Land,,,"T: Add 1 to your mana pool.
+<br>
+2BG, T, Sacrifice a creature: Draw a card.","<em>""I love what they've done with the place.""
+<br>
+—Liliana Vess</em>"
+72137,Grixis Charm,Grixis Charm,https://tcgplayer-cdn.tcgplayer.com/product/72137_200w.jpg,1,1164,https://cpt.tcgcsv.com/MSB,2024-07-28T16:03:14.627,1,0.11,0.25,90.0,0.15,,Normal,U,192,Instant,,,Choose one — Return target permanent to its owner's hand; or target creature gets -4/-4 until end of turn; or creatures you control get +2/+0 until end of turn.,"<em>""So many choices. Shall I choose loathing, hate or malice today?""
+<br>
+—Eliza of the Keep</em>"
+72138,Grixis Panorama,Grixis Panorama,https://tcgplayer-cdn.tcgplayer.com/product/72138_200w.jpg,1,1164,https://cpt.tcgcsv.com/NSB,2026-02-09T21:24:34.697,1,0.24,0.4,9.99,0.37,,Normal,C,293,Land,,,"T: Add 1 to your mana pool.
+<br>
+1, T, Sacrifice Grixis Panorama: Search your library for a basic Island, Swamp, or Mountain card and put it onto the battlefield tapped. Then shuffle your library.",<em>There is no height above Grixis that is free from the stench of death.</em>
+72139,Gruul Guildgate,Gruul Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/72139_200w.jpg,1,1164,https://cpt.tcgcsv.com/PSB,2024-07-28T16:05:48.49,1,0.07,0.3,9.99,0.19,,Normal,C,294,Land — Gate,,,"Gruul Guildgate enters the battlefield tapped.
+<br>
+T: Add R or G to your mana pool.",<em>Enter and leave the shackles of society behind.</em>
+72140,Guard Gomazoa,Guard Gomazoa,https://tcgplayer-cdn.tcgplayer.com/product/72140_200w.jpg,1,1164,https://cpt.tcgcsv.com/QSB,2023-09-20T12:34:46.1,1,0.2,0.38,90.0,0.36,,Normal,U,45,Creature — Jellyfish,1,3,"Defender, flying<br>Prevent all combat damage that would be dealt to Guard Gomazoa.","<em>It lingers near the outposts of the Makindi Trenches, inadvertently granting another layer of defense.</em>"
+72141,Guttersnipe,Guttersnipe,https://tcgplayer-cdn.tcgplayer.com/product/72141_200w.jpg,1,1164,https://cpt.tcgcsv.com/RSB,2026-02-09T21:25:39.13,1,0.24,0.35,9.99,0.35,,Normal,U,112,Creature — Goblin Shaman,2,2,"Whenever you cast an instant or sorcery spell, Guttersnipe deals 2 damage to each opponent.","<em>He wants to watch Ravinca burn, one soul at a time.</em>"
+72142,Hada Spy Patrol,Hada Spy Patrol,https://tcgplayer-cdn.tcgplayer.com/product/72142_200w.jpg,1,1164,https://cpt.tcgcsv.com/SSB,2024-07-28T16:09:12.433,1,0.01,0.25,20.0,0.05,,Normal,U,46,Creature — Human Rogue,1,1,"Level up 2U <em>(2U: Put a level counter on this. Level up only as a sorcery.)</em>
+<br>
+[Level 1-2] Hada Spy Patrol can't be blocked [2/2]
+<br>
+[Level 3+] Shroud<br>Hada Spy Patrol can't be blocked [3/3]",
+72143,Harmonize,Harmonize,https://tcgplayer-cdn.tcgplayer.com/product/72143_200w.jpg,1,1164,https://cpt.tcgcsv.com/TSB,2024-07-28T16:09:57.347,1,0.17,0.3,20.0,0.22,,Normal,U,148,Sorcery,,,Draw three cards.,"<em>""Words lie. People lie. The land tells the truth.""</em>"
+72144,Homeward Path,Homeward Path,https://tcgplayer-cdn.tcgplayer.com/product/72144_200w.jpg,1,1164,https://cpt.tcgcsv.com/VSB,2026-02-09T21:26:22.453,1,10.73,13.46,29.71,12.1,,Normal,R,295,Land,,,"T: Add 1 to your mana pool
+<br>
+T: Each player gains control of all creatures he or she owns.","<em>""Let your heels point you home.""
+<br>
+—Ancient blessing</em>"
+72146,"Hua Tuo, Honored Physician",Hua Tuo Honored Physician,https://tcgplayer-cdn.tcgplayer.com/product/72146_200w.jpg,1,1164,https://cpt.tcgcsv.com/XSB,2023-09-20T18:34:40.65,1,0.4,0.72,25.0,0.59,,Normal,R,149,Legendary Creature — Human,1,2,"T: Put target creature card from your graveyard on top of your library. Activate this ability only during your turn, before attackers are declared.",
+72147,Hull Breach,Hull Breach,https://tcgplayer-cdn.tcgplayer.com/product/72147_200w.jpg,1,1164,https://cpt.tcgcsv.com/ZSB,2023-09-20T18:35:12.233,1,0.69,1.12,18.99,1.12,,Normal,C,193,Sorcery,,,Choose one — Destroy target artifact; or destroy target enchantment; or destroy target artifact and target enchantment.,"<em>""Crovax knows we're coming now,"" said a grinning Sisay. ""I just sent the</em> Predator <em>crashing into his stronghold.""</em>"
+72148,Hunted Troll,Hunted Troll,https://tcgplayer-cdn.tcgplayer.com/product/72148_200w.jpg,1,1164,https://cpt.tcgcsv.com/-SB,2023-12-28T16:18:50.807,1,0.48,0.89,25.0,0.8,,Normal,R,150,Creature — Troll Warrior,8,4,"When Hunted Troll enters the battlefield, target opponent puts four 1/1 blue Faerie creature tokens with flying onto the battlefield. <br>G: Regenerate Hunted Troll.",
+72149,Incendiary Command,Incendiary Command,https://tcgplayer-cdn.tcgplayer.com/product/72149_200w.jpg,1,1164,https://cpt.tcgcsv.com/_SB,2026-02-09T21:27:45.28,1,0.51,1.27,50.0,1.27,1.09,Normal,R,113,Sorcery,,,"Choose two — Incendiary Command deals 4 damage to target player; or Incendiary Command deals 2 damage to each creature; or destroy target nonbasic land; or each player discards all the cards in his or her hand, then draws that many cards.",
+72150,Inferno Titan,Inferno Titan,https://tcgplayer-cdn.tcgplayer.com/product/72150_200w.jpg,1,1164,https://cpt.tcgcsv.com/0TB,2024-07-28T16:16:27.637,1,0.16,0.49,20.0,0.27,,Normal,M,114,Creature — Giant,6,6,"R: Inferno Titan gets +1/+0 until end of turn.
+<br>
+Whenever Inferno Titan enters the battlefield or attacks, it deals 3 damage divided as you choose among one, two, or three target creatures and/or players.",
+72151,Infest,Infest,https://tcgplayer-cdn.tcgplayer.com/product/72151_200w.jpg,1,1164,https://cpt.tcgcsv.com/2TB,2026-02-09T21:28:22.453,1,0.04,0.28,9.99,0.28,0.04,Normal,U,81,Sorcery,,,All creatures get -2/-2 until end of turn.,"<em>""This is why we don't go out in banewasp weather.""<br>—Rannon, Vithian holdout</em>"
+72152,Island (341),Island 341,https://tcgplayer-cdn.tcgplayer.com/product/72152_200w.jpg,1,1164,https://cpt.tcgcsv.com/3TB,2024-07-28T16:17:22.743,1,0.05,0.25,1.52,0.11,,Normal,L,341,Basic Land — Island,,,,
+72153,Island (342),Island 342,https://tcgplayer-cdn.tcgplayer.com/product/72153_200w.jpg,1,1164,https://cpt.tcgcsv.com/5TB,2024-07-28T16:17:46.44,1,0.04,0.23,7.17,0.09,0.19,Normal,L,342,Basic Land — Island,,,,
+72154,Island (343),Island 343,https://tcgplayer-cdn.tcgplayer.com/product/72154_200w.jpg,1,1164,https://cpt.tcgcsv.com/6TB,2024-07-28T16:18:17.317,1,0.05,0.21,1.45,0.11,,Normal,L,343,Basic Land — Island,,,,
+72155,Island (344),Island 344,https://tcgplayer-cdn.tcgplayer.com/product/72155_200w.jpg,1,1164,https://cpt.tcgcsv.com/7TB,2024-07-28T16:18:52.54,1,0.04,0.24,7.17,0.17,0.04,Normal,L,344,Basic Land — Island,,,,
+72156,Izzet Boilerworks,Izzet Boilerworks,https://tcgplayer-cdn.tcgplayer.com/product/72156_200w.jpg,1,1164,https://cpt.tcgcsv.com/8TB,2024-07-28T16:19:36.65,1,0.25,0.36,54.0,0.29,,Normal,C,296,Land,,,"Izzet Boilerworks enters the battlefield tapped.
+<br>
+When Izzet Boilerworks enters the battlefield, return a land you control to its owner's hand.
+<br>
+T: Add UR to your mana pool.",
+72157,Izzet Guildgate,Izzet Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/72157_200w.jpg,1,1164,https://cpt.tcgcsv.com/9TB,2024-07-28T16:19:59.057,1,0.05,0.25,9.99,0.12,,Normal,C,297,Land — Gate,,,"Izzet Guildgate enters the battlefield tapped.
+<br>
+T: Add U or R to your mana pool.",<em>Enter those with the vision to create and the daring to release their creations.</em>
+72158,Jace's Archivist,Jaces Archivist,https://tcgplayer-cdn.tcgplayer.com/product/72158_200w.jpg,1,1164,https://cpt.tcgcsv.com/bTB,2026-03-10T21:46:17.93,1,4.5,7.49,20.0,7.94,,Normal,R,48,Creature — Vedalken Wizard,2,2,"U, T: Each player discards his or her hand, then draws cards equal to the greatest number of cards a player discarded this way.","<em>""This is a sacred duty. Master Beleren's trust has bought an eternity of my loyalty.""</em>"
+72159,Jade Mage,Jade Mage,https://tcgplayer-cdn.tcgplayer.com/product/72159_200w.jpg,1,1164,https://cpt.tcgcsv.com/cTB,2023-09-20T16:30:23.087,1,0.1,0.29,9.99,0.29,,Normal,U,151,Creature — Human Shaman,2,1,2G: Put a 1/1 green Saproling creature token onto the battlefield.,"<em>""We are one with the wild things. Life blooms from our fingertips and nature responds to our summons.""<br>—Jade creed</em>"
+72160,Jar of Eyeballs,Jar of Eyeballs,https://tcgplayer-cdn.tcgplayer.com/product/72160_200w.jpg,1,1164,https://cpt.tcgcsv.com/dTB,2023-09-20T16:34:06.047,1,0.09,0.4,18.99,0.31,,Normal,R,244,Artifact,,,"Whenever a creature you control dies, put two eyeball counters on Jar of Eyeballs.<br>3, T, Remove all eyeball counters from Jar of Eyeballs: Look at the top X cards of your library, where X is the number of eyeball counters removed this way. Put one of them into your hand and the rest on the bottom of your library in any order.",
+72161,Jund Charm,Jund Charm,https://tcgplayer-cdn.tcgplayer.com/product/72161_200w.jpg,1,1164,https://cpt.tcgcsv.com/fTB,2023-09-20T16:37:39.007,1,0.15,0.31,90.0,0.18,,Normal,U,195,Instant,,,Choose one — Exile all cards from target player's graveyard; or Jund Charm deals 2 damage to each creature; or put two +1/+1 counters on target creature.,"<em>Jund pulses with raw energy, waiting for shamans to shape it into useful form.</em>"
+72162,Jund Panorama,Jund Panorama,https://tcgplayer-cdn.tcgplayer.com/product/72162_200w.jpg,1,1164,https://cpt.tcgcsv.com/gTB,2024-07-28T16:23:06.277,1,0.15,0.48,9.99,0.45,0.34,Normal,C,298,Land,,,"T: Add 1 to your mana pool.
+<br>
+1, T, Sacrifice Jund Panorama: Search your library for a basic Swamp, Mountain, or Forest card and put it onto the battlefield tapped. Then shuffle your library.","<em>The sky is the dragon's throne, the seat from which it issues it fiery decrees.</em>"
+72163,Jungle Shrine,Jungle Shrine,https://tcgplayer-cdn.tcgplayer.com/product/72163_200w.jpg,1,1164,https://cpt.tcgcsv.com/hTB,2026-02-09T21:28:56.047,1,0.24,0.4,9.99,0.33,0.31,Normal,U,299,Land,,,"Jungle Shrine enters the battlefield tapped. 
+<br>
+T: Add R, G or W to your mana pool.","<em>On Naya, ambition and treachery are scarce, hunted nearly to extinction by the awe owed to terrestrial gods.</em>"
+72164,Jwar Isle Refuge,Jwar Isle Refuge,https://tcgplayer-cdn.tcgplayer.com/product/72164_200w.jpg,1,1164,https://cpt.tcgcsv.com/jTB,2024-07-28T16:24:40.7,1,0.19,0.36,9.99,0.36,,Normal,U,300,Land,,,"Jwar Isle Refuge enters the battlefield tapped. 
+<br>
+When Jwar isle of refuge enters the battlefield, you gain 1 life. 
+<br>
+T: Add U or B to your mana pool.",
+72165,Kazandu Refuge,Kazandu Refuge,https://tcgplayer-cdn.tcgplayer.com/product/72165_200w.jpg,1,1164,https://cpt.tcgcsv.com/kTB,2024-07-28T16:25:26.913,1,0.1,0.31,9.99,0.29,,Normal,U,301,Land,,,"Kazandu Refuge enters the battlefield tapped.
+<br>
+When Kazandu Refuge enters the battlefield, you gain 1 life. 
+<br>
+T: Add R or G to your mana pool.",
+72166,Karmic Guide,Karmic Guide,https://tcgplayer-cdn.tcgplayer.com/product/72166_200w.jpg,1,1164,https://cpt.tcgcsv.com/lTB,2021-06-13T13:14:53.76,1,0.59,1.03,20.0,1.05,,Normal,R,14,Creature — Angel Spirit,2,2,"Flying, protection from black
+<br>Echo 3WW <em>(At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)</em>
+<br>When Karmic Guide enters the battlefield, return target creature card from your graveyard to the battlefield.",
+72167,Kazandu Tuskcaller,Kazandu Tuskcaller,https://tcgplayer-cdn.tcgplayer.com/product/72167_200w.jpg,1,1164,https://cpt.tcgcsv.com/mTB,2026-02-09T21:29:43.643,1,0.1,0.4,20.0,0.26,,Normal,R,152,Creature — Human Shaman,1,1,"Level up 1G <em>(1G: Put a level counter on this. Level up only as a sorcery.)</em>
+<br>
+[Level 2-5] T: Put a 3/3 green Elephant creature token onto the battlefield. [1/1]
+<br>
+[Level 6+] T: Put two 3/3 green Elephant creature tokens onto the battlefield. [1/1]",
+72168,Khalni Garden,Khalni Garden,https://tcgplayer-cdn.tcgplayer.com/product/72168_200w.jpg,1,1164,https://cpt.tcgcsv.com/nTB,2024-07-28T16:26:36.197,1,0.87,1.65,20.0,1.68,,Normal,C,302,Land,,,"Khalni Garden enters the battlefield tapped.
+<br>
+When Khalni Garden enters the battlefield, put a 0/1 green Plant creature token onto the battlefield.
+<br>
+T: Add G to your mana pool.",
+72169,Kher Keep,Kher Keep,https://tcgplayer-cdn.tcgplayer.com/product/72169_200w.jpg,1,1164,https://cpt.tcgcsv.com/pTB,2026-02-09T21:30:17.877,1,0.21,0.47,7.5,0.35,,Normal,R,303,Legendary Land,,,"T: Add 1 to your mana pool.
+<br>
+1R, T: Put a 0/1 red Kobold creature token named Kobolds of Kher Keep onto the battlefield.","<em>""They're still here?! The cockroach may have finally met its match.""
+<br>
+—Teferi</em>"
+72170,Kirtar's Wrath,Kirtars Wrath,https://tcgplayer-cdn.tcgplayer.com/product/72170_200w.jpg,1,1164,https://cpt.tcgcsv.com/qTB,2024-07-28T16:28:49.917,1,0.05,0.4,20.0,0.23,0.11,Normal,R,15,Sorcery,,,"Destroy all creatures. They can't be regenerated.
+<br>
+<em>Threshold</em> — If seven or more cards are in your graveyard, instead destroy all creatures, then put two 1/1 white Spirit creature tokens with flying onto the battlefield. Creatures destroyed this way can't be regenerated.",
+72171,"Kongming, ""Sleeping Dragon""",Kongming Sleeping Dragon,https://tcgplayer-cdn.tcgplayer.com/product/72171_200w.jpg,1,1164,https://cpt.tcgcsv.com/rTB,2024-07-28T16:29:53.59,1,0.12,0.44,5.0,0.2,0.25,Normal,R,16,Legendary Creature — Human Advisor,2,2,Other creatures you control get +1/+1.,"<em>""Such a lord as this—all virtues' height—Had never been, nor ever was again.""</em>"
+72172,Krosan Grip,Krosan Grip,https://tcgplayer-cdn.tcgplayer.com/product/72172_200w.jpg,1,1164,https://cpt.tcgcsv.com/sTB,2026-02-18T01:17:54.97,1,0.54,1.25,7.17,1.25,3.33,Normal,U,153,Instant,,,"Split second <em>(As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)</em>
+<br>Destroy target artifact or enchantment.","<em>""Give up these unnatural weapons, these scrolls. Heart and mind and fist are enough.""<br>—Zyd, Kamahlite druid</em>"
+72173,Krosan Tusker,Krosan Tusker,https://tcgplayer-cdn.tcgplayer.com/product/72173_200w.jpg,1,1164,https://cpt.tcgcsv.com/tTB,2023-09-20T17:23:30.017,1,0.05,0.25,90.0,0.07,,Normal,C,154,Creature — Boar Beast,6,5,"Cycling 2G <em>(2G, Discard this card: Draw a card.)</em>
+<br>When you cycle Krosan Tusker, you may search your library for a basic land card, reveal that card, put it into your hand, then shuffle your library.",
+72174,Krosan Warchief,Krosan Warchief,https://tcgplayer-cdn.tcgplayer.com/product/72174_200w.jpg,1,1164,https://cpt.tcgcsv.com/vTB,2026-06-27T00:56:08.203,1,0.29,0.49,9.99,0.46,,Normal,U,155,Creature — Beast,2,2,Beast spells you cast cost 1 less to cast.<br>1G: Regenerate target Beast.,<em>It turns prey into predator.</em>
+72175,Leafdrake Roost,Leafdrake Roost,https://tcgplayer-cdn.tcgplayer.com/product/72175_200w.jpg,1,1164,https://cpt.tcgcsv.com/wTB,2024-07-28T16:33:02.457,1,0.01,0.25,90.0,0.11,,Normal,U,196,Enchantment — Aura,,,"Enchant land
+<br>
+Enchanted land has ""GU, T: Put a 2/2 green and blue Drake creature token with flying onto the battlefield""","<em>""The best experiments are those whose successes replicate themselves.""
+<br>
+—Yolov, Simic bioengineer.</em>"
+72176,Leonin Bladetrap,Leonin Bladetrap,https://tcgplayer-cdn.tcgplayer.com/product/72176_200w.jpg,1,1164,https://cpt.tcgcsv.com/xTB,2026-02-09T21:31:55.337,1,0.02,0.32,20.0,0.3,0.04,Normal,U,245,Artifact,,,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+2, Sacrifice Leonin Bladetrap: Leonin Bladetrap deals 2 damage to each attacking creature without flying.",
+72177,Lim-Dul's Vault,Lim Duls Vault,https://tcgplayer-cdn.tcgplayer.com/product/72177_200w.jpg,1,1164,https://cpt.tcgcsv.com/zTB,2023-12-28T21:33:32.563,1,3.25,5.09,20.0,5.1,,Normal,U,197,Instant,,,"Look at the top five cards of your library. As many times as you choose, you may pay 1 life, put those cards on the bottom of your library in any order, then look at the top five cards of your library. Then shuffle your library and put the last cards you looked at this way on top of it in any order.",
+72178,Llanowar Reborn,Llanowar Reborn,https://tcgplayer-cdn.tcgplayer.com/product/72178_200w.jpg,1,1164,https://cpt.tcgcsv.com/BTB,2024-07-28T16:34:48.403,1,0.14,0.33,20.0,0.34,,Normal,U,304,Land,,,"Llanowar Reborn enters the battlefield tapped.
+<br>
+T: Add G to your mana pool.
+<br>
+Graft 1 <em>(This land enters the battlefield with a +1/+1 counter on it. Whenever a creature enters the battlefield, you may move a +1/+1 counter from this land onto it.)</em>",
+72179,Lonely Sandbar,Lonely Sandbar,https://tcgplayer-cdn.tcgplayer.com/product/72179_200w.jpg,1,1164,https://cpt.tcgcsv.com/CTB,2024-07-28T16:35:59.383,1,0.15,0.32,9.99,0.26,0.15,Normal,C,305,Land,,,"Lonely Sandbar enters the battlefield tapped.
+<br>
+T: Add U to your mana pool.
+<br>
+Cycling U <em>(U, Discard this card: Draw a card.)</em>",
+72180,"Lu Xun, Scholar General",Lu Xun Scholar General,https://tcgplayer-cdn.tcgplayer.com/product/72180_200w.jpg,1,1164,https://cpt.tcgcsv.com/DTB,2024-07-28T16:36:32.227,1,0.09,0.45,3.0,0.25,,Normal,R,49,Legendary Creature — Human Soldier,1,3,"Horsemanship <em>(This creature can't be blocked except by creatures with horsemanship.)</em>
+<br>
+Whenever Lu Xun, Scholar General deals damage to an opponent, you may draw a card.",
+72181,Magus of the Arena,Magus of the Arena,https://tcgplayer-cdn.tcgplayer.com/product/72181_200w.jpg,1,1164,https://cpt.tcgcsv.com/FTB,2024-07-28T16:36:58.743,1,0.07,0.39,50.0,0.26,0.09,Normal,R,115,Creature — Human Wizard,5,5,"3, T: Tap target creature you control and target creature of an opponent's choice he or she controls. Those creatures fight each other. <em>(Each deals damage equal to its power to the other.)</em>","<em>The magus still hears the roar of the crowds. They're gone, but the will to compete remains.</em>"
+72182,Marrow Bats,Marrow Bats,https://tcgplayer-cdn.tcgplayer.com/product/72182_200w.jpg,1,1164,https://cpt.tcgcsv.com/GTB,2024-07-28T16:38:35.583,1,0.09,0.35,7.17,0.35,0.09,Normal,U,82,Creature — Bat Skeleton,4,1,"Flying
+<br>
+Pay 4 life: Regenerate Marrow Bats.","<em>""No matter how far we push into Stensia, undeath will always remain in these lands.""
+<br>
+—Terhold, archmage of Drunau</em>"
+72183,Mass Mutiny,Mass Mutiny,https://tcgplayer-cdn.tcgplayer.com/product/72183_200w.jpg,1,1164,https://cpt.tcgcsv.com/HTB,2024-07-28T16:39:33.23,1,0.2,0.49,7.5,0.4,,Normal,R,116,Sorcery,,,"For each opponent, gain control of up to one target creature that player controls until end of turn. Untap those creatures. They gain haste until end of turn.","<em>""What say you, my most trusted advisors? . . . Advisors?""
+<br>
+—Edra, merfolk sovereign</em>"
+72184,Mayael the Anima,Mayael the Anima,https://tcgplayer-cdn.tcgplayer.com/product/72184_200w.jpg,1,1164,https://cpt.tcgcsv.com/JTB,2026-07-15T17:53:36.123,1,0.5,2.48,20.0,3.45,,Normal,M,199,Legendary Creature — Elf Shaman,2,3,"3RGW, T: Look at the top five cards of your library. You may put a creature card with power 5 or greater from among them onto the battlefield. Put the rest on the bottom of your library in any order.",<em>The sacred Anima's eyes are blind to all but the grandest truths.</em>
+72185,Mirari,Mirari,https://tcgplayer-cdn.tcgplayer.com/product/72185_200w.jpg,1,1164,https://cpt.tcgcsv.com/KTB,2024-07-28T16:40:59.433,1,0.25,0.56,13.0,0.44,,Normal,R,246,Legendary Artifact,,,"Whenever you cast an instant or sorcery spell, you may pay 3. If you do, copy that spell. You may choose new targets for the copy.","<em>""It offers what you want, not what you need.""
+<br>
+—Braids, dementia summoner</em>"
+72186,Mirror Entity,Mirror Entity,https://tcgplayer-cdn.tcgplayer.com/product/72186_200w.jpg,1,1164,https://cpt.tcgcsv.com/LTB,2026-06-18T06:06:55.437,1,1.2,1.7,20.0,1.4,,Normal,R,17,Creature — Shapeshifter,1,1,"Changeling <em>(This card is every creature type at all times.)</em>
+<br>
+X: Creatures you control become X/X and gain all creature types until end of turn.","<em>Unaware of Lorwyn's diversity, it sees only itself, reflected a thousand times over.</em>"
+72187,Mistmeadow Witch,Mistmeadow Witch,https://tcgplayer-cdn.tcgplayer.com/product/72187_200w.jpg,1,1164,https://cpt.tcgcsv.com/MTB,2024-07-28T16:44:00.967,1,0.05,0.25,90.0,0.14,,Normal,U,230,Creature — Kithkin Wizard,1,1,2WU: Exile target creature. Return that card to the battlefield under its owner's control at the beginning of the next end step.,"<em>Olka collected the evening mist for years. Studying its secrets. Once she learned its essence, she could vanish with a thought.</em>"
+72188,Mnemonic Wall,Mnemonic Wall,https://tcgplayer-cdn.tcgplayer.com/product/72188_200w.jpg,1,1164,https://cpt.tcgcsv.com/NTB,2024-07-28T16:45:14.3,1,0.05,0.28,2.99,0.13,,Normal,C,50,Creature — Wall,0,4,"Defender
+<br>
+When Mnemonic Wall enters the battlefield, you may return target instant or sorcery card from your graveyard to your hand.","<em>""I'd build an entire fortress of them if I could.""
+<br>
+—Mzali, Lighthouse archmage</em>"
+72189,Mold Shambler,Mold Shambler,https://tcgplayer-cdn.tcgplayer.com/product/72189_200w.jpg,1,1164,https://cpt.tcgcsv.com/PTB,2024-07-28T16:45:37.923,1,0.09,0.33,1.88,0.23,,Normal,C,156,Creature — Fungus Beast,3,3,"Kicker 1G <em>(You may pay an additional 1G as you cast this spell.)</em>
+<br>
+When Mold Shambler enters the battlefield, if it was kicked, destroy target noncreature permanent.","<em>When civilization encroaches on nature, Zendikar encroaches back.</em>"
+72190,Molten Disaster,Molten Disaster,https://tcgplayer-cdn.tcgplayer.com/product/72190_200w.jpg,1,1164,https://cpt.tcgcsv.com/QTB,2026-02-09T21:33:15.217,1,0.27,0.57,18.99,0.53,,Normal,R,117,Sorcery,,,"Kicker R <em>(You may pay an additional R as you play this spell.)</em>
+<br>
+If Molten Disaster was kicked, it has split second. <em>(As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)</em>
+<br>
+Molten Disaster deals X damage to each creature without flying and each player.",
+72191,Molten Slagheap,Molten Slagheap,https://tcgplayer-cdn.tcgplayer.com/product/72191_200w.jpg,1,1164,https://cpt.tcgcsv.com/RTB,2025-04-26T08:42:24.377,1,0.05,0.36,90.0,0.36,0.09,Normal,U,306,Land,,,"T: Add 1 to your mana pool.
+<br>
+1, T: Put a storage counter of Molten Slagheap.
+<br>
+1, Remove X storage counters from Molten Slagheap: Add X mana in any combination of B and/or R to your mana pool.",
+72192,Mosswort Bridge,Mosswort Bridge,https://tcgplayer-cdn.tcgplayer.com/product/72192_200w.jpg,1,1164,https://cpt.tcgcsv.com/STB,2025-01-02T17:51:23.283,1,0.27,0.42,7.3,0.36,0.35,Normal,R,307,Land,,,"Hideaway <em>(This land enters the battlefield tapped. When it does, look at the top four cards of your library, exile one face down, then put the rest on the bottom of your library.)</em>
+<br>
+T: Add G to your mana pool.
+<br>
+G, T: You may play the exiled card without paying its mana cost if creatures you control have total power 10 or greater.",
+72193,Mountain (349),Mountain 349,https://tcgplayer-cdn.tcgplayer.com/product/72193_200w.jpg,1,1164,https://cpt.tcgcsv.com/TTB,2024-07-28T16:48:56.707,1,0.09,0.25,2.99,0.11,,Normal,L,349,Basic Land — Mountain,,,,
+72194,Mountain (350),Mountain 350,https://tcgplayer-cdn.tcgplayer.com/product/72194_200w.jpg,1,1164,https://cpt.tcgcsv.com/VTB,2024-07-28T16:49:49.6,1,0.08,0.23,7.17,0.21,0.08,Normal,L,350,Basic Land — Mountain,,,,
+72195,Mountain (351),Mountain 351,https://tcgplayer-cdn.tcgplayer.com/product/72195_200w.jpg,1,1164,https://cpt.tcgcsv.com/WTB,2024-07-28T16:50:24.39,1,0.05,0.25,2.99,0.12,,Normal,L,351,Basic Land — Mountain,,,,
+72196,Mountain (352),Mountain 352,https://tcgplayer-cdn.tcgplayer.com/product/72196_200w.jpg,1,1164,https://cpt.tcgcsv.com/XTB,2024-07-28T16:51:50.16,1,0.1,0.25,2.99,0.12,,Normal,L,352,Basic Land — Mountain,,,,
+72197,Murkfiend Liege,Murkfiend Liege,https://tcgplayer-cdn.tcgplayer.com/product/72197_200w.jpg,1,1164,https://cpt.tcgcsv.com/ZTB,2024-07-28T16:52:14.107,1,1.5,2.25,9.99,2.07,,Normal,R,231,Creature — Horror,4,4,"Other green creatures you control get +1/+1.
+<br>
+Other blue creatures you control get +1/+1.
+<br>
+Untap all green and/or blue creatures you control during each other player's untap step.",
+72198,Myr Battlesphere,Myr Battlesphere,https://tcgplayer-cdn.tcgplayer.com/product/72198_200w.jpg,1,1164,https://cpt.tcgcsv.com/-TB,2024-07-28T16:52:51.973,1,0.19,0.4,7.5,0.25,,Normal,R,247,Artifact Creature — Myr Construct,4,7,"When Myr Battlesphere enters the battlefield, put four 1/1 colorless Myr artifact creature tokens onto the battlefield. 
+<br>
+Whenever Myr Battlesphere attacks, you may tap X untapped Myr you control. If you do, Myr Battlesphere gets +X/+0 until end of turn and deals X damage to defending player.",
+72199,Naya Charm,Naya Charm,https://tcgplayer-cdn.tcgplayer.com/product/72199_200w.jpg,1,1164,https://cpt.tcgcsv.com/_TB,2024-07-28T16:54:52.003,1,0.24,0.38,3.0,0.32,,Normal,U,200,Instant,,,Choose one — Naya Charm deals 3 damage to target creature; or return target card from a graveyard to its owner's hand; or tap all creatures target player controls.,<em>Deep in nature's core lies a potential unsullied by greed or civilization.</em>
+72200,Naya Panorama,Naya Panorama,https://tcgplayer-cdn.tcgplayer.com/product/72200_200w.jpg,1,1164,https://cpt.tcgcsv.com/0VB,2024-07-28T16:56:16.427,1,0.2,0.5,20.0,0.58,,Normal,C,308,Land,,,"T: Add 1 to your mana pool.
+<br>
+1, T, Sacrifice Naya Panorama: Search your library for a basic Mountain, Forest, or Plains card and put it onto the battlefield tapped. Then shuffle your library.",<em>Between the thunderous footfalls of Naya's behemoths lie moments of perfect quiet.</em>
+72201,Nevinyrral's Disk,Nevinyrrals Disk,https://tcgplayer-cdn.tcgplayer.com/product/72201_200w.jpg,1,1164,https://cpt.tcgcsv.com/2VB,2023-12-29T20:46:09.307,1,0.36,1.08,20.0,1.45,,Normal,R,248,Artifact,,,"Nevinyrral's Disk enters the battlefield tapped.
+<br>
+1, T: Destroy all artifacts, creatures, and enchantments.",
+72202,New Benalia,New Benalia,https://tcgplayer-cdn.tcgplayer.com/product/72202_200w.jpg,1,1164,https://cpt.tcgcsv.com/3VB,2026-02-09T21:33:56.147,1,0.1,0.36,90.0,0.33,,Normal,U,309,Land,,,"New Benalia enters the battlefield tapped.
+<br>
+When New Benalia enters the battlefield, scry 1. <em>(Look at the top card of your library. You may put that card on the bottom of your library.)</em>
+<br>
+T: Add W to your mana pool.",
+72203,Night Soil,Night Soil,https://tcgplayer-cdn.tcgplayer.com/product/72203_200w.jpg,1,1164,https://cpt.tcgcsv.com/5VB,2025-11-26T15:09:02.357,1,0.49,1.33,25.0,1.13,1.77,Normal,C,158,Enchantment,,,"1, Exile two creature cards from a single graveyard: Put a 1/1 green Saproling creature token onto the battlefield.",<em>Some said killing the thallids only encouraged them.</em>
+72204,Nightscape Familiar,Nightscape Familiar,https://tcgplayer-cdn.tcgplayer.com/product/72204_200w.jpg,1,1164,https://cpt.tcgcsv.com/6VB,2024-07-28T17:00:09.727,1,0.3,0.73,9.99,0.84,,Normal,C,83,Creature — Zombie,1,1,"Blue spells and red spells you cast cost 1 less to cast.
+<br>
+1B: Regenerate Nightscape Familiar.",<em>Nightscape masters don't stop at raising the spirit of a fallen battlemage. They raise the flesh along with it.</em>
+72205,Nihil Spellbomb,Nihil Spellbomb,https://tcgplayer-cdn.tcgplayer.com/product/72205_200w.jpg,1,1164,https://cpt.tcgcsv.com/7VB,2023-12-29T16:32:54.487,1,1.99,3.27,96.94,3.37,,Normal,C,249,Artifact,,,"T, Sacrifice Nihil Spellbomb: Exile all cards from target player's graveyard.
+<br>
+When Nihil Spellbomb is put into a graveyard from the battlefield, you may pay B. If you do, draw a card.",
+72206,Nivix Guildmage,Nivix Guildmage,https://tcgplayer-cdn.tcgplayer.com/product/72206_200w.jpg,1,1164,https://cpt.tcgcsv.com/8VB,2024-07-28T17:01:12.837,1,0.01,0.28,7.17,0.2,0.04,Normal,U,202,Creature — Human Wizard,2,2,"1UR: Draw a card, then discard a card.
+<br>
+2UR: Copy target instant or sorcery spell you control. You may choose new targets for the copy.","<em>""The only action worth taking is one with an unknown outcome.""</em>"
+72208,Obelisk of Esper,Obelisk of Esper,https://tcgplayer-cdn.tcgplayer.com/product/72208_200w.jpg,1,1164,https://cpt.tcgcsv.com/bVB,2023-12-29T16:38:35.067,1,0.18,0.29,4.42,0.27,,Normal,C,250,Artifact,,,"T: Add W, U, or B to your mana pool.","<em>It is a monument as austere, unyielding, and inscrutable as Esper itself.</em>"
+72209,Obelisk of Grixis,Obelisk of Grixis,https://tcgplayer-cdn.tcgplayer.com/product/72209_200w.jpg,1,1164,https://cpt.tcgcsv.com/cVB,2023-12-29T16:39:47.313,1,0.15,0.31,7.3,0.33,,Normal,C,251,Artifact,,,"T: Add U, B, or R to your mana pool.","<em>Like most features of Grixis, the obelisks that remain from the time of Alara now exist only for dark exploitation.""</em>"
+72210,Obelisk of Jund,Obelisk of Jund,https://tcgplayer-cdn.tcgplayer.com/product/72210_200w.jpg,1,1164,https://cpt.tcgcsv.com/dVB,2026-02-09T21:34:30.06,1,0.1,0.37,7.21,0.37,0.22,Normal,C,252,Artifact,,,"T: Add B, R, or G to your mana pool.","<em>Volcanic ash-winds batter it, climbing vines overwhelm it, dragonfire roasts it, and yet it still stands as a testament to a forgotten world.</em>"
+72211,One Dozen Eyes,One Dozen Eyes,https://tcgplayer-cdn.tcgplayer.com/product/72211_200w.jpg,1,1164,https://cpt.tcgcsv.com/fVB,2023-12-29T16:50:01.237,1,0.08,0.3,4.99,0.18,,Normal,U,159,Sorcery,,,Choose one - Put a 5/5 green Beast creature token onto the battlefield; or put five 1/1 green Insect creature tokens onto the battlefield. <br>Entwine GGG <em>(Choose both if you pay the entwine cost.)</em>,
+72212,Opportunity,Opportunity,https://tcgplayer-cdn.tcgplayer.com/product/72212_200w.jpg,1,1164,https://cpt.tcgcsv.com/gVB,2024-07-28T17:08:34.797,1,0.01,0.25,18.99,0.2,0.05,Normal,U,51,Instant,,,Target player draws four cards.,"<em>""Opportunity isn't something you wait for. It's something you create.""</em>"
+72213,Orzhov Basilica,Orzhov Basilica,https://tcgplayer-cdn.tcgplayer.com/product/72213_200w.jpg,1,1164,https://cpt.tcgcsv.com/hVB,2024-07-28T17:09:32.203,1,0.15,0.33,9.99,0.32,,Normal,C,311,Land,,,"Orzhov Basilica enters the battlefield tapped.
+<br>
+When Orzhov Basilica enters the battlefield, return a land you control to its owner's hand.
+<br>
+T: Add WB to your mana pool.",
+72214,Orzhov Guildgate,Orzhov Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/72214_200w.jpg,1,1164,https://cpt.tcgcsv.com/jVB,2024-07-28T17:10:05.92,1,0.1,0.3,9.99,0.22,,Normal,C,312,Land — Gate,,,"Orzhov Guildgate enters the battlefield tapped.
+<br>
+T: Add W or B to your mana pool.","<em>Enter to find wealth, security, and eternal life . . . for just a small price up front.</em>"
+72215,Phantom Nantuko,Phantom Nantuko,https://tcgplayer-cdn.tcgplayer.com/product/72215_200w.jpg,1,1164,https://cpt.tcgcsv.com/kVB,2024-07-28T17:13:07.067,1,0.1,0.4,20.0,0.21,,Normal,R,160,Creature — Insect Spirit,0,0,"Trample
+<br>
+Phantom Nantuko enters the battlefield with two +1/+1 counters on it.
+<br>
+If damage would be dealt to Phantom Nantuko, prevent that damage. Remove a +1/+1 counter from Phantom Nantuko.
+<br>
+T: Put a +1/+1 counter on Phantom Nantuko.",
+72216,Phthisis,Phthisis,https://tcgplayer-cdn.tcgplayer.com/product/72216_200w.jpg,1,1164,https://cpt.tcgcsv.com/lVB,2025-11-13T22:41:29.453,1,0.01,0.33,9.99,0.33,0.12,Normal,U,85,Sorcery,,,"Destroy target creature. Its controller loses life equal to its power plus its toughness.
+<br>
+Suspend 5 - 1B <em>(Rather than cast this card from your hand, you may pay 1B and exile it with five time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, cast it without paying its mana cost.)</em>",
+72217,Phyrexian Delver,Phyrexian Delver,https://tcgplayer-cdn.tcgplayer.com/product/72217_200w.jpg,1,1164,https://cpt.tcgcsv.com/mVB,2026-02-13T13:58:57.13,1,0.46,1.0,7.5,0.98,,Normal,R,86,Creature — Zombie,3,2,"When Phyrexian Delver enters the battlefield, return target creature card from your graveyard to the battlefield. You lose life equal to that card's converted mana cost.",<em>Because the dead have no will to resist.</em>
+72218,Phyrexian Gargantua,Phyrexian Gargantua,https://tcgplayer-cdn.tcgplayer.com/product/72218_200w.jpg,1,1164,https://cpt.tcgcsv.com/nVB,2024-07-28T17:14:29.187,1,0.04,0.32,7.17,0.32,0.04,Normal,U,87,Creature — Horror,4,4,"When Phyrexian Gargantua enters the battlefield, you draw two cards and you lose 2 life.",<em>Other Phyrexians have nightmares about the gargantua.</em>
+72219,Phyrexian Reclamation,Phyrexian Reclamation,https://tcgplayer-cdn.tcgplayer.com/product/72219_200w.jpg,1,1164,https://cpt.tcgcsv.com/pVB,2026-03-19T00:12:49.22,1,2.5,3.57,96.95,3.47,7.41,Normal,U,88,Enchantment,,,"1B, Pay 2 life: Return target creature card from your graveyard to your hand.",<em>Death is no excuse to stop working.</em>
+72220,Pilgrim's Eye,Pilgrims Eye,https://tcgplayer-cdn.tcgplayer.com/product/72220_200w.jpg,1,1164,https://cpt.tcgcsv.com/qVB,2026-01-02T19:05:52.307,1,0.03,0.25,20.0,0.19,0.03,Normal,C,253,Artifact Creature — Thopter,1,1,"Flying
+<br>
+When Pilgrim's Eye enters the battlefield, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle your library.",<em>The kor send their thopter kites to see if the land is in a welcoming mood.</em>
+72221,Plague Boiler,Plague Boiler,https://tcgplayer-cdn.tcgplayer.com/product/72221_200w.jpg,1,1164,https://cpt.tcgcsv.com/rVB,2023-12-29T20:23:05.963,1,0.14,0.4,9.99,0.25,,Normal,R,254,Artifact,,,"At the beginning of your upkeep, put a plague counter on Plague Boiler.
+<br>
+1BG: Put a plague counter on Plague Boiler or remove a plague counter from it.
+<br>
+When Plague Boiler has three or more plague counters on it, sacrifice it. If you do, destroy all nonland permanents.",
+72222,Plains (337),Plains 337,https://tcgplayer-cdn.tcgplayer.com/product/72222_200w.jpg,1,1164,https://cpt.tcgcsv.com/sVB,2024-07-28T17:15:52.487,1,0.1,0.29,1.7,0.29,,Normal,L,337,Basic Land — Plains,,,,
+72223,Plains (338),Plains 338,https://tcgplayer-cdn.tcgplayer.com/product/72223_200w.jpg,1,1164,https://cpt.tcgcsv.com/tVB,2024-07-28T17:16:46.403,1,0.08,0.25,1.45,0.11,,Normal,L,338,Basic Land — Plains,,,,
+72224,Plains (339),Plains 339,https://tcgplayer-cdn.tcgplayer.com/product/72224_200w.jpg,1,1164,https://cpt.tcgcsv.com/vVB,2024-07-28T17:17:17.743,1,0.05,0.25,1.45,0.13,,Normal,L,339,Basic Land — Plains,,,,
+72225,Plains (340),Plains 340,https://tcgplayer-cdn.tcgplayer.com/product/72225_200w.jpg,1,1164,https://cpt.tcgcsv.com/wVB,2024-07-28T17:18:18.763,1,0.09,0.25,1.56,0.17,,Normal,L,340,Basic Land — Plains,,,,
+72226,Presence of Gond,Presence of Gond,https://tcgplayer-cdn.tcgplayer.com/product/72226_200w.jpg,1,1164,https://cpt.tcgcsv.com/xVB,2024-07-28T17:18:39.483,1,0.1,0.35,20.0,0.28,,Normal,C,161,Enchantment — Aura,,,"Enchant creature
+<br>
+Enchanted creature has ""T: put a 1/1 green Elf Warrior creature token onto the battlefield.""","<em>""Here lies Gond, hero of Safehold Taldwen. May he ever guide our quest.""</em>"
+72227,Pristine Talisman,Pristine Talisman,https://tcgplayer-cdn.tcgplayer.com/product/72227_200w.jpg,1,1164,https://cpt.tcgcsv.com/zVB,2024-07-28T17:19:41.667,1,0.25,0.41,20.0,0.33,,Normal,C,255,Artifact,,,T: Add 1 to your mana pool. You gain 1 life.,"<em>""Tools and artisans can be destroyed, but the act of creation is inviolate.""
+<br>
+—Elspeth Tirel</em>"
+72228,Propaganda,Propaganda,https://tcgplayer-cdn.tcgplayer.com/product/72228_200w.jpg,1,1164,https://cpt.tcgcsv.com/BVB,2025-03-25T13:59:24.91,1,2.5,3.79,18.94,3.82,4.0,Normal,U,53,Enchantment,,,Creatures can't attack you unless their controller pays 2 for each creature he or she controls that's attacking you.,"<em>""The cost of your opposition will be extracted from your wits.""
+<br>
+—Nekusar, the Mindrazer</em>"
+72229,Prosperity,Prosperity,https://tcgplayer-cdn.tcgplayer.com/product/72229_200w.jpg,1,1164,https://cpt.tcgcsv.com/CVB,2024-07-28T17:22:15.79,1,1.43,5.0,95.88,7.42,4.4,Normal,U,54,Sorcery,,,Each player draws X cards.,"<em>""True riches are found in the mazes of the mind.""
+<br>
+—Tamiyo, the Moon Sage</em>"
+72230,Quagmire Druid,Quagmire Druid,https://tcgplayer-cdn.tcgplayer.com/product/72230_200w.jpg,1,1164,https://cpt.tcgcsv.com/DVB,2024-07-28T17:23:11.853,1,0.08,0.25,10.0,0.11,,Normal,C,90,Creature — Zombie Druid,2,2,"G, T, Sacrifice a creature: Destroy target enchantment.","<em>As the druids had devoted their lives to preserving Dominaria, so did they devote their deaths.</em>"
+72231,Rain of Thorns,Rain of Thorns,https://tcgplayer-cdn.tcgplayer.com/product/72231_200w.jpg,1,1164,https://cpt.tcgcsv.com/FVB,2023-12-29T21:23:52.76,1,0.05,0.28,1.88,0.13,,Normal,U,163,Sorcery,,,Choose one or more — Destroy target artifact; destroy target enchantment; and/or destroy target land.,"<em>When the forests became havens for evil, the archmages devised new ways to cleanse the wilds.</em>"
+72232,Rakdos Carnarium,Rakdos Carnarium,https://tcgplayer-cdn.tcgplayer.com/product/72232_200w.jpg,1,1164,https://cpt.tcgcsv.com/GVB,2024-07-28T17:25:07.443,1,0.25,0.4,90.0,0.31,,Normal,C,313,Land,,,"Rakdos Carnarium enters the battlefield tapped.
+<br>
+When Rakdos Carnarium enters the battlefield, return a land you control to its owner's hand.
+<br>
+T: Add BR to your mana pool.",
+72233,Rakdos Guildgate,Rakdos Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/72233_200w.jpg,1,1164,https://cpt.tcgcsv.com/HVB,2024-07-28T17:25:41.697,1,0.01,0.32,9.99,0.33,,Normal,C,314,Land — Gate,,,"Rakdos Guildgate enters the battlefield tapped.
+<br>
+T: Add B or R to your mana pool.","<em>Enter and indulge your darkest fantasies, for you may never pass this way again.</em>"
+72234,Rakeclaw Gargantuan,Rakeclaw Gargantuan,https://tcgplayer-cdn.tcgplayer.com/product/72234_200w.jpg,1,1164,https://cpt.tcgcsv.com/JVB,2024-07-28T17:26:03.073,1,0.01,0.25,7.17,0.1,0.07,Normal,C,205,Creature — Beast,5,3,1: Target creature with power 5 or greater gains first strike until end of turn.,"<em>Naya teems with gargantuans, titanic monsters to whom both nature and civilization defer.</em>"
+72235,Rampaging Baloths,Rampaging Baloths,https://tcgplayer-cdn.tcgplayer.com/product/72235_200w.jpg,1,1164,https://cpt.tcgcsv.com/KVB,2024-07-28T17:27:17.09,1,0.28,0.58,20.0,0.51,,Normal,M,164,Creature — Beast,6,6,"Trample
+<br>
+<em>Landfall</em> — Whenever a land enters the battlefield under your control, you may put a 4/4 green beast token onto the battlefield.","<em>""When the land is angry, so are they.""
+<br>
+—Nissa Revane</em>"
+72236,Raven Familiar,Raven Familiar,https://tcgplayer-cdn.tcgplayer.com/product/72236_200w.jpg,1,1164,https://cpt.tcgcsv.com/LVB,2025-10-31T06:24:19.747,1,0.07,0.25,3.0,0.16,,Normal,U,55,Creature — Bird,1,2,"Flying
+<br>
+Echo 2U <em>(At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)</em>
+<br>
+When Raven Familiar enters the battlefield, look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order.",
+72237,Ravenous Baloth,Ravenous Baloth,https://tcgplayer-cdn.tcgplayer.com/product/72237_200w.jpg,1,1164,https://cpt.tcgcsv.com/MVB,2024-07-28T17:29:10.44,1,0.15,0.48,50.0,0.34,0.33,Normal,R,165,Creature — Beast,4,4,Sacrifice a Beast: You gain 4 life.,"<em>""All we know about the Krosan Forest we have learned from those few who made it out alive.""
+<br>
+—Elvish refugee</em>"
+72238,Razor Hippogriff,Razor Hippogriff,https://tcgplayer-cdn.tcgplayer.com/product/72238_200w.jpg,1,1164,https://cpt.tcgcsv.com/NVB,2024-07-28T17:29:27.697,1,0.03,0.32,1.8,0.32,,Normal,U,19,Creature — Hippogriff,3,3,"Flying
+<br>
+When Razor Hippogriff enters the battlefield, return target artifact card from your graveyard to your hand. You gain life equal to that card's converted mana cost.",<em>She incubates her eggs in gold and mana.</em>
+72239,Reckless Spite,Reckless Spite,https://tcgplayer-cdn.tcgplayer.com/product/72239_200w.jpg,1,1164,https://cpt.tcgcsv.com/PVB,2024-07-28T17:30:30.59,1,0.05,0.34,7.26,0.34,,Normal,U,91,Instant,,,Destroy two target nonblack creature. You lose 5 life.,"<em>""The end is justified in being mean. Or something like that.""</em>"
+72240,Reincarnation,Reincarnation,https://tcgplayer-cdn.tcgplayer.com/product/72240_200w.jpg,1,1164,https://cpt.tcgcsv.com/QVB,2024-07-28T17:31:08.103,1,0.65,1.69,25.0,1.69,,Normal,U,166,Instant,,,"Choose target creature. When that creature dies this turn, return a creature card from it's owner's graveyard to the battlefield under the control of that creature's owner.","<em>""You cannot imagine what eyes you may look through tomorrow.""
+<br>
+—Aerona, elder druid</em>"
+72241,Rough // Tumble,Rough Tumble,https://tcgplayer-cdn.tcgplayer.com/product/72241_200w.jpg,1,1164,https://cpt.tcgcsv.com/RVB,2026-01-20T19:40:45.487,1,0.14,0.37,50.0,0.31,0.18,Normal,U,118,Sorcery,,,"<strong>Rough</strong>
+<br>
+Rough deals 2 damage to each creature without flying.
+<br>/<br>
+<strong>Tumble</strong>
+<br>
+Tumble deals 6 damage to each creature with flying.",
+72242,Rubinia Soulsinger,Rubinia Soulsinger,https://tcgplayer-cdn.tcgplayer.com/product/72242_200w.jpg,1,1164,https://cpt.tcgcsv.com/SVB,2024-07-28T17:33:56.33,1,0.24,0.55,20.0,0.56,0.49,Normal,R,207,Legendary Creature — Faerie,2,3,"You may choose not to untap Rubinia Soulsinger during your untap step.
+<br>
+T: Gain control of target creature for as long as you control Rubinia and Rubinia remains tapped.","<em>""Take up the quill, and feel your future flow into the runes.""</em>"
+72243,Rupture Spire,Rupture Spire,https://tcgplayer-cdn.tcgplayer.com/product/72243_200w.jpg,1,1164,https://cpt.tcgcsv.com/TVB,2024-07-28T17:34:38.157,1,0.05,0.25,20.0,0.25,,Normal,C,315,Land,,,"Rupture Spire enters the battlefield tapped.
+<br>
+When Rupture Spire enters the battlefield, sacrifice it unless you pay 1.
+<br>
+T: Add one mana of any color to your mana pool.",
+72244,Saltcrusted Steppe,Saltcrusted Steppe,https://tcgplayer-cdn.tcgplayer.com/product/72244_200w.jpg,1,1164,https://cpt.tcgcsv.com/VVB,2024-07-28T17:36:21.857,1,0.1,0.29,90.0,0.22,,Normal,U,316,Land,,,"T: Add 1 to your mana pool.
+<br>
+1, T: Put a storage counter on Saltcrusted Steppe.
+<br>
+1, Remove X storage counters from Saltcrusted Steppe: Add X mana in any combination of G and/or W to your mana pool.",
+72245,Sakura-Tribe Elder,Sakura Tribe Elder,https://tcgplayer-cdn.tcgplayer.com/product/72245_200w.jpg,1,1164,https://cpt.tcgcsv.com/WVB,2024-07-28T17:35:36.307,1,0.4,0.62,9.99,0.62,0.75,Normal,C,168,Creature — Snake Shaman,1,1,"Sacrifice Sakura-Tribe Elder: Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle your library.","<em>Slain warriors were buried with a tree sapling, so they would become a part of the forest after death.</em>"
+72246,Sanguine Bond,Sanguine Bond,https://tcgplayer-cdn.tcgplayer.com/product/72246_200w.jpg,1,1164,https://cpt.tcgcsv.com/XVB,2024-07-28T17:36:35.477,1,4.82,6.0,11.56,5.64,,Normal,R,92,Enchantment,,,"Whenever you gain life, target opponent loses that much life.","<em>""Blood is constant. Every drop I drink, someone must bleed.""
+<br>
+—Vradeen, vampire nocturnus</em>"
+72247,Savage Lands,Savage Lands,https://tcgplayer-cdn.tcgplayer.com/product/72247_200w.jpg,1,1164,https://cpt.tcgcsv.com/ZVB,2024-07-28T17:37:29.11,1,0.15,0.41,90.0,0.3,,Normal,U,317,Land,,,"Savage Lands enters the battlefield tapped.
+<br>
+T: Add B, R, or G to your mana pool.","<em>Jund is a world as cruel as those who cal it home. Their brutal struggles scar the land even as it carves them in its image, a vicious circle spiraling out of control.</em>"
+72248,Seaside Citadel,Seaside Citadel,https://tcgplayer-cdn.tcgplayer.com/product/72248_200w.jpg,1,1164,https://cpt.tcgcsv.com/-VB,2024-07-28T17:39:36.797,1,0.23,0.46,20.0,0.45,,Normal,U,318,Land,,,"Seaside Citadel enters the battlefield tapped.
+<br>
+T: Add G, W, or U to your mana pool.","<em>For wisdom's sake, it was built high to gaze on all things. For glory's sake, it was built high as a testament of power. For strength's sake, it was built high to repel all attacks.</em>"
+72249,Secluded Steppe,Secluded Steppe,https://tcgplayer-cdn.tcgplayer.com/product/72249_200w.jpg,1,1164,https://cpt.tcgcsv.com/_VB,2024-07-28T17:39:55.253,1,0.09,0.29,20.0,0.16,,Normal,C,319,Land,,,"Secluded Steppe enters the battlefield tapped.
+<br>
+T: Add W to your mana pool.
+<br>
+Cycling W <em>(W, Discard this card: Draw a card.)</em>",
+72250,Savage Twister,Savage Twister,https://tcgplayer-cdn.tcgplayer.com/product/72250_200w.jpg,1,1164,https://cpt.tcgcsv.com/0WB,2024-07-28T17:38:11.527,1,0.07,0.32,50.0,0.11,0.16,Normal,U,208,Sorcery,,,Savage Twister deals X damage to each creature.,"<em>""Nature is the ultimate mindless destroyer, capable of power and ferocity no army can match, and the Gruul follow its example.""
+<br>
+—Trigori, Azorius senator</em>"
+72251,Scarland Thrinax,Scarland Thrinax,https://tcgplayer-cdn.tcgplayer.com/product/72251_200w.jpg,1,1164,https://cpt.tcgcsv.com/2WB,2024-07-28T17:38:55.677,1,0.05,0.34,4.99,0.36,,Normal,U,209,Creature — Lizard,2,2,Sacrifice a creature: Put a +1/+1 counter on Scarland Thrinax.,"<em>""There is only one way of life in Jund: feed on the weak until you are cut down by something stronger.""
+<br>
+—Jorshu of Clan Nel Toth</em>"
+72252,Seer's Sundial,Seers Sundial,https://tcgplayer-cdn.tcgplayer.com/product/72252_200w.jpg,1,1164,https://cpt.tcgcsv.com/3WB,2024-01-02T15:56:48.973,1,0.13,0.4,50.0,0.14,,Normal,R,256,Artifact,,,"<em>Landfall</em> — Whenever a land enters the battlefield under your control, you may pay 2. If you do, draw a card.","<em>""The shadow travels toward the apex. I predict we will soon see the true measure of darkness.""</em>"
+72253,Sejiri Refuge,Sejiri Refuge,https://tcgplayer-cdn.tcgplayer.com/product/72253_200w.jpg,1,1164,https://cpt.tcgcsv.com/5WB,2024-07-28T17:42:21.123,1,0.1,0.35,20.0,0.31,,Normal,U,320,Land,,,"Sejiri Refuge enters the battlefield tapped.
+<br>
+When Sejiri Refuge enters the battlefield, you gain 1 life.
+<br>
+T: Add W or U to your mana pool.",
+72254,"Sek'Kuar, Deathkeeper",SekKuar Deathkeeper,https://tcgplayer-cdn.tcgplayer.com/product/72254_200w.jpg,1,1164,https://cpt.tcgcsv.com/6WB,2024-07-28T17:42:47.857,1,0.11,0.43,20.0,0.33,,Normal,R,210,Legendary Creature — Orc Shaman,4,3,"Whenever another nontoken creature you control dies, put a 3/1 black and red Graveborn creature token with haste onto the battlefield.","<em>The orcs believe Sek'Kuar still lives in the Karplusan Mountains, gathering his dead army, intent on revenge.</em>"
+72255,Selesnya Charm,Selesnya Charm,https://tcgplayer-cdn.tcgplayer.com/product/72255_200w.jpg,1,1164,https://cpt.tcgcsv.com/7WB,2024-12-13T13:39:02.087,1,0.08,0.3,20.0,0.23,,Normal,U,211,Instant,,,Choose one — Target creature gets +2/+2 and gains trample until end of turn; or exile target creature with power 5 or greater; or put a 2/2 white Knight creature token with vigilance onto the battlefield.,
+72256,Selesnya Guildgate,Selesnya Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/72256_200w.jpg,1,1164,https://cpt.tcgcsv.com/8WB,2026-11-12T14:20:14.387,1,0.05,0.26,9.99,0.14,,Normal,C,321,Land — Gate,,,"Selesnya Guildgate enters the battlefield tapped.
+<br>
+T: Add G or W to your mana pool.","<em>Enter and rejoice! The Conclave stands united, open to one and all.</em>"
+72257,Selesnya Sanctuary,Selesnya Sanctuary,https://tcgplayer-cdn.tcgplayer.com/product/72257_200w.jpg,1,1164,https://cpt.tcgcsv.com/9WB,2024-07-28T17:45:52.257,1,0.1,0.35,20.0,0.25,,Normal,C,322,Land,,,"Selesnya Sanctuary enters the battlefield tapped.
+<br>
+When Selesnya Sanctuary enters the battlefield, return a land you control to its owner's hand.
+<br>
+T: Add GW to your mana pool.",
+72258,Selesnya Guildmage,Selesnya Guildmage,https://tcgplayer-cdn.tcgplayer.com/product/72258_200w.jpg,1,1164,https://cpt.tcgcsv.com/bWB,2024-07-28T17:45:15.02,1,0.04,0.33,20.0,0.33,,Normal,U,232,Creature — Elf Wizard,2,2,"3G: Put a 1/1 green Saproling creature token onto the battlefield.
+<br>
+3W: Creatures you control get +1/+1 until end of turn.",
+72259,Selesnya Signet,Selesnya Signet,https://tcgplayer-cdn.tcgplayer.com/product/72259_200w.jpg,1,1164,https://cpt.tcgcsv.com/cWB,2024-02-16T10:18:57.523,1,0.25,1.24,20.0,1.54,,Normal,C,257,Artifact,,,"1, T: Add GW to your mana pool.","<em>The symbol of the Conclave is one of unity, with tree supporting sun and sun feeding tree.</em>"
+72260,Serra Avatar,Serra Avatar,https://tcgplayer-cdn.tcgplayer.com/product/72260_200w.jpg,1,1164,https://cpt.tcgcsv.com/dWB,2024-07-28T17:47:31.787,1,0.29,0.67,10.59,0.44,,Normal,M,21,Creature — Avatar,*,*,"Serra Avatar's power and toughness are each equal to your life total.
+<br>
+When Serra Avatar is put into a graveyard from anywhere, shuffle it into it's owner's library.","<em>""Serra isn't dead. She lives on through me.""</em>"
+72261,Sharding Sphinx,Sharding Sphinx,https://tcgplayer-cdn.tcgplayer.com/product/72261_200w.jpg,1,1164,https://cpt.tcgcsv.com/fWB,2024-07-28T17:49:08.133,1,0.15,0.42,7.5,0.3,,Normal,R,56,Artifact Creature — Sphinx,4,4,"Flying
+<br>
+Whenever an artifact creature you control deals combat damage to a player, you may put a 1/1 blue Thopter artifact creature token with flying onto the battlefield.","<em>Whether mechanical or biological, life finds a a way to propagate itself.</em>"
+72262,Sharuum the Hegemon,Sharuum the Hegemon,https://tcgplayer-cdn.tcgplayer.com/product/72262_200w.jpg,1,1164,https://cpt.tcgcsv.com/gWB,2026-02-11T19:03:39.097,1,0.29,0.87,15.0,0.88,,Normal,M,212,Legendary Artifact Creature — Sphinx,5,5,"Flying
+<br>
+When Sharuum the Hegemon enters the battlefield, you may return target artifact card from your graveyard to the battlefield.","<em>To gain audience with the hegemon, one must bring a riddle she has not heard.</em>"
+72263,Silklash Spider,Silklash Spider,https://tcgplayer-cdn.tcgplayer.com/product/72263_200w.jpg,1,1164,https://cpt.tcgcsv.com/hWB,2024-07-28T17:51:00.253,1,0.33,0.64,20.0,0.48,,Normal,R,169,Creature — Spider,4,7,"Reach
+<br>
+XGG: Silklash Spider deals X damage to each creature with flying.","<em>By the time the spider comes down to slurp up its dinner, its victims have been partially dissolved by acidic silk.</em>"
+72264,Simic Signet,Simic Signet,https://tcgplayer-cdn.tcgplayer.com/product/72264_200w.jpg,1,1164,https://cpt.tcgcsv.com/jWB,2024-01-02T17:31:36.76,1,0.22,0.35,9.99,0.32,,Normal,C,258,Artifact,,,"1, T: Add GU to your mana pool.","<em>For the Simic Combine, its sigil serves not as an emblem of honor but as a trademark. Its familiar image on any biological commodity attests to superb craftsmanship, ingenious innovation, and higher cost.</em>"
+72265,Skyscribing,Skyscribing,https://tcgplayer-cdn.tcgplayer.com/product/72265_200w.jpg,1,1164,https://cpt.tcgcsv.com/kWB,2024-07-28T17:52:42.067,1,0.25,0.55,20.0,0.52,,Normal,U,57,Sorcery,,,"Each player draws X cards.
+<br>
+Forecast - 2U, Reveal Skyscribing from your hand: Each player draws a card. <em>(Activate this ability only during your upkeep and only once each turn.)</em>","<em>""All clouds should be so organized.""
+<br>
+—Isperia</em>"
+72266,Skyward Eye Prophets,Skyward Eye Prophets,https://tcgplayer-cdn.tcgplayer.com/product/72266_200w.jpg,1,1164,https://cpt.tcgcsv.com/lWB,2024-07-28T17:53:51.393,1,0.01,0.25,20.0,0.05,,Normal,U,214,Creature — Human Wizard,3,3,"Vigilance
+<br>
+T: Reveal the top card of your library. If it's a land card, put it onto the battlefield. Otherwise, put it into your hand.",<em>They lament the doom that is coming to Bant without realizing the part their own leaders have played in it.</em>
+72267,Slice and Dice,Slice and Dice,https://tcgplayer-cdn.tcgplayer.com/product/72267_200w.jpg,1,1164,https://cpt.tcgcsv.com/mWB,2024-01-02T17:36:39.497,1,0.01,0.29,1.84,0.13,,Normal,U,119,Sorcery,,,"Slice and Dice deals 4 damage to each creature.
+<br>
+Cycling 2R <em>(2R, Discard this card: Draw a card.)</em>
+<br>
+When you cycle Slice and Dice, you may have it deal 1 damage to each creature.",
+72268,Slice in Twain,Slice in Twain,https://tcgplayer-cdn.tcgplayer.com/product/72268_200w.jpg,1,1164,https://cpt.tcgcsv.com/nWB,2024-07-28T17:55:27.59,1,0.02,0.34,20.0,0.34,0.03,Normal,U,170,Instant,,,"Destroy target artifact or enchantment.
+<br>
+Draw a card.","<em>""The hypocrisy of these elves is thicker than steel—destroying 'unnatural metal' with their own enchanted swords.""
+<br>
+—Kara Vrist, Neurok agent</em>"
+72269,Slippery Karst,Slippery Karst,https://tcgplayer-cdn.tcgplayer.com/product/72269_200w.jpg,1,1164,https://cpt.tcgcsv.com/pWB,2024-07-28T17:55:40.247,1,0.09,0.3,9.99,0.13,,Normal,C,324,Land,,,"Slippery Karst enters the battlefield tapped.
+<br>
+T: Add G to your mana pool.
+<br>
+Cycling 2 <em>(2, Discard this card: Draw a card.)</em>",
+72270,Simic Guildgate,Simic Guildgate,https://tcgplayer-cdn.tcgplayer.com/product/72270_200w.jpg,1,1164,https://cpt.tcgcsv.com/qWB,2024-07-28T17:51:44.853,1,0.09,0.26,90.0,0.26,,Normal,C,323,Land — Gate,,,"Simic Guildgate enters the battlefield tapped.
+<br>
+T: Add G or U to your mana pool.",<em>Enter and comprehend the perfection of orchestrated life.</em>
+72271,Smoldering Crater,Smoldering Crater,https://tcgplayer-cdn.tcgplayer.com/product/72271_200w.jpg,1,1164,https://cpt.tcgcsv.com/rWB,2024-07-28T17:56:08.11,1,0.09,0.3,90.0,0.27,0.19,Normal,C,325,Land,,,"Smoldering Crater enters the battlefield tapped.
+<br>
+T: Add R to your mana pool.
+<br>
+Cycling 2 <em>(2, Discard this card: Draw a card.)</em>",
+72272,Sol Ring,Sol Ring,https://tcgplayer-cdn.tcgplayer.com/product/72272_200w.jpg,1,1164,https://cpt.tcgcsv.com/sWB,2026-11-24T05:03:09.153,1,1.49,2.05,27.98,2.06,2.0,Normal,U,259,Artifact,,,T: Add 2 to your mana pool.,<em>Lost to time is the artificer's art of trapping light from a distant star in a ring of purest gold.</em>
+72273,Soul Manipulation,Soul Manipulation,https://tcgplayer-cdn.tcgplayer.com/product/72273_200w.jpg,1,1164,https://cpt.tcgcsv.com/tWB,2024-07-28T17:57:27.767,1,0.14,0.41,9.99,0.43,,Normal,C,215,Instant,,,Choose one or both — Counter target creature spell; and/or return target creature card from your graveyard to your hand.,"<em>""Birth and death are both reversible.""
+<br>
+—Nicol Bolas</em>"
+72274,Spellbreaker Behemoth,Spellbreaker Behemoth,https://tcgplayer-cdn.tcgplayer.com/product/72274_200w.jpg,1,1164,https://cpt.tcgcsv.com/vWB,2024-07-28T17:59:01.127,1,0.47,0.96,20.0,0.92,0.99,Normal,R,216,Creature — Beast,5,5,"Spellbreaker Behemoth can't be countered.
+<br>
+Creature spells you control with power 5 or greater can't be countered.","<em>""Some think its immunity to countermagic evolved because of the constant mage attacks on Naya. I think it just ate a bunch of wizards.""
+<br>
+—Broka, drumhunter</em>"
+72275,Sphinx of the Steel Wind,Sphinx of the Steel Wind,https://tcgplayer-cdn.tcgplayer.com/product/72275_200w.jpg,1,1164,https://cpt.tcgcsv.com/wWB,2024-07-28T18:02:19.777,1,0.49,1.0,25.66,0.66,,Normal,M,217,Artifact Creature — Sphinx,6,6,"Flying, first strike, vigilance, lifelink, protection from red and from green","<em>No one has properly answered her favorite riddle: ""Why should I spare your life?""</em>"
+72276,Spinal Embrace,Spinal Embrace,https://tcgplayer-cdn.tcgplayer.com/product/72276_200w.jpg,1,1164,https://cpt.tcgcsv.com/xWB,2024-01-02T17:46:59.433,1,0.08,0.35,2.35,0.23,,Normal,R,218,Instant,,,"Cast Spinal Embrace only during combat.
+<br>
+Untap target creature you don't control and gain control of it. It gains haste until end of turn. At the beginning of the next end step, sacrifice it. If you do, you gain life equal to its toughness.",
+72278,Spine of Ish Sah,Spine of Ish Sah,https://tcgplayer-cdn.tcgplayer.com/product/72278_200w.jpg,1,1164,https://cpt.tcgcsv.com/BWB,2024-01-02T17:49:29.657,1,0.16,0.43,10.59,0.26,,Normal,R,260,Artifact,,,"When Spine of Ish Sah enters the battlefield, destroy target permanent.
+<br>
+When Spine of Ish Sah is put into a graveyard from the battlefield, return Spine of Ish Sah to its owner's hand.",
+72279,Spitebellows,Spitebellows,https://tcgplayer-cdn.tcgplayer.com/product/72279_200w.jpg,1,1164,https://cpt.tcgcsv.com/CWB,2024-07-28T18:05:28.83,1,0.09,0.38,50.0,0.36,0.09,Normal,U,120,Creature — Elemental,6,1,"When Spitebellows leaves the battlefield, it deals 6 damage to target creature.
+<br>
+Evoke 1RR <em>(You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters the battlefield.)</em>",<em>Disaster stalks with gaping jaws across unready lands.</em>
+72280,Spiteful Visions,Spiteful Visions,https://tcgplayer-cdn.tcgplayer.com/product/72280_200w.jpg,1,1164,https://cpt.tcgcsv.com/DWB,2026-03-17T11:13:13.997,1,0.62,1.47,13.0,1.47,1.54,Normal,R,233,Enchantment,,,"At the beginning of each player's draw step, that player draws an additional card.
+<br>
+Whenever a player draws a card, Spiteful Visions deals 1 damage to that player.","<em>Knowledge brings the sting of disillusionment, but the pain teaches perspective.</em>"
+72281,Spoils of Victory,Spoils of Victory,https://tcgplayer-cdn.tcgplayer.com/product/72281_200w.jpg,1,1164,https://cpt.tcgcsv.com/FWB,2024-01-02T17:52:59.76,1,0.56,1.82,50.0,1.84,1.79,Normal,U,172,Sorcery,,,"Search your library for a plains, island, swamp, mountain, or forest card and put that card onto the battlefield. Then shuffle your library.",
+72282,Sprouting Thrinax,Sprouting Thrinax,https://tcgplayer-cdn.tcgplayer.com/product/72282_200w.jpg,1,1164,https://cpt.tcgcsv.com/GWB,2024-07-28T18:07:13.893,1,0.06,0.32,9.99,0.34,,Normal,U,219,Creature — Lizard,3,3,"When Sprouting Thrinax dies, put three 1/1 green Saproling creature tokens onto the battlefield.",<em>The bast network of predation on Jund has actually caused some strange creatures to adapt to being eaten.</em>
+72283,Sprouting Vines,Sprouting Vines,https://tcgplayer-cdn.tcgplayer.com/product/72283_200w.jpg,1,1164,https://cpt.tcgcsv.com/HWB,2024-01-02T18:50:47.777,1,0.16,0.3,7.36,0.28,,Normal,C,173,Instant,,,"Search your library for a basic land card, reveal that card, and put it into your hand. Then shuffle your library.
+<br>
+Storm <em>(When you cast this spell, copy it for each spell cast before it this turn.)</em>",
+72284,Stalking Vengeance,Stalking Vengeance,https://tcgplayer-cdn.tcgplayer.com/product/72284_200w.jpg,1,1164,https://cpt.tcgcsv.com/JWB,2024-07-28T18:08:22.967,1,0.14,0.42,7.5,0.32,,Normal,R,121,Creature — Avatar,5,5,"Haste
+<br>
+Whenever another creature you control dies, it deals damage equal to its power to target player.","<em>Something roams the killing places, sniffing the guilt of the slayers, stalking them on iron paws.</em>"
+72285,Starstorm,Starstorm,https://tcgplayer-cdn.tcgplayer.com/product/72285_200w.jpg,1,1164,https://cpt.tcgcsv.com/KWB,2024-07-26T16:53:28.543,1,0.18,0.4,20.0,0.26,,Normal,R,122,Instant,,,"Starstorm deals X damage to each creature.
+<br>
+Cycling 3 <em>(3, Discard this card: Draw a card.)</em>","<em>Ever since the disaster, the city's supervisors viewed the star-strewn sky with dread.</em>"
+72286,Stonecloaker,Stonecloaker,https://tcgplayer-cdn.tcgplayer.com/product/72286_200w.jpg,1,1164,https://cpt.tcgcsv.com/LWB,2026-03-16T20:10:42.833,1,0.08,0.34,20.0,0.3,0.24,Normal,U,22,Creature — Gargoyle,3,2,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+Flying
+<br>
+When Stonecloaker enters the battlefield, return a creature you control to its owner's hand.
+<br>
+When Stonecloaker enters the battlefield, exile target card from a graveyard.",
+72287,Stormscape Battlemage,Stormscape Battlemage,https://tcgplayer-cdn.tcgplayer.com/product/72287_200w.jpg,1,1164,https://cpt.tcgcsv.com/MWB,2024-07-28T18:09:32.02,1,0.04,0.37,7.17,0.07,0.1,Normal,U,58,Creature — Metathran Wizard,2,2,"Kicker W and/or 2B
+<br>
+When Stormscape Battlemage enters the battlefield, if it was kicked with its W kicker, you gain 3 life.
+<br>
+When Stormscape Battlemage enters the battlefield, if it was kicked with its 2B kicker, destroy target nonblack creature. That creature can't be regenerated.",
+72288,Strategic Planning,Strategic Planning,https://tcgplayer-cdn.tcgplayer.com/product/72288_200w.jpg,1,1164,https://cpt.tcgcsv.com/NWB,2026-07-17T22:37:33.657,1,0.01,0.25,9.99,0.17,0.07,Normal,U,59,Sorcery,,,Look at the top three cards of your library. Put one of them into your hand and the rest into your graveyard.,"<em>Plans evolved within the tent to decide a victory over 1,000</em> li <em>away.</em>"
+72289,Street Spasm,Street Spasm,https://tcgplayer-cdn.tcgplayer.com/product/72289_200w.jpg,1,1164,https://cpt.tcgcsv.com/PWB,2024-01-02T19:00:57.83,1,0.05,0.26,9.99,0.11,,Normal,U,123,Instant,,,"Street Spasm deals X damage to target creature without flying you don't control.
+<br>
+Overload XXRR <em>(You may cast this spell for its overload cost. If you do, change its text by replacing all instances of ""target"" with ""each."")</em>",
+72290,Stronghold Assassin,Stronghold Assassin,https://tcgplayer-cdn.tcgplayer.com/product/72290_200w.jpg,1,1164,https://cpt.tcgcsv.com/QWB,2024-07-28T18:11:16.36,1,0.75,1.14,25.0,1.05,,Normal,R,93,Creature — Zombie Assassin,2,1,"T, Sacrifice a creature: Destroy target nonblack creature.",<em>The assassin sees only throats and hears only heartbeats.</em>
+72292,Sudden Spoiling,Sudden Spoiling,https://tcgplayer-cdn.tcgplayer.com/product/72292_200w.jpg,1,1164,https://cpt.tcgcsv.com/SWB,2026-03-17T11:14:11.567,1,3.0,4.73,11.2,3.81,,Normal,R,94,Instant,,,"Split second <em>(As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)</em>
+<br>
+Creatures target player controls become 0/2 and lose all abilities until end of turn.",
+72293,Sun Droplet,Sun Droplet,https://tcgplayer-cdn.tcgplayer.com/product/72293_200w.jpg,1,1164,https://cpt.tcgcsv.com/TWB,2024-01-02T19:20:08.663,1,0.31,0.7,9.99,0.75,,Normal,U,261,Artifact,,,"Whenever you're dealt damage, put that many charge counters on Sun Droplet.
+<br>
+At the beginning of each upkeep, you may remove a charge counter from Sun Droplet. If you do, you gain 1 life.",
+72295,Survival Cache,Survival Cache,https://tcgplayer-cdn.tcgplayer.com/product/72295_200w.jpg,1,1164,https://cpt.tcgcsv.com/WWB,2026-01-02T19:06:18.983,1,0.07,0.3,7.17,0.17,0.07,Normal,U,23,Sorcery,,,"You gain 2 life. Then if you have more life than an opponent, draw a card.
+<br>
+Rebound <em>(If you cast this spell from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast this card from exile without paying its mana cost.)</em>",
+72296,Swamp (345),Swamp 345,https://tcgplayer-cdn.tcgplayer.com/product/72296_200w.jpg,1,1164,https://cpt.tcgcsv.com/XWB,2024-07-28T18:13:33.033,1,0.09,0.25,1.45,0.14,,Normal,C,345,Basic Land — Swamp,,,,
+72297,Swamp (346),Swamp 346,https://tcgplayer-cdn.tcgplayer.com/product/72297_200w.jpg,1,1164,https://cpt.tcgcsv.com/ZWB,2024-07-28T18:13:54.273,1,0.1,0.25,1.72,0.22,,Normal,L,346,Basic Land — Swamp,,,,
+72298,Swamp (347),Swamp 347,https://tcgplayer-cdn.tcgplayer.com/product/72298_200w.jpg,1,1164,https://cpt.tcgcsv.com/-WB,2024-07-28T18:14:54.56,1,0.08,0.27,7.17,0.28,0.08,Normal,L,347,Basic Land — Swamp,,,,
+72299,Swamp (348),Swamp 348,https://tcgplayer-cdn.tcgplayer.com/product/72299_200w.jpg,1,1164,https://cpt.tcgcsv.com/_WB,2024-07-28T18:15:25.213,1,0.07,0.29,7.17,0.13,0.25,Normal,L,348,Basic Land — Swamp,,,,
+72300,Swiftfoot Boots,Swiftfoot Boots,https://tcgplayer-cdn.tcgplayer.com/product/72300_200w.jpg,1,1164,https://cpt.tcgcsv.com/0XB,2025-12-01T22:06:46.757,1,1.5,2.51,25.0,2.45,3.2,Normal,U,263,Artifact — Equipment,,,"Equipped creature has hexproof and haste.
+<br>
+Equip 1",
+72301,Sword of the Paruns,Sword of the Paruns,https://tcgplayer-cdn.tcgplayer.com/product/72301_200w.jpg,1,1164,https://cpt.tcgcsv.com/2XB,2024-07-28T18:16:20.007,1,1.0,2.03,11.99,2.04,,Normal,R,264,Artifact — Equipment,,,"As long as equipped creature is tapped, tapped creatures you control get +2/+0.
+<br>
+As long as equipped creature is untapped, untapped creatures you control get +0/+2.
+<br>
+3: You may tap or untap equipped creature.
+<br>
+Equip 3",
+72302,Temple Bell,Temple Bell,https://tcgplayer-cdn.tcgplayer.com/product/72302_200w.jpg,1,1164,https://cpt.tcgcsv.com/3XB,2024-03-04T15:05:57.883,1,4.49,6.22,30.31,5.82,,Normal,R,265,Artifact,,,T: Each player draws a card.,<em>Enlightenment is not gained by striking the bell or hearing its toll. It's found in the silence that follows.</em>
+72303,Temple of the False God,Temple of the False God,https://tcgplayer-cdn.tcgplayer.com/product/72303_200w.jpg,1,1164,https://cpt.tcgcsv.com/5XB,2025-11-13T19:25:12.93,1,0.05,0.34,20.0,0.34,0.14,Normal,U,327,Land,,,T: Add 2 to your mana pool. Activate this ability only if you control five or more lands.,<em>Those who bring nothing to the temple take nothing away.</em>
+72304,Springjack Pasture,Springjack Pasture,https://tcgplayer-cdn.tcgplayer.com/product/72304_200w.jpg,1,1164,https://cpt.tcgcsv.com/6XB,2024-07-28T18:06:36.96,1,0.3,1.09,8.0,1.0,,Normal,R,326,Land,,,"T: Add 1 to your mana pool.
+<br>
+4, T: Put a 0/1 white Goat creature token onto the battlefield.
+<br>
+T, Sacrifice X Goats: Add X mana of any one color to your mana pool. You gain X life.",
+72305,Terramorphic Expanse,Terramorphic Expanse,https://tcgplayer-cdn.tcgplayer.com/product/72305_200w.jpg,1,1164,https://cpt.tcgcsv.com/7XB,2024-07-28T18:22:16.44,1,0.1,0.35,90.0,0.35,,Normal,C,328,Land,,,"T, Sacrifice Terramorphic Expanse: Search your library for a basic land card and put it onto the battlefield tapped. Then shuffle your library.",
+72306,Thopter Foundry,Thopter Foundry,https://tcgplayer-cdn.tcgplayer.com/product/72306_200w.jpg,1,1164,https://cpt.tcgcsv.com/8XB,2024-07-28T18:23:02.32,1,0.25,0.45,6.25,0.37,,Normal,U,234,Artifact,,,"1, Sacrifice a nontoken artifact: Put a 1/1 blue Thopter artifact creature token with flying onto the battlefield. You gain 1 life.","<em>""Etherium is limited. Innovation is not.""
+<br>
+—Tezzeret</em>"
+72307,Thornwind Faeries,Thornwind Faeries,https://tcgplayer-cdn.tcgplayer.com/product/72307_200w.jpg,1,1164,https://cpt.tcgcsv.com/9XB,2024-07-28T18:23:39.95,1,0.1,0.29,90.0,0.26,,Normal,C,61,Creature — Faerie,1,1,"Flying
+<br>
+T: Thornwind Faeries deals 1 damage to target creature or player.",<em>Guarding the ship is the Thornwinds' first concern. Getting along with the locals ranks fourth or fifth at best.</em>
+72308,Thousand-Year Elixir,Thousand Year Elixir,https://tcgplayer-cdn.tcgplayer.com/product/72308_200w.jpg,1,1164,https://cpt.tcgcsv.com/bXB,2026-03-27T19:40:43.643,1,14.99,19.06,89.29,18.95,29.79,Normal,R,266,Artifact,,,"You may activate abilities of creatures you control as though those creatures had haste.
+<br>
+1, T: Untap target creature.","<em>Paradoxically, to tilt the massive jug for a sip, you'd need the energy of the giant's tonic.</em>"
+72309,Thraximundar,Thraximundar,https://tcgplayer-cdn.tcgplayer.com/product/72309_200w.jpg,1,1164,https://cpt.tcgcsv.com/cXB,2024-07-28T18:24:23.27,1,0.49,0.82,10.59,0.75,,Normal,M,221,Legendary Creature — Zombie Assassin,6,6,"Haste
+<br>
+Whenever Thraximundar attacks, defending player sacrifices a creature.
+<br>
+Whenever a player sacrifices a creature, you may put a +1/+1 counter on Thraximundar.","<em>His name means ""he who paints the earth red.""</em>"
+72310,Thunderstaff,Thunderstaff,https://tcgplayer-cdn.tcgplayer.com/product/72310_200w.jpg,1,1164,https://cpt.tcgcsv.com/dXB,2024-07-26T16:53:28.7,1,0.08,0.28,90.0,0.27,,Normal,U,267,Artifact,,,"As long as Thunderstaff is untapped, if a creature would deal combat damage to you, prevent 1 of that damage.
+<br>
+2, T: Attacking creatures get +1/+0 until end of turn.",<em>Jort the Thunder-Mad spent his life perfecting a way to harness the power of the heavens.</em>
+72311,Tidehollow Strix,Tidehollow Strix,https://tcgplayer-cdn.tcgplayer.com/product/72311_200w.jpg,1,1164,https://cpt.tcgcsv.com/fXB,2024-07-28T18:26:40.983,1,0.1,0.28,4.99,0.27,,Normal,C,222,Artifact Creature — Bird,2,1,"Flying
+<br>
+Deathtouch <em>(Any amount of damage this deals to a creature is enough to destroy it.)</em>","<em>The scullers beneath Esper keep strixes as trained pets, and set them loose when a fare refuses to pay.</em>"
+72312,Tooth and Claw,Tooth and Claw,https://tcgplayer-cdn.tcgplayer.com/product/72312_200w.jpg,1,1164,https://cpt.tcgcsv.com/gXB,2024-07-28T18:27:08.397,1,0.09,0.4,50.0,0.18,,Normal,R,127,Enchantment,,,Sacrifice two creatures: Put a 3/1 red Beast creature token named Carnivore onto the battlefield.,"<em>""You deify nature as female—kind and gentle—yet you cringe at what is natural.""
+<br>
+—Mirri of the</em> Weatherlight"
+72313,Tower Gargoyle,Tower Gargoyle,https://tcgplayer-cdn.tcgplayer.com/product/72313_200w.jpg,1,1164,https://cpt.tcgcsv.com/hXB,2024-07-28T18:27:46.89,1,0.02,0.25,7.17,0.21,0.04,Normal,U,223,Artifact Creature — Gargoyle,4,4,Flying,"<em>""Esper, like any work of art, can be truly appreciated only from a distance.""
+<br>
+—Tezzeret</em>"
+72314,Tower of Fortunes,Tower of Fortunes,https://tcgplayer-cdn.tcgplayer.com/product/72314_200w.jpg,1,1164,https://cpt.tcgcsv.com/jXB,2024-01-02T20:37:05.717,1,0.19,0.44,7.5,0.29,,Normal,R,268,Artifact,,,"8, T: Draw four cards.","<em>The ur-golem etchings begin by celebrating Mirrordin's creator, a golem of almost limitless power. They end by cursing its protector, a being called Memnarch.</em>"
+72315,Tranquil Thicket,Tranquil Thicket,https://tcgplayer-cdn.tcgplayer.com/product/72315_200w.jpg,1,1164,https://cpt.tcgcsv.com/kXB,2024-07-28T18:29:47.837,1,0.08,0.3,20.0,0.14,0.2,Normal,C,329,Land,,,"Tranquil Thicket enters the battlefield tapped.
+<br>
+T: Add G to your mana pool.
+<br>
+Cycling G <em>(G, Discard this card: Draw a card.)</em>",
+72316,Transguild Promenade,Transguild Promenade,https://tcgplayer-cdn.tcgplayer.com/product/72316_200w.jpg,1,1164,https://cpt.tcgcsv.com/lXB,2024-07-28T18:30:09.847,1,0.05,0.25,20.0,0.16,,Normal,C,330,Land,,,"Transguild Promenade enters the battlefield tapped.
+<br>
+When Transguild Promenade enters the battlefield, sacrifice it unless you pay 1.
+<br>
+T: Add one mana of any color to your mana pool.",
+72317,Urza's Factory,Urzas Factory,https://tcgplayer-cdn.tcgplayer.com/product/72317_200w.jpg,1,1164,https://cpt.tcgcsv.com/mXB,2024-07-28T18:33:03.057,1,0.18,0.38,20.0,0.29,,Normal,U,331,Land — Urza's,,,"T: Add 1 to your mana pool.
+<br>
+7, T: Put a 2/2 colorless Assembly-Worker artifact creature token onto the battlefield.","<em>Though their ideals are leagues apart, Urza's and Mishra's creations have a surprising harmony with one another.""
+<br>
+—Tocasia, journal entry</em>"
+72318,"Uyo, Silent Prophet",Uyo Silent Prophet,https://tcgplayer-cdn.tcgplayer.com/product/72318_200w.jpg,1,1164,https://cpt.tcgcsv.com/nXB,2024-07-28T18:33:59.217,1,0.2,0.48,9.99,0.37,,Normal,R,64,Legendary Creature — Moonfolk Wizard,4,4,"Flying
+<br>
+2, Return two lands you control to their owner's hand: Copy target instant or sorcery spell. You may choose new targets for the copy.",
+72319,Valley Rannet,Valley Rannet,https://tcgplayer-cdn.tcgplayer.com/product/72319_200w.jpg,1,1164,https://cpt.tcgcsv.com/pXB,2024-07-28T18:35:13.28,1,0.04,0.25,3.0,0.11,,Normal,C,224,Creature — Beast,6,3,"Mountaincycling 2, forestcycling 2 <em>(2, Discard this card: Search your library for a Mountain or Forest card, reveal it, and put it into your hand. Then shuffle your library.)</em>",
+72320,Vampire Nighthawk,Vampire Nighthawk,https://tcgplayer-cdn.tcgplayer.com/product/72320_200w.jpg,1,1164,https://cpt.tcgcsv.com/qXB,2024-07-28T18:35:36.68,1,0.15,0.39,4.99,0.17,,Normal,U,97,Creature — Vampire Shaman,2,3,"Flying
+<br>
+Deathtouch <em>(Any amount of damage this deals to a creature is enough to destroy it.)</em>
+<br>
+Lifelink <em>(Damage dealt by this creature also causes you to gain that much life.)</em>",
+72321,Vile Requiem,Vile Requiem,https://tcgplayer-cdn.tcgplayer.com/product/72321_200w.jpg,1,1164,https://cpt.tcgcsv.com/rXB,2024-01-02T20:52:28.993,1,0.04,0.26,90.0,0.15,,Normal,U,98,Enchantment,,,"At the beginning of your upkeep, you may put a verse counter on Vile Requiem.
+<br>
+1B, Sacrifice Vile Requiem: Destroy up to X target nonblack creatures, where X is the number of verse counters on Vile Requiem. They can't be regenerated.",
+72322,Viscera Seer,Viscera Seer,https://tcgplayer-cdn.tcgplayer.com/product/72322_200w.jpg,1,1164,https://cpt.tcgcsv.com/sXB,2024-07-28T18:37:01.79,1,0.55,0.79,18.69,0.78,,Normal,C,99,Creature — Vampire Wizard,1,1,"Sacrifice a creature: Scry 1. <em>(To scry 1, look at the top card of your library, then you may put that card on the bottom of your library.)</em>","<em>In matters of life and death, he trusts his gut.</em>"
+72323,Viseling,Viseling,https://tcgplayer-cdn.tcgplayer.com/product/72323_200w.jpg,1,1164,https://cpt.tcgcsv.com/tXB,2024-07-28T18:37:14.153,1,0.25,0.46,9.99,0.38,,Normal,U,269,Artifact Creature — Construct,2,2,"At the beginning of each opponent's upkeep, Viseling deals X damage to that player, where X is the number of cards in his or her hand minus 4.","<em>""This may hurt a lot.""</em>"
+72324,Vision Skeins,Vision Skeins,https://tcgplayer-cdn.tcgplayer.com/product/72324_200w.jpg,1,1164,https://cpt.tcgcsv.com/vXB,2026-02-09T21:37:20.323,1,0.4,0.61,4.99,0.53,,Normal,U,65,Instant,,,Each player draws two cards.,"<em>""I could see in the other mage's eyes that he'd thought of it too. Then it became a race to exploit the knowledge first.""</em>"
+72325,"Vitu-Ghazi, the City-Tree",Vitu Ghazi the City Tree,https://tcgplayer-cdn.tcgplayer.com/product/72325_200w.jpg,1,1164,https://cpt.tcgcsv.com/wXB,2024-07-28T18:39:06.127,1,0.09,0.35,20.0,0.24,0.14,Normal,U,332,Land,,,"T: Add 1 to your mana pool.
+<br>
+2GW, T: Put a 1/1 green Saproling creature token onto the battlefield.","<em>In the autumn, she casts her seeds across the streets below, and come spring, her children rise in service to the Conclave.</em>"
+72326,Vivid Crag,Vivid Crag,https://tcgplayer-cdn.tcgplayer.com/product/72326_200w.jpg,1,1164,https://cpt.tcgcsv.com/xXB,2024-07-28T18:39:27.583,1,0.25,0.4,90.0,0.38,0.38,Normal,U,333,Land,,,"Vivid Crag enters the battlefield tapped with two charge counters on it.
+<br>
+T: Add R to your mana pool.
+<br>
+T, Remove a charge counter from Vivid Crag: Add one mana of any color to your mana pool.",
+72327,Vivid Creek,Vivid Creek,https://tcgplayer-cdn.tcgplayer.com/product/72327_200w.jpg,1,1164,https://cpt.tcgcsv.com/zXB,2025-12-04T08:23:40.67,1,0.19,0.45,9.99,0.41,0.4,Normal,U,334,Land,,,"Vivid Creek enters the battlefield tapped with two charge counters on it.
+<br>
+T: Add U to your mana pool.
+<br>
+T, Remove a charge counter from Vivid Creek: Add one mana of any color to your mana pool.",
+72328,Vivid Grove,Vivid Grove,https://tcgplayer-cdn.tcgplayer.com/product/72328_200w.jpg,1,1164,https://cpt.tcgcsv.com/BXB,2026-02-19T12:41:40.263,1,0.19,0.4,90.0,0.36,0.35,Normal,U,335,Land,,,"Vivid Grove enters the battlefield tapped with two charge counters on it.
+<br>
+T: Add G to your mana pool.
+<br>
+T, Remove a charge counter from Vivid Grove: Add one mana of any color to your mana pool.",
+72329,Vivid Marsh,Vivid Marsh,https://tcgplayer-cdn.tcgplayer.com/product/72329_200w.jpg,1,1164,https://cpt.tcgcsv.com/CXB,2024-07-28T18:40:28.75,1,0.25,0.5,3.99,0.45,,Normal,U,336,Land,,,"Vivid Marsh enters the battlefield tapped with two charge counters on it.
+<br>
+T: Add B to your mana pool.
+<br>
+T, Remove a charge counter from Vivid Marsh: Add one mana of any color to your mana pool.",
+72330,Vizkopa Guildmage,Vizkopa Guildmage,https://tcgplayer-cdn.tcgplayer.com/product/72330_200w.jpg,1,1164,https://cpt.tcgcsv.com/DXB,2024-07-28T18:40:48.673,1,0.35,0.49,90.0,0.49,,Normal,U,225,Creature — Human Wizard,2,2,"1WB: Target creature gains lifelink until end of turn.
+<br>
+1WB: Whenever you gain life this turn, each opponent loses that much life.",
+72331,Walker of the Grove,Walker of the Grove,https://tcgplayer-cdn.tcgplayer.com/product/72331_200w.jpg,1,1164,https://cpt.tcgcsv.com/FXB,2024-07-28T18:44:51.303,1,0.05,0.25,4.99,0.1,,Normal,U,175,Creature — Elemental,7,7,"When Walker of the Grove leaves the battlefield put a 4/4 green Elemental creature token onto the battlefield.
+<br>
+Evoke 4G <em>(You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters the battlefield.)</em>",
+72332,Wall of Reverence,Wall of Reverence,https://tcgplayer-cdn.tcgplayer.com/product/72332_200w.jpg,1,1164,https://cpt.tcgcsv.com/GXB,2026-06-01T17:22:49.62,1,0.44,0.99,7.5,0.97,,Normal,R,26,Creature — Spirit Wall,1,6,"Defender, flying
+<br>
+At the beginning of your end step, you may gain life equal to the power of target creature you control.","<em>The lives of elves are long, but their memories are longer. Even after death, they do not desert their homes.</em>"
+72333,War Cadence,War Cadence,https://tcgplayer-cdn.tcgplayer.com/product/72333_200w.jpg,1,1164,https://cpt.tcgcsv.com/HXB,2026-06-12T20:30:23.91,1,0.59,0.89,20.0,0.89,,Normal,U,128,Enchantment,,,"XR: This turn, creatures can't block unless their controller pays X for each blocking creature he or she controls.","<em>The rhythm isn't a call to arms, but a signal that the goblins have made a new enemy.</em>"
+72334,Warstorm Surge,Warstorm Surge,https://tcgplayer-cdn.tcgplayer.com/product/72334_200w.jpg,1,1164,https://cpt.tcgcsv.com/JXB,2024-01-02T21:19:03.733,1,0.68,0.88,7.5,0.8,,Normal,R,129,Enchantment,,,"Whenever a creature enters the battlefield under your control, it deals damage equal to its power to target creature or player.","<em>""Listen to the roar! Feel the thunder! The Immersturm shouts its approval with every bolt of lightning!""</em>"
+72335,Wash Out,Wash Out,https://tcgplayer-cdn.tcgplayer.com/product/72335_200w.jpg,1,1164,https://cpt.tcgcsv.com/KXB,2024-07-28T18:46:32.487,1,0.39,1.0,28.0,1.15,,Normal,U,66,Sorcery,,,Return all permanents of the color of your choice to their owners' hands.,"<em>""It's not the darkness I fear but dull and numbing shades of gray.""
+<br>
+—Sydri, galvanic genius</em>"
+72336,Wayfarer's Bauble,Wayfarers Bauble,https://tcgplayer-cdn.tcgplayer.com/product/72336_200w.jpg,1,1164,https://cpt.tcgcsv.com/LXB,2024-01-02T21:21:48.79,1,0.25,0.41,9.99,0.32,,Normal,C,270,Artifact,,,"2, T, Sacrifice Wayfarer's Bauble: Search your library for a basic land card and put that card onto the battlefield tapped. Then shuffle your library.","<em>It is the forest beyond the horizon, the mountain waiting to be climbed, the new land across the endless sea.</em>"
+72337,Well of Lost Dreams,Well of Lost Dreams,https://tcgplayer-cdn.tcgplayer.com/product/72337_200w.jpg,1,1164,https://cpt.tcgcsv.com/MXB,2024-01-15T19:35:42.35,1,0.8,2.05,13.99,1.65,,Normal,R,271,Artifact,,,"Whenever you gain life, you may pay X, where X is less than or equal to the amount of life you gained. If you do, draw X cards.",<em>Some say the knowledge last during the Ritual of Rebuking is returned through the well's waters.</em>
+72338,Where Ancients Tread,Where Ancients Tread,https://tcgplayer-cdn.tcgplayer.com/product/72338_200w.jpg,1,1164,https://cpt.tcgcsv.com/NXB,2024-07-28T18:47:06.987,1,0.39,0.81,7.5,0.74,0.85,Normal,R,130,Enchantment,,,"Whenever a creature with power 5 or greater enters the battlefield under your control, you may have Where Ancients Tread deal 5 damage to target creature or player.","<em>Never subtle nor cryptic is the reckoning of the mighty.""
+<br>
+—Mayael the Anima</em>"
+72339,Wight of Precinct Six,Wight of Precinct Six,https://tcgplayer-cdn.tcgplayer.com/product/72339_200w.jpg,1,1164,https://cpt.tcgcsv.com/PXB,2024-07-28T18:47:53.12,1,0.09,0.32,7.17,0.32,0.11,Normal,U,100,Creature — Zombie,1,1,Wight of Precinct Six gets +1/+1 for each creature card in your opponents' graveyards.,<em>Even the lost and undead need a protector.</em>
+72340,Winged Coatl,Winged Coatl,https://tcgplayer-cdn.tcgplayer.com/product/72340_200w.jpg,1,1164,https://cpt.tcgcsv.com/QXB,2024-07-28T18:50:26.1,1,0.03,0.25,20.0,0.11,,Normal,C,226,Creature — Snake,1,1,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+Flying
+<br>
+Deathtouch <em>(Any amount of damage this deals to a creature is enough to destroy it.)</em>","<em>The nacatl called this new species ""vetli,"" their word for poison arrows.</em>"
+72341,Wonder,Wonder,https://tcgplayer-cdn.tcgplayer.com/product/72341_200w.jpg,1,1164,https://cpt.tcgcsv.com/RXB,2026-02-09T21:38:30.497,1,1.5,2.56,18.99,2.37,,Normal,U,67,Creature — Incarnation,2,2,"Flying
+<br>
+As long as Wonder is in your graveyard and you control an Island, creatures you control have flying.","<em>""The awestruck birds gazed at Wonder. Slowly, timidly, they rose into the air.""</em>
+<br>
+—Scroll of Beginnings"
+72342,Wild Ricochet,Wild Ricochet,https://tcgplayer-cdn.tcgplayer.com/product/72342_200w.jpg,1,1164,https://cpt.tcgcsv.com/SXB,2024-07-28T18:50:05.76,1,0.2,0.47,9.04,0.41,,Normal,R,132,Instant,,,You may choose new targets for target instant or sorcery spell. Then copy that spell. You may choose new targets for the copy.,"<em>""May your day never match your expectations.""
+<br>
+—Scriptus Fleen, flectomancer</em>"
+72343,Wrath of God,Wrath of God,https://tcgplayer-cdn.tcgplayer.com/product/72343_200w.jpg,1,1164,https://cpt.tcgcsv.com/TXB,2024-01-02T21:38:57.917,1,2.6,3.73,14.06,3.62,,Normal,R,27,Sorcery,,,"Destroy all creatures. 
+<br>
+They can't be regenerated.",
