@@ -1,0 +1,885 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extOracleText,extP,extT,extFlavorText
+39402,New Phyrexia - Fat Pack,New Phyrexia Fat Pack,https://tcgplayer-cdn.tcgplayer.com/product/39402_200w.jpg,1,79,https://cpt.tcgcsv.com/3Nk,2013-05-09T12:13:41.653,1,394.97,549.97,599.98,358.25,,Normal,,,,,,,
+39403,New Phyrexia - All 5 Intro Packs,New Phyrexia All 5 Intro Packs,https://tcgplayer-cdn.tcgplayer.com/product/39403_200w.jpg,1,79,https://cpt.tcgcsv.com/5Nk,2013-05-09T12:13:41.653,1,,,,,,,,,,,,,
+39404,New Phyrexia - Intro Pack - Ravaging Swarm,New Phyrexia Intro Pack Ravaging Swarm,https://tcgplayer-cdn.tcgplayer.com/product/39404_200w.jpg,1,79,https://cpt.tcgcsv.com/6Nk,2013-05-09T12:13:41.653,1,69.85,69.85,69.85,63.86,,Normal,,,,,,,
+39405,New Phyrexia - Intro Pack - Life for Death,New Phyrexia Intro Pack Life for Death,https://tcgplayer-cdn.tcgplayer.com/product/39405_200w.jpg,1,79,https://cpt.tcgcsv.com/7Nk,2013-05-09T12:13:41.653,1,,,,,,,,,,,,,
+39406,New Phyrexia - Intro Pack - Feast of Flesh,New Phyrexia Intro Pack Feast of Flesh,https://tcgplayer-cdn.tcgplayer.com/product/39406_200w.jpg,1,79,https://cpt.tcgcsv.com/8Nk,2013-05-09T12:13:41.653,1,90.0,90.05,94.94,94.94,,Normal,,,,,,,
+39407,New Phyrexia - Intro Pack - Devouring Skies,New Phyrexia Intro Pack Devouring Skies,https://tcgplayer-cdn.tcgplayer.com/product/39407_200w.jpg,1,79,https://cpt.tcgcsv.com/9Nk,2013-05-09T12:13:41.653,1,77.95,78.97,79.99,48.98,,Normal,,,,,,,
+39408,New Phyrexia - Intro Pack - Artful Destruction,New Phyrexia Intro Pack Artful Destruction,https://tcgplayer-cdn.tcgplayer.com/product/39408_200w.jpg,1,79,https://cpt.tcgcsv.com/bNk,2021-07-15T17:53:42.323,1,71.98,77.97,77.97,77.97,,Normal,,,,,,,
+39409,New Phyrexia - Booster Pack,New Phyrexia Booster Pack,https://tcgplayer-cdn.tcgplayer.com/product/39409_200w.jpg,1,79,https://cpt.tcgcsv.com/cNk,2013-05-09T12:13:41.653,1,41.05,51.96,94.99,39.84,,Normal,,,,,,,
+39410,New Phyrexia - Booster Box,New Phyrexia Booster Box,https://tcgplayer-cdn.tcgplayer.com/product/39410_200w.jpg,1,79,https://cpt.tcgcsv.com/dNk,2014-07-19T17:46:08.01,1,1419.95,1635.35,2499.95,1139.86,,Normal,,,,,,,
+39411,Caged Sun,Caged Sun,https://tcgplayer-cdn.tcgplayer.com/product/39411_200w.jpg,1,79,https://cpt.tcgcsv.com/fNk,2024-07-10T14:13:53.717,1,3.0,4.84,29.98,4.87,4.93,Normal,R,132,Artifact,"As Caged Sun enters the battlefield, choose a color.
+<br>
+Creatures you control of the chosen color get +1/+1.
+<br>
+Whenever a land's ability adds one or more mana of the chosen color to your mana pool, add one additional mana of that color to your mana pool.",,,
+39411,Caged Sun,Caged Sun,https://tcgplayer-cdn.tcgplayer.com/product/39411_200w.jpg,1,79,https://cpt.tcgcsv.com/fNk,2024-07-10T14:13:53.717,1,6.76,17.16,71.64,16.32,28.55,Foil,R,132,Artifact,"As Caged Sun enters the battlefield, choose a color.
+<br>
+Creatures you control of the chosen color get +1/+1.
+<br>
+Whenever a land's ability adds one or more mana of the chosen color to your mana pool, add one additional mana of that color to your mana pool.",,,
+39412,Chancellor of the Dross,Chancellor of the Dross,https://tcgplayer-cdn.tcgplayer.com/product/39412_200w.jpg,1,79,https://cpt.tcgcsv.com/gNk,2024-01-27T17:02:57.923,1,0.4,1.45,9.96,2.56,0.58,Normal,R,54,Creature — Vampire,"You may reveal this card from your opening hand. If you do, at the beginning of the first upkeep, each opponent loses 3 life, then you gain life equal to the life lost this way.
+<br>
+Flying, lifelink",6,6,
+39412,Chancellor of the Dross,Chancellor of the Dross,https://tcgplayer-cdn.tcgplayer.com/product/39412_200w.jpg,1,79,https://cpt.tcgcsv.com/gNk,2024-01-27T17:02:57.923,1,0.43,1.26,9.49,1.39,,Foil,R,54,Creature — Vampire,"You may reveal this card from your opening hand. If you do, at the beginning of the first upkeep, each opponent loses 3 life, then you gain life equal to the life lost this way.
+<br>
+Flying, lifelink",6,6,
+39413,Chancellor of the Forge,Chancellor of the Forge,https://tcgplayer-cdn.tcgplayer.com/product/39413_200w.jpg,1,79,https://cpt.tcgcsv.com/hNk,2026-03-11T03:25:14.547,1,0.38,0.85,44.0,0.84,0.66,Normal,R,81,Creature — Giant,"You may reveal this card from your opening hand. If you do, at the beginning of the first upkeep, put a 1/1 red Goblin creature token with haste onto the battlefield.
+<br>
+When Chancellor of the Forge enters the battlefield, put X 1/1 red Goblin creature tokens with haste onto the battlefield, where X is the number of creatures you control.",5,5,
+39413,Chancellor of the Forge,Chancellor of the Forge,https://tcgplayer-cdn.tcgplayer.com/product/39413_200w.jpg,1,79,https://cpt.tcgcsv.com/hNk,2026-03-11T03:25:14.547,1,3.95,5.08,66.41,5.13,,Foil,R,81,Creature — Giant,"You may reveal this card from your opening hand. If you do, at the beginning of the first upkeep, put a 1/1 red Goblin creature token with haste onto the battlefield.
+<br>
+When Chancellor of the Forge enters the battlefield, put X 1/1 red Goblin creature tokens with haste onto the battlefield, where X is the number of creatures you control.",5,5,
+39414,"Elesh Norn, Grand Cenobite",Elesh Norn Grand Cenobite,https://tcgplayer-cdn.tcgplayer.com/product/39414_200w.jpg,1,79,https://cpt.tcgcsv.com/jNk,2026-05-07T02:40:49.223,1,19.99,26.0,119.05,25.31,32.95,Normal,M,9,Legendary Creature — Praetor,"Vigilance
+<br>
+Other creatures you control get +2/+2.
+<br>
+Creatures your opponents control get -2/-2.",4,7,"<em>""The Gitaxians whisper among themselves of other worlds. If they exist, we must bring Phyrexia's magnificence to them.""</em>"
+39414,"Elesh Norn, Grand Cenobite",Elesh Norn Grand Cenobite,https://tcgplayer-cdn.tcgplayer.com/product/39414_200w.jpg,1,79,https://cpt.tcgcsv.com/jNk,2026-05-07T02:40:49.223,1,80.23,99.99,751.06,91.63,80.24,Foil,M,9,Legendary Creature — Praetor,"Vigilance
+<br>
+Other creatures you control get +2/+2.
+<br>
+Creatures your opponents control get -2/-2.",4,7,"<em>""The Gitaxians whisper among themselves of other worlds. If they exist, we must bring Phyrexia's magnificence to them.""</em>"
+39415,Fresh Meat,Fresh Meat,https://tcgplayer-cdn.tcgplayer.com/product/39415_200w.jpg,1,79,https://cpt.tcgcsv.com/kNk,2023-10-03T13:41:51.737,1,0.1,0.39,7.9,0.31,,Normal,R,109,Instant,Put a 3/3 green Beast creature token onto the battlefield for each creature that was put into your graveyard from the battlefield this turn.,,,<em>A scavenger's favorite appetizer is death.</em>
+39415,Fresh Meat,Fresh Meat,https://tcgplayer-cdn.tcgplayer.com/product/39415_200w.jpg,1,79,https://cpt.tcgcsv.com/kNk,2023-10-03T13:41:51.737,1,0.75,1.25,9.95,0.99,,Foil,R,109,Instant,Put a 3/3 green Beast creature token onto the battlefield for each creature that was put into your graveyard from the battlefield this turn.,,,<em>A scavenger's favorite appetizer is death.</em>
+39416,Glistening Oil,Glistening Oil,https://tcgplayer-cdn.tcgplayer.com/product/39416_200w.jpg,1,79,https://cpt.tcgcsv.com/lNk,2026-06-18T18:27:10.353,1,6.49,10.98,96.95,11.3,7.77,Normal,R,62,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature has infect.
+<br>
+At the beginning of your upkeep, put a -1/-1 counter on enchanted creature.
+<br>
+When Glistening Oil is put into a graveyard from the battlefield, return Glistening Oil to its owner's hand.",,,
+39416,Glistening Oil,Glistening Oil,https://tcgplayer-cdn.tcgplayer.com/product/39416_200w.jpg,1,79,https://cpt.tcgcsv.com/lNk,2026-06-18T18:27:10.353,1,37.5,54.5,101.79,47.78,,Foil,R,62,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature has infect.
+<br>
+At the beginning of your upkeep, put a -1/-1 counter on enchanted creature.
+<br>
+When Glistening Oil is put into a graveyard from the battlefield, return Glistening Oil to its owner's hand.",,,
+39417,Hex Parasite,Hex Parasite,https://tcgplayer-cdn.tcgplayer.com/product/39417_200w.jpg,1,79,https://cpt.tcgcsv.com/mNk,2026-08-20T16:26:05.72,1,3.54,7.6,42.5,8.15,5.0,Normal,R,137,Artifact Creature — Insect,"X(B/P): Remove up to X counters from target permanent.For each counter removed this way, Hex Parasite gets +1/+0 until end of turn. <em>((B/P) can be paid with either B or 2 life.)</em>",1,1,"<em>Drawn by power, fueled by conquest.</em>"
+39417,Hex Parasite,Hex Parasite,https://tcgplayer-cdn.tcgplayer.com/product/39417_200w.jpg,1,79,https://cpt.tcgcsv.com/mNk,2026-08-20T16:26:05.72,1,21.48,34.29,214.94,37.03,25.17,Foil,R,137,Artifact Creature — Insect,"X(B/P): Remove up to X counters from target permanent.For each counter removed this way, Hex Parasite gets +1/+0 until end of turn. <em>((B/P) can be paid with either B or 2 life.)</em>",1,1,"<em>Drawn by power, fueled by conquest.</em>"
+39418,Invader Parasite,Invader Parasite,https://tcgplayer-cdn.tcgplayer.com/product/39418_200w.jpg,1,79,https://cpt.tcgcsv.com/nNk,2023-10-03T14:13:54.32,1,0.14,0.37,4.99,0.19,,Normal,R,87,Creature — Insect,"<em>Imprint</em> — When Invasion Parasite enters the battlefield, exile target land.
+<br>
+Whenever a land with the same name as the exiled card enters the battlefield under an opponent's control, Invasion Parasite deals 2 damage to that player.",3,2,
+39418,Invader Parasite,Invader Parasite,https://tcgplayer-cdn.tcgplayer.com/product/39418_200w.jpg,1,79,https://cpt.tcgcsv.com/nNk,2023-10-03T14:13:54.32,1,0.44,0.99,9.95,1.22,,Foil,R,87,Creature — Insect,"<em>Imprint</em> — When Invasion Parasite enters the battlefield, exile target land.
+<br>
+Whenever a land with the same name as the exiled card enters the battlefield under an opponent's control, Invasion Parasite deals 2 damage to that player.",3,2,
+39419,Karn Liberated,Karn Liberated,https://tcgplayer-cdn.tcgplayer.com/product/39419_200w.jpg,1,79,https://cpt.tcgcsv.com/pNk,2025-12-16T19:24:10.023,1,3.0,5.09,42.99,5.18,3.0,Normal,M,1,Planeswalker — Karn,"[+4]: Target player exiles a card from his or her hand.
+<br>
+[-3]: Exile target permanent.
+<br>
+[-14]: Restart the game, leaving in exile all non-Aura permanent cards exiled with Karn Liberated. Then put those cards onto the battlefield under your control.",,,
+39419,Karn Liberated,Karn Liberated,https://tcgplayer-cdn.tcgplayer.com/product/39419_200w.jpg,1,79,https://cpt.tcgcsv.com/pNk,2025-12-16T19:24:10.023,1,15.0,27.58,352.88,23.87,22.8,Foil,M,1,Planeswalker — Karn,"[+4]: Target player exiles a card from his or her hand.
+<br>
+[-3]: Exile target permanent.
+<br>
+[-14]: Restart the game, leaving in exile all non-Aura permanent cards exiled with Karn Liberated. Then put those cards onto the battlefield under your control.",,,
+39420,Norn's Annex,Norns Annex,https://tcgplayer-cdn.tcgplayer.com/product/39420_200w.jpg,1,79,https://cpt.tcgcsv.com/qNk,2026-03-27T19:52:47.487,1,4.49,6.05,44.0,6.05,5.88,Normal,R,17,Artifact,"<em>((W/P) can be paid with either W or 2 life.)</em>
+<br>
+Creatures can’t attack you or a planeswalker you control unless their controller pays (W/P) for each of those creatures.",,,
+39420,Norn's Annex,Norns Annex,https://tcgplayer-cdn.tcgplayer.com/product/39420_200w.jpg,1,79,https://cpt.tcgcsv.com/qNk,2026-03-27T19:52:47.487,1,14.99,23.99,78.94,21.14,16.81,Foil,R,17,Artifact,"<em>((W/P) can be paid with either W or 2 life.)</em>
+<br>
+Creatures can’t attack you or a planeswalker you control unless their controller pays (W/P) for each of those creatures.",,,
+39421,Phyrexian Obliterator,Phyrexian Obliterator,https://tcgplayer-cdn.tcgplayer.com/product/39421_200w.jpg,1,79,https://cpt.tcgcsv.com/rNk,2026-08-27T17:51:47.337,1,10.57,12.72,96.95,12.48,12.47,Normal,M,68,Creature — Horror,"Trample
+<br>
+Whenever a source deals damage to Phyrexian Obliterator, that source's controller sacrifices that many permanents.",5,5,"<em>""Behold blessed perfection.""<br>—Sheoldred, Whispering One</em>"
+39421,Phyrexian Obliterator,Phyrexian Obliterator,https://tcgplayer-cdn.tcgplayer.com/product/39421_200w.jpg,1,79,https://cpt.tcgcsv.com/rNk,2026-08-27T17:51:47.337,1,29.81,43.99,557.78,41.0,,Foil,M,68,Creature — Horror,"Trample
+<br>
+Whenever a source deals damage to Phyrexian Obliterator, that source's controller sacrifices that many permanents.",5,5,"<em>""Behold blessed perfection.""<br>—Sheoldred, Whispering One</em>"
+39422,Phyrexian Unlife,Phyrexian Unlife,https://tcgplayer-cdn.tcgplayer.com/product/39422_200w.jpg,1,79,https://cpt.tcgcsv.com/sNk,2023-10-05T19:49:35.48,1,0.49,1.0,16.99,1.01,1.06,Normal,R,18,Enchantment,"You don't lose the game for having 0 or less life.
+<br>
+As long as you have 0 or less life, all damage is dealt to you as though its source had infect. <em>(Damage is dealt to you in the form of poison counters.)</em>",,,
+39422,Phyrexian Unlife,Phyrexian Unlife,https://tcgplayer-cdn.tcgplayer.com/product/39422_200w.jpg,1,79,https://cpt.tcgcsv.com/sNk,2023-10-05T19:49:35.48,1,5.45,7.99,29.99,13.65,,Foil,R,18,Enchantment,"You don't lose the game for having 0 or less life.
+<br>
+As long as you have 0 or less life, all damage is dealt to you as though its source had infect. <em>(Damage is dealt to you in the form of poison counters.)</em>",,,
+39423,Praetor's Grasp,Praetors Grasp,https://tcgplayer-cdn.tcgplayer.com/product/39423_200w.jpg,1,79,https://cpt.tcgcsv.com/tNk,2026-03-23T19:38:25.743,1,7.99,11.36,96.95,11.65,10.76,Normal,R,71,Sorcery,Search target opponent's library for a card and exile it face down. Then that player shuffles his or her library. You may look at and play that card for as long as it remains exiled.,,,<em>Sheoldred weaves every thread of information into a noose to hang her enemies.</em>
+39423,Praetor's Grasp,Praetors Grasp,https://tcgplayer-cdn.tcgplayer.com/product/39423_200w.jpg,1,79,https://cpt.tcgcsv.com/tNk,2026-03-23T19:38:25.743,1,63.22,79.99,182.8,76.2,,Foil,R,71,Sorcery,Search target opponent's library for a card and exile it face down. Then that player shuffles his or her library. You may look at and play that card for as long as it remains exiled.,,,<em>Sheoldred weaves every thread of information into a noose to hang her enemies.</em>
+39424,Pristine Talisman,Pristine Talisman,https://tcgplayer-cdn.tcgplayer.com/product/39424_200w.jpg,1,79,https://cpt.tcgcsv.com/vNk,2024-08-20T15:53:56.07,1,0.18,0.36,8.69,0.28,0.44,Normal,C,151,Artifact,T: Add 1 to your mana pool. You gain 1 life.,,,"<em>""Tools and artisans can be destroyed, but the act of creation is inviolate.""<br>—Elspeth Tirel</em>"
+39424,Pristine Talisman,Pristine Talisman,https://tcgplayer-cdn.tcgplayer.com/product/39424_200w.jpg,1,79,https://cpt.tcgcsv.com/vNk,2024-08-20T15:53:56.07,1,1.4,1.78,54.0,1.71,,Foil,C,151,Artifact,T: Add 1 to your mana pool. You gain 1 life.,,,"<em>""Tools and artisans can be destroyed, but the act of creation is inviolate.""<br>—Elspeth Tirel</em>"
+39425,Psychic Surgery,Psychic Surgery,https://tcgplayer-cdn.tcgplayer.com/product/39425_200w.jpg,1,79,https://cpt.tcgcsv.com/wNk,2026-05-30T00:44:43.547,1,0.25,0.55,4.99,0.47,,Normal,R,44,Enchantment,"Whenever an opponent shuffles his or her library, you may look at the top two cards of that library. If you do, you may exile one of those cards. Then put the rest on top of that library in any order.",,,
+39425,Psychic Surgery,Psychic Surgery,https://tcgplayer-cdn.tcgplayer.com/product/39425_200w.jpg,1,79,https://cpt.tcgcsv.com/wNk,2026-05-30T00:44:43.547,1,2.75,4.06,16.25,3.84,,Foil,R,44,Enchantment,"Whenever an opponent shuffles his or her library, you may look at the top two cards of that library. If you do, you may exile one of those cards. Then put the rest on top of that library in any order.",,,
+39426,Puresteel Paladin,Puresteel Paladin,https://tcgplayer-cdn.tcgplayer.com/product/39426_200w.jpg,1,79,https://cpt.tcgcsv.com/xNk,2024-11-05T08:58:43.543,1,0.9,1.93,54.0,1.88,,Normal,R,20,Creature — Human Knight,"Whenever an Equipment enters the battlefield under your control, you may draw a card.
+<br>
+<em>Metalcraft</em> — Equipment you control have equip 0 as long as you control three or more artifacts.",2,2,
+39426,Puresteel Paladin,Puresteel Paladin,https://tcgplayer-cdn.tcgplayer.com/product/39426_200w.jpg,1,79,https://cpt.tcgcsv.com/xNk,2024-11-05T08:58:43.543,1,11.19,16.23,88.66,16.47,15.99,Foil,R,20,Creature — Human Knight,"Whenever an Equipment enters the battlefield under your control, you may draw a card.
+<br>
+<em>Metalcraft</em> — Equipment you control have equip 0 as long as you control three or more artifacts.",2,2,
+39427,Slag Fiend,Slag Fiend,https://tcgplayer-cdn.tcgplayer.com/product/39427_200w.jpg,1,79,https://cpt.tcgcsv.com/zNk,2026-07-10T21:15:08.467,1,0.07,0.35,7.17,0.25,0.13,Normal,R,95,Creature — Construct,Slag Fiend's power and toughness are each equal to the number of artifact cards in all graveyards.,,,"<em>""Seal the furnace vents. Admit no others. We'll tend our forges without their tainted ways.""<br>—Decree of Urabrask</em>"
+39427,Slag Fiend,Slag Fiend,https://tcgplayer-cdn.tcgplayer.com/product/39427_200w.jpg,1,79,https://cpt.tcgcsv.com/zNk,2026-07-10T21:15:08.467,1,0.36,0.72,54.0,0.56,,Foil,R,95,Creature — Construct,Slag Fiend's power and toughness are each equal to the number of artifact cards in all graveyards.,,,"<em>""Seal the furnace vents. Admit no others. We'll tend our forges without their tainted ways.""<br>—Decree of Urabrask</em>"
+39428,Lashwrithe,Lashwrithe,https://tcgplayer-cdn.tcgplayer.com/product/39428_200w.jpg,1,79,https://cpt.tcgcsv.com/BNk,2023-10-03T14:28:23.05,1,0.56,0.89,5.49,0.8,,Normal,R,143,Artifact — Equipment,"Living weapon <em>(When this Equipment enters the battlefield, put a 0/0 black Germ creature token onto the battlefield, then attach this to it.)</em>
+<br>
+Equipped creature gets +1/+1 for each Swamp you control.
+<br>
+Equip (B/P)(B/P) <em>((B/P) can be paid with either B or 2 life.)</em>",,,
+39428,Lashwrithe,Lashwrithe,https://tcgplayer-cdn.tcgplayer.com/product/39428_200w.jpg,1,79,https://cpt.tcgcsv.com/BNk,2023-10-03T14:28:23.05,1,3.53,8.32,72.03,8.09,,Foil,R,143,Artifact — Equipment,"Living weapon <em>(When this Equipment enters the battlefield, put a 0/0 black Germ creature token onto the battlefield, then attach this to it.)</em>
+<br>
+Equipped creature gets +1/+1 for each Swamp you control.
+<br>
+Equip (B/P)(B/P) <em>((B/P) can be paid with either B or 2 life.)</em>",,,
+39429,Birthing Pod,Birthing Pod,https://tcgplayer-cdn.tcgplayer.com/product/39429_200w.jpg,1,79,https://cpt.tcgcsv.com/CNk,2024-11-07T15:32:45.793,1,8.5,11.74,74.12,11.28,12.24,Normal,R,104,Artifact,"<em>((G/P) can be paid with either G or 2 life.)</em>
+<br>
+1(G/P), T, Sacrifice a creature: Search your library for a creature card with converted mana cost equal to 1 plus the sacrificed creature's converted mana cost, put that card onto the battlefield, then shuffle your library. Activate this ability only any time you could cast a sorcery.",,,
+39429,Birthing Pod,Birthing Pod,https://tcgplayer-cdn.tcgplayer.com/product/39429_200w.jpg,1,79,https://cpt.tcgcsv.com/CNk,2024-11-07T15:32:45.793,1,38.4,48.38,89.83,46.84,,Foil,R,104,Artifact,"<em>((G/P) can be paid with either G or 2 life.)</em>
+<br>
+1(G/P), T, Sacrifice a creature: Search your library for a creature card with converted mana cost equal to 1 plus the sacrificed creature's converted mana cost, put that card onto the battlefield, then shuffle your library. Activate this ability only any time you could cast a sorcery.",,,
+39430,Xenograft,Xenograft,https://tcgplayer-cdn.tcgplayer.com/product/39430_200w.jpg,1,79,https://cpt.tcgcsv.com/DNk,2023-10-07T17:37:28.23,1,0.2,0.95,18.49,0.9,1.19,Normal,R,51,Enchantment,"As Xenograft enters the battlefield, choose a creature type.
+<br>
+Each creature you control is the chosen type in addition to its other types.",,,"<em>""I despise Vorinclex and his slobberings about 'evolution.' Only I know true progress.""<br>—Jin-Gitaxias, Core Augur</em>"
+39430,Xenograft,Xenograft,https://tcgplayer-cdn.tcgplayer.com/product/39430_200w.jpg,1,79,https://cpt.tcgcsv.com/DNk,2023-10-07T17:37:28.23,1,2.03,7.89,28.6,13.41,,Foil,R,51,Enchantment,"As Xenograft enters the battlefield, choose a creature type.
+<br>
+Each creature you control is the chosen type in addition to its other types.",,,"<em>""I despise Vorinclex and his slobberings about 'evolution.' Only I know true progress.""<br>—Jin-Gitaxias, Core Augur</em>"
+39431,Spellskite,Spellskite,https://tcgplayer-cdn.tcgplayer.com/product/39431_200w.jpg,1,79,https://cpt.tcgcsv.com/FNk,2023-10-05T20:34:34.237,1,4.8,7.65,35.18,7.26,,Normal,R,159,Artifact Creature — Horror,(U/P): Change a target of target spell or ability to Spellskite. <em>((U/P) can be paid with either U or 2 life.)</em>,0,4,"<em>""Let's show Vorinclex that progress doesn't always need teeth or claws.""<br>—Malcator, Executor of Synthesis</em>"
+39431,Spellskite,Spellskite,https://tcgplayer-cdn.tcgplayer.com/product/39431_200w.jpg,1,79,https://cpt.tcgcsv.com/FNk,2023-10-05T20:34:34.237,1,22.0,27.17,116.78,26.88,,Foil,R,159,Artifact Creature — Horror,(U/P): Change a target of target spell or ability to Spellskite. <em>((U/P) can be paid with either U or 2 life.)</em>,0,4,"<em>""Let's show Vorinclex that progress doesn't always need teeth or claws.""<br>—Malcator, Executor of Synthesis</em>"
+39432,Suture Priest,Suture Priest,https://tcgplayer-cdn.tcgplayer.com/product/39432_200w.jpg,1,79,https://cpt.tcgcsv.com/GNk,2026-09-10T12:58:36.313,1,1.25,2.47,5.85,2.51,2.21,Normal,C,25,Creature — Cleric,"Whenever another creature enters the battlefield under your control, you may gain 1 life.
+<br>
+Whenever a creature enters the battlefield under an opponent's control, you may have that player lose 1 life.",1,1,
+39432,Suture Priest,Suture Priest,https://tcgplayer-cdn.tcgplayer.com/product/39432_200w.jpg,1,79,https://cpt.tcgcsv.com/GNk,2026-09-10T12:58:36.313,1,21.0,27.15,499.97,24.48,,Foil,C,25,Creature — Cleric,"Whenever another creature enters the battlefield under your control, you may gain 1 life.
+<br>
+Whenever a creature enters the battlefield under an opponent's control, you may have that player lose 1 life.",1,1,
+39433,Urabrask the Hidden,Urabrask the Hidden,https://tcgplayer-cdn.tcgplayer.com/product/39433_200w.jpg,1,79,https://cpt.tcgcsv.com/HNk,2026-09-14T15:26:56.19,1,3.37,5.13,48.53,5.13,5.62,Normal,M,98,Legendary Creature — Praetor,"Creatures you control have haste.
+<br>
+Creatures your opponents control enter the battlefield tapped.",4,4,"<em>When the Mirran resistance arrived, the furnace dwellers looked to Urabrask for guidance. His decree stunned the others: ""Let them be.""</em>"
+39433,Urabrask the Hidden,Urabrask the Hidden,https://tcgplayer-cdn.tcgplayer.com/product/39433_200w.jpg,1,79,https://cpt.tcgcsv.com/HNk,2026-09-14T15:26:56.19,1,26.01,101.51,529.38,54.79,49.98,Foil,M,98,Legendary Creature — Praetor,"Creatures you control have haste.
+<br>
+Creatures your opponents control enter the battlefield tapped.",4,4,"<em>When the Mirran resistance arrived, the furnace dwellers looked to Urabrask for guidance. His decree stunned the others: ""Let them be.""</em>"
+39440,New Phyrexia - Booster Box Case (6 boxes),New Phyrexia Booster Box Case 6 boxes,https://tcgplayer-cdn.tcgplayer.com/product/39440_200w.jpg,1,79,https://cpt.tcgcsv.com/QNk,2015-09-02T12:38:24.247,1,8999.99,8999.99,8999.99,,,Normal,,,,,,,
+39443,Dispatch,Dispatch,https://tcgplayer-cdn.tcgplayer.com/product/39443_200w.jpg,1,79,https://cpt.tcgcsv.com/TNk,2024-08-10T03:42:56.62,1,0.6,3.24,999.0,2.79,2.48,Normal,U,7,Instant,"Tap target creature.
+<br>
+<em>Metalcraft</em> — if you control three or more artifacts, exile that creature.",,,<em>Venser wondered if it could still be called a teleportation spell if the destination is oblivion.</em>
+39443,Dispatch,Dispatch,https://tcgplayer-cdn.tcgplayer.com/product/39443_200w.jpg,1,79,https://cpt.tcgcsv.com/TNk,2024-08-10T03:42:56.62,1,9.0,44.5,80.0,23.01,,Foil,U,7,Instant,"Tap target creature.
+<br>
+<em>Metalcraft</em> — if you control three or more artifacts, exile that creature.",,,<em>Venser wondered if it could still be called a teleportation spell if the destination is oblivion.</em>
+39444,Chained Throatseeker,Chained Throatseeker,https://tcgplayer-cdn.tcgplayer.com/product/39444_200w.jpg,1,79,https://cpt.tcgcsv.com/VNk,2023-10-02T20:37:49.67,1,0.01,0.24,99.99,0.17,0.04,Normal,C,30,Creature — Horror,"Infect (This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+Chained Throatseeker can't attack unless defending player is poisoned.",5,5,
+39444,Chained Throatseeker,Chained Throatseeker,https://tcgplayer-cdn.tcgplayer.com/product/39444_200w.jpg,1,79,https://cpt.tcgcsv.com/VNk,2023-10-02T20:37:49.67,1,0.23,0.5,5.99,0.42,,Foil,C,30,Creature — Horror,"Infect (This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+Chained Throatseeker can't attack unless defending player is poisoned.",5,5,
+39445,"Sheoldred, Whispering One",Sheoldred Whispering One,https://tcgplayer-cdn.tcgplayer.com/product/39445_200w.jpg,1,79,https://cpt.tcgcsv.com/WNk,2024-06-16T07:15:06.363,1,16.5,20.45,330.82,20.45,33.05,Normal,M,73,Legendary Creature — Praetor,"Swampwalk
+<br>
+At the beginning of your upkeep, return target creature card from your graveyard to the battlefield.
+<br>
+At the beginning of each opponent's upkeep, that player sacrifices a creature.",6,6,
+39445,"Sheoldred, Whispering One",Sheoldred Whispering One,https://tcgplayer-cdn.tcgplayer.com/product/39445_200w.jpg,1,79,https://cpt.tcgcsv.com/WNk,2024-06-16T07:15:06.363,1,58.0,76.24,726.17,63.81,,Foil,M,73,Legendary Creature — Praetor,"Swampwalk
+<br>
+At the beginning of your upkeep, return target creature card from your graveyard to the battlefield.
+<br>
+At the beginning of each opponent's upkeep, that player sacrifices a creature.",6,6,
+39446,Grim Affliction,Grim Affliction,https://tcgplayer-cdn.tcgplayer.com/product/39446_200w.jpg,1,79,https://cpt.tcgcsv.com/XNk,2026-05-07T22:18:58.383,1,0.1,0.4,999.0,0.4,,Normal,C,63,Instant,"Put a -1/-1 counter on target creature, then proliferate. <em>(You choose any number of permanents and/or players with counters on them, then give each another counter of a kind already there.)</em>",,,<em>Even the small wounds let hope bleed out.</em>
+39446,Grim Affliction,Grim Affliction,https://tcgplayer-cdn.tcgplayer.com/product/39446_200w.jpg,1,79,https://cpt.tcgcsv.com/XNk,2026-05-07T22:18:58.383,1,3.41,5.06,8.47,6.24,,Foil,C,63,Instant,"Put a -1/-1 counter on target creature, then proliferate. <em>(You choose any number of permanents and/or players with counters on them, then give each another counter of a kind already there.)</em>",,,<em>Even the small wounds let hope bleed out.</em>
+39447,Slash Panther,Slash Panther,https://tcgplayer-cdn.tcgplayer.com/product/39447_200w.jpg,1,79,https://cpt.tcgcsv.com/ZNk,2023-10-05T20:31:02.69,1,0.01,0.22,999.0,0.06,,Normal,C,96,Artifact Creature — Cat,"<em>((R/P) can be paid with either R or 2 life.)</em>
+<br>
+Haste",4,2,<em>It runs an endless circuit along the ruined roads of the soon-to-be-forgtten Mirran civilization.</em>
+39447,Slash Panther,Slash Panther,https://tcgplayer-cdn.tcgplayer.com/product/39447_200w.jpg,1,79,https://cpt.tcgcsv.com/ZNk,2023-10-05T20:31:02.69,1,0.2,0.45,7.3,0.31,,Foil,C,96,Artifact Creature — Cat,"<em>((R/P) can be paid with either R or 2 life.)</em>
+<br>
+Haste",4,2,<em>It runs an endless circuit along the ruined roads of the soon-to-be-forgtten Mirran civilization.</em>
+39448,Maul Splicer,Maul Splicer,https://tcgplayer-cdn.tcgplayer.com/product/39448_200w.jpg,1,79,https://cpt.tcgcsv.com/-Nk,2024-09-17T08:58:06.31,1,0.08,0.25,3.0,0.18,,Normal,C,114,Creature — Human Artificer,"When Maul Splicer enters the battlefield, put two 3/3 colorless Golem artifact creature tokens onto the battlefield.
+<br>
+Golem creatures you control have trample.",1,1,
+39448,Maul Splicer,Maul Splicer,https://tcgplayer-cdn.tcgplayer.com/product/39448_200w.jpg,1,79,https://cpt.tcgcsv.com/-Nk,2024-09-17T08:58:06.31,1,0.55,1.98,13.84,1.98,,Foil,C,114,Creature — Human Artificer,"When Maul Splicer enters the battlefield, put two 3/3 colorless Golem artifact creature tokens onto the battlefield.
+<br>
+Golem creatures you control have trample.",1,1,
+39449,Mutagenic Growth,Mutagenic Growth,https://tcgplayer-cdn.tcgplayer.com/product/39449_200w.jpg,1,79,https://cpt.tcgcsv.com/_Nk,2026-06-26T03:02:17.067,1,0.6,1.2,20.0,1.01,0.75,Normal,C,116,Instant,"<em>((G/P) can be paid with either G or 2 life.)</em>
+<br>
+Target creature gets +2/+2 until end of turn.",,,"<em>""Sympathy is for weaklings. Whoever survives, wins.""<br>—Benzir, archdruid of Temple Might</em>"
+39449,Mutagenic Growth,Mutagenic Growth,https://tcgplayer-cdn.tcgplayer.com/product/39449_200w.jpg,1,79,https://cpt.tcgcsv.com/_Nk,2026-06-26T03:02:17.067,1,11.05,14.48,33.16,13.39,11.05,Foil,C,116,Instant,"<em>((G/P) can be paid with either G or 2 life.)</em>
+<br>
+Target creature gets +2/+2 until end of turn.",,,"<em>""Sympathy is for weaklings. Whoever survives, wins.""<br>—Benzir, archdruid of Temple Might</em>"
+39450,Sickleslicer,Sickleslicer,https://tcgplayer-cdn.tcgplayer.com/product/39450_200w.jpg,1,79,https://cpt.tcgcsv.com/0Pk,2023-10-05T20:28:39.997,1,0.01,0.25,999.0,0.17,,Normal,U,157,Artifact — Equipment,"Living weapon <em>(When this Equipment enters the battlefield, put a 0/0 black Germ creature token onto the battlefield, then attach this to it.)</em>
+<br>
+Equipped creature gets +2/+2.
+<br>
+Equip 4",,,
+39450,Sickleslicer,Sickleslicer,https://tcgplayer-cdn.tcgplayer.com/product/39450_200w.jpg,1,79,https://cpt.tcgcsv.com/0Pk,2023-10-05T20:28:39.997,1,0.3,0.5,4.99,0.34,,Foil,U,157,Artifact — Equipment,"Living weapon <em>(When this Equipment enters the battlefield, put a 0/0 black Germ creature token onto the battlefield, then attach this to it.)</em>
+<br>
+Equipped creature gets +2/+2.
+<br>
+Equip 4",,,
+39451,Trespassing Souleater,Trespassing Souleater,https://tcgplayer-cdn.tcgplayer.com/product/39451_200w.jpg,1,79,https://cpt.tcgcsv.com/2Pk,2024-08-20T15:53:56.1,1,0.01,0.2,999.0,0.07,,Normal,C,163,Artifact Creature — Construct,(U/P): Trespassing Souleater is unblockable this turn. <em>((U/P) can be paid with either U or 2 life.)</em>,2,2,"<em>""We thank the souleaters for surveilling our lives that we may be preserved from our own ignorance.""<br>—Drones' hymn of gratitude.</em>"
+39451,Trespassing Souleater,Trespassing Souleater,https://tcgplayer-cdn.tcgplayer.com/product/39451_200w.jpg,1,79,https://cpt.tcgcsv.com/2Pk,2024-08-20T15:53:56.1,1,0.13,0.47,7.17,0.43,0.13,Foil,C,163,Artifact Creature — Construct,(U/P): Trespassing Souleater is unblockable this turn. <em>((U/P) can be paid with either U or 2 life.)</em>,2,2,"<em>""We thank the souleaters for surveilling our lives that we may be preserved from our own ignorance.""<br>—Drones' hymn of gratitude.</em>"
+39452,Surgical Extraction,Surgical Extraction,https://tcgplayer-cdn.tcgplayer.com/product/39452_200w.jpg,1,79,https://cpt.tcgcsv.com/3Pk,2026-03-11T14:41:36.547,1,2.15,4.43,79.97,4.5,3.48,Normal,R,74,Instant,"<em>((B/P) can be paid with either B or 2 life.)</em>
+<br>
+Choose target card in a graveyard other than a basic land card. Search its owner's graveyard, hand, and library for any number of cards with the same name as that card and exile them. Then that player shuffles his or her library.",,,
+39452,Surgical Extraction,Surgical Extraction,https://tcgplayer-cdn.tcgplayer.com/product/39452_200w.jpg,1,79,https://cpt.tcgcsv.com/3Pk,2026-03-11T14:41:36.547,1,33.99,67.62,156.67,29.6,33.99,Foil,R,74,Instant,"<em>((B/P) can be paid with either B or 2 life.)</em>
+<br>
+Choose target card in a graveyard other than a basic land card. Search its owner's graveyard, hand, and library for any number of cards with the same name as that card and exile them. Then that player shuffles his or her library.",,,
+39454,Phyrexian Metamorph,Phyrexian Metamorph,https://tcgplayer-cdn.tcgplayer.com/product/39454_200w.jpg,1,79,https://cpt.tcgcsv.com/6Pk,2026-01-02T20:32:28.237,1,1.97,4.1,19.99,4.07,4.86,Normal,R,42,Artifact Creature — Shapeshifter,"<em>((U/P) can be paid with either U or 2 life.)</em>
+<br>
+You may have Phyrexian Metamorph enter the battlefield as a copy of any artifact or creature on the battlefield, except it's an artifact in addition to its other types.",0,0,
+39454,Phyrexian Metamorph,Phyrexian Metamorph,https://tcgplayer-cdn.tcgplayer.com/product/39454_200w.jpg,1,79,https://cpt.tcgcsv.com/6Pk,2026-01-02T20:32:28.237,1,19.0,30.0,114.15,30.19,20.58,Foil,R,42,Artifact Creature — Shapeshifter,"<em>((U/P) can be paid with either U or 2 life.)</em>
+<br>
+You may have Phyrexian Metamorph enter the battlefield as a copy of any artifact or creature on the battlefield, except it's an artifact in addition to its other types.",0,0,
+39466,Apostle's Blessing,Apostles Blessing,https://tcgplayer-cdn.tcgplayer.com/product/39466_200w.jpg,1,79,https://cpt.tcgcsv.com/lPk,2025-12-10T14:04:08.74,1,0.05,0.36,7.17,0.23,0.2,Normal,C,2,Instant,"<em>((W/P) can be paid with either W or 2 life.)</em>
+<br>
+Target artifact or creature you control gains protection from artifacts or from the color of your choice until end of turn.",,,
+39466,Apostle's Blessing,Apostles Blessing,https://tcgplayer-cdn.tcgplayer.com/product/39466_200w.jpg,1,79,https://cpt.tcgcsv.com/lPk,2025-12-10T14:04:08.74,1,2.7,4.48,7.12,4.74,,Foil,C,2,Instant,"<em>((W/P) can be paid with either W or 2 life.)</em>
+<br>
+Target artifact or creature you control gains protection from artifacts or from the color of your choice until end of turn.",,,
+39467,Auriok Survivors,Auriok Survivors,https://tcgplayer-cdn.tcgplayer.com/product/39467_200w.jpg,1,79,https://cpt.tcgcsv.com/mPk,2026-03-25T22:47:02.77,1,0.03,0.25,7.17,0.25,0.09,Normal,U,3,Creature — Soldier Human,"When Auriok Survivors enters the battlefield, you may return target Equipment card from your graveyard to the battlefield. If you do, you may attach it to Auriok Survivors.",4,6,"<em>""We are Mirrodin's children. We will reclaim her—one scrap at a time, if we have to.""</em>"
+39467,Auriok Survivors,Auriok Survivors,https://tcgplayer-cdn.tcgplayer.com/product/39467_200w.jpg,1,79,https://cpt.tcgcsv.com/mPk,2026-03-25T22:47:02.77,1,0.1,0.41,3.0,0.38,,Foil,U,3,Creature — Soldier Human,"When Auriok Survivors enters the battlefield, you may return target Equipment card from your graveyard to the battlefield. If you do, you may attach it to Auriok Survivors.",4,6,"<em>""We are Mirrodin's children. We will reclaim her—one scrap at a time, if we have to.""</em>"
+39468,Blade Splicer,Blade Splicer,https://tcgplayer-cdn.tcgplayer.com/product/39468_200w.jpg,1,79,https://cpt.tcgcsv.com/nPk,2023-10-02T20:28:14.823,1,0.14,0.47,999.0,0.34,0.24,Normal,R,4,Creature — Human Artificer,"When Blade Splicer enters the battlefield, put a 3/3 colorless Golem artifact creature token onto the battlefield.
+<br>
+Golem creatures you control have first strike.",1,1,
+39468,Blade Splicer,Blade Splicer,https://tcgplayer-cdn.tcgplayer.com/product/39468_200w.jpg,1,79,https://cpt.tcgcsv.com/nPk,2023-10-02T20:28:14.823,1,0.4,0.81,54.0,0.8,,Foil,R,4,Creature — Human Artificer,"When Blade Splicer enters the battlefield, put a 3/3 colorless Golem artifact creature token onto the battlefield.
+<br>
+Golem creatures you control have first strike.",1,1,
+39469,Cathedral Membrane,Cathedral Membrane,https://tcgplayer-cdn.tcgplayer.com/product/39469_200w.jpg,1,79,https://cpt.tcgcsv.com/pPk,2024-08-20T15:53:57.873,1,0.09,0.26,50.0,0.22,,Normal,U,5,Artifact Creature — Wall,"<em>((W/P) can be paid with either W or 2 life.)</em>
+<br>
+Defender
+<br>
+When Cathedral Membrane is put into a graveyard from the battlefield during combat, it deals 6 damage to each creature it blocked this combat.",0,3,
+39469,Cathedral Membrane,Cathedral Membrane,https://tcgplayer-cdn.tcgplayer.com/product/39469_200w.jpg,1,79,https://cpt.tcgcsv.com/pPk,2024-08-20T15:53:57.873,1,0.49,1.21,2.71,1.87,,Foil,U,5,Artifact Creature — Wall,"<em>((W/P) can be paid with either W or 2 life.)</em>
+<br>
+Defender
+<br>
+When Cathedral Membrane is put into a graveyard from the battlefield during combat, it deals 6 damage to each creature it blocked this combat.",0,3,
+39470,Chancellor of the Annex,Chancellor of the Annex,https://tcgplayer-cdn.tcgplayer.com/product/39470_200w.jpg,1,79,https://cpt.tcgcsv.com/qPk,2026-05-06T21:35:41.103,1,1.97,3.21,11.99,3.37,1.99,Normal,R,6,Creature — Angel,"You may reveal this card from your opening hand. If you do, when each opponent casts his or her first spell of the game, counter that spell unless that player pays 1.
+<br>
+Flying
+<br>
+Whenever an opponent casts a spell, counter it unless that player pays 1.",5,6,
+39470,Chancellor of the Annex,Chancellor of the Annex,https://tcgplayer-cdn.tcgplayer.com/product/39470_200w.jpg,1,79,https://cpt.tcgcsv.com/qPk,2026-05-06T21:35:41.103,1,51.97,62.13,124.94,35.88,,Foil,R,6,Creature — Angel,"You may reveal this card from your opening hand. If you do, when each opponent casts his or her first spell of the game, counter that spell unless that player pays 1.
+<br>
+Flying
+<br>
+Whenever an opponent casts a spell, counter it unless that player pays 1.",5,6,
+39471,Due Respect,Due Respect,https://tcgplayer-cdn.tcgplayer.com/product/39471_200w.jpg,1,79,https://cpt.tcgcsv.com/rPk,2023-10-03T12:14:51.88,1,0.05,0.25,999.0,0.22,,Normal,U,8,Instant,"Permanents enter the battlefield tapped this turn.
+<br>
+Draw a card.",,,"<em>""A display of humility is required of those who still possess such frailties.""<br>—Elesh Norn, Grand Cenobite</em>"
+39471,Due Respect,Due Respect,https://tcgplayer-cdn.tcgplayer.com/product/39471_200w.jpg,1,79,https://cpt.tcgcsv.com/rPk,2023-10-03T12:14:51.88,1,0.4,0.79,2.74,0.8,,Foil,U,8,Instant,"Permanents enter the battlefield tapped this turn.
+<br>
+Draw a card.",,,"<em>""A display of humility is required of those who still possess such frailties.""<br>—Elesh Norn, Grand Cenobite</em>"
+39472,Exclusion Ritual,Exclusion Ritual,https://tcgplayer-cdn.tcgplayer.com/product/39472_200w.jpg,1,79,https://cpt.tcgcsv.com/sPk,2024-08-20T15:53:57.417,1,0.04,0.25,7.17,0.13,0.04,Normal,U,10,Enchantment,"<em>Imprint</em> — When Exclusion Ritual enters the battlefield, exile target nonland permanent.
+<br>
+Players can’t cast spells with the same name as exiled card.",,,"<em>""Your desires have become our discretion.""<br>—Izathel, priest of the Annex</em>"
+39472,Exclusion Ritual,Exclusion Ritual,https://tcgplayer-cdn.tcgplayer.com/product/39472_200w.jpg,1,79,https://cpt.tcgcsv.com/sPk,2024-08-20T15:53:57.417,1,0.35,0.65,2.44,0.6,,Foil,U,10,Enchantment,"<em>Imprint</em> — When Exclusion Ritual enters the battlefield, exile target nonland permanent.
+<br>
+Players can’t cast spells with the same name as exiled card.",,,"<em>""Your desires have become our discretion.""<br>—Izathel, priest of the Annex</em>"
+39473,Forced Worship,Forced Worship,https://tcgplayer-cdn.tcgplayer.com/product/39473_200w.jpg,1,79,https://cpt.tcgcsv.com/tPk,2024-08-20T15:53:58.72,1,0.01,0.22,999.0,0.1,,Normal,C,11,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature can’t attack.
+<br>
+2W: Return Forced Worship to its owner’s hand.",,,<em>Imprisonment teaches revenge. Hobbling teaches resignation.</em>
+39473,Forced Worship,Forced Worship,https://tcgplayer-cdn.tcgplayer.com/product/39473_200w.jpg,1,79,https://cpt.tcgcsv.com/tPk,2024-08-20T15:53:58.72,1,0.15,0.5,1.55,0.63,,Foil,C,11,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature can’t attack.
+<br>
+2W: Return Forced Worship to its owner’s hand.",,,<em>Imprisonment teaches revenge. Hobbling teaches resignation.</em>
+39474,Inquisitor Exarch,Inquisitor Exarch,https://tcgplayer-cdn.tcgplayer.com/product/39474_200w.jpg,1,79,https://cpt.tcgcsv.com/vPk,2023-10-03T14:10:40.353,1,0.08,0.3,7.17,0.2,0.1,Normal,U,12,Creature — Cleric,"When Inquisitor Exarch enters the battlefield, choose one — You gain 2 life; or target opponent loses 2 life.",2,2,"<em>""Skin is the prison of the blessed and the stronghold of the heretic.""<br>—Argent Etchings, plate 64, passage 17</em>"
+39474,Inquisitor Exarch,Inquisitor Exarch,https://tcgplayer-cdn.tcgplayer.com/product/39474_200w.jpg,1,79,https://cpt.tcgcsv.com/vPk,2023-10-03T14:10:40.353,1,0.56,1.74,4.98,2.64,,Foil,U,12,Creature — Cleric,"When Inquisitor Exarch enters the battlefield, choose one — You gain 2 life; or target opponent loses 2 life.",2,2,"<em>""Skin is the prison of the blessed and the stronghold of the heretic.""<br>—Argent Etchings, plate 64, passage 17</em>"
+39475,Lost Leonin,Lost Leonin,https://tcgplayer-cdn.tcgplayer.com/product/39475_200w.jpg,1,79,https://cpt.tcgcsv.com/wPk,2026-01-15T07:48:04.21,1,0.05,0.3,54.0,0.27,0.08,Normal,C,13,Creature — Cat Soldier,Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>,2,1,"<em>Mirrans were broken down and rebuilt, made to be loyal servants of the force they had fought.</em>"
+39475,Lost Leonin,Lost Leonin,https://tcgplayer-cdn.tcgplayer.com/product/39475_200w.jpg,1,79,https://cpt.tcgcsv.com/wPk,2026-01-15T07:48:04.21,1,2.25,4.27,58.0,4.31,,Foil,C,13,Creature — Cat Soldier,Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>,2,1,"<em>Mirrans were broken down and rebuilt, made to be loyal servants of the force they had fought.</em>"
+39476,Loxodon Convert,Loxodon Convert,https://tcgplayer-cdn.tcgplayer.com/product/39476_200w.jpg,1,79,https://cpt.tcgcsv.com/xPk,2024-08-20T15:53:58.813,1,0.01,0.23,999.0,0.06,,Normal,C,14,Creature — Elephant Soldier,,4,2,<em>Just one drop of the glistening oil can eventually stain even a soul as stalwart as a loxodon's beyond redemption.</em>
+39476,Loxodon Convert,Loxodon Convert,https://tcgplayer-cdn.tcgplayer.com/product/39476_200w.jpg,1,79,https://cpt.tcgcsv.com/xPk,2024-08-20T15:53:58.813,1,0.15,0.44,4.99,0.16,,Foil,C,14,Creature — Elephant Soldier,,4,2,<em>Just one drop of the glistening oil can eventually stain even a soul as stalwart as a loxodon's beyond redemption.</em>
+39477,Marrow Shards,Marrow Shards,https://tcgplayer-cdn.tcgplayer.com/product/39477_200w.jpg,1,79,https://cpt.tcgcsv.com/zPk,2026-02-12T18:37:35.817,1,0.09,0.25,20.0,0.15,,Normal,U,15,Instant,"<em>((W/P) can be paid with either W or 2 life.)</em>
+<br>
+Marrow Shards deals 1 damage to each attacking creature.",,,"<em>""We are a single entity. Dissenters must be sutured into the Orthodoxy.""<br>—Elesh Norn, Grand Cenobite</em>"
+39477,Marrow Shards,Marrow Shards,https://tcgplayer-cdn.tcgplayer.com/product/39477_200w.jpg,1,79,https://cpt.tcgcsv.com/zPk,2026-02-12T18:37:35.817,1,3.64,5.54,15.99,8.29,4.27,Foil,U,15,Instant,"<em>((W/P) can be paid with either W or 2 life.)</em>
+<br>
+Marrow Shards deals 1 damage to each attacking creature.",,,"<em>""We are a single entity. Dissenters must be sutured into the Orthodoxy.""<br>—Elesh Norn, Grand Cenobite</em>"
+39478,Master Splicer,Master Splicer,https://tcgplayer-cdn.tcgplayer.com/product/39478_200w.jpg,1,79,https://cpt.tcgcsv.com/BPk,2023-10-03T14:42:58.02,1,0.05,0.3,7.3,0.21,0.15,Normal,U,16,Creature — Human Artificer,"When Master Splicer enters the battlefield, put a 3/3 colorless Golem artifact creature token onto the battlefield.
+<br>
+Golem creatures you control get +1/+1.",1,1,"<em>With Phyrexia's victory at hand, each sect began perfecting its vision.</em>"
+39478,Master Splicer,Master Splicer,https://tcgplayer-cdn.tcgplayer.com/product/39478_200w.jpg,1,79,https://cpt.tcgcsv.com/BPk,2023-10-03T14:42:58.02,1,1.5,3.76,7.45,2.63,,Foil,U,16,Creature — Human Artificer,"When Master Splicer enters the battlefield, put a 3/3 colorless Golem artifact creature token onto the battlefield.
+<br>
+Golem creatures you control get +1/+1.",1,1,"<em>With Phyrexia's victory at hand, each sect began perfecting its vision.</em>"
+39479,Porcelain Legionnaire,Porcelain Legionnaire,https://tcgplayer-cdn.tcgplayer.com/product/39479_200w.jpg,1,79,https://cpt.tcgcsv.com/CPk,2024-08-20T15:53:56.36,1,0.03,0.25,999.0,0.18,,Normal,C,19,Artifact Creature — Soldier,"<em>((W/P) can be paid with either W or 2 life.)</em>
+<br>
+First strike",3,1,"<em>""My new design has lightweight plating specially cultivated from heretics' spare tissues.""<br>—Izathel, priest of the Annex</em>"
+39479,Porcelain Legionnaire,Porcelain Legionnaire,https://tcgplayer-cdn.tcgplayer.com/product/39479_200w.jpg,1,79,https://cpt.tcgcsv.com/CPk,2024-08-20T15:53:56.36,1,3.86,5.83,27.52,5.56,,Foil,C,19,Artifact Creature — Soldier,"<em>((W/P) can be paid with either W or 2 life.)</em>
+<br>
+First strike",3,1,"<em>""My new design has lightweight plating specially cultivated from heretics' spare tissues.""<br>—Izathel, priest of the Annex</em>"
+39480,Remember the Fallen,Remember the Fallen,https://tcgplayer-cdn.tcgplayer.com/product/39480_200w.jpg,1,79,https://cpt.tcgcsv.com/DPk,2023-10-05T20:16:15.603,1,0.01,0.22,999.0,0.15,,Normal,C,21,Sorcery,Choose one or both — Return target creature card from your graveyard to your hand; and/or return target artifact card from your graveyard to your hand.,,,"<em>When the Mirrans had fallen, Planeswalkers carried the burden of remembrance.</em>"
+39480,Remember the Fallen,Remember the Fallen,https://tcgplayer-cdn.tcgplayer.com/product/39480_200w.jpg,1,79,https://cpt.tcgcsv.com/DPk,2023-10-05T20:16:15.603,1,0.23,0.55,1.89,0.62,,Foil,C,21,Sorcery,Choose one or both — Return target creature card from your graveyard to your hand; and/or return target artifact card from your graveyard to your hand.,,,"<em>When the Mirrans had fallen, Planeswalkers carried the burden of remembrance.</em>"
+39481,Sensor Splicer,Sensor Splicer,https://tcgplayer-cdn.tcgplayer.com/product/39481_200w.jpg,1,79,https://cpt.tcgcsv.com/FPk,2023-10-05T20:21:53.357,1,0.02,0.25,7.29,0.3,,Normal,C,22,Creature — Artificer,"When Sensor Splicer enters the battlefield, put a 3/3 colorless Golem artifact creature token onto the battlefield.
+<br>
+Golem creatures you control gain vigilance.",1,1,
+39481,Sensor Splicer,Sensor Splicer,https://tcgplayer-cdn.tcgplayer.com/product/39481_200w.jpg,1,79,https://cpt.tcgcsv.com/FPk,2023-10-05T20:21:53.357,1,0.35,0.9,4.99,1.11,,Foil,C,22,Creature — Artificer,"When Sensor Splicer enters the battlefield, put a 3/3 colorless Golem artifact creature token onto the battlefield.
+<br>
+Golem creatures you control gain vigilance.",1,1,
+39482,Shattered Angel,Shattered Angel,https://tcgplayer-cdn.tcgplayer.com/product/39482_200w.jpg,1,79,https://cpt.tcgcsv.com/GPk,2025-10-15T01:57:11.147,1,0.13,0.87,10.45,0.87,,Normal,U,23,Creature — Angel,"Flying
+<br>
+Whenever a land enters the battlefield under an opponent’s control, you may gain 3 life.",3,3,<em>She preaches the blessings of the Machine Orthodoxy.</em>
+39482,Shattered Angel,Shattered Angel,https://tcgplayer-cdn.tcgplayer.com/product/39482_200w.jpg,1,79,https://cpt.tcgcsv.com/GPk,2025-10-15T01:57:11.147,1,5.31,7.99,19.0,9.02,,Foil,U,23,Creature — Angel,"Flying
+<br>
+Whenever a land enters the battlefield under an opponent’s control, you may gain 3 life.",3,3,<em>She preaches the blessings of the Machine Orthodoxy.</em>
+39483,Shriek Raptor,Shriek Raptor,https://tcgplayer-cdn.tcgplayer.com/product/39483_200w.jpg,1,79,https://cpt.tcgcsv.com/HPk,2025-10-31T19:12:58.953,1,0.03,0.25,999.0,0.2,,Normal,C,24,Creature — Bird,"Flying
+<br>
+Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>",2,3,"<em>""That's no glint hawk. The skies have changed for the worse.""<br>—Ria, Ivor, White Sun partisan</em>"
+39483,Shriek Raptor,Shriek Raptor,https://tcgplayer-cdn.tcgplayer.com/product/39483_200w.jpg,1,79,https://cpt.tcgcsv.com/HPk,2025-10-31T19:12:58.953,1,0.45,0.83,2.6,0.49,,Foil,C,24,Creature — Bird,"Flying
+<br>
+Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>",2,3,"<em>""That's no glint hawk. The skies have changed for the worse.""<br>—Ria, Ivor, White Sun partisan</em>"
+39484,Act of Aggression,Act of Aggression,https://tcgplayer-cdn.tcgplayer.com/product/39484_200w.jpg,1,79,https://cpt.tcgcsv.com/JPk,2025-12-10T14:01:20.317,1,0.14,0.33,18.99,0.25,,Normal,U,78,Instant,"<em>((R/P) can be paid with either R or 2 life.)</em>
+<br>
+Gain control of target creature an opponent controls until end of turn. Untap that creature. It gains haste until end of turn.",,,
+39484,Act of Aggression,Act of Aggression,https://tcgplayer-cdn.tcgplayer.com/product/39484_200w.jpg,1,79,https://cpt.tcgcsv.com/JPk,2025-12-10T14:01:20.317,1,6.0,7.34,14.17,6.62,,Foil,U,78,Instant,"<em>((R/P) can be paid with either R or 2 life.)</em>
+<br>
+Gain control of target creature an opponent controls until end of turn. Untap that creature. It gains haste until end of turn.",,,
+39485,Alloy Myr,Alloy Myr,https://tcgplayer-cdn.tcgplayer.com/product/39485_200w.jpg,1,79,https://cpt.tcgcsv.com/KPk,2025-12-10T14:35:52.133,1,0.3,0.99,999.0,1.06,1.48,Normal,U,129,Artifact Creature — Myr,T: Add one mana of any color to your mana pool.,2,2,"<em>With or without witnesses, the suns continued their prismatic dance.</em>"
+39485,Alloy Myr,Alloy Myr,https://tcgplayer-cdn.tcgplayer.com/product/39485_200w.jpg,1,79,https://cpt.tcgcsv.com/KPk,2025-12-10T14:35:52.133,1,4.75,7.12,67.0,7.52,,Foil,U,129,Artifact Creature — Myr,T: Add one mana of any color to your mana pool.,2,2,"<em>With or without witnesses, the suns continued their prismatic dance.</em>"
+39486,Argent Mutation,Argent Mutation,https://tcgplayer-cdn.tcgplayer.com/product/39486_200w.jpg,1,79,https://cpt.tcgcsv.com/LPk,2024-08-20T15:53:57.29,1,0.05,0.25,999.0,0.18,,Normal,U,27,Instant,"Target permanent becomes an artifact in addition to its other types until end of turn.
+<br>
+Draw a card.",,,"<em>""My world is corrupted beyond cleansing. I must prevent this from happening to others.""<br>—Karn</em>"
+39486,Argent Mutation,Argent Mutation,https://tcgplayer-cdn.tcgplayer.com/product/39486_200w.jpg,1,79,https://cpt.tcgcsv.com/LPk,2024-08-20T15:53:57.29,1,0.39,0.64,2.29,0.47,,Foil,U,27,Instant,"Target permanent becomes an artifact in addition to its other types until end of turn.
+<br>
+Draw a card.",,,"<em>""My world is corrupted beyond cleansing. I must prevent this from happening to others.""<br>—Karn</em>"
+39487,Arm with Aether,Arm with Aether,https://tcgplayer-cdn.tcgplayer.com/product/39487_200w.jpg,1,79,https://cpt.tcgcsv.com/MPk,2024-08-20T15:53:58.353,1,0.09,0.25,10.59,0.13,,Normal,U,28,Sorcery,"Until end of turn, creatures you control gain ""Whenever this creature deals damage to an opponent, you may return target creature that player controls to its owner's hand.""",,,"<em>""Anything we can do to hurt the Phyrexian invaders is worth dying for.""</em>"
+39487,Arm with Aether,Arm with Aether,https://tcgplayer-cdn.tcgplayer.com/product/39487_200w.jpg,1,79,https://cpt.tcgcsv.com/MPk,2024-08-20T15:53:58.353,1,0.25,0.55,4.99,0.52,,Foil,U,28,Sorcery,"Until end of turn, creatures you control gain ""Whenever this creature deals damage to an opponent, you may return target creature that player controls to its owner's hand.""",,,"<em>""Anything we can do to hurt the Phyrexian invaders is worth dying for.""</em>"
+39488,Artillerize,Artillerize,https://tcgplayer-cdn.tcgplayer.com/product/39488_200w.jpg,1,79,https://cpt.tcgcsv.com/NPk,2024-08-20T15:53:56.457,1,0.01,0.23,999.0,0.06,,Normal,C,79,Instant,"As an additional cost to cast Artillerize, sacrifice an artifact or creature.
+<br>
+Artillerize deals 5 damage to target creature or player.",,,"<em>Phyrexian or Mirran, most goblins stick to the job they know best.</em>"
+39488,Artillerize,Artillerize,https://tcgplayer-cdn.tcgplayer.com/product/39488_200w.jpg,1,79,https://cpt.tcgcsv.com/NPk,2024-08-20T15:53:56.457,1,0.1,0.47,1.0,0.4,,Foil,C,79,Instant,"As an additional cost to cast Artillerize, sacrifice an artifact or creature.
+<br>
+Artillerize deals 5 damage to target creature or player.",,,"<em>Phyrexian or Mirran, most goblins stick to the job they know best.</em>"
+39489,Batterskull,Batterskull,https://tcgplayer-cdn.tcgplayer.com/product/39489_200w.jpg,1,79,https://cpt.tcgcsv.com/PPk,2024-01-16T10:09:18.537,1,3.0,5.23,59.99,5.18,6.4,Normal,M,130,Artifact — Equipment,"Living weapon <em>(When this Equipment enters the battlefield, put a 0/0 black Germ creature token onto the battlefield, then attach this to it.)</em>
+<br>
+Equipped creature gets +4/+4 and has vigilance and lifelink.
+<br>
+3: Return Batterskull to its owner's hand.
+<br>
+Equip 5",,,
+39489,Batterskull,Batterskull,https://tcgplayer-cdn.tcgplayer.com/product/39489_200w.jpg,1,79,https://cpt.tcgcsv.com/PPk,2024-01-16T10:09:18.537,1,12.99,21.37,109.99,17.48,,Foil,M,130,Artifact — Equipment,"Living weapon <em>(When this Equipment enters the battlefield, put a 0/0 black Germ creature token onto the battlefield, then attach this to it.)</em>
+<br>
+Equipped creature gets +4/+4 and has vigilance and lifelink.
+<br>
+3: Return Batterskull to its owner's hand.
+<br>
+Equip 5",,,
+39490,Beast Token,Beast Token,https://tcgplayer-cdn.tcgplayer.com/product/39490_200w.jpg,1,79,https://cpt.tcgcsv.com/QPk,2023-10-02T20:23:53.277,1,0.15,0.4,7.17,0.35,0.2,Normal,T,1,Creature — Beast,,3,3,
+39491,Beast Within,Beast Within,https://tcgplayer-cdn.tcgplayer.com/product/39491_200w.jpg,1,79,https://cpt.tcgcsv.com/RPk,2026-04-23T01:55:46.467,1,0.66,1.38,9.42,1.23,,Normal,U,103,Instant,Destroy target permanent. Its controller puts a 3/3 green Beast creature token onto the battlefield.,,,"<em>""Kill the weak so they can't drag the strong down to their level. This is true compassion.""<br>—Benzir, archdruid of Temple Might</em>"
+39491,Beast Within,Beast Within,https://tcgplayer-cdn.tcgplayer.com/product/39491_200w.jpg,1,79,https://cpt.tcgcsv.com/RPk,2026-04-23T01:55:46.467,1,17.51,21.68,34.9,19.81,,Foil,U,103,Instant,Destroy target permanent. Its controller puts a 3/3 green Beast creature token onto the battlefield.,,,"<em>""Kill the weak so they can't drag the strong down to their level. This is true compassion.""<br>—Benzir, archdruid of Temple Might</em>"
+39492,Blighted Agent,Blighted Agent,https://tcgplayer-cdn.tcgplayer.com/product/39492_200w.jpg,1,79,https://cpt.tcgcsv.com/SPk,2026-09-18T02:15:30.583,1,0.48,1.03,12.17,0.99,0.74,Normal,C,29,Creature — Human Rogue,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+Blighted Agent is unblockable.",1,1,"<em>""Urabrask may suspect our surveillance, but he cannot stop it.""<br>—Avaricta, Gitaxian sective</em>"
+39492,Blighted Agent,Blighted Agent,https://tcgplayer-cdn.tcgplayer.com/product/39492_200w.jpg,1,79,https://cpt.tcgcsv.com/SPk,2026-09-18T02:15:30.583,1,6.25,11.69,72.1,9.51,,Foil,C,29,Creature — Human Rogue,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+Blighted Agent is unblockable.",1,1,"<em>""Urabrask may suspect our surveillance, but he cannot stop it.""<br>—Avaricta, Gitaxian sective</em>"
+39493,Blind Zealot,Blind Zealot,https://tcgplayer-cdn.tcgplayer.com/product/39493_200w.jpg,1,79,https://cpt.tcgcsv.com/TPk,2023-10-02T20:31:58.463,1,0.01,0.2,999.0,0.15,0.04,Normal,C,52,Creature — Human Cleric,"Intimidate <em>(This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)</em>
+<br>
+Whenever Blind Zealot deals combat damage to a player, you may sacrifice it. If you do, destroy target creature that player controls.",2,2,
+39493,Blind Zealot,Blind Zealot,https://tcgplayer-cdn.tcgplayer.com/product/39493_200w.jpg,1,79,https://cpt.tcgcsv.com/TPk,2023-10-02T20:31:58.463,1,0.19,0.57,1.31,0.54,,Foil,C,52,Creature — Human Cleric,"Intimidate <em>(This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)</em>
+<br>
+Whenever Blind Zealot deals combat damage to a player, you may sacrifice it. If you do, destroy target creature that player controls.",2,2,
+39494,Blinding Souleater,Blinding Souleater,https://tcgplayer-cdn.tcgplayer.com/product/39494_200w.jpg,1,79,https://cpt.tcgcsv.com/VPk,2023-10-02T20:33:09.023,1,0.01,0.24,3.0,0.2,0.06,Normal,C,131,Artifact Creature — Cleric,"(W/P), T: Tap target creature. <em>((W/P) can be paid with either W or 2 life.)</em>",1,3,"<em>""We thank the souleaters for inscribing our souls with subservience, to reinforce the sacred order.""<br>—Drones' hymn of gratitude</em>"
+39494,Blinding Souleater,Blinding Souleater,https://tcgplayer-cdn.tcgplayer.com/product/39494_200w.jpg,1,79,https://cpt.tcgcsv.com/VPk,2023-10-02T20:33:09.023,1,0.17,0.39,3.95,0.33,,Foil,C,131,Artifact Creature — Cleric,"(W/P), T: Tap target creature. <em>((W/P) can be paid with either W or 2 life.)</em>",1,3,"<em>""We thank the souleaters for inscribing our souls with subservience, to reinforce the sacred order.""<br>—Drones' hymn of gratitude</em>"
+39495,Bludgeon Brawl,Bludgeon Brawl,https://tcgplayer-cdn.tcgplayer.com/product/39495_200w.jpg,1,79,https://cpt.tcgcsv.com/WPk,2024-08-20T15:53:57.583,1,0.16,0.49,9.99,0.41,,Normal,R,80,Enchantment,"Each noncreature, non-Equipment artifact is an Equipment with equip X and ""Equipped creature gets +X/+0,"" where X is that artifact's converted mana cost.",,,
+39495,Bludgeon Brawl,Bludgeon Brawl,https://tcgplayer-cdn.tcgplayer.com/product/39495_200w.jpg,1,79,https://cpt.tcgcsv.com/WPk,2024-08-20T15:53:57.583,1,2.9,5.99,64.99,6.75,,Foil,R,80,Enchantment,"Each noncreature, non-Equipment artifact is an Equipment with equip X and ""Equipped creature gets +X/+0,"" where X is that artifact's converted mana cost.",,,
+39496,Brutalizer Exarch,Brutalizer Exarch,https://tcgplayer-cdn.tcgplayer.com/product/39496_200w.jpg,1,79,https://cpt.tcgcsv.com/XPk,2023-10-02T20:35:23.297,1,0.09,0.29,50.0,0.19,,Normal,U,105,Creature — Cleric,"When Brutalizer Exarch enters the battlefield, choose one — Search your library for a creature card, reveal it, then shuffle your library and put that card on top of it; or put target noncreature permanent on the bottom of its owner's library.",3,3,
+39496,Brutalizer Exarch,Brutalizer Exarch,https://tcgplayer-cdn.tcgplayer.com/product/39496_200w.jpg,1,79,https://cpt.tcgcsv.com/XPk,2023-10-02T20:35:23.297,1,1.65,1.65,1.65,1.55,,Foil,U,105,Creature — Cleric,"When Brutalizer Exarch enters the battlefield, choose one — Search your library for a creature card, reveal it, then shuffle your library and put that card on top of it; or put target noncreature permanent on the bottom of its owner's library.",3,3,
+39497,Caress of Phyrexia,Caress of Phyrexia,https://tcgplayer-cdn.tcgplayer.com/product/39497_200w.jpg,1,79,https://cpt.tcgcsv.com/ZPk,2026-09-02T17:18:47.707,1,0.1,0.35,18.99,0.32,0.2,Normal,U,53,Sorcery,"Target player draws three cards, loses 3 life, and gets three poison counters.",,,"<em>""I am weak. Make . . . me . . . ideal.""</em>"
+39497,Caress of Phyrexia,Caress of Phyrexia,https://tcgplayer-cdn.tcgplayer.com/product/39497_200w.jpg,1,79,https://cpt.tcgcsv.com/ZPk,2026-09-02T17:18:47.707,1,1.0,3.19,12.49,2.22,,Foil,U,53,Sorcery,"Target player draws three cards, loses 3 life, and gets three poison counters.",,,"<em>""I am weak. Make . . . me . . . ideal.""</em>"
+39498,Chancellor of the Spires,Chancellor of the Spires,https://tcgplayer-cdn.tcgplayer.com/product/39498_200w.jpg,1,79,https://cpt.tcgcsv.com/-Pk,2023-10-02T20:43:41.373,1,0.36,0.99,5.0,0.66,,Normal,R,31,Creature — Sphinx,"You may reveal this card from your opening hand. If you do, at the beginning of the first upkeep, each opponent puts the top seven cards of his or her library into his or her graveyard.
+<br>
+Flying
+<br>
+When Chancellor of the Spires enters the battlefield, you may cast target instant or sorcery card from an opponent's graveyard without paying its mana cost.",5,7,
+39498,Chancellor of the Spires,Chancellor of the Spires,https://tcgplayer-cdn.tcgplayer.com/product/39498_200w.jpg,1,79,https://cpt.tcgcsv.com/-Pk,2023-10-02T20:43:41.373,1,10.79,32.99,45.9,6.63,,Foil,R,31,Creature — Sphinx,"You may reveal this card from your opening hand. If you do, at the beginning of the first upkeep, each opponent puts the top seven cards of his or her library into his or her graveyard.
+<br>
+Flying
+<br>
+When Chancellor of the Spires enters the battlefield, you may cast target instant or sorcery card from an opponent's graveyard without paying its mana cost.",5,7,
+39499,Chancellor of the Tangle,Chancellor of the Tangle,https://tcgplayer-cdn.tcgplayer.com/product/39499_200w.jpg,1,79,https://cpt.tcgcsv.com/_Pk,2025-03-05T18:24:44.453,1,0.73,1.23,15.0,1.14,,Normal,R,106,Creature — Beast,"You may reveal this card from your opening hand. If you do, at the beginning of your first main phase, add G to your mana pool.
+<br>
+Vigilance, reach",6,7,
+39499,Chancellor of the Tangle,Chancellor of the Tangle,https://tcgplayer-cdn.tcgplayer.com/product/39499_200w.jpg,1,79,https://cpt.tcgcsv.com/_Pk,2025-03-05T18:24:44.453,1,20.0,31.98,62.15,23.95,,Foil,R,106,Creature — Beast,"You may reveal this card from your opening hand. If you do, at the beginning of your first main phase, add G to your mana pool.
+<br>
+Vigilance, reach",6,7,
+39500,Conversion Chamber,Conversion Chamber,https://tcgplayer-cdn.tcgplayer.com/product/39500_200w.jpg,1,79,https://cpt.tcgcsv.com/0Qk,2023-10-02T20:44:50.103,1,0.04,0.25,999.0,0.17,,Normal,U,133,Artifact,"2, T: Exile target artifact card from a graveyard. Put a charge counter on Conversion Chamber.
+<br>
+2, T, Remove a charge counter from Conversion Chamber: Put a 3/3 colorless Golem artifact creature token onto the battlefield.",,,
+39500,Conversion Chamber,Conversion Chamber,https://tcgplayer-cdn.tcgplayer.com/product/39500_200w.jpg,1,79,https://cpt.tcgcsv.com/0Qk,2023-10-02T20:44:50.103,1,0.34,0.67,2.4,0.34,,Foil,U,133,Artifact,"2, T: Exile target artifact card from a graveyard. Put a charge counter on Conversion Chamber.
+<br>
+2, T, Remove a charge counter from Conversion Chamber: Put a 3/3 colorless Golem artifact creature token onto the battlefield.",,,
+39501,Corrosive Gale,Corrosive Gale,https://tcgplayer-cdn.tcgplayer.com/product/39501_200w.jpg,1,79,https://cpt.tcgcsv.com/2Qk,2023-10-02T20:45:46.263,1,0.01,0.25,999.0,0.14,,Normal,U,107,Sorcery,"<em>((G/P) can be paid with either G or 2 life.)</em>
+<br>
+Corrosive Gale deals X damage to each creature with flying.",,,"<em>""Wipe Sheoldred's spies from the sky. She'll see the result of our vision soon enough.""<br>—Glissa</em>"
+39501,Corrosive Gale,Corrosive Gale,https://tcgplayer-cdn.tcgplayer.com/product/39501_200w.jpg,1,79,https://cpt.tcgcsv.com/2Qk,2023-10-02T20:45:46.263,1,0.23,0.52,3.0,0.53,,Foil,U,107,Sorcery,"<em>((G/P) can be paid with either G or 2 life.)</em>
+<br>
+Corrosive Gale deals X damage to each creature with flying.",,,"<em>""Wipe Sheoldred's spies from the sky. She'll see the result of our vision soon enough.""<br>—Glissa</em>"
+39502,Corrupted Resolve,Corrupted Resolve,https://tcgplayer-cdn.tcgplayer.com/product/39502_200w.jpg,1,79,https://cpt.tcgcsv.com/3Qk,2024-04-29T15:29:45.78,1,0.13,0.3,999.0,0.16,,Normal,U,32,Instant,Counter target spell if its controller is poisoned.,,,"<em>""Flesh is a sickness that infects Phyrexia.""<br>—Avaricta, Gitaxian sective</em>"
+39502,Corrupted Resolve,Corrupted Resolve,https://tcgplayer-cdn.tcgplayer.com/product/39502_200w.jpg,1,79,https://cpt.tcgcsv.com/3Qk,2024-04-29T15:29:45.78,1,1.32,3.37,7.43,3.48,,Foil,U,32,Instant,Counter target spell if its controller is poisoned.,,,"<em>""Flesh is a sickness that infects Phyrexia.""<br>—Avaricta, Gitaxian sective</em>"
+39503,Darksteel Relic,Darksteel Relic,https://tcgplayer-cdn.tcgplayer.com/product/39503_200w.jpg,1,79,https://cpt.tcgcsv.com/5Qk,2023-12-11T18:35:29.067,1,0.56,1.43,150.0,1.41,1.18,Normal,U,134,Artifact,"Darksteel Relic is indestructible. <em>(Effects that say ""destroy"" don't destroy it.)</em>",,,"<em>""It's the last thing we can call our own.""<br>—Minhu, Mirran resistance</em>"
+39503,Darksteel Relic,Darksteel Relic,https://tcgplayer-cdn.tcgplayer.com/product/39503_200w.jpg,1,79,https://cpt.tcgcsv.com/5Qk,2023-12-11T18:35:29.067,1,8.49,9.99,33.93,17.69,,Foil,U,134,Artifact,"Darksteel Relic is indestructible. <em>(Effects that say ""destroy"" don't destroy it.)</em>",,,"<em>""It's the last thing we can call our own.""<br>—Minhu, Mirran resistance</em>"
+39504,Death-Hood Cobra,Death Hood Cobra,https://tcgplayer-cdn.tcgplayer.com/product/39504_200w.jpg,1,79,https://cpt.tcgcsv.com/6Qk,2023-10-02T20:48:16.413,1,0.01,0.22,999.0,0.11,,Normal,C,108,Creature — Snake,"1G: Death-Hood Cobra gains reach until end of turn. <em>(It can block creatures with flying.)</em>
+<br>
+1G: Death-Hood Cobra gains deathtouch until end of turn. <em>(Any amount of damage it deals to a creature is enough to destroy it.)</em>",2,2,
+39504,Death-Hood Cobra,Death Hood Cobra,https://tcgplayer-cdn.tcgplayer.com/product/39504_200w.jpg,1,79,https://cpt.tcgcsv.com/6Qk,2023-10-02T20:48:16.413,1,0.15,0.4,7.17,0.24,0.15,Foil,C,108,Creature — Snake,"1G: Death-Hood Cobra gains reach until end of turn. <em>(It can block creatures with flying.)</em>
+<br>
+1G: Death-Hood Cobra gains deathtouch until end of turn. <em>(Any amount of damage it deals to a creature is enough to destroy it.)</em>",2,2,
+39505,Deceiver Exarch,Deceiver Exarch,https://tcgplayer-cdn.tcgplayer.com/product/39505_200w.jpg,1,79,https://cpt.tcgcsv.com/7Qk,2024-08-20T15:53:56.193,1,0.05,0.35,8.99,0.29,,Normal,U,33,Creature — Cleric,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+When Deceiver Exarch enters the battlefield, choose one — Untap target permanent you control; or tap target permanent an opponent controls.",1,4,
+39505,Deceiver Exarch,Deceiver Exarch,https://tcgplayer-cdn.tcgplayer.com/product/39505_200w.jpg,1,79,https://cpt.tcgcsv.com/7Qk,2024-08-20T15:53:56.193,1,8.99,13.29,33.67,15.75,,Foil,U,33,Creature — Cleric,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+When Deceiver Exarch enters the battlefield, choose one — Untap target permanent you control; or tap target permanent an opponent controls.",1,4,
+39506,Defensive Stance,Defensive Stance,https://tcgplayer-cdn.tcgplayer.com/product/39506_200w.jpg,1,79,https://cpt.tcgcsv.com/8Qk,2023-10-02T20:53:43.057,1,0.01,0.22,999.0,0.04,,Normal,C,34,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets -1/+1.",,,"<em>""It isn't for fighting. It's for when the fighting's gone bad.""<br>—Kara Vrist, Mirran resistance</em>"
+39506,Defensive Stance,Defensive Stance,https://tcgplayer-cdn.tcgplayer.com/product/39506_200w.jpg,1,79,https://cpt.tcgcsv.com/8Qk,2023-10-02T20:53:43.057,1,0.01,0.39,4.99,0.15,,Foil,C,34,Enchantment — Aura,"Enchant creature
+<br>
+Enchanted creature gets -1/+1.",,,"<em>""It isn't for fighting. It's for when the fighting's gone bad.""<br>—Kara Vrist, Mirran resistance</em>"
+39507,Dementia Bat,Dementia Bat,https://tcgplayer-cdn.tcgplayer.com/product/39507_200w.jpg,1,79,https://cpt.tcgcsv.com/9Qk,2026-10-01T14:57:34.587,1,0.01,0.25,8.5,0.21,0.01,Normal,C,55,Creature — Bat,"Flying
+<br>
+4B, Sacrifice Dementia Bat: Target player discards two cards.",2,2,"<em>""When terror outweighs all other thoughts, they will understand that I am the true Father of Machines.""<br>—Azax-Azog, the Demon Thane</em>"
+39507,Dementia Bat,Dementia Bat,https://tcgplayer-cdn.tcgplayer.com/product/39507_200w.jpg,1,79,https://cpt.tcgcsv.com/9Qk,2026-10-01T14:57:34.587,1,0.1,0.38,4.99,0.39,,Foil,C,55,Creature — Bat,"Flying
+<br>
+4B, Sacrifice Dementia Bat: Target player discards two cards.",2,2,"<em>""When terror outweighs all other thoughts, they will understand that I am the true Father of Machines.""<br>—Azax-Azog, the Demon Thane</em>"
+39508,Despise,Despise,https://tcgplayer-cdn.tcgplayer.com/product/39508_200w.jpg,1,79,https://cpt.tcgcsv.com/bQk,2026-02-12T18:36:53.827,1,0.03,0.25,999.0,0.12,,Normal,U,56,Sorcery,Target opponent reveals his or her hand. You choose a creature of planeswalker card from it. That player discards that card.,,,"<em>""Truth is always a weapon in your enemies' hands.""<br>—Geth, Lord of the Vault</em>"
+39508,Despise,Despise,https://tcgplayer-cdn.tcgplayer.com/product/39508_200w.jpg,1,79,https://cpt.tcgcsv.com/bQk,2026-02-12T18:36:53.827,1,0.4,1.84,10.0,6.97,8.76,Foil,U,56,Sorcery,Target opponent reveals his or her hand. You choose a creature of planeswalker card from it. That player discards that card.,,,"<em>""Truth is always a weapon in your enemies' hands.""<br>—Geth, Lord of the Vault</em>"
+39509,Dismember,Dismember,https://tcgplayer-cdn.tcgplayer.com/product/39509_200w.jpg,1,79,https://cpt.tcgcsv.com/cQk,2026-03-20T00:22:37.807,1,1.0,3.0,999.0,2.04,,Normal,U,57,Instant,"<em>((B/P) can be paid with either B or 2 life.)</em>
+<br>
+Target creature gets -5/-5 until end of turn.",,,"<em>""You serve Phyrexia. Your pieces would better serve Phyrexia elsewhere.""<br>—Azax-Azog, the Demon Thane</em>"
+39509,Dismember,Dismember,https://tcgplayer-cdn.tcgplayer.com/product/39509_200w.jpg,1,79,https://cpt.tcgcsv.com/cQk,2026-03-20T00:22:37.807,1,18.0,23.32,55.38,25.97,,Foil,U,57,Instant,"<em>((B/P) can be paid with either B or 2 life.)</em>
+<br>
+Target creature gets -5/-5 until end of turn.",,,"<em>""You serve Phyrexia. Your pieces would better serve Phyrexia elsewhere.""<br>—Azax-Azog, the Demon Thane</em>"
+39510,Enslave,Enslave,https://tcgplayer-cdn.tcgplayer.com/product/39510_200w.jpg,1,79,https://cpt.tcgcsv.com/dQk,2023-10-03T13:30:36.93,1,0.05,0.25,999.0,0.13,,Normal,U,58,Enchantment — Aura,"Enchant creature
+<br>
+You control enchanted creature.
+<br>
+At the beginning of your upkeep, enchanted creature deals 1 damage to its owner.",,,<em>Phyrexia extended its command until there was nothing left to take.</em>
+39510,Enslave,Enslave,https://tcgplayer-cdn.tcgplayer.com/product/39510_200w.jpg,1,79,https://cpt.tcgcsv.com/dQk,2023-10-03T13:30:36.93,1,1.22,2.21,4.39,2.23,,Foil,U,58,Enchantment — Aura,"Enchant creature
+<br>
+You control enchanted creature.
+<br>
+At the beginning of your upkeep, enchanted creature deals 1 damage to its owner.",,,<em>Phyrexia extended its command until there was nothing left to take.</em>
+39511,Entomber Exarch,Entomber Exarch,https://tcgplayer-cdn.tcgplayer.com/product/39511_200w.jpg,1,79,https://cpt.tcgcsv.com/fQk,2023-10-03T13:32:30.193,1,0.01,0.25,50.0,0.25,0.04,Normal,U,59,Creature — Cleric,"When Entomber Exarch enters the battlefield, choose one — Return target creature card from your graveyard to your hand; or target opponent reveals his or her hand, you choose a noncreature card from it, then that player discards that card.",2,2,
+39511,Entomber Exarch,Entomber Exarch,https://tcgplayer-cdn.tcgplayer.com/product/39511_200w.jpg,1,79,https://cpt.tcgcsv.com/fQk,2023-10-03T13:32:30.193,1,0.31,0.99,5.18,0.57,,Foil,U,59,Creature — Cleric,"When Entomber Exarch enters the battlefield, choose one — Return target creature card from your graveyard to your hand; or target opponent reveals his or her hand, you choose a noncreature card from it, then that player discards that card.",2,2,
+39512,Etched Monstrosity,Etched Monstrosity,https://tcgplayer-cdn.tcgplayer.com/product/39512_200w.jpg,1,79,https://cpt.tcgcsv.com/gQk,2024-02-08T11:03:17.227,1,0.24,0.54,7.17,0.44,0.39,Normal,M,135,Artifact Creature — Golem,"Etched Monstrosity enters the battlefield with five -1/-1 counters on it.
+<br>
+WUBRG, Remove five -1/-1 counters from Etched Monstrosity: Target player draws three cards.",10,10,<em>Now etched only with the scars of phyresis.</em>
+39512,Etched Monstrosity,Etched Monstrosity,https://tcgplayer-cdn.tcgplayer.com/product/39512_200w.jpg,1,79,https://cpt.tcgcsv.com/gQk,2024-02-08T11:03:17.227,1,0.69,2.0,54.0,2.38,0.75,Foil,M,135,Artifact Creature — Golem,"Etched Monstrosity enters the battlefield with five -1/-1 counters on it.
+<br>
+WUBRG, Remove five -1/-1 counters from Etched Monstrosity: Target player draws three cards.",10,10,<em>Now etched only with the scars of phyresis.</em>
+39513,Evil Presence,Evil Presence,https://tcgplayer-cdn.tcgplayer.com/product/39513_200w.jpg,1,79,https://cpt.tcgcsv.com/hQk,2023-10-03T13:34:42.067,1,0.01,0.25,999.0,0.18,0.02,Normal,C,60,Enchantment — Aura,"Enchant Land
+<br>
+Enchanted land is a Swamp.",,,"<em>""The Accorders would lament the transformation of their cherished lands, had they lived to see it.""<br>—Sheoldred, Whispering One</em>"
+39513,Evil Presence,Evil Presence,https://tcgplayer-cdn.tcgplayer.com/product/39513_200w.jpg,1,79,https://cpt.tcgcsv.com/hQk,2023-10-03T13:34:42.067,1,0.2,0.39,3.95,0.36,,Foil,C,60,Enchantment — Aura,"Enchant Land
+<br>
+Enchanted land is a Swamp.",,,"<em>""The Accorders would lament the transformation of their cherished lands, had they lived to see it.""<br>—Sheoldred, Whispering One</em>"
+39514,Fallen Ferromancer,Fallen Ferromancer,https://tcgplayer-cdn.tcgplayer.com/product/39514_200w.jpg,1,79,https://cpt.tcgcsv.com/jQk,2023-10-03T13:36:13.697,1,0.11,0.25,999.0,0.17,,Normal,U,82,Creature — Human Shaman,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+1R, T: Fallen Ferromancer deals 1 damage to target creature or player.",1,1,
+39514,Fallen Ferromancer,Fallen Ferromancer,https://tcgplayer-cdn.tcgplayer.com/product/39514_200w.jpg,1,79,https://cpt.tcgcsv.com/jQk,2023-10-03T13:36:13.697,1,0.45,1.0,2.19,0.5,,Foil,U,82,Creature — Human Shaman,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+1R, T: Fallen Ferromancer deals 1 damage to target creature or player.",1,1,
+39515,Flameborn Viron,Flameborn Viron,https://tcgplayer-cdn.tcgplayer.com/product/39515_200w.jpg,1,79,https://cpt.tcgcsv.com/kQk,2024-08-20T15:53:57.787,1,0.01,0.21,999.0,0.06,0.01,Normal,C,83,Creature — Insect,,6,4,"<em>""Large or small, all will toil for the Great Work.""<br>—Decree of Urabrask</em>"
+39515,Flameborn Viron,Flameborn Viron,https://tcgplayer-cdn.tcgplayer.com/product/39515_200w.jpg,1,79,https://cpt.tcgcsv.com/kQk,2024-08-20T15:53:57.787,1,0.1,0.35,4.99,0.1,,Foil,C,83,Creature — Insect,,6,4,"<em>""Large or small, all will toil for the Great Work.""<br>—Decree of Urabrask</em>"
+39516,Forest (174),Forest 174,https://tcgplayer-cdn.tcgplayer.com/product/39516_200w.jpg,1,79,https://cpt.tcgcsv.com/lQk,2024-08-20T15:53:59.103,1,0.15,0.38,999.0,0.35,0.2,Normal,L,174,Basic Land — Forest,,,,
+39516,Forest (174),Forest 174,https://tcgplayer-cdn.tcgplayer.com/product/39516_200w.jpg,1,79,https://cpt.tcgcsv.com/lQk,2024-08-20T15:53:59.103,1,1.99,7.86,16.0,8.5,15.99,Foil,L,174,Basic Land — Forest,,,,
+39517,Forest (175),Forest 175,https://tcgplayer-cdn.tcgplayer.com/product/39517_200w.jpg,1,79,https://cpt.tcgcsv.com/mQk,2023-10-03T13:39:17.637,1,0.06,0.25,999.0,0.18,,Normal,L,175,Basic Land — Forest,,,,
+39517,Forest (175),Forest 175,https://tcgplayer-cdn.tcgplayer.com/product/39517_200w.jpg,1,79,https://cpt.tcgcsv.com/mQk,2023-10-03T13:39:17.637,1,3.44,6.25,11.5,9.98,,Foil,L,175,Basic Land — Forest,,,,
+39518,Furnace Scamp,Furnace Scamp,https://tcgplayer-cdn.tcgplayer.com/product/39518_200w.jpg,1,79,https://cpt.tcgcsv.com/nQk,2024-08-20T15:53:57.993,1,0.01,0.24,20.0,0.19,0.01,Normal,C,84,Creature — Beast,"Whenever Furnace Scamp deals combat damage to a player, you may sacrifice it. If you do, Furnace Scamp deals 3 damage to that player.",1,1,"<em>Born of the core, and dying to stoke it.</em>"
+39518,Furnace Scamp,Furnace Scamp,https://tcgplayer-cdn.tcgplayer.com/product/39518_200w.jpg,1,79,https://cpt.tcgcsv.com/nQk,2024-08-20T15:53:57.993,1,0.05,0.45,1.89,0.38,,Foil,C,84,Creature — Beast,"Whenever Furnace Scamp deals combat damage to a player, you may sacrifice it. If you do, Furnace Scamp deals 3 damage to that player.",1,1,"<em>Born of the core, and dying to stoke it.</em>"
+39519,Geosurge,Geosurge,https://tcgplayer-cdn.tcgplayer.com/product/39519_200w.jpg,1,79,https://cpt.tcgcsv.com/pQk,2025-11-13T08:19:47.17,1,2.28,3.92,96.95,4.14,3.69,Normal,U,85,Sorcery,Add RRRRRRR to your mana pool. Spend this mana only to cast artifact or creature spells.,,,"<em>""The mountains have been corrupted. Otherwise, they would not lend me their fire so easily.""<br>—Koth of the Hammer</em>"
+39519,Geosurge,Geosurge,https://tcgplayer-cdn.tcgplayer.com/product/39519_200w.jpg,1,79,https://cpt.tcgcsv.com/pQk,2025-11-13T08:19:47.17,1,42.31,60.32,130.0,61.03,,Foil,U,85,Sorcery,Add RRRRRRR to your mana pool. Spend this mana only to cast artifact or creature spells.,,,"<em>""The mountains have been corrupted. Otherwise, they would not lend me their fire so easily.""<br>—Koth of the Hammer</em>"
+39520,Geth's Verdict,Geths Verdict,https://tcgplayer-cdn.tcgplayer.com/product/39520_200w.jpg,1,79,https://cpt.tcgcsv.com/qQk,2024-08-20T15:53:56.643,1,0.01,0.3,50.0,0.25,0.13,Normal,C,61,Instant,Target player sacrifices a creature and loses 1 life.,,,"<em>""Everyone should owe you something.""<br>—Geth, Lord of the Vault</em>"
+39520,Geth's Verdict,Geths Verdict,https://tcgplayer-cdn.tcgplayer.com/product/39520_200w.jpg,1,79,https://cpt.tcgcsv.com/qQk,2024-08-20T15:53:56.643,1,0.43,1.25,8.99,1.45,,Foil,C,61,Instant,Target player sacrifices a creature and loses 1 life.,,,"<em>""Everyone should owe you something.""<br>—Geth, Lord of the Vault</em>"
+39521,Gitaxian Probe,Gitaxian Probe,https://tcgplayer-cdn.tcgplayer.com/product/39521_200w.jpg,1,79,https://cpt.tcgcsv.com/rQk,2026-09-02T19:33:19.83,1,1.99,3.49,150.0,3.0,3.32,Normal,C,35,Sorcery,"<em>((U/P) can be paid with either U or 2 life.)</em>
+<br>
+Look at target player's hand.
+<br>
+Draw a card.",,,"<em>""My flesh holds no secrets, monster. The spirit of Mirrodin will fight on.""<br>—Vy Covalt, Mirran resistance</em>"
+39521,Gitaxian Probe,Gitaxian Probe,https://tcgplayer-cdn.tcgplayer.com/product/39521_200w.jpg,1,79,https://cpt.tcgcsv.com/rQk,2026-09-02T19:33:19.83,1,22.49,34.0,124.99,36.41,,Foil,C,35,Sorcery,"<em>((U/P) can be paid with either U or 2 life.)</em>
+<br>
+Look at target player's hand.
+<br>
+Draw a card.",,,"<em>""My flesh holds no secrets, monster. The spirit of Mirrodin will fight on.""<br>—Vy Covalt, Mirran resistance</em>"
+39522,Glissa's Scorn,Glissas Scorn,https://tcgplayer-cdn.tcgplayer.com/product/39522_200w.jpg,1,79,https://cpt.tcgcsv.com/sQk,2023-10-03T13:49:36.023,1,0.01,0.24,999.0,0.14,,Normal,C,110,Instant,Destroy target artifact. Its controller loses 1 life.,,,"<em>""If it were fit to survive, it wouldn't have been so easily put down.""<br>—Glissa</em>"
+39522,Glissa's Scorn,Glissas Scorn,https://tcgplayer-cdn.tcgplayer.com/product/39522_200w.jpg,1,79,https://cpt.tcgcsv.com/sQk,2023-10-03T13:49:36.023,1,0.16,0.46,4.99,0.2,,Foil,C,110,Instant,Destroy target artifact. Its controller loses 1 life.,,,"<em>""If it were fit to survive, it wouldn't have been so easily put down.""<br>—Glissa</em>"
+39523,Glistener Elf,Glistener Elf,https://tcgplayer-cdn.tcgplayer.com/product/39523_200w.jpg,1,79,https://cpt.tcgcsv.com/tQk,2026-06-15T12:19:27.06,1,0.25,0.5,9.99,0.39,0.36,Normal,C,111,Creature — Elf Warrior,Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>,1,1,"<em>""Beg me for life, and I will fill you with the glory of Phyrexian perfection.""</em>"
+39523,Glistener Elf,Glistener Elf,https://tcgplayer-cdn.tcgplayer.com/product/39523_200w.jpg,1,79,https://cpt.tcgcsv.com/tQk,2026-06-15T12:19:27.06,1,3.85,5.44,29.99,4.25,,Foil,C,111,Creature — Elf Warrior,Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>,1,1,"<em>""Beg me for life, and I will fill you with the glory of Phyrexian perfection.""</em>"
+39524,Goblin Token,Goblin Token,https://tcgplayer-cdn.tcgplayer.com/product/39524_200w.jpg,1,79,https://cpt.tcgcsv.com/vQk,2023-10-03T13:51:57.907,1,2.03,3.32,18.99,3.32,,Normal,T,2,Creature — Goblin,,1,1,
+39525,Golem Token,Golem Token,https://tcgplayer-cdn.tcgplayer.com/product/39525_200w.jpg,1,79,https://cpt.tcgcsv.com/wQk,2023-10-03T13:52:56.14,1,0.1,0.25,7.3,0.25,,Normal,T,3,Artifact Creature — Golem,,3,3,
+39526,Greenhilt Trainee,Greenhilt Trainee,https://tcgplayer-cdn.tcgplayer.com/product/39526_200w.jpg,1,79,https://cpt.tcgcsv.com/xQk,2023-10-03T13:53:37.133,1,0.07,0.3,999.0,0.24,,Normal,U,112,Creature — Elf Warrior,T: Target creature gets +4/+4 until end of turn. Activate this ability only if Greenhilt Trainee's power is 4 or greater.,2,3,"<em>""Our ancestors adapted to this world of metal. Just as they did, we will adapt to this world of evil.""</em>"
+39526,Greenhilt Trainee,Greenhilt Trainee,https://tcgplayer-cdn.tcgplayer.com/product/39526_200w.jpg,1,79,https://cpt.tcgcsv.com/xQk,2023-10-03T13:53:37.133,1,1.5,1.8,13.98,1.65,,Foil,U,112,Creature — Elf Warrior,T: Target creature gets +4/+4 until end of turn. Activate this ability only if Greenhilt Trainee's power is 4 or greater.,2,3,"<em>""Our ancestors adapted to this world of metal. Just as they did, we will adapt to this world of evil.""</em>"
+39527,Gremlin Mine,Gremlin Mine,https://tcgplayer-cdn.tcgplayer.com/product/39527_200w.jpg,1,79,https://cpt.tcgcsv.com/zQk,2024-08-20T15:53:58.44,1,0.01,0.23,999.0,0.1,0.03,Normal,C,136,Artifact,"1, T, Sacrifice Gremlin Mine: Gremlin Mine deals 4 damage to target artifact creature.
+<br>
+1, T, Sacrifice Gremlin Mine: Remove up to four charge counters from target noncreature artifact.",,,
+39527,Gremlin Mine,Gremlin Mine,https://tcgplayer-cdn.tcgplayer.com/product/39527_200w.jpg,1,79,https://cpt.tcgcsv.com/zQk,2024-08-20T15:53:58.44,1,0.04,0.41,7.17,0.4,0.25,Foil,C,136,Artifact,"1, T, Sacrifice Gremlin Mine: Gremlin Mine deals 4 damage to target artifact creature.
+<br>
+1, T, Sacrifice Gremlin Mine: Remove up to four charge counters from target noncreature artifact.",,,
+39528,Gut Shot,Gut Shot,https://tcgplayer-cdn.tcgplayer.com/product/39528_200w.jpg,1,79,https://cpt.tcgcsv.com/BQk,2026-03-25T22:40:11.39,1,3.49,4.85,999.0,4.13,3.5,Normal,U,86,Instant,"<em>((R/P) can be paid with either R or 2 life.)</em>
+<br>
+Gut Shot deals 1 damage to target creature or player.",,,"<em>""Down here, we have a more pointed version of the scriptures.""<br>—Urabrask's enforcer</em>"
+39528,Gut Shot,Gut Shot,https://tcgplayer-cdn.tcgplayer.com/product/39528_200w.jpg,1,79,https://cpt.tcgcsv.com/BQk,2026-03-25T22:40:11.39,1,33.95,47.98,101.79,47.77,,Foil,U,86,Instant,"<em>((R/P) can be paid with either R or 2 life.)</em>
+<br>
+Gut Shot deals 1 damage to target creature or player.",,,"<em>""Down here, we have a more pointed version of the scriptures.""<br>—Urabrask's enforcer</em>"
+39529,Hovermyr,Hovermyr,https://tcgplayer-cdn.tcgplayer.com/product/39529_200w.jpg,1,79,https://cpt.tcgcsv.com/CQk,2024-08-20T15:53:57.227,1,0.15,0.26,9.28,0.22,,Normal,C,138,Artifact Creature — Myr,"Flying, vigilance",1,2,"<em>Originally created to harvest blinkmoths, the hovermyr are now the silent observers of a dying world.</em>"
+39529,Hovermyr,Hovermyr,https://tcgplayer-cdn.tcgplayer.com/product/39529_200w.jpg,1,79,https://cpt.tcgcsv.com/CQk,2024-08-20T15:53:57.227,1,4.3,7.6,18.25,7.54,,Foil,C,138,Artifact Creature — Myr,"Flying, vigilance",1,2,"<em>Originally created to harvest blinkmoths, the hovermyr are now the silent observers of a dying world.</em>"
+39530,Ichor Explosion,Ichor Explosion,https://tcgplayer-cdn.tcgplayer.com/product/39530_200w.jpg,1,79,https://cpt.tcgcsv.com/DQk,2023-10-03T14:03:43.183,1,0.01,0.25,999.0,0.13,0.04,Normal,U,64,Sorcery,"As an additional cost to cast Ichor Explosion, sacrifice a creature.
+<br>
+All creatures get -X/-X until end of turn, where X is the sacrificed creature's power.",,,<em>The first explosion that didn't excite goblins.</em>
+39530,Ichor Explosion,Ichor Explosion,https://tcgplayer-cdn.tcgplayer.com/product/39530_200w.jpg,1,79,https://cpt.tcgcsv.com/DQk,2023-10-03T14:03:43.183,1,0.22,0.46,7.17,0.33,0.28,Foil,U,64,Sorcery,"As an additional cost to cast Ichor Explosion, sacrifice a creature.
+<br>
+All creatures get -X/-X until end of turn, where X is the sacrificed creature's power.",,,<em>The first explosion that didn't excite goblins.</em>
+39531,Immolating Souleater,Immolating Souleater,https://tcgplayer-cdn.tcgplayer.com/product/39531_200w.jpg,1,79,https://cpt.tcgcsv.com/FQk,2023-10-03T14:07:17.963,1,0.01,0.24,999.0,0.13,,Normal,C,139,Artifact Creature — Hound,(R/P): Immolating Souleater gets +1/+0 until end of turn.<em>((R/P) can be paid with either R or 2 life.)</em>,1,1,"<em>""We thank the souleaters for melting the sinful that we may be reminded of our own insignificance.""<br>—Drones' hymn of gratitude</em>"
+39531,Immolating Souleater,Immolating Souleater,https://tcgplayer-cdn.tcgplayer.com/product/39531_200w.jpg,1,79,https://cpt.tcgcsv.com/FQk,2023-10-03T14:07:17.963,1,0.18,1.06,5.59,0.99,,Foil,C,139,Artifact Creature — Hound,(R/P): Immolating Souleater gets +1/+0 until end of turn.<em>((R/P) can be paid with either R or 2 life.)</em>,1,1,"<em>""We thank the souleaters for melting the sinful that we may be reminded of our own insignificance.""<br>—Drones' hymn of gratitude</em>"
+39532,Impaler Shrike,Impaler Shrike,https://tcgplayer-cdn.tcgplayer.com/product/39532_200w.jpg,1,79,https://cpt.tcgcsv.com/GQk,2026-07-22T01:24:40.32,1,0.01,0.22,999.0,0.15,,Normal,C,36,Creature — Bird,"Flying
+<br>
+When Impaler Shrike deals combat damage to a player, you may sacrifice it. If you do, draw three cards.",3,1,"<em>""Interrogation is an unnecessary step for acquiring information.""<br>—Politus, Gitaxian morphologist</em>"
+39532,Impaler Shrike,Impaler Shrike,https://tcgplayer-cdn.tcgplayer.com/product/39532_200w.jpg,1,79,https://cpt.tcgcsv.com/GQk,2026-07-22T01:24:40.32,1,0.35,0.55,3.0,0.6,,Foil,C,36,Creature — Bird,"Flying
+<br>
+When Impaler Shrike deals combat damage to a player, you may sacrifice it. If you do, draw three cards.",3,1,"<em>""Interrogation is an unnecessary step for acquiring information.""<br>—Politus, Gitaxian morphologist</em>"
+39533,Insatiable Souleater,Insatiable Souleater,https://tcgplayer-cdn.tcgplayer.com/product/39533_200w.jpg,1,79,https://cpt.tcgcsv.com/HQk,2024-08-20T15:53:58.517,1,0.01,0.22,999.0,0.07,,Normal,C,140,Artifact Creature — Beast,G/P: Insatiable Souleater gains trample until end of turn. <em>((G/P) can be paid with either G or 2 life.)</em>,5,1,"<em>""We thank the souleaters for culling our sick so that the strong may earn their triumphs.""<br>—Drones' hymn of gratitude</em>"
+39533,Insatiable Souleater,Insatiable Souleater,https://tcgplayer-cdn.tcgplayer.com/product/39533_200w.jpg,1,79,https://cpt.tcgcsv.com/HQk,2024-08-20T15:53:58.517,1,0.15,0.48,1.8,0.59,,Foil,C,140,Artifact Creature — Beast,G/P: Insatiable Souleater gains trample until end of turn. <em>((G/P) can be paid with either G or 2 life.)</em>,5,1,"<em>""We thank the souleaters for culling our sick so that the strong may earn their triumphs.""<br>—Drones' hymn of gratitude</em>"
+39534,Island (168),Island 168,https://tcgplayer-cdn.tcgplayer.com/product/39534_200w.jpg,1,79,https://cpt.tcgcsv.com/JQk,2023-10-03T14:15:06.973,1,0.08,0.29,999.0,0.21,,Normal,L,168,Basic Land — Island,,,,
+39534,Island (168),Island 168,https://tcgplayer-cdn.tcgplayer.com/product/39534_200w.jpg,1,79,https://cpt.tcgcsv.com/JQk,2023-10-03T14:15:06.973,1,3.99,5.49,14.41,5.49,,Foil,L,168,Basic Land — Island,,,,
+39535,Island (169),Island 169,https://tcgplayer-cdn.tcgplayer.com/product/39535_200w.jpg,1,79,https://cpt.tcgcsv.com/KQk,2023-10-03T14:15:22.03,1,0.1,0.25,999.0,0.22,,Normal,L,169,Basic Land — Island,,,,
+39535,Island (169),Island 169,https://tcgplayer-cdn.tcgplayer.com/product/39535_200w.jpg,1,79,https://cpt.tcgcsv.com/KQk,2023-10-03T14:15:22.03,1,1.5,3.06,7.6,2.67,,Foil,L,169,Basic Land — Island,,,,
+39536,Isolation Cell,Isolation Cell,https://tcgplayer-cdn.tcgplayer.com/product/39536_200w.jpg,1,79,https://cpt.tcgcsv.com/LQk,2023-10-03T14:23:15.737,1,0.23,0.37,999.0,0.28,,Normal,U,141,Artifact,"Whenever an opponent casts a creature spell, that player loses 2 life unless he or she pays 2.",,,"<em>""Attrition is the answer. Starve them, and let their despair be their undoing.""<br>—Sheoldred, Whispering One</em>"
+39536,Isolation Cell,Isolation Cell,https://tcgplayer-cdn.tcgplayer.com/product/39536_200w.jpg,1,79,https://cpt.tcgcsv.com/LQk,2023-10-03T14:23:15.737,1,2.1,4.06,6.1,5.45,,Foil,U,141,Artifact,"Whenever an opponent casts a creature spell, that player loses 2 life unless he or she pays 2.",,,"<em>""Attrition is the answer. Starve them, and let their despair be their undoing.""<br>—Sheoldred, Whispering One</em>"
+39537,"Jin-Gitaxias, Core Augur",Jin Gitaxias Core Augur,https://tcgplayer-cdn.tcgplayer.com/product/39537_200w.jpg,1,79,https://cpt.tcgcsv.com/MQk,2024-01-05T14:27:20.423,1,10.0,14.05,74.38,12.18,,Normal,M,37,Legendary Creature — Praetor,"Flash
+<br>
+At the beginning of your end step, draw seven cards.
+<br>
+Each opponent's maximum hand size is reduced by seven.",5,4,"<em>“It is not a goal, but a process—the process of creating the perfect Phyrexia.”</em>"
+39537,"Jin-Gitaxias, Core Augur",Jin Gitaxias Core Augur,https://tcgplayer-cdn.tcgplayer.com/product/39537_200w.jpg,1,79,https://cpt.tcgcsv.com/MQk,2024-01-05T14:27:20.423,1,24.6,34.99,436.35,35.93,,Foil,M,37,Legendary Creature — Praetor,"Flash
+<br>
+At the beginning of your end step, draw seven cards.
+<br>
+Each opponent's maximum hand size is reduced by seven.",5,4,"<em>“It is not a goal, but a process—the process of creating the perfect Phyrexia.”</em>"
+39538,"Jor Kadeen, the Prevailer",Jor Kadeen the Prevailer,https://tcgplayer-cdn.tcgplayer.com/product/39538_200w.jpg,1,79,https://cpt.tcgcsv.com/NQk,2023-10-03T14:24:54.617,1,0.09,0.4,7.3,0.2,,Normal,R,128,Legendary Creature — Human Warrior,"First strike
+<br>
+<em>Metalcraft</em> — Creatures you control get +3/+0 as long as you control three or more artifacts.",5,4,"<em>""As long as my hand holds a blade, there's hope for a pure Mirrodin once again.""</em>"
+39538,"Jor Kadeen, the Prevailer",Jor Kadeen the Prevailer,https://tcgplayer-cdn.tcgplayer.com/product/39538_200w.jpg,1,79,https://cpt.tcgcsv.com/NQk,2023-10-03T14:24:54.617,1,1.83,4.0,10.12,4.22,,Foil,R,128,Legendary Creature — Human Warrior,"First strike
+<br>
+<em>Metalcraft</em> — Creatures you control get +3/+0 as long as you control three or more artifacts.",5,4,"<em>""As long as my hand holds a blade, there's hope for a pure Mirrodin once again.""</em>"
+39539,Kiln Walker,Kiln Walker,https://tcgplayer-cdn.tcgplayer.com/product/39539_200w.jpg,1,79,https://cpt.tcgcsv.com/PQk,2024-08-20T15:53:58.907,1,0.01,0.25,999.0,0.11,,Normal,U,142,Artifact Creature — Construct,"Whenever Kiln Walker attacks, it gets +3/+0 until end of turn.",0,3,"<em>If it possesses an ability to understand and appreciate life, it has never shown it.</em>"
+39539,Kiln Walker,Kiln Walker,https://tcgplayer-cdn.tcgplayer.com/product/39539_200w.jpg,1,79,https://cpt.tcgcsv.com/PQk,2024-08-20T15:53:58.907,1,0.23,0.5,25.0,0.91,0.23,Foil,U,142,Artifact Creature — Construct,"Whenever Kiln Walker attacks, it gets +3/+0 until end of turn.",0,3,"<em>If it possesses an ability to understand and appreciate life, it has never shown it.</em>"
+39540,Leeching Bite,Leeching Bite,https://tcgplayer-cdn.tcgplayer.com/product/39540_200w.jpg,1,79,https://cpt.tcgcsv.com/QQk,2023-10-03T14:31:36.837,1,0.01,0.23,999.0,0.1,,Normal,C,113,Instant,Target creature gets +1/+1 until end of turn. Another target creature gets -1/-1 until end of turn.,,,<em>A substantial portion of Vorinclex's forces became fuel for the rest.</em>
+39540,Leeching Bite,Leeching Bite,https://tcgplayer-cdn.tcgplayer.com/product/39540_200w.jpg,1,79,https://cpt.tcgcsv.com/QQk,2023-10-03T14:31:36.837,1,0.15,0.4,7.3,0.37,,Foil,C,113,Instant,Target creature gets +1/+1 until end of turn. Another target creature gets -1/-1 until end of turn.,,,<em>A substantial portion of Vorinclex's forces became fuel for the rest.</em>
+39541,Life's Finale,Lifes Finale,https://tcgplayer-cdn.tcgplayer.com/product/39541_200w.jpg,1,79,https://cpt.tcgcsv.com/RQk,2026-09-18T02:16:21.507,1,0.5,2.05,41.99,2.15,1.19,Normal,R,65,Sorcery,"Destroy all creatures, then search target opponent's library for up to three creature cards and put them into his or her graveyard. Then that player shuffles his or her library.",,,<em>The feeble resistance of the flesh is over. Phyrexia spreads its shadow over all.</em>
+39541,Life's Finale,Lifes Finale,https://tcgplayer-cdn.tcgplayer.com/product/39541_200w.jpg,1,79,https://cpt.tcgcsv.com/RQk,2026-09-18T02:16:21.507,1,3.41,4.6,19.95,4.79,,Foil,R,65,Sorcery,"Destroy all creatures, then search target opponent's library for up to three creature cards and put them into his or her graveyard. Then that player shuffles his or her library.",,,<em>The feeble resistance of the flesh is over. Phyrexia spreads its shadow over all.</em>
+39542,"Melira, Sylvok Outcast",Melira Sylvok Outcast,https://tcgplayer-cdn.tcgplayer.com/product/39542_200w.jpg,1,79,https://cpt.tcgcsv.com/SQk,2026-06-26T02:59:12.247,1,1.35,3.79,96.95,3.49,2.88,Normal,R,115,Legendary Creature — Human Scout,"You can't get poison counters.
+<br>
+Creatures you control can't have -1/-1 counters placed on them.
+<br>
+Creatures your opponents control lose infect.",2,2,"<em>Once a pariah, now Mirrodin's greatest hope.</em>"
+39542,"Melira, Sylvok Outcast",Melira Sylvok Outcast,https://tcgplayer-cdn.tcgplayer.com/product/39542_200w.jpg,1,79,https://cpt.tcgcsv.com/SQk,2026-06-26T02:59:12.247,1,17.0,26.11,158.17,28.79,47.85,Foil,R,115,Legendary Creature — Human Scout,"You can't get poison counters.
+<br>
+Creatures you control can't have -1/-1 counters placed on them.
+<br>
+Creatures your opponents control lose infect.",2,2,"<em>Once a pariah, now Mirrodin's greatest hope.</em>"
+39543,Mental Misstep,Mental Misstep,https://tcgplayer-cdn.tcgplayer.com/product/39543_200w.jpg,1,79,https://cpt.tcgcsv.com/TQk,2026-07-16T19:59:42.037,1,4.8,7.57,38.99,6.65,4.8,Normal,U,38,Instant,"<em>((U/P) can be paid with either U or 2 life.)</em>
+<br>
+Counter target spell with converted mana cost 1.",,,"<em>""Your first mistake was thinking I would let you live long enough to make a second.""<br>—Sarnvax, Gitaxian sective</em>"
+39543,Mental Misstep,Mental Misstep,https://tcgplayer-cdn.tcgplayer.com/product/39543_200w.jpg,1,79,https://cpt.tcgcsv.com/TQk,2026-07-16T19:59:42.037,1,155.99,175.84,371.28,174.29,244.2,Foil,U,38,Instant,"<em>((U/P) can be paid with either U or 2 life.)</em>
+<br>
+Counter target spell with converted mana cost 1.",,,"<em>""Your first mistake was thinking I would let you live long enough to make a second.""<br>—Sarnvax, Gitaxian sective</em>"
+39544,Mindcrank,Mindcrank,https://tcgplayer-cdn.tcgplayer.com/product/39544_200w.jpg,1,79,https://cpt.tcgcsv.com/VQk,2026-09-18T13:07:35.77,1,6.99,10.33,54.57,9.38,19.76,Normal,U,144,Artifact,"Whenever an opponent loses life, that player puts that many cards from the top of his or her library into his or her graveyard. <em>(Damage dealt by sources without infect causes loss of life.)</em>",,,"<em>""Let go of your memories and be reborn.""<br>—Argent Etchings, plate 106, passage 27</em>"
+39544,Mindcrank,Mindcrank,https://tcgplayer-cdn.tcgplayer.com/product/39544_200w.jpg,1,79,https://cpt.tcgcsv.com/VQk,2026-09-18T13:07:35.77,1,22.9,37.0,95.0,38.71,82.55,Foil,U,144,Artifact,"Whenever an opponent loses life, that player puts that many cards from the top of his or her library into his or her graveyard. <em>(Damage dealt by sources without infect causes loss of life.)</em>",,,"<em>""Let go of your memories and be reborn.""<br>—Argent Etchings, plate 106, passage 27</em>"
+39545,Mindculling,Mindculling,https://tcgplayer-cdn.tcgplayer.com/product/39545_200w.jpg,1,79,https://cpt.tcgcsv.com/WQk,2024-08-20T15:53:56.4,1,0.01,0.25,50.0,0.13,0.04,Normal,U,39,Sorcery,You draw two cards and target opponent discards two cards.,,,"<em>""Why infiltrate their strongholds when what we seek resides in such a poorly guarded safe?""<br>—Malcator, Executor of Synthesis</em>"
+39545,Mindculling,Mindculling,https://tcgplayer-cdn.tcgplayer.com/product/39545_200w.jpg,1,79,https://cpt.tcgcsv.com/WQk,2024-08-20T15:53:56.4,1,0.25,0.53,2.15,0.46,,Foil,U,39,Sorcery,You draw two cards and target opponent discards two cards.,,,"<em>""Why infiltrate their strongholds when what we seek resides in such a poorly guarded safe?""<br>—Malcator, Executor of Synthesis</em>"
+39546,Moltensteel Dragon,Moltensteel Dragon,https://tcgplayer-cdn.tcgplayer.com/product/39546_200w.jpg,1,79,https://cpt.tcgcsv.com/XQk,2023-10-03T14:48:43.263,1,0.37,0.58,4.99,0.52,,Normal,R,88,Artifact Creature — Dragon,"<em>((R/P) can be paid with either R or 2 life.)</em>
+<br>
+Flying
+<br>
+(R/P): Moltensteel Dragon gets +1/+0 until end of turn.",4,4,<em>An apocalypse in dragon form.</em>
+39546,Moltensteel Dragon,Moltensteel Dragon,https://tcgplayer-cdn.tcgplayer.com/product/39546_200w.jpg,1,79,https://cpt.tcgcsv.com/XQk,2023-10-03T14:48:43.263,1,0.47,1.12,9.95,1.12,,Foil,R,88,Artifact Creature — Dragon,"<em>((R/P) can be paid with either R or 2 life.)</em>
+<br>
+Flying
+<br>
+(R/P): Moltensteel Dragon gets +1/+0 until end of turn.",4,4,<em>An apocalypse in dragon form.</em>
+39547,Mortis Dogs,Mortis Dogs,https://tcgplayer-cdn.tcgplayer.com/product/39547_200w.jpg,1,79,https://cpt.tcgcsv.com/ZQk,2023-10-03T14:49:46.117,1,0.01,0.21,3.0,0.14,,Normal,C,66,Creature — Hound,"Whenever Mortis Dogs attacks, it gets +2/+0 until end of turn.
+<br>
+When Mortis Dogs is put into a graveyard from the battlefield, target player loses life equal to its power.",2,2,
+39547,Mortis Dogs,Mortis Dogs,https://tcgplayer-cdn.tcgplayer.com/product/39547_200w.jpg,1,79,https://cpt.tcgcsv.com/ZQk,2023-10-03T14:49:46.117,1,0.25,0.59,1.85,0.8,,Foil,C,66,Creature — Hound,"Whenever Mortis Dogs attacks, it gets +2/+0 until end of turn.
+<br>
+When Mortis Dogs is put into a graveyard from the battlefield, target player loses life equal to its power.",2,2,
+39548,Mountain (172),Mountain 172,https://tcgplayer-cdn.tcgplayer.com/product/39548_200w.jpg,1,79,https://cpt.tcgcsv.com/-Qk,2023-10-03T14:50:15.033,1,0.14,0.39,7.3,0.36,,Normal,L,172,Basic Land — Mountain,,,,
+39548,Mountain (172),Mountain 172,https://tcgplayer-cdn.tcgplayer.com/product/39548_200w.jpg,1,79,https://cpt.tcgcsv.com/-Qk,2023-10-03T14:50:15.033,1,15.19,18.75,19.6,15.66,,Foil,L,172,Basic Land — Mountain,,,,
+39549,Mountain (173),Mountain 173,https://tcgplayer-cdn.tcgplayer.com/product/39549_200w.jpg,1,79,https://cpt.tcgcsv.com/_Qk,2024-08-20T15:53:56.93,1,0.15,0.26,999.0,0.26,,Normal,L,173,Basic Land — Mountain,,,,
+39549,Mountain (173),Mountain 173,https://tcgplayer-cdn.tcgplayer.com/product/39549_200w.jpg,1,79,https://cpt.tcgcsv.com/_Qk,2024-08-20T15:53:56.93,1,0.92,2.07,5.01,2.22,,Foil,L,173,Basic Land — Mountain,,,,
+39550,Mycosynth Fiend,Mycosynth Fiend,https://tcgplayer-cdn.tcgplayer.com/product/39550_200w.jpg,1,79,https://cpt.tcgcsv.com/0Rk,2025-11-15T00:08:28.05,1,0.05,0.3,50.0,0.23,0.13,Normal,U,117,Creature — Horror,Mycosynth Fiend gets +1/+1 for each poison counter your opponents have.,2,2,"<em>""I wish I could take credit for it, but nature progresses on its own, just the way it should.""<br>—Vorinclex, Voice of Hunger</em>"
+39550,Mycosynth Fiend,Mycosynth Fiend,https://tcgplayer-cdn.tcgplayer.com/product/39550_200w.jpg,1,79,https://cpt.tcgcsv.com/0Rk,2025-11-15T00:08:28.05,1,0.25,1.0,96.95,7.39,10.46,Foil,U,117,Creature — Horror,Mycosynth Fiend gets +1/+1 for each poison counter your opponents have.,2,2,"<em>""I wish I could take credit for it, but nature progresses on its own, just the way it should.""<br>—Vorinclex, Voice of Hunger</em>"
+39551,Mycosynth Wellspring,Mycosynth Wellspring,https://tcgplayer-cdn.tcgplayer.com/product/39551_200w.jpg,1,79,https://cpt.tcgcsv.com/2Rk,2025-10-31T19:12:59.017,1,0.1,0.26,999.0,0.18,,Normal,C,145,Artifact,"When Mycosynth Wellspring enters the battlefield or is put into a graveyard from the battlefield, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle your library.",,,<em>The oil created the mycosynth. The mycosynth created New Phyrexia.</em>
+39551,Mycosynth Wellspring,Mycosynth Wellspring,https://tcgplayer-cdn.tcgplayer.com/product/39551_200w.jpg,1,79,https://cpt.tcgcsv.com/2Rk,2025-10-31T19:12:59.017,1,1.05,3.49,5.6,3.57,,Foil,C,145,Artifact,"When Mycosynth Wellspring enters the battlefield or is put into a graveyard from the battlefield, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle your library.",,,<em>The oil created the mycosynth. The mycosynth created New Phyrexia.</em>
+39552,Myr Superion,Myr Superion,https://tcgplayer-cdn.tcgplayer.com/product/39552_200w.jpg,1,79,https://cpt.tcgcsv.com/3Rk,2026-06-01T19:02:41.343,1,0.72,2.5,18.99,2.74,1.73,Normal,R,146,Artifact Creature — Myr,Spend only mana produced by creatures to cast Myr Superion.,5,6,<em>Two kinds of myr survive: the powerful and those that stay close by them.</em>
+39552,Myr Superion,Myr Superion,https://tcgplayer-cdn.tcgplayer.com/product/39552_200w.jpg,1,79,https://cpt.tcgcsv.com/3Rk,2026-06-01T19:02:41.343,1,2.99,4.56,22.33,4.36,,Foil,R,146,Artifact Creature — Myr,Spend only mana produced by creatures to cast Myr Superion.,5,6,<em>Two kinds of myr survive: the powerful and those that stay close by them.</em>
+39553,Myr Token,Myr Token,https://tcgplayer-cdn.tcgplayer.com/product/39553_200w.jpg,1,79,https://cpt.tcgcsv.com/5Rk,2023-10-03T14:56:29.75,1,0.25,0.45,5.25,0.45,,Normal,T,4,Artifact Creature — Myr,,1,1,
+39554,Necropouncer,Necropouncer,https://tcgplayer-cdn.tcgplayer.com/product/39554_200w.jpg,1,79,https://cpt.tcgcsv.com/6Rk,2023-10-03T14:57:15.39,1,0.05,0.25,999.0,0.11,,Normal,U,147,Artifact — Equipment,"Living Weapon <em>(When this Equipment enters the battlefield, put a 0/0 black Germ creature token onto the battlefield, then attach this to it.)</em>
+<br>
+Equipped creature gets +3/+1 and has haste.
+<br>
+Equip 2",,,
+39554,Necropouncer,Necropouncer,https://tcgplayer-cdn.tcgplayer.com/product/39554_200w.jpg,1,79,https://cpt.tcgcsv.com/6Rk,2023-10-03T14:57:15.39,1,0.25,0.5,2.0,0.49,,Foil,U,147,Artifact — Equipment,"Living Weapon <em>(When this Equipment enters the battlefield, put a 0/0 black Germ creature token onto the battlefield, then attach this to it.)</em>
+<br>
+Equipped creature gets +3/+1 and has haste.
+<br>
+Equip 2",,,
+39555,Noxious Revival,Noxious Revival,https://tcgplayer-cdn.tcgplayer.com/product/39555_200w.jpg,1,79,https://cpt.tcgcsv.com/7Rk,2026-02-11T16:59:06.847,1,4.0,6.26,111.0,5.55,8.99,Normal,U,118,Instant,"<em>((G/P) can be paid with either G or 2 life.)</em>
+<br>
+Put target card from a graveyard on top of its owner's library.",,,"<em>""Dead or alive, my creations are stronger than Jin-Gitaxias's septic minions.""<br>—Vorinclex, Voice of Hunger</em>"
+39555,Noxious Revival,Noxious Revival,https://tcgplayer-cdn.tcgplayer.com/product/39555_200w.jpg,1,79,https://cpt.tcgcsv.com/7Rk,2026-02-11T16:59:06.847,1,82.64,107.31,176.15,78.85,,Foil,U,118,Instant,"<em>((G/P) can be paid with either G or 2 life.)</em>
+<br>
+Put target card from a graveyard on top of its owner's library.",,,"<em>""Dead or alive, my creations are stronger than Jin-Gitaxias's septic minions.""<br>—Vorinclex, Voice of Hunger</em>"
+39556,Numbing Dose,Numbing Dose,https://tcgplayer-cdn.tcgplayer.com/product/39556_200w.jpg,1,79,https://cpt.tcgcsv.com/8Rk,2024-08-20T15:53:58.997,1,0.01,0.2,999.0,0.06,,Normal,C,40,Enchantment — Aura,"Enchant artifact or creature
+<br>
+Enchanted permanent doesn't untap during its controllers' untap step.
+<br>
+At the beginning of the upkeep of enchanted permanent's controller, that player loses 1 life.",,,
+39556,Numbing Dose,Numbing Dose,https://tcgplayer-cdn.tcgplayer.com/product/39556_200w.jpg,1,79,https://cpt.tcgcsv.com/8Rk,2024-08-20T15:53:58.997,1,0.1,0.36,1.99,0.17,,Foil,C,40,Enchantment — Aura,"Enchant artifact or creature
+<br>
+Enchanted permanent doesn't untap during its controllers' untap step.
+<br>
+At the beginning of the upkeep of enchanted permanent's controller, that player loses 1 life.",,,
+39557,Ogre Menial,Ogre Menial,https://tcgplayer-cdn.tcgplayer.com/product/39557_200w.jpg,1,79,https://cpt.tcgcsv.com/9Rk,2025-12-01T14:56:00.313,1,0.01,0.24,999.0,0.08,,Normal,C,89,Creature — Ogre,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+R: Ogre Menial gets +1/+0 until end of turn.",0,4,
+39557,Ogre Menial,Ogre Menial,https://tcgplayer-cdn.tcgplayer.com/product/39557_200w.jpg,1,79,https://cpt.tcgcsv.com/9Rk,2025-12-01T14:56:00.313,1,0.14,0.47,4.99,0.49,,Foil,C,89,Creature — Ogre,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+R: Ogre Menial gets +1/+0 until end of turn.",0,4,
+39558,Omen Machine,Omen Machine,https://tcgplayer-cdn.tcgplayer.com/product/39558_200w.jpg,1,79,https://cpt.tcgcsv.com/bRk,2023-10-03T15:06:42.44,1,0.59,2.49,27.68,2.74,,Normal,R,148,Artifact,"Players can't draw cards.
+<br>
+At the beginning of each player's draw step, that player exiles the top card of his or her library. If it's a land card, the player puts it onto the battlefield. Otherwise, the player casts it without paying its mana cost if able.",,,
+39558,Omen Machine,Omen Machine,https://tcgplayer-cdn.tcgplayer.com/product/39558_200w.jpg,1,79,https://cpt.tcgcsv.com/bRk,2023-10-03T15:06:42.44,1,8.3,10.84,18.99,11.21,,Foil,R,148,Artifact,"Players can't draw cards.
+<br>
+At the beginning of each player's draw step, that player exiles the top card of his or her library. If it's a land card, the player puts it onto the battlefield. Otherwise, the player casts it without paying its mana cost if able.",,,
+39559,Parasitic Implant,Parasitic Implant,https://tcgplayer-cdn.tcgplayer.com/product/39559_200w.jpg,1,79,https://cpt.tcgcsv.com/cRk,2023-10-03T15:10:07.51,1,0.01,0.23,999.0,0.13,,Normal,C,67,Enchantment — Aura,"Enchant creature
+<br>
+At the beginning of your upkeep, enchanted creature's controller sacrifices it and you put a 1/1 colorless Myr artifact creature token onto the battlefield.",,,
+39559,Parasitic Implant,Parasitic Implant,https://tcgplayer-cdn.tcgplayer.com/product/39559_200w.jpg,1,79,https://cpt.tcgcsv.com/cRk,2023-10-03T15:10:07.51,1,0.2,0.47,10.59,0.36,,Foil,C,67,Enchantment — Aura,"Enchant creature
+<br>
+At the beginning of your upkeep, enchanted creature's controller sacrifices it and you put a 1/1 colorless Myr artifact creature token onto the battlefield.",,,
+39560,Pestilent Souleater,Pestilent Souleater,https://tcgplayer-cdn.tcgplayer.com/product/39560_200w.jpg,1,79,https://cpt.tcgcsv.com/dRk,2024-08-20T15:53:56.81,1,0.01,0.23,999.0,0.12,,Normal,C,149,Artifact Creature — Insect,(B/P): Pestilent Souleater gains infect until end of turn. <em>((B/P) can be paid with either B or 2 life. A creature with infect deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>,3,3,
+39560,Pestilent Souleater,Pestilent Souleater,https://tcgplayer-cdn.tcgplayer.com/product/39560_200w.jpg,1,79,https://cpt.tcgcsv.com/dRk,2024-08-20T15:53:56.81,1,0.21,0.5,4.99,0.49,,Foil,C,149,Artifact Creature — Insect,(B/P): Pestilent Souleater gains infect until end of turn. <em>((B/P) can be paid with either B or 2 life. A creature with infect deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>,3,3,
+39561,Phyrexia's Core,Phyrexias Core,https://tcgplayer-cdn.tcgplayer.com/product/39561_200w.jpg,1,79,https://cpt.tcgcsv.com/fRk,2024-08-20T15:53:58.227,1,0.09,0.35,50.0,0.32,0.22,Normal,U,165,Land,"T: Add 1 to your mana pool.
+<br>
+1, T, Sacrifice an artifact: You gain 1 life.",,,"<em>""So even the heart of our world has succumbed.""<br>—Koth of the Hammer</em>"
+39561,Phyrexia's Core,Phyrexias Core,https://tcgplayer-cdn.tcgplayer.com/product/39561_200w.jpg,1,79,https://cpt.tcgcsv.com/fRk,2024-08-20T15:53:58.227,1,3.32,5.35,13.39,6.23,,Foil,U,165,Land,"T: Add 1 to your mana pool.
+<br>
+1, T, Sacrifice an artifact: You gain 1 life.",,,"<em>""So even the heart of our world has succumbed.""<br>—Koth of the Hammer</em>"
+39562,Phyrexian Hulk,Phyrexian Hulk,https://tcgplayer-cdn.tcgplayer.com/product/39562_200w.jpg,1,79,https://cpt.tcgcsv.com/gRk,2023-10-05T15:06:45.577,1,0.01,0.22,999.0,0.06,,Normal,C,150,Artifact Creature — Golem,,5,4,"<em>An invasion weapon of ages past, the glistening oil contained the blueprints of countless atrocities.</em>"
+39562,Phyrexian Hulk,Phyrexian Hulk,https://tcgplayer-cdn.tcgplayer.com/product/39562_200w.jpg,1,79,https://cpt.tcgcsv.com/gRk,2023-10-05T15:06:45.577,1,0.18,0.41,7.3,0.4,,Foil,C,150,Artifact Creature — Golem,,5,4,"<em>An invasion weapon of ages past, the glistening oil contained the blueprints of countless atrocities.</em>"
+39563,Phyrexian Ingester,Phyrexian Ingester,https://tcgplayer-cdn.tcgplayer.com/product/39563_200w.jpg,1,79,https://cpt.tcgcsv.com/hRk,2024-08-20T15:53:56.857,1,0.08,0.35,7.17,0.27,0.14,Normal,R,41,Creature — Beast,"<em>Imprint</em> — When Phyrexian Ingester enters the battlefield, you may exile target nontoken creature.
+<br>
+Phyrexian Ingester gets +X/+Y, where X is the exiled creature card's power and Y is its toughness.",3,3,
+39563,Phyrexian Ingester,Phyrexian Ingester,https://tcgplayer-cdn.tcgplayer.com/product/39563_200w.jpg,1,79,https://cpt.tcgcsv.com/hRk,2024-08-20T15:53:56.857,1,0.14,0.5,5.99,0.39,,Foil,R,41,Creature — Beast,"<em>Imprint</em> — When Phyrexian Ingester enters the battlefield, you may exile target nontoken creature.
+<br>
+Phyrexian Ingester gets +X/+Y, where X is the exiled creature card's power and Y is its toughness.",3,3,
+39564,Phyrexian Swarmlord,Phyrexian Swarmlord,https://tcgplayer-cdn.tcgplayer.com/product/39564_200w.jpg,1,79,https://cpt.tcgcsv.com/jRk,2025-10-27T22:44:59.067,1,1.14,2.95,28.59,2.95,3.37,Normal,R,119,Creature — Insect,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+At the beginning of your upkeep, put a 1/1 green Insect creature token with infect onto the battlefield for each poison counter your opponents have.",4,4,
+39564,Phyrexian Swarmlord,Phyrexian Swarmlord,https://tcgplayer-cdn.tcgplayer.com/product/39564_200w.jpg,1,79,https://cpt.tcgcsv.com/jRk,2025-10-27T22:44:59.067,1,2.3,3.7,19.99,3.66,3.99,Foil,R,119,Creature — Insect,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+At the beginning of your upkeep, put a 1/1 green Insect creature token with infect onto the battlefield for each poison counter your opponents have.",4,4,
+39565,Pith Driller,Pith Driller,https://tcgplayer-cdn.tcgplayer.com/product/39565_200w.jpg,1,79,https://cpt.tcgcsv.com/kRk,2023-10-05T19:51:09.333,1,0.01,0.22,999.0,0.12,,Normal,C,69,Artifact Creature — Horror,"<em>((B/P) can be paid with either B or 2 life.)</em>
+<br>
+When Pith Driller enters the battlefield, put a -1/-1 counter on target creature.",2,4,"<em>After boring up through the crust of Mirrodin, it turned its expertise upon the surface dwellers.</em>"
+39565,Pith Driller,Pith Driller,https://tcgplayer-cdn.tcgplayer.com/product/39565_200w.jpg,1,79,https://cpt.tcgcsv.com/kRk,2023-10-05T19:51:09.333,1,0.15,0.38,7.26,0.24,,Foil,C,69,Artifact Creature — Horror,"<em>((B/P) can be paid with either B or 2 life.)</em>
+<br>
+When Pith Driller enters the battlefield, put a -1/-1 counter on target creature.",2,4,"<em>After boring up through the crust of Mirrodin, it turned its expertise upon the surface dwellers.</em>"
+39566,Plains (166),Plains 166,https://tcgplayer-cdn.tcgplayer.com/product/39566_200w.jpg,1,79,https://cpt.tcgcsv.com/lRk,2023-10-05T19:51:58.193,1,0.05,0.25,999.0,0.19,,Normal,L,166,Basic Land — Plains,,,,
+39566,Plains (166),Plains 166,https://tcgplayer-cdn.tcgplayer.com/product/39566_200w.jpg,1,79,https://cpt.tcgcsv.com/lRk,2023-10-05T19:51:58.193,1,1.75,2.99,4.8,2.46,,Foil,L,166,Basic Land — Plains,,,,
+39567,Plains (167),Plains 167,https://tcgplayer-cdn.tcgplayer.com/product/39567_200w.jpg,1,79,https://cpt.tcgcsv.com/mRk,2023-10-05T19:52:25.233,1,0.09,0.25,999.0,0.13,,Normal,L,167,Basic Land — Plains,,,,
+39567,Plains (167),Plains 167,https://tcgplayer-cdn.tcgplayer.com/product/39567_200w.jpg,1,79,https://cpt.tcgcsv.com/mRk,2023-10-05T19:52:25.233,1,1.09,3.29,6.5,3.29,,Foil,L,167,Basic Land — Plains,,,,
+39568,Postmortem Lunge,Postmortem Lunge,https://tcgplayer-cdn.tcgplayer.com/product/39568_200w.jpg,1,79,https://cpt.tcgcsv.com/nRk,2024-08-20T15:53:56.257,1,0.01,0.35,50.0,0.3,0.09,Normal,U,70,Sorcery,"<em>((B/P) can be paid with either B or 2 life.)</em>
+<br>
+Return target creature card with converted mana cost X from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step.",,,
+39568,Postmortem Lunge,Postmortem Lunge,https://tcgplayer-cdn.tcgplayer.com/product/39568_200w.jpg,1,79,https://cpt.tcgcsv.com/nRk,2024-08-20T15:53:56.257,1,4.04,6.49,104.39,6.0,5.84,Foil,U,70,Sorcery,"<em>((B/P) can be paid with either B or 2 life.)</em>
+<br>
+Return target creature card with converted mana cost X from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step.",,,
+39569,Priest of Urabrask,Priest of Urabrask,https://tcgplayer-cdn.tcgplayer.com/product/39569_200w.jpg,1,79,https://cpt.tcgcsv.com/pRk,2026-02-04T14:54:13.303,1,0.18,0.5,9.99,0.41,0.4,Normal,U,90,Creature — Human Cleric,"When Priest of Urabrask enters the battlefield, add RRR to your mana pool.",2,1,"<em>Even in New Phyrexia, red mana sparks glimmers of individualism, passion, and freedom.</em>"
+39569,Priest of Urabrask,Priest of Urabrask,https://tcgplayer-cdn.tcgplayer.com/product/39569_200w.jpg,1,79,https://cpt.tcgcsv.com/pRk,2026-02-04T14:54:13.303,1,4.67,5.99,11.7,5.46,,Foil,U,90,Creature — Human Cleric,"When Priest of Urabrask enters the battlefield, add RRR to your mana pool.",2,1,"<em>Even in New Phyrexia, red mana sparks glimmers of individualism, passion, and freedom.</em>"
+39570,Psychic Barrier,Psychic Barrier,https://tcgplayer-cdn.tcgplayer.com/product/39570_200w.jpg,1,79,https://cpt.tcgcsv.com/qRk,2024-12-04T06:07:46.91,1,0.01,0.25,7.17,0.25,0.03,Normal,C,43,Instant,Counter target creature spell. Its controller loses 1 life.,,,"<em>""I tolerate Phyrexians because the dragon requires it. But I have no patience for uninvited guests.""<br>—Tezzeret</em>"
+39570,Psychic Barrier,Psychic Barrier,https://tcgplayer-cdn.tcgplayer.com/product/39570_200w.jpg,1,79,https://cpt.tcgcsv.com/qRk,2024-12-04T06:07:46.91,1,0.49,0.88,2.49,0.74,,Foil,C,43,Instant,Counter target creature spell. Its controller loses 1 life.,,,"<em>""I tolerate Phyrexians because the dragon requires it. But I have no patience for uninvited guests.""<br>—Tezzeret</em>"
+39571,Rage Extractor,Rage Extractor,https://tcgplayer-cdn.tcgplayer.com/product/39571_200w.jpg,1,79,https://cpt.tcgcsv.com/rRk,2024-08-20T15:53:56.503,1,0.01,0.25,7.17,0.19,0.01,Normal,U,91,Artifact,"<em>((R/P) can be paid with either R or 2 life.)</em>
+<br>
+Whenever you cast a spell with P in its mana cost, Rage Extractor deals damage equal to that spell's converted mana cost to target creature or player.",,,<em>New Phyrexia is an engine that both consumes and creates malice.</em>
+39571,Rage Extractor,Rage Extractor,https://tcgplayer-cdn.tcgplayer.com/product/39571_200w.jpg,1,79,https://cpt.tcgcsv.com/rRk,2024-08-20T15:53:56.503,1,0.25,0.5,10.75,0.4,0.25,Foil,U,91,Artifact,"<em>((R/P) can be paid with either R or 2 life.)</em>
+<br>
+Whenever you cast a spell with P in its mana cost, Rage Extractor deals damage equal to that spell's converted mana cost to target creature or player.",,,<em>New Phyrexia is an engine that both consumes and creates malice.</em>
+39572,Razor Swine,Razor Swine,https://tcgplayer-cdn.tcgplayer.com/product/39572_200w.jpg,1,79,https://cpt.tcgcsv.com/sRk,2023-10-05T20:13:16.387,1,0.05,0.25,999.0,0.27,,Normal,C,92,Creature — Boar,"First strike
+<br>
+Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>",2,1,"<em>""They aren't helping the forges. Send them to the surface.""<br>—Furnace boss, sector 12</em>"
+39572,Razor Swine,Razor Swine,https://tcgplayer-cdn.tcgplayer.com/product/39572_200w.jpg,1,79,https://cpt.tcgcsv.com/sRk,2023-10-05T20:13:16.387,1,0.17,0.71,1.35,0.76,,Foil,C,92,Creature — Boar,"First strike
+<br>
+Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>",2,1,"<em>""They aren't helping the forges. Send them to the surface.""<br>—Furnace boss, sector 12</em>"
+39573,Reaper of Sheoldred,Reaper of Sheoldred,https://tcgplayer-cdn.tcgplayer.com/product/39573_200w.jpg,1,79,https://cpt.tcgcsv.com/tRk,2023-12-08T09:43:33.23,1,0.25,0.72,20.0,0.67,0.49,Normal,U,72,Creature — Horror,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+Whenever a source deals damage to Reaper of Sheoldred, that source's controller gets a poison counter.",2,5,
+39573,Reaper of Sheoldred,Reaper of Sheoldred,https://tcgplayer-cdn.tcgplayer.com/product/39573_200w.jpg,1,79,https://cpt.tcgcsv.com/tRk,2023-12-08T09:43:33.23,1,4.95,9.09,21.99,15.46,,Foil,U,72,Creature — Horror,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+Whenever a source deals damage to Reaper of Sheoldred, that source's controller gets a poison counter.",2,5,
+39574,Rotted Hystrix,Rotted Hystrix,https://tcgplayer-cdn.tcgplayer.com/product/39574_200w.jpg,1,79,https://cpt.tcgcsv.com/vRk,2023-10-05T20:17:12.963,1,0.01,0.23,999.0,0.05,,Normal,C,120,Creature — Beast,,3,6,"<em>Vorinclex had no grand plan. The oil did its own work, evolving creatures into worthy predators.</em>"
+39574,Rotted Hystrix,Rotted Hystrix,https://tcgplayer-cdn.tcgplayer.com/product/39574_200w.jpg,1,79,https://cpt.tcgcsv.com/vRk,2023-10-05T20:17:12.963,1,0.01,0.38,1.99,0.08,,Foil,C,120,Creature — Beast,,3,6,"<em>Vorinclex had no grand plan. The oil did its own work, evolving creatures into worthy predators.</em>"
+39575,Ruthless Invasion,Ruthless Invasion,https://tcgplayer-cdn.tcgplayer.com/product/39575_200w.jpg,1,79,https://cpt.tcgcsv.com/wRk,2023-10-05T20:18:33.953,1,0.01,0.23,7.17,0.19,0.09,Normal,C,93,Sorcery,"<em>((R/P) can be paid with either R or 2 life.)</em>
+<br>
+Nonartifact creatures can't block this turn.",,,"<em>""For the survival of our people, every conflict must now end in retreat.""<br>—Pythor, Mirran resistance</em>"
+39575,Ruthless Invasion,Ruthless Invasion,https://tcgplayer-cdn.tcgplayer.com/product/39575_200w.jpg,1,79,https://cpt.tcgcsv.com/wRk,2023-10-05T20:18:33.953,1,0.17,0.4,7.17,0.34,0.28,Foil,C,93,Sorcery,"<em>((R/P) can be paid with either R or 2 life.)</em>
+<br>
+Nonartifact creatures can't block this turn.",,,"<em>""For the survival of our people, every conflict must now end in retreat.""<br>—Pythor, Mirran resistance</em>"
+39576,Scrapyard Salvo,Scrapyard Salvo,https://tcgplayer-cdn.tcgplayer.com/product/39576_200w.jpg,1,79,https://cpt.tcgcsv.com/xRk,2023-10-05T20:20:48.483,1,0.01,0.22,999.0,0.08,,Normal,C,94,Sorcery,Scrapyard Salvo deals damage to target player equal to the number of artifact cards in your graveyard.,,,"<em>""Squealstokers! Build me a glorious pile of Mirran metal. Then add yourselves to the pile.""<br>—Furnace boss, sector 11</em>"
+39576,Scrapyard Salvo,Scrapyard Salvo,https://tcgplayer-cdn.tcgplayer.com/product/39576_200w.jpg,1,79,https://cpt.tcgcsv.com/xRk,2023-10-05T20:20:48.483,1,0.18,0.4,2.13,0.25,,Foil,C,94,Sorcery,Scrapyard Salvo deals damage to target player equal to the number of artifact cards in your graveyard.,,,"<em>""Squealstokers! Build me a glorious pile of Mirran metal. Then add yourselves to the pile.""<br>—Furnace boss, sector 11</em>"
+39577,Shrine of Boundless Growth,Shrine of Boundless Growth,https://tcgplayer-cdn.tcgplayer.com/product/39577_200w.jpg,1,79,https://cpt.tcgcsv.com/zRk,2023-10-05T20:25:00.31,1,0.08,0.28,999.0,0.12,0.09,Normal,U,152,Artifact,"At the beginning of your upkeep or whenever you cast a green spell, put a charge counter on Shrine of Boundless Growth.
+<br>
+T, Sacrifice Shrine of Boundless Growth: Add 1 to your mana pool for each charge counter on Shrine of Boundless Growth.",,,
+39577,Shrine of Boundless Growth,Shrine of Boundless Growth,https://tcgplayer-cdn.tcgplayer.com/product/39577_200w.jpg,1,79,https://cpt.tcgcsv.com/zRk,2023-10-05T20:25:00.31,1,0.05,0.6,1.88,0.69,,Foil,U,152,Artifact,"At the beginning of your upkeep or whenever you cast a green spell, put a charge counter on Shrine of Boundless Growth.
+<br>
+T, Sacrifice Shrine of Boundless Growth: Add 1 to your mana pool for each charge counter on Shrine of Boundless Growth.",,,
+39578,Shrine of Burning Rage,Shrine of Burning Rage,https://tcgplayer-cdn.tcgplayer.com/product/39578_200w.jpg,1,79,https://cpt.tcgcsv.com/BRk,2024-08-20T15:53:57.487,1,0.05,0.34,45.0,0.32,0.25,Normal,U,153,Artifact,"At the beginning of your upkeep or whenever you cast a red spell, put a charge counter on Shrine of Burning Rage.
+<br>
+3, T, Sacrifice Shrine of Burning Rage: Shrine of Burning Rage deals damage equal to the number of charge counters on it to target creature or player.",,,
+39578,Shrine of Burning Rage,Shrine of Burning Rage,https://tcgplayer-cdn.tcgplayer.com/product/39578_200w.jpg,1,79,https://cpt.tcgcsv.com/BRk,2024-08-20T15:53:57.487,1,1.13,3.37,17.83,3.47,3.89,Foil,U,153,Artifact,"At the beginning of your upkeep or whenever you cast a red spell, put a charge counter on Shrine of Burning Rage.
+<br>
+3, T, Sacrifice Shrine of Burning Rage: Shrine of Burning Rage deals damage equal to the number of charge counters on it to target creature or player.",,,
+39579,Shrine of Limitless Power,Shrine of Limitless Power,https://tcgplayer-cdn.tcgplayer.com/product/39579_200w.jpg,1,79,https://cpt.tcgcsv.com/CRk,2023-10-05T20:26:32.673,1,0.04,0.25,7.3,0.2,,Normal,U,154,Artifact,"At the beginning of your upkeep or whenever you cast a black spell, put a charge counter on Shrine of Limitless Power.
+<br>
+4, T, Sacrifice Shrine of Limitless Power: Target player discards a card for each charge counter on Shrine of Limitless Power.",,,
+39579,Shrine of Limitless Power,Shrine of Limitless Power,https://tcgplayer-cdn.tcgplayer.com/product/39579_200w.jpg,1,79,https://cpt.tcgcsv.com/CRk,2023-10-05T20:26:32.673,1,0.2,0.45,1.69,0.43,,Foil,U,154,Artifact,"At the beginning of your upkeep or whenever you cast a black spell, put a charge counter on Shrine of Limitless Power.
+<br>
+4, T, Sacrifice Shrine of Limitless Power: Target player discards a card for each charge counter on Shrine of Limitless Power.",,,
+39580,Shrine of Loyal Legions,Shrine of Loyal Legions,https://tcgplayer-cdn.tcgplayer.com/product/39580_200w.jpg,1,79,https://cpt.tcgcsv.com/DRk,2023-10-05T20:27:00.013,1,0.05,0.36,7.3,0.28,0.12,Normal,U,155,Artifact,"At the beginning of your upkeep or whenever you cast a white spell, put a charge counter on Shrine of Loral Legions.
+<br>
+3, T, Sacrifice Shrine of Loyal Legions: Put a 1/1 colorless Myr artifact creature token onto the battlefield for each charge counter on Shrine of Loyal Legions.",,,
+39580,Shrine of Loyal Legions,Shrine of Loyal Legions,https://tcgplayer-cdn.tcgplayer.com/product/39580_200w.jpg,1,79,https://cpt.tcgcsv.com/DRk,2023-10-05T20:27:00.013,1,0.9,1.48,16.04,2.65,,Foil,U,155,Artifact,"At the beginning of your upkeep or whenever you cast a white spell, put a charge counter on Shrine of Loral Legions.
+<br>
+3, T, Sacrifice Shrine of Loyal Legions: Put a 1/1 colorless Myr artifact creature token onto the battlefield for each charge counter on Shrine of Loyal Legions.",,,
+39581,Shrine of Piercing Vision,Shrine of Piercing Vision,https://tcgplayer-cdn.tcgplayer.com/product/39581_200w.jpg,1,79,https://cpt.tcgcsv.com/FRk,2023-10-05T20:27:44.203,1,0.06,0.25,999.0,0.13,0.08,Normal,U,156,Artifact,"At the beginning of your upkeep or whenever you cast a blue spell, put a charge counter on Shrine of Piercing Vision.
+<br>
+T, Sacrifice Shrine of Piercing Vision: Look at the top X cards of your library, where X is the number of charge counters on Shrine of Piercing Vision. Put one of those cards into your hand and the rest on the bottom of your library in any order.",,,
+39581,Shrine of Piercing Vision,Shrine of Piercing Vision,https://tcgplayer-cdn.tcgplayer.com/product/39581_200w.jpg,1,79,https://cpt.tcgcsv.com/FRk,2023-10-05T20:27:44.203,1,0.29,0.73,2.36,0.89,,Foil,U,156,Artifact,"At the beginning of your upkeep or whenever you cast a blue spell, put a charge counter on Shrine of Piercing Vision.
+<br>
+T, Sacrifice Shrine of Piercing Vision: Look at the top X cards of your library, where X is the number of charge counters on Shrine of Piercing Vision. Put one of those cards into your hand and the rest on the bottom of your library in any order.",,,
+39582,Soul Conduit,Soul Conduit,https://tcgplayer-cdn.tcgplayer.com/product/39582_200w.jpg,1,79,https://cpt.tcgcsv.com/GRk,2023-10-05T20:32:44.87,1,0.43,0.7,5.0,0.53,,Normal,R,158,Artifact,"6, T: Two target players exchange life totals.",,,"<em>""You have an unhealthy attachment to your selfhood. I can help you with that.""<br>—Malcator, Executor of Synthesis</em>"
+39582,Soul Conduit,Soul Conduit,https://tcgplayer-cdn.tcgplayer.com/product/39582_200w.jpg,1,79,https://cpt.tcgcsv.com/GRk,2023-10-05T20:32:44.87,1,2.27,6.56,76.4,4.95,,Foil,R,158,Artifact,"6, T: Two target players exchange life totals.",,,"<em>""You have an unhealthy attachment to your selfhood. I can help you with that.""<br>—Malcator, Executor of Synthesis</em>"
+39583,Spinebiter,Spinebiter,https://tcgplayer-cdn.tcgplayer.com/product/39583_200w.jpg,1,79,https://cpt.tcgcsv.com/HRk,2026-07-22T01:25:43.523,1,0.15,0.35,9.99,0.33,0.3,Normal,U,121,Creature — Beast,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+You may have Spinebiter assign its combat damage as though it weren't blocked.",3,4,
+39583,Spinebiter,Spinebiter,https://tcgplayer-cdn.tcgplayer.com/product/39583_200w.jpg,1,79,https://cpt.tcgcsv.com/HRk,2026-07-22T01:25:43.523,1,1.4,3.03,17.59,3.35,4.3,Foil,U,121,Creature — Beast,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+You may have Spinebiter assign its combat damage as though it weren't blocked.",3,4,
+39584,Spined Thopter,Spined Thopter,https://tcgplayer-cdn.tcgplayer.com/product/39584_200w.jpg,1,79,https://cpt.tcgcsv.com/JRk,2023-10-05T20:39:06.927,1,0.01,0.25,999.0,0.19,0.01,Normal,C,45,Artifact Creature — Thopter,"<em>((U/P) can be paid with either U or 2 life.)</em>
+<br>
+Flying",2,1,"<em>""I appreciate the depravity of noble designs turned to devious ends.""<br>—Tezzeret</em>"
+39584,Spined Thopter,Spined Thopter,https://tcgplayer-cdn.tcgplayer.com/product/39584_200w.jpg,1,79,https://cpt.tcgcsv.com/JRk,2023-10-05T20:39:06.927,1,0.2,0.49,1.86,0.26,,Foil,C,45,Artifact Creature — Thopter,"<em>((U/P) can be paid with either U or 2 life.)</em>
+<br>
+Flying",2,1,"<em>""I appreciate the depravity of noble designs turned to devious ends.""<br>—Tezzeret</em>"
+39585,Spire Monitor,Spire Monitor,https://tcgplayer-cdn.tcgplayer.com/product/39585_200w.jpg,1,79,https://cpt.tcgcsv.com/KRk,2023-10-05T20:39:46.11,1,0.01,0.23,999.0,0.05,,Normal,C,46,Creature — Drake,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+Flying",3,3,<em>Each monitor is given an eye for each spire it is to guard.</em>
+39585,Spire Monitor,Spire Monitor,https://tcgplayer-cdn.tcgplayer.com/product/39585_200w.jpg,1,79,https://cpt.tcgcsv.com/KRk,2023-10-05T20:39:46.11,1,0.01,0.35,4.99,0.22,,Foil,C,46,Creature — Drake,"Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+Flying",3,3,<em>Each monitor is given an eye for each spire it is to guard.</em>
+39586,Surge Node,Surge Node,https://tcgplayer-cdn.tcgplayer.com/product/39586_200w.jpg,1,79,https://cpt.tcgcsv.com/LRk,2026-02-11T16:59:41.863,1,0.07,0.3,7.17,0.25,0.2,Normal,U,160,Artifact,"Surge Node enters the battlefield with six charge counters on it.
+<br>
+1, T, Remove a charge counter from Surge Node: Put a charge counter on target artifact.",,,"<em>Without a foe to focus on, the machine priests had time to indulge in new sciences.</em>"
+39586,Surge Node,Surge Node,https://tcgplayer-cdn.tcgplayer.com/product/39586_200w.jpg,1,79,https://cpt.tcgcsv.com/LRk,2026-02-11T16:59:41.863,1,1.09,4.1,25.88,5.04,,Foil,U,160,Artifact,"Surge Node enters the battlefield with six charge counters on it.
+<br>
+1, T, Remove a charge counter from Surge Node: Put a charge counter on target artifact.",,,"<em>Without a foe to focus on, the machine priests had time to indulge in new sciences.</em>"
+39587,Swamp (170),Swamp 170,https://tcgplayer-cdn.tcgplayer.com/product/39587_200w.jpg,1,79,https://cpt.tcgcsv.com/MRk,2023-10-05T20:43:07.09,1,0.1,0.33,999.0,0.33,,Normal,L,170,Basic Land — Swamp,,,,
+39587,Swamp (170),Swamp 170,https://tcgplayer-cdn.tcgplayer.com/product/39587_200w.jpg,1,79,https://cpt.tcgcsv.com/MRk,2023-10-05T20:43:07.09,1,8.09,9.36,11.99,8.67,,Foil,L,170,Basic Land — Swamp,,,,
+39588,Swamp (171),Swamp 171,https://tcgplayer-cdn.tcgplayer.com/product/39588_200w.jpg,1,79,https://cpt.tcgcsv.com/NRk,2024-08-20T15:53:56.303,1,0.1,0.36,8.69,0.31,0.13,Normal,L,171,Basic Land — Swamp,,,,
+39588,Swamp (171),Swamp 171,https://tcgplayer-cdn.tcgplayer.com/product/39588_200w.jpg,1,79,https://cpt.tcgcsv.com/NRk,2024-08-20T15:53:56.303,1,4.72,6.99,18.99,6.5,,Foil,L,171,Basic Land — Swamp,,,,
+39589,Sword of War and Peace,Sword of War and Peace,https://tcgplayer-cdn.tcgplayer.com/product/39589_200w.jpg,1,79,https://cpt.tcgcsv.com/PRk,2026-03-25T22:41:51.21,1,6.96,10.24,55.76,10.24,10.42,Normal,M,161,Artifact — Equipment,"Equipped creature gets +2/+2 and has protection from red and from white.
+<br>
+Whenever equipped creature deals combat damage to a player, Sword of War and Peace deals damage to that player equal to the number of cards in his or her hand and you gain 1 life for each card in your hand.
+<br>
+Equip 2",,,
+39589,Sword of War and Peace,Sword of War and Peace,https://tcgplayer-cdn.tcgplayer.com/product/39589_200w.jpg,1,79,https://cpt.tcgcsv.com/PRk,2026-03-25T22:41:51.21,1,16.8,20.0,98.47,17.46,26.96,Foil,M,161,Artifact — Equipment,"Equipped creature gets +2/+2 and has protection from red and from white.
+<br>
+Whenever equipped creature deals combat damage to a player, Sword of War and Peace deals damage to that player equal to the number of cards in his or her hand and you gain 1 life for each card in your hand.
+<br>
+Equip 2",,,
+39590,Tezzeret's Gambit,Tezzerets Gambit,https://tcgplayer-cdn.tcgplayer.com/product/39590_200w.jpg,1,79,https://cpt.tcgcsv.com/QRk,2026-05-02T00:25:34.537,1,0.1,0.37,48.0,0.29,0.29,Normal,U,47,Sorcery,"<em>((U/P) can be paid with either U or 2 life.)</em>
+<br>
+Draw two cards, then proliferate. <em>(You choose any number of permanents and/or players with counters on them, then give each another counter of a kind already there.)</em>",,,
+39590,Tezzeret's Gambit,Tezzerets Gambit,https://tcgplayer-cdn.tcgplayer.com/product/39590_200w.jpg,1,79,https://cpt.tcgcsv.com/QRk,2026-05-02T00:25:34.537,1,1.25,2.67,9.99,2.25,,Foil,U,47,Sorcery,"<em>((U/P) can be paid with either U or 2 life.)</em>
+<br>
+Draw two cards, then proliferate. <em>(You choose any number of permanents and/or players with counters on them, then give each another counter of a kind already there.)</em>",,,
+39591,Thundering Tanadon,Thundering Tanadon,https://tcgplayer-cdn.tcgplayer.com/product/39591_200w.jpg,1,79,https://cpt.tcgcsv.com/RRk,2025-10-14T22:03:32.437,1,0.01,0.22,3.0,0.16,,Normal,C,122,Artifact Creature — Beast,"<em>((G/P) can be paid with either G or 2 life.)</em>
+<br>
+Trample",5,4,"<em>""We do not need beakers and vials to test our predators.""<br>—Vorinclex, Voice of Hunger</em>"
+39591,Thundering Tanadon,Thundering Tanadon,https://tcgplayer-cdn.tcgplayer.com/product/39591_200w.jpg,1,79,https://cpt.tcgcsv.com/RRk,2025-10-14T22:03:32.437,1,0.38,0.5,2.1,0.49,,Foil,C,122,Artifact Creature — Beast,"<em>((G/P) can be paid with either G or 2 life.)</em>
+<br>
+Trample",5,4,"<em>""We do not need beakers and vials to test our predators.""<br>—Vorinclex, Voice of Hunger</em>"
+39592,Tormentor Exarch,Tormentor Exarch,https://tcgplayer-cdn.tcgplayer.com/product/39592_200w.jpg,1,79,https://cpt.tcgcsv.com/SRk,2024-08-20T15:53:56.993,1,0.02,0.25,999.0,0.11,0.04,Normal,U,97,Creature — Cleric,"When Tormentor Exarch enters the battlefield, choose one — Target creature gets +2/+2 until end of turn; or target creature gets -0/-2 until end of turn.",2,2,"<em>""Tend the molten slag, or be the molten slag.""<br>—Urabrask's enforcer</em>"
+39592,Tormentor Exarch,Tormentor Exarch,https://tcgplayer-cdn.tcgplayer.com/product/39592_200w.jpg,1,79,https://cpt.tcgcsv.com/SRk,2024-08-20T15:53:56.993,1,0.22,0.4,1.91,0.25,,Foil,U,97,Creature — Cleric,"When Tormentor Exarch enters the battlefield, choose one — Target creature gets +2/+2 until end of turn; or target creature gets -0/-2 until end of turn.",2,2,"<em>""Tend the molten slag, or be the molten slag.""<br>—Urabrask's enforcer</em>"
+39593,Torpor Orb,Torpor Orb,https://tcgplayer-cdn.tcgplayer.com/product/39593_200w.jpg,1,79,https://cpt.tcgcsv.com/TRk,2023-10-26T16:57:48.51,1,3.59,5.37,96.94,5.25,5.99,Normal,R,162,Artifact,Creatures entering the battlefield don't cause abilities to trigger.,,,"<em>""Phyrexia is certainly dangerous, but I have to admire some of its innovations.""<br>—Tezzeret</em>"
+39593,Torpor Orb,Torpor Orb,https://tcgplayer-cdn.tcgplayer.com/product/39593_200w.jpg,1,79,https://cpt.tcgcsv.com/TRk,2023-10-26T16:57:48.51,1,23.0,38.44,414.85,30.15,,Foil,R,162,Artifact,Creatures entering the battlefield don't cause abilities to trigger.,,,"<em>""Phyrexia is certainly dangerous, but I have to admire some of its innovations.""<br>—Tezzeret</em>"
+39594,Toxic Nim,Toxic Nim,https://tcgplayer-cdn.tcgplayer.com/product/39594_200w.jpg,1,79,https://cpt.tcgcsv.com/VRk,2026-04-22T03:22:36.137,1,0.04,0.24,999.0,0.14,,Normal,C,75,Creature — Zombie,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+B: Regenerate Toxic Nim",4,1,<em>The nim have become roving killers marshaled by whichever thane holds tenuous leadership.</em>
+39594,Toxic Nim,Toxic Nim,https://tcgplayer-cdn.tcgplayer.com/product/39594_200w.jpg,1,79,https://cpt.tcgcsv.com/VRk,2026-04-22T03:22:36.137,1,0.47,0.81,4.0,0.9,,Foil,C,75,Creature — Zombie,"Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+B: Regenerate Toxic Nim",4,1,<em>The nim have become roving killers marshaled by whichever thane holds tenuous leadership.</em>
+39595,Triumph of the Hordes,Triumph of the Hordes,https://tcgplayer-cdn.tcgplayer.com/product/39595_200w.jpg,1,79,https://cpt.tcgcsv.com/WRk,2026-09-18T02:18:03.9,1,8.49,11.79,62.82,10.37,9.95,Normal,U,123,Sorcery,"Until end of turn, creatures you control get +1/+1 and gain trample and infect. <em>(Creatures with infect deal damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>",,,
+39595,Triumph of the Hordes,Triumph of the Hordes,https://tcgplayer-cdn.tcgplayer.com/product/39595_200w.jpg,1,79,https://cpt.tcgcsv.com/WRk,2026-09-18T02:18:03.9,1,23.8,41.28,108.42,50.85,,Foil,U,123,Sorcery,"Until end of turn, creatures you control get +1/+1 and gain trample and infect. <em>(Creatures with infect deal damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>",,,
+39596,Unwinding Clock,Unwinding Clock,https://tcgplayer-cdn.tcgplayer.com/product/39596_200w.jpg,1,79,https://cpt.tcgcsv.com/XRk,2026-03-17T19:34:55.873,1,14.75,19.33,114.65,18.92,20.65,Normal,R,164,Artifact,Untap all artifacts you control during each other player's untap step.,,,"<em>""The partisans have unearthed a strange artifact. None know its origin, but it gives them hope of a life beyond.""<br>—Elspeth's journal</em>"
+39596,Unwinding Clock,Unwinding Clock,https://tcgplayer-cdn.tcgplayer.com/product/39596_200w.jpg,1,79,https://cpt.tcgcsv.com/XRk,2026-03-17T19:34:55.873,1,41.0,74.98,361.07,57.77,113.9,Foil,R,164,Artifact,Untap all artifacts you control during each other player's untap step.,,,"<em>""The partisans have unearthed a strange artifact. None know its origin, but it gives them hope of a life beyond.""<br>—Elspeth's journal</em>"
+39597,Vapor Snag,Vapor Snag,https://tcgplayer-cdn.tcgplayer.com/product/39597_200w.jpg,1,79,https://cpt.tcgcsv.com/ZRk,2024-08-20T15:53:56.55,1,0.04,0.3,50.0,0.3,0.23,Normal,C,48,Instant,Return target creature to its owner's hand. Its controller loses 1 life.,,,"<em>""This creature is inadequate. Send it to the splicers for innovation.""<br>—Malcator, Executor of Synthesis</em>"
+39597,Vapor Snag,Vapor Snag,https://tcgplayer-cdn.tcgplayer.com/product/39597_200w.jpg,1,79,https://cpt.tcgcsv.com/ZRk,2024-08-20T15:53:56.55,1,1.06,3.18,88.0,3.43,1.17,Foil,C,48,Instant,Return target creature to its owner's hand. Its controller loses 1 life.,,,"<em>""This creature is inadequate. Send it to the splicers for innovation.""<br>—Malcator, Executor of Synthesis</em>"
+39598,Vault Skirge,Vault Skirge,https://tcgplayer-cdn.tcgplayer.com/product/39598_200w.jpg,1,79,https://cpt.tcgcsv.com/-Rk,2026-01-16T22:44:25.683,1,0.02,0.36,50.0,0.36,0.2,Normal,C,76,Artifact Creature — Imp,"<em>((B/P) can be paid with either B or 2 life.)</em>
+<br>
+Flying
+<br>
+Lifelink <em>(Damage dealt by this creature also causes you to gain that much life.)</em>",1,1,"<em>From the remnants of the dead, Geth forged a swarm to safeguard his throne.</em>"
+39598,Vault Skirge,Vault Skirge,https://tcgplayer-cdn.tcgplayer.com/product/39598_200w.jpg,1,79,https://cpt.tcgcsv.com/-Rk,2026-01-16T22:44:25.683,1,0.89,2.91,54.0,3.25,,Foil,C,76,Artifact Creature — Imp,"<em>((B/P) can be paid with either B or 2 life.)</em>
+<br>
+Flying
+<br>
+Lifelink <em>(Damage dealt by this creature also causes you to gain that much life.)</em>",1,1,"<em>From the remnants of the dead, Geth forged a swarm to safeguard his throne.</em>"
+39599,Victorious Destruction,Victorious Destruction,https://tcgplayer-cdn.tcgplayer.com/product/39599_200w.jpg,1,79,https://cpt.tcgcsv.com/_Rk,2023-10-07T17:25:44.703,1,0.01,0.2,999.0,0.05,,Normal,C,99,Sorcery,Destroy target artifact or land. Its controller loses 1 life.,,,"<em>""The refugees look at these structures with hope. We must relieve them of this burden.""<br>—Juex, tormentor exarch</em>"
+39599,Victorious Destruction,Victorious Destruction,https://tcgplayer-cdn.tcgplayer.com/product/39599_200w.jpg,1,79,https://cpt.tcgcsv.com/_Rk,2023-10-07T17:25:44.703,1,0.08,0.4,3.38,0.23,,Foil,C,99,Sorcery,Destroy target artifact or land. Its controller loses 1 life.,,,"<em>""The refugees look at these structures with hope. We must relieve them of this burden.""<br>—Juex, tormentor exarch</em>"
+39600,Viral Drake,Viral Drake,https://tcgplayer-cdn.tcgplayer.com/product/39600_200w.jpg,1,79,https://cpt.tcgcsv.com/0Sk,2026-10-01T14:53:38.707,1,0.23,1.53,19.99,1.5,1.25,Normal,U,49,Creature — Drake,"Flying
+<br>
+Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+3U: Proliferate. <em>(You choose any number of permanents and/or players with counters on them, then give each another counter of a kind already there.)</em>",1,4,
+39600,Viral Drake,Viral Drake,https://tcgplayer-cdn.tcgplayer.com/product/39600_200w.jpg,1,79,https://cpt.tcgcsv.com/0Sk,2026-10-01T14:53:38.707,1,8.0,10.86,20.93,10.86,,Foil,U,49,Creature — Drake,"Flying
+<br>
+Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+3U: Proliferate. <em>(You choose any number of permanents and/or players with counters on them, then give each another counter of a kind already there.)</em>",1,4,
+39601,Viridian Betrayers,Viridian Betrayers,https://tcgplayer-cdn.tcgplayer.com/product/39601_200w.jpg,1,79,https://cpt.tcgcsv.com/2Sk,2023-10-07T17:28:40.233,1,0.01,0.25,999.0,0.12,0.11,Normal,C,124,Creature — Elf Warrior,Viridian Betrayers has infect as long as an opponent is poisoned. <em>(It deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>,3,1,"<em>To secure a place in Phyrexia's ranks, they hunted their surviving kin.</em>"
+39601,Viridian Betrayers,Viridian Betrayers,https://tcgplayer-cdn.tcgplayer.com/product/39601_200w.jpg,1,79,https://cpt.tcgcsv.com/2Sk,2023-10-07T17:28:40.233,1,0.99,1.53,5.99,1.49,,Foil,C,124,Creature — Elf Warrior,Viridian Betrayers has infect as long as an opponent is poisoned. <em>(It deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>,3,1,"<em>To secure a place in Phyrexia's ranks, they hunted their surviving kin.</em>"
+39602,Viridian Harvest,Viridian Harvest,https://tcgplayer-cdn.tcgplayer.com/product/39602_200w.jpg,1,79,https://cpt.tcgcsv.com/3Sk,2023-10-07T17:29:26.17,1,0.01,0.21,999.0,0.09,,Normal,C,125,Enchantment — Aura,"Enchant artifact
+<br>
+When enchanted artifact is put into a graveyard, you gain 6 life.",,,"<em>""In the midst of horror beyond imagining, I still see things that lift my heart.""<br>—Ezuri</em>"
+39602,Viridian Harvest,Viridian Harvest,https://tcgplayer-cdn.tcgplayer.com/product/39602_200w.jpg,1,79,https://cpt.tcgcsv.com/3Sk,2023-10-07T17:29:26.17,1,0.05,0.5,4.99,0.5,,Foil,C,125,Enchantment — Aura,"Enchant artifact
+<br>
+When enchanted artifact is put into a graveyard, you gain 6 life.",,,"<em>""In the midst of horror beyond imagining, I still see things that lift my heart.""<br>—Ezuri</em>"
+39603,Vital Splicer,Vital Splicer,https://tcgplayer-cdn.tcgplayer.com/product/39603_200w.jpg,1,79,https://cpt.tcgcsv.com/5Sk,2026-02-12T18:39:40.113,1,0.1,0.3,7.3,0.2,,Normal,U,126,Creature — Human Artificer,"When Vital Splicer enters the battlefield, put a 3/3 colorless Golem artifact creature token onto the battlefield.
+<br>
+1: Regenerate target Golem you control.",1,1,"<em>""For every one that falls, ten shall rise. The revelation of New Phyrexia is at hand.""<br>—Vorinclex, Voice of Hunger</em>"
+39603,Vital Splicer,Vital Splicer,https://tcgplayer-cdn.tcgplayer.com/product/39603_200w.jpg,1,79,https://cpt.tcgcsv.com/5Sk,2026-02-12T18:39:40.113,1,1.1,3.25,18.59,8.67,,Foil,U,126,Creature — Human Artificer,"When Vital Splicer enters the battlefield, put a 3/3 colorless Golem artifact creature token onto the battlefield.
+<br>
+1: Regenerate target Golem you control.",1,1,"<em>""For every one that falls, ten shall rise. The revelation of New Phyrexia is at hand.""<br>—Vorinclex, Voice of Hunger</em>"
+39604,Volt Charge,Volt Charge,https://tcgplayer-cdn.tcgplayer.com/product/39604_200w.jpg,1,79,https://cpt.tcgcsv.com/6Sk,2024-08-20T15:53:58.12,1,0.05,0.24,999.0,0.11,,Normal,C,100,Instant,"Volt Charge deals 3 damage to target creature or player. Proliferate. <em>(You choose any number of permanents and/or players with counters on them, then give each another counter of a kind already there.)</em>",,,
+39604,Volt Charge,Volt Charge,https://tcgplayer-cdn.tcgplayer.com/product/39604_200w.jpg,1,79,https://cpt.tcgcsv.com/6Sk,2024-08-20T15:53:58.12,1,0.3,1.0,12.97,1.54,6.34,Foil,C,100,Instant,"Volt Charge deals 3 damage to target creature or player. Proliferate. <em>(You choose any number of permanents and/or players with counters on them, then give each another counter of a kind already there.)</em>",,,
+39605,"Vorinclex, Voice of Hunger",Vorinclex Voice of Hunger,https://tcgplayer-cdn.tcgplayer.com/product/39605_200w.jpg,1,79,https://cpt.tcgcsv.com/7Sk,2026-09-18T02:19:16.267,1,9.5,13.26,70.29,13.26,14.83,Normal,M,127,Legendary Creature — Praetor,"Trample
+<br>
+Whenever you tap a land for mana, add one mana to your mana pool of any type that land produced.
+<br>
+Whenever an opponent taps a land for mana, that land doesn't untap during its controller's next untap step.",7,6,
+39605,"Vorinclex, Voice of Hunger",Vorinclex Voice of Hunger,https://tcgplayer-cdn.tcgplayer.com/product/39605_200w.jpg,1,79,https://cpt.tcgcsv.com/7Sk,2026-09-18T02:19:16.267,1,29.31,37.45,460.08,52.55,,Foil,M,127,Legendary Creature — Praetor,"Trample
+<br>
+Whenever you tap a land for mana, add one mana to your mana pool of any type that land produced.
+<br>
+Whenever an opponent taps a land for mana, that land doesn't untap during its controller's next untap step.",7,6,
+39606,Vulshok Refugee,Vulshok Refugee,https://tcgplayer-cdn.tcgplayer.com/product/39606_200w.jpg,1,79,https://cpt.tcgcsv.com/8Sk,2026-01-27T21:36:51.143,1,0.01,0.25,7.17,0.19,0.09,Normal,U,101,Creature — Human Warrior,Protection from red,3,2,"<em>""I will carve my people's vengeance on the face of Phyrexia.""</em>"
+39606,Vulshok Refugee,Vulshok Refugee,https://tcgplayer-cdn.tcgplayer.com/product/39606_200w.jpg,1,79,https://cpt.tcgcsv.com/8Sk,2026-01-27T21:36:51.143,1,0.2,0.49,1.71,0.35,,Foil,U,101,Creature — Human Warrior,Protection from red,3,2,"<em>""I will carve my people's vengeance on the face of Phyrexia.""</em>"
+39607,War Report,War Report,https://tcgplayer-cdn.tcgplayer.com/product/39607_200w.jpg,1,79,https://cpt.tcgcsv.com/9Sk,2025-10-31T19:12:59.11,1,0.05,0.25,999.0,0.15,,Normal,C,26,Instant,You gain life equal to the number of creatures on the battlefield plus the number of artifacts on the battlefield.,,,"<em>Underling Ethu's 263rd report read simple ""Yes, my lord. Overwhelmingly, my lord."" This marked the end of the Mirran-Phyrexian War.</em>"
+39607,War Report,War Report,https://tcgplayer-cdn.tcgplayer.com/product/39607_200w.jpg,1,79,https://cpt.tcgcsv.com/9Sk,2025-10-31T19:12:59.11,1,0.21,2.14,4.8,2.29,,Foil,C,26,Instant,You gain life equal to the number of creatures on the battlefield plus the number of artifacts on the battlefield.,,,"<em>Underling Ethu's 263rd report read simple ""Yes, my lord. Overwhelmingly, my lord."" This marked the end of the Mirran-Phyrexian War.</em>"
+39608,Whipflare,Whipflare,https://tcgplayer-cdn.tcgplayer.com/product/39608_200w.jpg,1,79,https://cpt.tcgcsv.com/bSk,2026-02-12T18:35:27.57,1,0.1,0.35,999.0,0.32,,Normal,U,102,Sorcery,Whipflare deals 2 damage to each nonartifact creature.,,,<em>The slag-workers wasted no time in creating their own flare pulses to cleanse the area of the</em> incompleat.
+39608,Whipflare,Whipflare,https://tcgplayer-cdn.tcgplayer.com/product/39608_200w.jpg,1,79,https://cpt.tcgcsv.com/bSk,2026-02-12T18:35:27.57,1,28.03,44.99,287.16,39.81,84.89,Foil,U,102,Sorcery,Whipflare deals 2 damage to each nonartifact creature.,,,<em>The slag-workers wasted no time in creating their own flare pulses to cleanse the area of the</em> incompleat.
+39609,Whispering Specter,Whispering Specter,https://tcgplayer-cdn.tcgplayer.com/product/39609_200w.jpg,1,79,https://cpt.tcgcsv.com/cSk,2023-10-07T17:35:26.177,1,0.27,1.8,999.0,2.01,2.5,Normal,U,77,Creature — Specter,"Flying
+<br>
+Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+Whenever Whispering Specter deals combat damage to a player, you may sacrifice it. If you do, that player discards a card for each poison counter he or she has.",1,1,
+39609,Whispering Specter,Whispering Specter,https://tcgplayer-cdn.tcgplayer.com/product/39609_200w.jpg,1,79,https://cpt.tcgcsv.com/cSk,2023-10-07T17:35:26.177,1,3.36,6.99,14.99,6.68,,Foil,U,77,Creature — Specter,"Flying
+<br>
+Infect <em>(This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)</em>
+<br>
+Whenever Whispering Specter deals combat damage to a player, you may sacrifice it. If you do, that player discards a card for each poison counter he or she has.",1,1,
+39610,Wing Splicer,Wing Splicer,https://tcgplayer-cdn.tcgplayer.com/product/39610_200w.jpg,1,79,https://cpt.tcgcsv.com/dSk,2023-10-07T17:35:52.33,1,0.09,0.3,3.0,0.15,,Normal,U,50,Creature — Human Artificer,"When Wing Splicer enters the battlefield, put a 3/3 colorless Golem artifact creature token onto the battlefield.
+<br>
+Golem creatures you control have flying.",1,1,
+39610,Wing Splicer,Wing Splicer,https://tcgplayer-cdn.tcgplayer.com/product/39610_200w.jpg,1,79,https://cpt.tcgcsv.com/dSk,2023-10-07T17:35:52.33,1,2.9,5.09,12.99,5.37,,Foil,U,50,Creature — Human Artificer,"When Wing Splicer enters the battlefield, put a 3/3 colorless Golem artifact creature token onto the battlefield.
+<br>
+Golem creatures you control have flying.",1,1,
+42099,New Phyrexia - Event Deck - War of Attrition,New Phyrexia Event Deck War of Attrition,https://tcgplayer-cdn.tcgplayer.com/product/42099_200w.jpg,1,79,https://cpt.tcgcsv.com/_Rl,2015-12-14T14:44:18.727,1,100.0,104.96,149.0,100.0,,Normal,,,,,,,
+42100,New Phyrexia - Event Deck - Rot from Within,New Phyrexia Event Deck Rot from Within,https://tcgplayer-cdn.tcgplayer.com/product/42100_200w.jpg,1,79,https://cpt.tcgcsv.com/0Sl,2015-12-14T14:44:33.857,1,82.98,98.99,129.99,81.49,,Normal,,,,,,,
+42101,New Phyrexia - Event Deck - Set of Two,New Phyrexia Event Deck Set of Two,https://tcgplayer-cdn.tcgplayer.com/product/42101_200w.jpg,1,79,https://cpt.tcgcsv.com/2Sl,2015-12-14T14:44:39.393,1,194.95,194.95,194.95,,,Normal,,,,,,,
+91395,Poison Counter Token,Poison Counter Token,https://tcgplayer-cdn.tcgplayer.com/product/91395_200w.jpg,1,79,https://cpt.tcgcsv.com/WzL,2026-06-24T13:18:10.317,1,0.25,0.41,7.17,0.39,0.3,Normal,T,,,A player with ten or more poison counters loses the game.,,,

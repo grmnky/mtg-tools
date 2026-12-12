@@ -1,0 +1,124 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName
+496083,The Lux Foundation Library,The Lux Foundation Library,https://tcgplayer-cdn.tcgplayer.com/product/496083_200w.jpg,1,23166,https://cpt.tcgcsv.com/Hr-5,2023-10-13T12:49:03.087,1,T,588,Plane — The Library,"Players have no maximum hand size.
+<br>
+Whenever a creature you control deals combat damage to a player, you may draw a card.
+<br>
+Whenever chaos ensues, put a shadow counter on target creature. <em>(A creature with shadow can block or be blocked by only creatures with shadow.)</em>",0.43,0.56,1.99,0.43,,Normal
+507032,Bad Wolf Bay,Bad Wolf Bay,https://tcgplayer-cdn.tcgplayer.com/product/507032_200w.jpg,1,23166,https://cpt.tcgcsv.com/GQ36,2023-10-13T12:49:03.087,1,T,569,Plane — Earth,"At the beginning of combat on your turn, exile up to one target creature. Return it to the battlefield under its owner’s control at the beginning of the next end step.
+<br>When chaos ensues, cards can’t enter the battlefield from exile this turn. Then planeswalk.",0.79,0.99,2.49,0.82,,Normal
+507033,Fixed Point in Time,Fixed Point in Time,https://tcgplayer-cdn.tcgplayer.com/product/507033_200w.jpg,1,23166,https://cpt.tcgcsv.com/HQ36,2023-10-13T12:49:03.087,1,T,582,Phenomenon,"When you encounter Fixed Point in Time, until your next turn, if a player would planeswalk as a result of rolling the planar die, chaos ensues instead. <em>(Then planeswalk away from this phenomenon.)</em>",0.19,0.35,2.99,0.3,,Normal
+507034,TARDIS Bay,TARDIS Bay,https://tcgplayer-cdn.tcgplayer.com/product/507034_200w.jpg,1,23166,https://cpt.tcgcsv.com/JQ36,2023-10-13T12:49:03.087,1,T,601,Plane — Gallifrey,"The first spell you cast during each of your turns with mana value 2 or greater has cascade. <em>(When you cast that spell, exile cards from the top of your library until you exile a nonland card that costs less. You may cast it without paying its mana cost. Put the exiled cards on the bottom in a random order.)</em>
+<br>When chaos ensues, gain control of target artifact. Then planeswalk.",0.24,0.35,2.99,0.32,,Normal
+507035,The Doctor's Tomb,The Doctors Tomb,https://tcgplayer-cdn.tcgplayer.com/product/507035_200w.jpg,1,23166,https://cpt.tcgcsv.com/KQ36,2023-10-13T12:49:03.087,1,T,580,Plane — Trenzalore,"If a creature would die, instead exile it and that creature’s controller loses 2 life.
+<br>Whenever chaos ensues, redistribute any number of players’ life totals. <em>(Each of those players gets one life total back.)</em>",0.17,0.3,1.99,0.24,,Normal
+518810,Aplan Mortarium,Aplan Mortarium,https://tcgplayer-cdn.tcgplayer.com/product/518810_200w.jpg,1,23166,https://cpt.tcgcsv.com/dx96,2023-10-13T12:49:03.087,1,T,568,Plane — Alfava Metraxis,"<em>Byzantium Radiation</em> — At the beginning of your upkeep, put an exposure counter on Aplan Mortarium. Then you lose life equal to the number of exposure counters on it.
+<br>
+Whenever chaos ensues, create two 2/2 black Alien Angel artifact creature tokens with first strike, vigilance, and ""Whenever an opponent casts a creature spell, this permanent isn't a creature until end of turn.""",0.2,0.35,2.49,0.26,,Normal
+518811,Amy's Home,Amys Home,https://tcgplayer-cdn.tcgplayer.com/product/518811_200w.jpg,1,23166,https://cpt.tcgcsv.com/fx96,2023-10-13T12:49:03.087,1,T,566,Plane — Earth,"When you planeswalk to Amy's Home and at the beginning of your upkeep, you may exile a nonland card from your hand with a number of time counters on it equal to its mana value. If it doesn't have suspend, it gains suspend.
+<br>
+Whenever chaos ensues, time travel. <em>(For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)</em>",0.72,0.95,2.49,0.72,,Normal
+518812,Besieged Viking Village,Besieged Viking Village,https://tcgplayer-cdn.tcgplayer.com/product/518812_200w.jpg,1,23166,https://cpt.tcgcsv.com/gx96,2023-10-13T12:49:03.087,1,T,570,Plane — Earth,"All creatures have ""Boast — 1: Put a +1/+1 counter on this creature."" <em>(Activate only if that creature attacked this turn and only once each turn.)</em>
+<br>
+Whenever chaos ensues, put an indestructible counter on target creature you control that attacked this turn.",0.16,0.29,7.0,0.24,,Normal
+518813,UNIT Headquarters,UNIT Headquarters,https://tcgplayer-cdn.tcgplayer.com/product/518813_200w.jpg,1,23166,https://cpt.tcgcsv.com/hx96,2023-10-13T12:49:03.087,1,T,604,Plane — Earth,"When you planeswalk to UNIT Headquarters and at the beginning of your upkeep, create a tapped 1/1 white Soldier creature token.
+<br>
+Whenever chaos ensues, put a +1/+1 counter on each creature you control.",0.24,0.32,1.99,0.26,,Normal
+519188,Pompeii,Pompeii,https://tcgplayer-cdn.tcgplayer.com/product/519188_200w.jpg,1,23166,https://cpt.tcgcsv.com/NH96,2023-10-13T12:49:03.087,1,T,595,Plane — Earth,"When you planeswalk to Pompeii and at the beginning of your upkeep, put an eruption counter on it.
+<br>
+Whenever you roll a blank on the planar die, scry 2. Then put an eruption counter on Pompeii.
+<br>
+When chaos ensues, Pompeii deals damage to each creature and each player equal to the number of eruption counters on Pompeii. Each player sacrifices a land. Then planeswalk.",0.35,0.45,1.99,0.35,,Normal
+519189,The Doctor's Childhood Barn,The Doctors Childhood Barn,https://tcgplayer-cdn.tcgplayer.com/product/519189_200w.jpg,1,23166,https://cpt.tcgcsv.com/PH96,2023-10-13T12:49:03.087,1,T,579,Plane — Gallifrey,"Creatures enter the battlefield tapped.
+<br>
+Whenever chaos ensues, for each opponent, choose up to one target nonland permanent that opponent controls. Untap those permanents. They phase out. They can't phase in for as long as The Doctor's Childhood Barn remains face up. When a player planeswalks, those permanents phase in.",0.16,0.34,2.49,0.25,,Normal
+519469,Two Streams Facility,Two Streams Facility,https://tcgplayer-cdn.tcgplayer.com/product/519469_200w.jpg,1,23166,https://cpt.tcgcsv.com/pP96,2023-10-13T12:49:03.087,1,T,603,Plane — Apalapucia,"Whenever you planeswalk to Two Streams Facility and at the beginning of the first upkeep of the game, each player chooses green anchor or red waterfall.
+<br>
+Each player who last chose green anchor may play an additional land during each of their turns.
+<br>
+Creatures controlled by players who last chose red waterfall get +2/+0 and have haste.
+<br>
+Whenever chaos ensues, each player who last chose green anchor chooses red waterfall, and vice versa.",0.4,0.5,1.99,0.4,,Normal
+519470,Lake Silencio,Lake Silencio,https://tcgplayer-cdn.tcgplayer.com/product/519470_200w.jpg,1,23166,https://cpt.tcgcsv.com/qP96,2023-10-13T12:49:03.087,1,T,587,Plane — Earth,"<em>Still Point in Time</em> — All spells have split second. <em>(As long as a spell with split second is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)</em>
+<br>
+Whenever chaos ensues, Lake Silencio deals 6 damage to target creature an opponent controls. If a creature dealt damage this way would die this turn, exile it instead.",0.34,0.45,1.99,0.36,,Normal
+519471,Prime Minister's Cabinet Room,Prime Ministers Cabinet Room,https://tcgplayer-cdn.tcgplayer.com/product/519471_200w.jpg,1,23166,https://cpt.tcgcsv.com/rP96,2023-10-13T12:49:03.087,1,T,596,Plane — Earth,"At the beginning of combat on your turn, up to one target creature you control becomes a copy of target creature an opponent controls.
+<br>
+<em>Will of the council</em> — Whenever chaos ensues, starting with you, each player votes for a creature you don't control. Exile each creature with the most votes or tied for most votes.",0.35,0.46,2.49,0.35,,Normal
+519472,New New York,New New York,https://tcgplayer-cdn.tcgplayer.com/product/519472_200w.jpg,1,23166,https://cpt.tcgcsv.com/sP96,2023-10-13T12:49:03.087,1,T,592,Plane — New Earth,"At the beginning of combat on your turn, until end of turn, noncreature artifacts you control become 3/3 Vehicles in addition to their other types and gain flying, haste, and crew 1.
+<br>
+Whenever chaos ensues, create a Treasure token and a 2/2 white Alien creature token.",0.35,0.5,2.49,0.4,,Normal
+519473,Human-Time Lord Meta-Crisis,Human Time Lord Meta Crisis,https://tcgplayer-cdn.tcgplayer.com/product/519473_200w.jpg,1,23166,https://cpt.tcgcsv.com/tP96,2023-10-13T12:49:03.087,1,T,585,Phenomenon,"When you encounter Human-Time Lord Meta-Crisis, each player chooses one or two creatures they control. Each player creates a token that's a copy of the first creature they chose, except it isn't legendary. Then each player who chose a second creature puts a number of +1/+1 counters on the token they created equal to the power of the second creature they chose. <em>(Then planeswalk away from this phenomenon.)</em>",0.44,0.53,1.99,0.47,,Normal
+519474,Ood Sphere,Ood Sphere,https://tcgplayer-cdn.tcgplayer.com/product/519474_200w.jpg,1,23166,https://cpt.tcgcsv.com/vP96,2023-10-13T12:49:03.087,1,T,594,Plane — Horsehead Nebula,"<em>Song of the Ood</em> — Noncreature spells have convoke. <em>(A player's creatures can help cast those spells. Each creature they tap while casting a noncreature spell pays for 1 or one mana of that creature's color.)</em>
+<br>
+<em>Red-Eye</em> — Whenever chaos ensues, for each opponent, goad up to one target creature that opponent controls. Until end of turn, those creatures can't become tapped unless they're being declared as attackers.",0.39,0.46,1.99,0.39,,Normal
+519680,The Dining Car,The Dining Car,https://tcgplayer-cdn.tcgplayer.com/product/519680_200w.jpg,1,23166,https://cpt.tcgcsv.com/DT96,2023-10-13T12:49:03.087,1,T,578,Plane — Spacecraft,"When you planeswalk to The Dining Car, each player creates a Food token.
+<br>
+<em>Sixty-Six Seconds — At the beginning of your upkeep, sacrifice a creature with the least toughness among creatures you control. Then investigate.
+<br>
+Whenever chaos ensues, activated abilities of artifact tokens you control cost 2 less to activate this turn.",0.15,0.26,2.49,0.22,,Normal
+519682,North Pole Research Base,North Pole Research Base,https://tcgplayer-cdn.tcgplayer.com/product/519682_200w.jpg,1,23166,https://cpt.tcgcsv.com/GT96,2023-10-13T12:49:03.087,1,T,593,Plane — Earth,"At the beginning of your upkeep, target opponent draws a card and creates a Treasure token.
+<br>
+Whenever chaos ensues, create a 2/2 white Alien creature token. When you do, tap target nontoken creature an opponent controls. Put a stun counter on it. <em>(If a permanent with a stun counter would become untapped, remove one from it instead.)</em>",0.18,0.35,2.49,0.32,,Normal
+519683,"The Drum, Mining Facility",The Drum Mining Facility,https://tcgplayer-cdn.tcgplayer.com/product/519683_200w.jpg,1,23166,https://cpt.tcgcsv.com/HT96,2023-10-13T12:49:03.087,1,T,581,Plane — Earth,"Whenever you roll the planar die, creatures you control get +1/+1 and gain haste until end of turn.
+<br>
+Whenever chaos ensues, end the turn. <em>(Exile all spells and abilities from the stack. The player whose turn it is discards down to their maximum hand size. Damage wears off, and ""this turn"" and ""until end of turn"" effects end.)</em>",0.16,0.3,2.16,0.24,,Normal
+519685,Temple of Atropos,Temple of Atropos,https://tcgplayer-cdn.tcgplayer.com/product/519685_200w.jpg,1,23166,https://cpt.tcgcsv.com/KT96,2023-10-13T12:49:03.087,1,T,602,Plane — Time,"At the beginning of your postcombat main phase, there is an additional beginning phase after this phase. <em>(The beginning phase includes the untap, upkeep, and draw steps.)</em>
+<br>
+When chaos ensues, reverse the game's turn order. Then planeswalk. <em>(For example, if play had proceeded clockwise around the table, it now goes counterclockwise.)</em>",0.15,0.35,2.49,0.24,,Normal
+519686,Kerblam! Warehouse,Kerblam Warehouse,https://tcgplayer-cdn.tcgplayer.com/product/519686_200w.jpg,1,23166,https://cpt.tcgcsv.com/LT96,2023-10-13T12:49:03.087,1,T,586,Plane — Kandoka,"Whenever one or more creatures you control deal combat damage to a player, create a Treasure token.
+<br>
+Whenever chaos ensues, until your next turn, noncreature artifacts you control gain ""T, Sacrifice this artifact: Flip a coin. If you win the flip, this artifact deals 3 damage to any target.""",0.16,0.33,2.49,0.25,,Normal
+519688,Stormcage Containment Facility,Stormcage Containment Facility,https://tcgplayer-cdn.tcgplayer.com/product/519688_200w.jpg,1,23166,https://cpt.tcgcsv.com/NT96,2023-10-13T12:49:03.087,1,T,600,Plane — Unknown Planet,"Each creature card in your graveyard has escape. The escape cost is equal to the card's mana cost plus exile three other cards from your graveyard. <em>(You may cast cards from your graveyard for their escape cost.)</em>
+<br>
+Whenever chaos ensues, detain target creature an opponent controls. <em>(Until your next turn, that creature can't attack or block and its activated abilities can't be activated.)</em>",0.05,0.27,2.13,0.2,,Normal
+519690,Singing Towers of Darillium,Singing Towers of Darillium,https://tcgplayer-cdn.tcgplayer.com/product/519690_200w.jpg,1,23166,https://cpt.tcgcsv.com/QT96,2023-10-13T12:49:03.087,1,T,598,Plane — Darillium,"Each nonland card in your hand without foretell has foretell. Its foretell cost is equal to its mana cost reduced by 2. <em>(During your turn, you may pay 2 and exile it from your hand face down. Cast it on a later turn for its foretell cost.)</em>
+<br>
+Whenever chaos ensues, you may cast a foretold card you own from exile without paying its mana cost this turn.",0.15,0.3,3.5,0.23,,Normal
+520114,Dalek Intensive Care,Dalek Intensive Care,https://tcgplayer-cdn.tcgplayer.com/product/520114_200w.jpg,1,23166,https://cpt.tcgcsv.com/j3b6,2023-10-13T12:49:03.087,1,T,577,Plane — The Dalek Asylum,"When you planeswalk to Dalek Intensive Care and at the beginning of your upkeep, exile a non-Dalek creature you control. If you do, create a 3/3 black Dalek artifact creature token with menace. It gains haste until end of turn.
+<br>
+Whenever chaos ensues, target Dalek you control deals damage equal to its power to target creature you don't control.",0.18,0.35,2.99,0.26,,Normal
+520115,Hotel of Fears,Hotel of Fears,https://tcgplayer-cdn.tcgplayer.com/product/520115_200w.jpg,1,23166,https://cpt.tcgcsv.com/k3b6,2023-10-13T12:49:03.087,1,T,584,Plane — Spacecraft,"At the beginning of your upkeep, exile the top card of your library. You lose life equal to its mana value. You may play that card this turn.
+<br>
+<em>Praise Him</em> — Whenever chaos ensues, choose a color. Put X +1/+1 counters on target creature you control, where X is your devotion to that color. Then sacrifice another creature. <em>(Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you control.)</em>",0.22,0.37,2.99,0.3,,Normal
+520116,Bowie Base One,Bowie Base One,https://tcgplayer-cdn.tcgplayer.com/product/520116_200w.jpg,1,23166,https://cpt.tcgcsv.com/l3b6,2023-10-13T12:49:03.087,1,T,571,Plane — Mars,"At the beginning of your end step, goad target creature controlled by the player to your left. <em>(Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.)</em>
+<br>
+Whenever chaos ensues, target creature gains islandwalk until end of turn. <em>(It can't be blocked as long as defending player controls an Island.)</em>",0.22,0.35,2.99,0.28,,Normal
+520117,The Matrix of Time,The Matrix of Time,https://tcgplayer-cdn.tcgplayer.com/product/520117_200w.jpg,1,23166,https://cpt.tcgcsv.com/m3b6,2023-10-13T12:49:03.087,1,T,589,Plane — Gallifrey,"When you planeswalk to The Matrix of Time, each player exiles the top card of their library.
+<br>
+During your turn, you may play lands and cast spells from among cards exiled with the Matrix of Time.
+<br>
+Whenever you play a land or cast a spell from among cards exiled with The Matrix of Time, that card's owner loses 3 life and exiles the top card of their library.
+<br>
+Whenever chaos ensues, create two Treasure tokens.",0.24,0.37,2.99,0.32,,Normal
+520118,Mondassian Colony Ship,Mondassian Colony Ship,https://tcgplayer-cdn.tcgplayer.com/product/520118_200w.jpg,1,23166,https://cpt.tcgcsv.com/n3b6,2023-10-13T12:49:03.087,1,T,590,Plane — Spacecraft,"Whenever a creature attacks, it gets +1/+1 until end of turn for each other creature its controller controls that shares a creature type with it.
+<br>
+Whenever chaos ensues, turn target creature face down. It becomes a 2/2 Cyberman artifact creature.",0.21,0.39,2.99,0.33,,Normal
+520119,Unleash the Flux,Unleash the Flux,https://tcgplayer-cdn.tcgplayer.com/product/520119_200w.jpg,1,23166,https://cpt.tcgcsv.com/p3b6,2023-10-13T12:49:03.087,1,T,605,Phenomenon,"When you encounter Unleash the Flux, each player sacrifices a nonland permanent, then you flip a coin. If you lose the flip, repeat this process. <em>(Then planeswalk away from this phenomenon.)</em>",0.2,0.31,1.99,0.27,,Normal
+520120,City of the Daleks,City of the Daleks,https://tcgplayer-cdn.tcgplayer.com/product/520120_200w.jpg,1,23166,https://cpt.tcgcsv.com/q3b6,2023-10-13T12:49:03.087,1,T,575,Plane — Skaro,"Whenever you attack, target opponent loses X life, where X is the number of artifacts you control.
+<br>
+Whenever chaos ensues, for each opponent, you create a 3/3 black Dalek artifact creature token with menace that attacks that opponent this turn if able. Those tokens gain haste. Sacrifice them at the beginning of the next end step.",0.2,0.35,2.99,0.29,,Normal
+520122,The Moonbase,The Moonbase,https://tcgplayer-cdn.tcgplayer.com/product/520122_200w.jpg,1,23166,https://cpt.tcgcsv.com/s3b6,2023-10-13T12:49:03.087,1,T,591,Plane — Moon,"<em>Low Gravity</em> — All creatures have ""2: This creature gains flying until end of turn. Activate only as a sorcery.""
+<br>
+Whenever chaos ensues, for each opponent, choose up to one target creature card in that player's graveyard. Put those cards onto the battlefield face down under your control. They're 2/2 Cyberman artifact creatures.",0.24,0.37,2.99,0.31,,Normal
+520331,The Cheetah Planet,The Cheetah Planet,https://tcgplayer-cdn.tcgplayer.com/product/520331_200w.jpg,1,23166,https://cpt.tcgcsv.com/F8b6,2023-10-13T12:49:03.087,1,T,574,Plane — Outside Mutter's Spiral,"When you planeswalk to The Cheetah Planet and at the beginning of your upkeep, put two +1/+1 counters on target non-Cat creature you control. It becomes a Cat in addition to its other types.
+<br>
+Whenever chaos ensues, all Cats gain provoke until end of turn. <em>(Whenever a Cat attacks, its controller may have target creature defending player controls untap and block it if able.)</em>",0.24,0.36,2.99,0.34,,Normal
+520332,Gardens of Tranquil Repose,Gardens of Tranquil Repose,https://tcgplayer-cdn.tcgplayer.com/product/520332_200w.jpg,1,23166,https://cpt.tcgcsv.com/G8b6,2023-10-13T12:49:03.087,1,T,583,Plane — Necros,"<em>Suspended Animation</em> — Whenever a creature dies, exile it. Its controller scries 1.
+<br>
+Whenever chaos ensues, create X 3/3 black Daleh artifact creature tokens with menace, where X is one plus the number of cards exiled with Gardens of Tranquil Repose.",0.23,0.3,2.99,0.25,,Normal
+520333,Coal Hill School,Coal Hill School,https://tcgplayer-cdn.tcgplayer.com/product/520333_200w.jpg,1,23166,https://cpt.tcgcsv.com/H8b6,2023-10-13T12:49:03.087,1,T,576,Plane — Earth,"Whenever a player casts a historic spell, that player draws a card. <em>(Artifacts, legendaries, and Sagas are historic.)</em>
+<br>
+Whenever chaos ensues, return target historic card from your graveyard to your hand.",0.24,0.31,2.99,0.26,,Normal
+520334,Antarctic Research Base,Antarctic Research Base,https://tcgplayer-cdn.tcgplayer.com/product/520334_200w.jpg,1,23166,https://cpt.tcgcsv.com/J8b6,2023-10-13T12:49:03.087,1,T,567,Plane — Earth,"When you planeswalk to Antarctic Research Base and at the beginning of your upkeep, investigate.
+<br>
+Whenever chaos ensues, put X +1/+1 counters on target creature you control, where X is the number of artifacts you control. It becomes a Plant in addition to its other types.",0.23,0.3,2.29,0.26,,Normal
+520335,The Cave of Skulls,The Cave of Skulls,https://tcgplayer-cdn.tcgplayer.com/product/520335_200w.jpg,1,23166,https://cpt.tcgcsv.com/K8b6,2023-10-13T12:49:03.087,1,T,573,Plane — Earth,"Each creature card in your graveyard has scavenge. The scavenge cost is equal to its mana cost. <em>(Exile a creature card from your graveyard and pay its mana cost. <em>(Exile a creature card from your graveyard and pay its mana cost: Put a number of +1/+1 counters equal to that card's power on target creature. Scavenge only as a sorcery.)</em>
+<br>
+Whenever chaos ensues, create two 1/1 white Warrior creature tokens.",0.23,0.3,2.99,0.24,,Normal
+520336,The Pyramid of Mars,The Pyramid of Mars,https://tcgplayer-cdn.tcgplayer.com/product/520336_200w.jpg,1,23166,https://cpt.tcgcsv.com/L8b6,2023-10-13T12:49:03.087,1,T,597,Plane — Mars,"When you planeswalk to The Pyramid of Mars and at beginning of your upkeep, surveil 2. <em>(Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</em>
+<br>
+Whenever chaos ensues, return target creature card from your graveyard to the battlefield.",0.24,0.33,2.99,0.29,,Normal
+520337,Spectrox Mines,Spectrox Mines,https://tcgplayer-cdn.tcgplayer.com/product/520337_200w.jpg,1,23166,https://cpt.tcgcsv.com/M8b6,2023-10-13T12:49:03.087,1,T,599,Plane — Androzani Manor,"When you planeswalk to Spectorx Mines and at the beginning of your upkeep, you lose 3 life and create a Treasure token.
+<br>
+Whenever chaos ensues, create a Food token and a 2/2 black Human Rogue creature token.",0.21,0.31,2.99,0.27,,Normal
+520338,Caught in a Parallel Universe,Caught in a Parallel Universe,https://tcgplayer-cdn.tcgplayer.com/product/520338_200w.jpg,1,23166,https://cpt.tcgcsv.com/N8b6,2023-10-13T12:49:03.087,1,T,572,Phenomenon,"When you encounter Caught in a Parallel Universe, each player chooses a creature controlled by the player to their left. Each player creates a token that's a copy of the creature they chose, except it has menace. <em>(Then planeswalk away from this phenomenon.)</em>",0.2,0.3,1.99,0.24,,Normal

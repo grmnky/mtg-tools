@@ -1,0 +1,1225 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extOracleText,extP,extT,extFlavorText
+193279,Mountain,Mountain,https://tcgplayer-cdn.tcgplayer.com/product/193279_200w.jpg,1,2477,https://cpt.tcgcsv.com/Ckz2,2022-06-25T10:00:26.953,1,P,4,Basic Land — Mountain,0.4,0.9,2.18,0.81,,Normal,,,,
+193279,Mountain,Mountain,https://tcgplayer-cdn.tcgplayer.com/product/193279_200w.jpg,1,2477,https://cpt.tcgcsv.com/Ckz2,2022-06-25T10:00:26.953,1,P,4,Basic Land — Mountain,0.85,1.28,101.49,1.1,,Foil,,,,
+193280,Forest,Forest,https://tcgplayer-cdn.tcgplayer.com/product/193280_200w.jpg,1,2477,https://cpt.tcgcsv.com/Dkz2,2026-09-17T21:45:15.987,1,P,5,Basic Land — Forest,0.54,1.02,9999.0,1.03,,Normal,,,,
+193280,Forest,Forest,https://tcgplayer-cdn.tcgplayer.com/product/193280_200w.jpg,1,2477,https://cpt.tcgcsv.com/Dkz2,2026-09-17T21:45:15.987,1,P,5,Basic Land — Forest,0.54,1.26,10.0,1.27,,Foil,,,,
+193281,Island,Island,https://tcgplayer-cdn.tcgplayer.com/product/193281_200w.jpg,1,2477,https://cpt.tcgcsv.com/Fkz2,2022-07-15T14:54:34.533,1,P,2,Basic Land — Island,0.43,0.64,9999.0,0.57,,Normal,,,,
+193281,Island,Island,https://tcgplayer-cdn.tcgplayer.com/product/193281_200w.jpg,1,2477,https://cpt.tcgcsv.com/Fkz2,2022-07-15T14:54:34.533,1,P,2,Basic Land — Island,0.32,0.99,10.0,0.55,,Foil,,,,
+193282,Swamp,Swamp,https://tcgplayer-cdn.tcgplayer.com/product/193282_200w.jpg,1,2477,https://cpt.tcgcsv.com/Gkz2,2022-01-25T14:28:10.25,1,P,3,Basic Land — Swamp,0.42,0.75,9999.0,0.75,,Normal,,,,
+193282,Swamp,Swamp,https://tcgplayer-cdn.tcgplayer.com/product/193282_200w.jpg,1,2477,https://cpt.tcgcsv.com/Gkz2,2022-01-25T14:28:10.25,1,P,3,Basic Land — Swamp,0.57,1.05,8.64,1.21,,Foil,,,,
+193283,Plains,Plains,https://tcgplayer-cdn.tcgplayer.com/product/193283_200w.jpg,1,2477,https://cpt.tcgcsv.com/Hkz2,2026-05-05T17:57:03.87,1,P,1,Basic Land — Plains,0.2,0.65,4.88,0.45,,Normal,,,,
+193283,Plains,Plains,https://tcgplayer-cdn.tcgplayer.com/product/193283_200w.jpg,1,2477,https://cpt.tcgcsv.com/Hkz2,2026-05-05T17:57:03.87,1,P,1,Basic Land — Plains,0.5,1.24,96.95,1.19,1.34,Foil,,,,
+193286,"Karn, Scion of Urza",Karn Scion of Urza,https://tcgplayer-cdn.tcgplayer.com/product/193286_200w.jpg,1,2477,https://cpt.tcgcsv.com/Lkz2,2026-05-08T18:36:37.817,1,M,1,Legendary Planeswalker — Karn,12.2,14.5,292.44,10.99,,Foil,"[+1]: Reveal the top two cards of your library. An opponent chooses one of them. Put that card into your hand and exile the other with a silver counter on it.
+<br>
+[-1]: Put a card you own with a silver counter on it from exile into your hand.
+<br>
+[-2]: Create a 0/0 colorless Construct artifact creature token with ""This creature gets +1/+1 for each artifact you control.""",,,
+193286,"Karn, Scion of Urza",Karn Scion of Urza,https://tcgplayer-cdn.tcgplayer.com/product/193286_200w.jpg,1,2477,https://cpt.tcgcsv.com/Lkz2,2026-05-08T18:36:37.817,1,M,1,Legendary Planeswalker — Karn,6.98,8.85,94.31,7.81,6.98,Normal,"[+1]: Reveal the top two cards of your library. An opponent chooses one of them. Put that card into your hand and exile the other with a silver counter on it.
+<br>
+[-1]: Put a card you own with a silver counter on it from exile into your hand.
+<br>
+[-2]: Create a 0/0 colorless Construct artifact creature token with ""This creature gets +1/+1 for each artifact you control.""",,,
+193287,Benalish Marshal,Benalish Marshal,https://tcgplayer-cdn.tcgplayer.com/product/193287_200w.jpg,1,2477,https://cpt.tcgcsv.com/Mkz2,2026-05-08T14:48:33.427,1,R,6,Creature — Human Knight,3.86,5.42,10.0,4.11,,Normal,Other creatures you control get +1/+1.,3,3,"<em>""Some aspire to climb the mountain of Honor. The Benalish are born upon its peak, and from there ascend among the stars.""</em>
+<br>
+—History of Benalia"
+193287,Benalish Marshal,Benalish Marshal,https://tcgplayer-cdn.tcgplayer.com/product/193287_200w.jpg,1,2477,https://cpt.tcgcsv.com/Mkz2,2026-05-08T14:48:33.427,1,R,6,Creature — Human Knight,7.59,11.0,17.7,12.75,,Foil,Other creatures you control get +1/+1.,3,3,"<em>""Some aspire to climb the mountain of Honor. The Benalish are born upon its peak, and from there ascend among the stars.""</em>
+<br>
+—History of Benalia"
+193288,Lyra Dawnbringer,Lyra Dawnbringer,https://tcgplayer-cdn.tcgplayer.com/product/193288_200w.jpg,1,2477,https://cpt.tcgcsv.com/Nkz2,2020-03-12T14:23:26.647,1,M,26,Legendary Creature — Angel,3.55,6.8,94.31,5.32,,Normal,"Flying, first strike, lifelink
+<br>Other Angels you control get +1/+1 and have lifelink.",5,5,"<em>""You are not alone. You never were.""</em>"
+193288,Lyra Dawnbringer,Lyra Dawnbringer,https://tcgplayer-cdn.tcgplayer.com/product/193288_200w.jpg,1,2477,https://cpt.tcgcsv.com/Nkz2,2020-03-12T14:23:26.647,1,M,26,Legendary Creature — Angel,11.0,15.0,94.59,,,Foil,"Flying, first strike, lifelink
+<br>Other Angels you control get +1/+1 and have lifelink.",5,5,"<em>""You are not alone. You never were.""</em>"
+193289,"Shalai, Voice of Plenty",Shalai Voice of Plenty,https://tcgplayer-cdn.tcgplayer.com/product/193289_200w.jpg,1,2477,https://cpt.tcgcsv.com/Pkz2,2026-06-01T15:55:09.947,1,R,35,Legendary Creature — Angel,4.0,5.42,24.97,5.42,11.57,Foil,"Flying
+<br>You, planeswalkers you control, and other creatures you control have hexproof.
+<br>4GG: Put a +1/+1 counter on each creature you control.",3,4,
+193289,"Shalai, Voice of Plenty",Shalai Voice of Plenty,https://tcgplayer-cdn.tcgplayer.com/product/193289_200w.jpg,1,2477,https://cpt.tcgcsv.com/Pkz2,2026-06-01T15:55:09.947,1,R,35,Legendary Creature — Angel,1.75,2.69,14.97,2.69,,Normal,"Flying
+<br>You, planeswalkers you control, and other creatures you control have hexproof.
+<br>4GG: Put a +1/+1 counter on each creature you control.",3,4,
+193290,Tempest Djinn,Tempest Djinn,https://tcgplayer-cdn.tcgplayer.com/product/193290_200w.jpg,1,2477,https://cpt.tcgcsv.com/Qkz2,2026-05-11T13:51:12.313,1,R,68,Creature — Djinn,0.26,0.5,2.67,0.29,,Normal,"Flying
+<br>
+Tempest Djinn gets +1/+0 for each basic Island you control.",0,4,"<em>The first to arrive on Dominaria from their distant home, the marids are the oldest tribe of djinn and the most respected by storm and sea.</em>"
+193290,Tempest Djinn,Tempest Djinn,https://tcgplayer-cdn.tcgplayer.com/product/193290_200w.jpg,1,2477,https://cpt.tcgcsv.com/Qkz2,2026-05-11T13:51:12.313,1,R,68,Creature — Djinn,1.0,2.28,19.41,,,Foil,"Flying
+<br>
+Tempest Djinn gets +1/+0 for each basic Island you control.",0,4,"<em>The first to arrive on Dominaria from their distant home, the marids are the oldest tribe of djinn and the most respected by storm and sea.</em>"
+193291,Goblin Chainwhirler,Goblin Chainwhirler,https://tcgplayer-cdn.tcgplayer.com/product/193291_200w.jpg,1,2477,https://cpt.tcgcsv.com/Rkz2,2019-06-28T15:26:58.147,1,R,129,Creature — Goblin Warrior,10.3,11.13,12.36,11.26,,Foil,"First strike
+<br>When Goblin Chainwhirler enters the battlefield, it deals 1 damage to each opponent and each creature and planeswalker they control.",3,3,"<em>""The trick is, once you get moving, don't stop!""</em>"
+193291,Goblin Chainwhirler,Goblin Chainwhirler,https://tcgplayer-cdn.tcgplayer.com/product/193291_200w.jpg,1,2477,https://cpt.tcgcsv.com/Rkz2,2019-06-28T15:26:58.147,1,R,129,Creature — Goblin Warrior,4.5,7.28,11.31,5.29,,Normal,"First strike
+<br>When Goblin Chainwhirler enters the battlefield, it deals 1 damage to each opponent and each creature and planeswalker they control.",3,3,"<em>""The trick is, once you get moving, don't stop!""</em>"
+193292,Siege-Gang Commander,Siege Gang Commander,https://tcgplayer-cdn.tcgplayer.com/product/193292_200w.jpg,1,2477,https://cpt.tcgcsv.com/Skz2,2019-06-28T15:27:30.15,1,R,143,Creature — Goblin,1.97,3.7,4.68,,,Foil,"When Siege-Gang Commander enters the battlefield, create three 1/1 red Goblin creature tokens.
+<br>1R, Sacrifice a Goblin: Siege-Gang Commander deals 2 damage to any target.",2,2,"<em>""Ready . . . uh . . . fire!""</em>"
+193292,Siege-Gang Commander,Siege Gang Commander,https://tcgplayer-cdn.tcgplayer.com/product/193292_200w.jpg,1,2477,https://cpt.tcgcsv.com/Skz2,2019-06-28T15:27:30.15,1,R,143,Creature — Goblin,0.55,1.89,3.94,,,Normal,"When Siege-Gang Commander enters the battlefield, create three 1/1 red Goblin creature tokens.
+<br>1R, Sacrifice a Goblin: Siege-Gang Commander deals 2 damage to any target.",2,2,"<em>""Ready . . . uh . . . fire!""</em>"
+193293,"Squee, the Immortal",Squee the Immortal,https://tcgplayer-cdn.tcgplayer.com/product/193293_200w.jpg,1,2477,https://cpt.tcgcsv.com/Tkz2,2026-05-08T20:31:58.68,1,R,146,Legendary Creature — Goblin,10.78,16.19,182.65,,14.99,Foil,"You may cast Squee, the Immortal from your graveyard or from exile.",2,1,"<em>""You gotta be pretty smart to live long as me, but not being able to die helps.""</em>"
+193293,"Squee, the Immortal",Squee the Immortal,https://tcgplayer-cdn.tcgplayer.com/product/193293_200w.jpg,1,2477,https://cpt.tcgcsv.com/Tkz2,2026-05-08T20:31:58.68,1,R,146,Legendary Creature — Goblin,7.61,9.2,47.5,9.48,8.06,Normal,"You may cast Squee, the Immortal from your graveyard or from exile.",2,1,"<em>""You gotta be pretty smart to live long as me, but not being able to die helps.""</em>"
+193294,"Marwyn, the Nurturer",Marwyn the Nurturer,https://tcgplayer-cdn.tcgplayer.com/product/193294_200w.jpg,1,2477,https://cpt.tcgcsv.com/Vkz2,2026-05-08T19:05:32.71,1,R,172,Legendary Creature — Elf Druid,10.28,11.58,22.8,10.62,22.75,Foil,"Whenever another Elf enters the battlefield under your control, put a +1/+1 counter on Marwyn, the Nurturer.
+<br>
+T: Add an amount of G equal to Marwyn's power.",1,1,<em>Midwife to mothers and leader to all.</em>
+193294,"Marwyn, the Nurturer",Marwyn the Nurturer,https://tcgplayer-cdn.tcgplayer.com/product/193294_200w.jpg,1,2477,https://cpt.tcgcsv.com/Vkz2,2026-05-08T19:05:32.71,1,R,172,Legendary Creature — Elf Druid,6.01,8.5,11.0,6.01,,Normal,"Whenever another Elf enters the battlefield under your control, put a +1/+1 counter on Marwyn, the Nurturer.
+<br>
+T: Add an amount of G equal to Marwyn's power.",1,1,<em>Midwife to mothers and leader to all.</em>
+193295,Steel Leaf Champion,Steel Leaf Champion,https://tcgplayer-cdn.tcgplayer.com/product/193295_200w.jpg,1,2477,https://cpt.tcgcsv.com/Wkz2,2026-05-11T13:29:52.013,1,R,182,Creature — Elf Knight,3.7,4.39,5.67,,,Foil,Steel Leaf Champion can't be blocked by creatures with power 2 or less.,5,4,<em>One eye open to see the truth of the world. One eye covered to gaze at the goddess within.</em>
+193295,Steel Leaf Champion,Steel Leaf Champion,https://tcgplayer-cdn.tcgplayer.com/product/193295_200w.jpg,1,2477,https://cpt.tcgcsv.com/Wkz2,2026-05-11T13:29:52.013,1,R,182,Creature — Elf Knight,1.99,4.49,9.9,6.77,,Normal,Steel Leaf Champion can't be blocked by creatures with power 2 or less.,5,4,<em>One eye open to see the truth of the world. One eye covered to gaze at the goddess within.</em>
+193296,Blackblade Reforged,Blackblade Reforged,https://tcgplayer-cdn.tcgplayer.com/product/193296_200w.jpg,1,2477,https://cpt.tcgcsv.com/Xkz2,2026-07-24T18:23:59.117,1,R,211,Legendary Artifact — Equipment,22.17,23.58,24.99,29.9,,Foil,"Equipped creature gets +1/+1 for each land you control.
+<br>
+Equip legendary creature 3
+<br>
+Equip 7",,,"<em>It spilled the blood of one elder dragon. In Gideon's hands, it may yet taste another's.</em>"
+193296,Blackblade Reforged,Blackblade Reforged,https://tcgplayer-cdn.tcgplayer.com/product/193296_200w.jpg,1,2477,https://cpt.tcgcsv.com/Xkz2,2026-07-24T18:23:59.117,1,R,211,Legendary Artifact — Equipment,10.98,20.0,27.0,10.98,,Normal,"Equipped creature gets +1/+1 for each land you control.
+<br>
+Equip legendary creature 3
+<br>
+Equip 7",,,"<em>It spilled the blood of one elder dragon. In Gideon's hands, it may yet taste another's.</em>"
+193297,Forebear's Blade,Forebears Blade,https://tcgplayer-cdn.tcgplayer.com/product/193297_200w.jpg,1,2477,https://cpt.tcgcsv.com/Zkz2,2026-05-08T16:32:19.583,1,R,214,Artifact — Equipment,0.85,1.0,1.58,0.9,,Normal,"Equipped creature gets +3/+0 and has vigilance and trample.
+<br>
+Whenever equipped creature dies, attach Forebear's Blade to target creature you control.
+<br>
+Equip 3",,,
+193297,Forebear's Blade,Forebears Blade,https://tcgplayer-cdn.tcgplayer.com/product/193297_200w.jpg,1,2477,https://cpt.tcgcsv.com/Zkz2,2026-05-08T16:32:19.583,1,R,214,Artifact — Equipment,1.99,2.7,4.21,2.7,,Foil,"Equipped creature gets +3/+0 and has vigilance and trample.
+<br>
+Whenever equipped creature dies, attach Forebear's Blade to target creature you control.
+<br>
+Equip 3",,,
+193298,Gilded Lotus,Gilded Lotus,https://tcgplayer-cdn.tcgplayer.com/product/193298_200w.jpg,1,2477,https://cpt.tcgcsv.com/-kz2,2026-08-07T22:07:32.31,1,R,215,Artifact,2.05,3.0,4.49,3.52,4.49,Foil,T: Add three mana of any one color.,,,"<em>""The perfection of the lotus reminds me of my hopes for this world . . . and my failures. I will not rest until I've atoned for them.""
+<br>
+—Karn</em>"
+193298,Gilded Lotus,Gilded Lotus,https://tcgplayer-cdn.tcgplayer.com/product/193298_200w.jpg,1,2477,https://cpt.tcgcsv.com/-kz2,2026-08-07T22:07:32.31,1,R,215,Artifact,1.02,1.26,4.02,1.15,,Normal,T: Add three mana of any one color.,,,"<em>""The perfection of the lotus reminds me of my hopes for this world . . . and my failures. I will not rest until I've atoned for them.""
+<br>
+—Karn</em>"
+193299,Helm of the Host,Helm of the Host,https://tcgplayer-cdn.tcgplayer.com/product/193299_200w.jpg,1,2477,https://cpt.tcgcsv.com/_kz2,2026-05-08T18:20:34.317,1,R,217,Legendary Artifact — Equipment,5.9,10.65,61.89,9.51,,Normal,"At the beginning of combat on your turn, create a token that's a copy of equipped creature, except the token isn't legendary if equipped creature is legendary. That token gains haste.
+<br>
+Equip 5",,,<em>Forged out of flowstone for the queen of Vesuva.</em>
+193299,Helm of the Host,Helm of the Host,https://tcgplayer-cdn.tcgplayer.com/product/193299_200w.jpg,1,2477,https://cpt.tcgcsv.com/_kz2,2026-05-08T18:20:34.317,1,R,217,Legendary Artifact — Equipment,15.5,17.94,92.49,17.93,16.29,Foil,"At the beginning of combat on your turn, create a token that's a copy of equipped creature, except the token isn't legendary if equipped creature is legendary. That token gains haste.
+<br>
+Equip 5",,,<em>Forged out of flowstone for the queen of Vesuva.</em>
+193300,Cabal Stronghold,Cabal Stronghold,https://tcgplayer-cdn.tcgplayer.com/product/193300_200w.jpg,1,2477,https://cpt.tcgcsv.com/0lz2,2026-05-08T14:53:31.597,1,R,238,Land,22.0,22.5,46.93,20.8,,Normal,"T: Add C.
+<br>
+3, T: Add B for each basic Swamp you control.",,,"<em>The seat of Belzenlok's power, the Stronghold serves as the gathering place for the Cabal as their dark influence spreads from Urborg.</em>"
+193300,Cabal Stronghold,Cabal Stronghold,https://tcgplayer-cdn.tcgplayer.com/product/193300_200w.jpg,1,2477,https://cpt.tcgcsv.com/0lz2,2026-05-08T14:53:31.597,1,R,238,Land,50.0,96.95,114.12,21.1,96.95,Foil,"T: Add C.
+<br>
+3, T: Add B for each basic Swamp you control.",,,"<em>The seat of Belzenlok's power, the Stronghold serves as the gathering place for the Cabal as their dark influence spreads from Urborg.</em>"
+193301,Clifftop Retreat,Clifftop Retreat,https://tcgplayer-cdn.tcgplayer.com/product/193301_200w.jpg,1,2477,https://cpt.tcgcsv.com/2lz2,2026-05-08T15:30:43.053,1,R,239,Land,3.34,4.21,21.66,3.68,3.75,Normal,"Clifftop Retreat enters the battlefield tapped unless you control a Mountain or a Plains.
+<br>
+T: Add R or W.",,,"<em>The sunlight falls pristine on the temple at Epityr, softened by the remembered shadows of angelic saviors' wings.</em>"
+193301,Clifftop Retreat,Clifftop Retreat,https://tcgplayer-cdn.tcgplayer.com/product/193301_200w.jpg,1,2477,https://cpt.tcgcsv.com/2lz2,2026-05-08T15:30:43.053,1,R,239,Land,4.85,7.29,10.99,5.05,,Foil,"Clifftop Retreat enters the battlefield tapped unless you control a Mountain or a Plains.
+<br>
+T: Add R or W.",,,"<em>The sunlight falls pristine on the temple at Epityr, softened by the remembered shadows of angelic saviors' wings.</em>"
+193302,Hinterland Harbor,Hinterland Harbor,https://tcgplayer-cdn.tcgplayer.com/product/193302_200w.jpg,1,2477,https://cpt.tcgcsv.com/3lz2,2026-05-08T18:23:40.977,1,R,240,Land,5.58,6.82,11.39,6.0,,Foil,"Hinterland Harbor enters the battlefield tapped unless you control a Forest or an Island.
+<br>
+T: Add G or U.",,,"<em>""Our ancestors brought down a Phyrexian portal ship, then built our town on its hull. We're pretty proud of that.""
+<br>
+—Alene of Riverspan</em>"
+193302,Hinterland Harbor,Hinterland Harbor,https://tcgplayer-cdn.tcgplayer.com/product/193302_200w.jpg,1,2477,https://cpt.tcgcsv.com/3lz2,2026-05-08T18:23:40.977,1,R,240,Land,2.78,3.33,25.28,3.29,,Normal,"Hinterland Harbor enters the battlefield tapped unless you control a Forest or an Island.
+<br>
+T: Add G or U.",,,"<em>""Our ancestors brought down a Phyrexian portal ship, then built our town on its hull. We're pretty proud of that.""
+<br>
+—Alene of Riverspan</em>"
+193303,Isolated Chapel,Isolated Chapel,https://tcgplayer-cdn.tcgplayer.com/product/193303_200w.jpg,1,2477,https://cpt.tcgcsv.com/5lz2,2020-12-22T19:44:31.91,1,R,241,Land,4.0,6.1,25.58,5.99,7.99,Normal,"Isolated Chapel enters the battlefield tapped unless you control a Plains or a Swamp.
+<br>T: Add W or B.",,,"<em>Serra's blessing lies strongest upon Sursi, where her holy chapels are untouched even as the Cabal encroaches.</em>"
+193303,Isolated Chapel,Isolated Chapel,https://tcgplayer-cdn.tcgplayer.com/product/193303_200w.jpg,1,2477,https://cpt.tcgcsv.com/5lz2,2020-12-22T19:44:31.91,1,R,241,Land,9.38,11.75,19.99,13.52,,Foil,"Isolated Chapel enters the battlefield tapped unless you control a Plains or a Swamp.
+<br>T: Add W or B.",,,"<em>Serra's blessing lies strongest upon Sursi, where her holy chapels are untouched even as the Cabal encroaches.</em>"
+193313,Sulfur Falls,Sulfur Falls,https://tcgplayer-cdn.tcgplayer.com/product/193313_200w.jpg,1,2477,https://cpt.tcgcsv.com/hlz2,2026-05-11T13:35:03.67,1,R,247,Land,13.68,5006.34,9999.0,11.97,,Foil,"Sulfur Falls enters the battlefield tapped unless you control an Island or a Mountain.
+<br>
+T: Add U or R.",,,"<em>""We have inherited the mysteries of the Thran, but few of the answers.""
+<br>
+—Jhoira</em>"
+193313,Sulfur Falls,Sulfur Falls,https://tcgplayer-cdn.tcgplayer.com/product/193313_200w.jpg,1,2477,https://cpt.tcgcsv.com/hlz2,2026-05-11T13:35:03.67,1,R,247,Land,3.4,3.59,12.9,3.63,,Normal,"Sulfur Falls enters the battlefield tapped unless you control an Island or a Mountain.
+<br>
+T: Add U or R.",,,"<em>""We have inherited the mysteries of the Thran, but few of the answers.""
+<br>
+—Jhoira</em>"
+193314,Woodland Cemetery,Woodland Cemetery,https://tcgplayer-cdn.tcgplayer.com/product/193314_200w.jpg,1,2477,https://cpt.tcgcsv.com/jlz2,2026-05-11T20:22:33.01,1,R,248,Land,3.59,5.33,9999.0,4.52,,Normal,"Woodland Cemetery enters the battlefield tapped unless you control a Swamp or a Forest.
+<br>
+T: Add B or G.",,,"<em>""They never found the body of young Josu, or that of his murderous sister.""
+<br>
+—""The Fall of the House of Vess""</em>"
+193314,Woodland Cemetery,Woodland Cemetery,https://tcgplayer-cdn.tcgplayer.com/product/193314_200w.jpg,1,2477,https://cpt.tcgcsv.com/jlz2,2026-05-11T20:22:33.01,1,R,248,Land,48.61,107.94,9999.0,,107.91,Foil,"Woodland Cemetery enters the battlefield tapped unless you control a Swamp or a Forest.
+<br>
+T: Add B or G.",,,"<em>""They never found the body of young Josu, or that of his murderous sister.""
+<br>
+—""The Fall of the House of Vess""</em>"
+193315,Doom Whisperer,Doom Whisperer,https://tcgplayer-cdn.tcgplayer.com/product/193315_200w.jpg,1,2477,https://cpt.tcgcsv.com/klz2,2026-05-08T15:52:29.623,1,M,69,Creature — Nightmare Demon,13.15,15.12,94.31,13.15,,Foil,"Flying, trample
+<br>
+Pay 2 life: Surveil 2. <em>(Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</em>",6,6,<em>The sound of every twisted secret tempts you to hear another.</em>
+193315,Doom Whisperer,Doom Whisperer,https://tcgplayer-cdn.tcgplayer.com/product/193315_200w.jpg,1,2477,https://cpt.tcgcsv.com/klz2,2026-05-08T15:52:29.623,1,M,69,Creature — Nightmare Demon,5.96,7.43,49.44,6.77,30.76,Normal,"Flying, trample
+<br>
+Pay 2 life: Surveil 2. <em>(Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</em>",6,6,<em>The sound of every twisted secret tempts you to hear another.</em>
+193316,Experimental Frenzy,Experimental Frenzy,https://tcgplayer-cdn.tcgplayer.com/product/193316_200w.jpg,1,2477,https://cpt.tcgcsv.com/llz2,2026-05-08T16:25:34.58,1,R,99,Enchantment,0.39,0.97,7.17,0.64,1.29,Foil,"You may look at the top card of your library any time.
+<br>
+You may play the top card of your library.
+<br>
+You can't play cards from your hand.
+<br>
+3R: Destroy Experimental Frenzy.",,,<em>Turns out coffee is the weird aunt of invention.</em>
+193316,Experimental Frenzy,Experimental Frenzy,https://tcgplayer-cdn.tcgplayer.com/product/193316_200w.jpg,1,2477,https://cpt.tcgcsv.com/llz2,2026-05-08T16:25:34.58,1,R,99,Enchantment,0.18,0.54,7.17,0.48,0.49,Normal,"You may look at the top card of your library any time.
+<br>
+You may play the top card of your library.
+<br>
+You can't play cards from your hand.
+<br>
+3R: Destroy Experimental Frenzy.",,,<em>Turns out coffee is the weird aunt of invention.</em>
+193317,Risk Factor,Risk Factor,https://tcgplayer-cdn.tcgplayer.com/product/193317_200w.jpg,1,2477,https://cpt.tcgcsv.com/mlz2,2026-05-08T19:37:44.857,1,R,113,Instant,0.75,1.38,3.24,1.34,,Foil,"Target opponent may have Risk Factor deal 4 damage to them. If that player doesn't, you draw three cards.
+<br>
+Jump-start <em>(You may cast this card from your graveyard by discarding a card in addition to paying its other costs. Then exile this card.)</em>",,,
+193317,Risk Factor,Risk Factor,https://tcgplayer-cdn.tcgplayer.com/product/193317_200w.jpg,1,2477,https://cpt.tcgcsv.com/mlz2,2026-05-08T19:37:44.857,1,R,113,Instant,0.71,1.05,9999.0,0.84,,Normal,"Target opponent may have Risk Factor deal 4 damage to them. If that player doesn't, you draw three cards.
+<br>
+Jump-start <em>(You may cast this card from your graveyard by discarding a card in addition to paying its other costs. Then exile this card.)</em>",,,
+193318,Runaway Steam-Kin,Runaway Steam Kin,https://tcgplayer-cdn.tcgplayer.com/product/193318_200w.jpg,1,2477,https://cpt.tcgcsv.com/nlz2,2026-05-08T19:42:05.043,1,R,115,Creature — Elemental,8.89,9.92,11.61,9.95,,Foil,"Whenever you cast a red spell, if Runaway Steam-Kin has fewer than three +1/+1 counters on it, put a +1/+1 counter on Runaway Steam-Kin.
+<br>
+Remove three +1/+1 counters from Runaway Steam-Kin: Add RRR.",1,1,
+193318,Runaway Steam-Kin,Runaway Steam Kin,https://tcgplayer-cdn.tcgplayer.com/product/193318_200w.jpg,1,2477,https://cpt.tcgcsv.com/nlz2,2026-05-08T19:42:05.043,1,R,115,Creature — Elemental,2.4,2.84,14.99,2.99,,Normal,"Whenever you cast a red spell, if Runaway Steam-Kin has fewer than three +1/+1 counters on it, put a +1/+1 counter on Runaway Steam-Kin.
+<br>
+Remove three +1/+1 counters from Runaway Steam-Kin: Add RRR.",1,1,
+193319,Assassin's Trophy,Assassins Trophy,https://tcgplayer-cdn.tcgplayer.com/product/193319_200w.jpg,1,2477,https://cpt.tcgcsv.com/plz2,2026-05-08T14:38:35.447,1,R,152,Instant,2.89,3.55,9.99,3.33,3.5,Foil,"Destroy target permanent an opponent controls. Its controller may search their library for a basic land card, put it onto the battlefield, then shuffle their library.",,,<em>A power vacuum for Azorius. A keepsake for Vraska.</em>
+193319,Assassin's Trophy,Assassins Trophy,https://tcgplayer-cdn.tcgplayer.com/product/193319_200w.jpg,1,2477,https://cpt.tcgcsv.com/plz2,2026-05-08T14:38:35.447,1,R,152,Instant,1.41,2.47,12.91,1.97,3.59,Normal,"Destroy target permanent an opponent controls. Its controller may search their library for a basic land card, put it onto the battlefield, then shuffle their library.",,,<em>A power vacuum for Azorius. A keepsake for Vraska.</em>
+193320,"Aurelia, Exemplar of Justice",Aurelia Exemplar of Justice,https://tcgplayer-cdn.tcgplayer.com/product/193320_200w.jpg,1,2477,https://cpt.tcgcsv.com/qlz2,2026-05-08T14:44:28.29,1,M,153,Legendary Creature — Angel,19.75,50.17,118.4,29.84,96.93,Foil,"Flying
+<br>
+Mentor <em>(Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)</em>
+<br>
+At the beginning of combat on your turn, choose up to one target creature you control. Until end of turn, that creature gets +2/+0, gains trample if it's red, and gains vigilance if it's white.",2,5,
+193320,"Aurelia, Exemplar of Justice",Aurelia Exemplar of Justice,https://tcgplayer-cdn.tcgplayer.com/product/193320_200w.jpg,1,2477,https://cpt.tcgcsv.com/qlz2,2026-05-08T14:44:28.29,1,M,153,Legendary Creature — Angel,1.65,5.0,49.44,3.84,,Normal,"Flying
+<br>
+Mentor <em>(Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)</em>
+<br>
+At the beginning of combat on your turn, choose up to one target creature you control. Until end of turn, that creature gets +2/+0, gains trample if it's red, and gains vigilance if it's white.",2,5,
+193322,Ionize,Ionize,https://tcgplayer-cdn.tcgplayer.com/product/193322_200w.jpg,1,2477,https://cpt.tcgcsv.com/slz2,2026-05-08T18:27:20.94,1,R,179,Instant,0.69,1.08,3.2,0.83,,Foil,Counter target spell. Ionize deals 2 damage to that spell's controller.,,,"<em>""Countermagic is a simple process of breaking matter into its elementary particles.""</em>"
+193322,Ionize,Ionize,https://tcgplayer-cdn.tcgplayer.com/product/193322_200w.jpg,1,2477,https://cpt.tcgcsv.com/slz2,2026-05-08T18:27:20.94,1,R,179,Instant,0.25,0.7,9999.0,0.66,,Normal,Counter target spell. Ionize deals 2 damage to that spell's controller.,,,"<em>""Countermagic is a simple process of breaking matter into its elementary particles.""</em>"
+193323,Knight of Autumn,Knight of Autumn,https://tcgplayer-cdn.tcgplayer.com/product/193323_200w.jpg,1,2477,https://cpt.tcgcsv.com/tlz2,2026-05-08T18:42:39.5,1,R,183,Creature — Dryad Knight,0.45,0.89,3.2,0.85,,Normal,"When Knight of Autumn enters the battlefield, choose one —
+<br>
+• Put two +1/+1 counters on Knight of Autumn.
+<br>
+• Destroy target artifact or enchantment.
+<br>
+• You gain 4 life.",2,1,
+193323,Knight of Autumn,Knight of Autumn,https://tcgplayer-cdn.tcgplayer.com/product/193323_200w.jpg,1,2477,https://cpt.tcgcsv.com/tlz2,2026-05-08T18:42:39.5,1,R,183,Creature — Dryad Knight,2.0,3.12,20.77,3.11,6.63,Foil,"When Knight of Autumn enters the battlefield, choose one —
+<br>
+• Put two +1/+1 counters on Knight of Autumn.
+<br>
+• Destroy target artifact or enchantment.
+<br>
+• You gain 4 life.",2,1,
+193325,"Niv-Mizzet, Parun",Niv Mizzet Parun,https://tcgplayer-cdn.tcgplayer.com/product/193325_200w.jpg,1,2477,https://cpt.tcgcsv.com/wlz2,2026-07-30T21:54:13.39,1,R,192,Legendary Creature — Dragon Wizard,8.86,12.82,71.49,11.71,13.85,Foil,"This spell can't be countered.
+<br>
+Flying
+<br>
+Whenever you draw a card, Niv-Mizzet, Parun deals 1 damage to any target.
+<br>
+Whenever a player casts an instant or sorcery spell, you draw a card.",5,5,
+193325,"Niv-Mizzet, Parun",Niv Mizzet Parun,https://tcgplayer-cdn.tcgplayer.com/product/193325_200w.jpg,1,2477,https://cpt.tcgcsv.com/wlz2,2026-07-30T21:54:13.39,1,R,192,Legendary Creature — Dragon Wizard,6.0,8.12,347.92,7.2,,Normal,"This spell can't be countered.
+<br>
+Flying
+<br>
+Whenever you draw a card, Niv-Mizzet, Parun deals 1 damage to any target.
+<br>
+Whenever a player casts an instant or sorcery spell, you draw a card.",5,5,
+193326,Chromatic Lantern,Chromatic Lantern,https://tcgplayer-cdn.tcgplayer.com/product/193326_200w.jpg,1,2477,https://cpt.tcgcsv.com/xlz2,2026-06-25T00:03:08.96,1,R,233,Artifact,3.5,5.03,23.85,4.37,5.04,Foil,"Lands you control have ""T: Add one mana of any color.""
+<br>T: Add one mana of any color.",,,"<em>By guild tradition, any puddle of multicolored light on the cobblestones can serve as neutral ground.</em>"
+193326,Chromatic Lantern,Chromatic Lantern,https://tcgplayer-cdn.tcgplayer.com/product/193326_200w.jpg,1,2477,https://cpt.tcgcsv.com/xlz2,2026-06-25T00:03:08.96,1,R,233,Artifact,2.0,2.99,27.97,2.49,2.09,Normal,"Lands you control have ""T: Add one mana of any color.""
+<br>T: Add one mana of any color.",,,"<em>By guild tradition, any puddle of multicolored light on the cobblestones can serve as neutral ground.</em>"
+193327,Cleansing Nova,Cleansing Nova,https://tcgplayer-cdn.tcgplayer.com/product/193327_200w.jpg,1,2477,https://cpt.tcgcsv.com/zlz2,2026-05-08T15:30:08.047,1,R,9,Sorcery,3.74,5.04,6.44,2.0,,Foil,"Choose one —
+<br>
+• Destroy all creatures.
+<br>
+• Destroy all artifacts and enchantments.",,,"<em>In their final moments, the demons gazed upon grace in its purest form.</em>"
+193327,Cleansing Nova,Cleansing Nova,https://tcgplayer-cdn.tcgplayer.com/product/193327_200w.jpg,1,2477,https://cpt.tcgcsv.com/zlz2,2026-05-08T15:30:08.047,1,R,9,Sorcery,0.65,1.12,999.99,1.15,,Normal,"Choose one —
+<br>
+• Destroy all creatures.
+<br>
+• Destroy all artifacts and enchantments.",,,"<em>In their final moments, the demons gazed upon grace in its purest form.</em>"
+193328,Leonin Warleader,Leonin Warleader,https://tcgplayer-cdn.tcgplayer.com/product/193328_200w.jpg,1,2477,https://cpt.tcgcsv.com/Blz2,2019-06-28T17:41:16.173,1,R,23,Creature — Cat Soldier,5.99,8.67,9999.0,6.9,,Normal,"Whenever Leonin Warleader attacks, create two 1/1 white Cat creature tokens with lifelink that are tapped and attacking.",4,4,"<em>When one leonin hunts, many more are surely nearby.</em>"
+193328,Leonin Warleader,Leonin Warleader,https://tcgplayer-cdn.tcgplayer.com/product/193328_200w.jpg,1,2477,https://cpt.tcgcsv.com/Blz2,2019-06-28T17:41:16.173,1,R,23,Creature — Cat Soldier,18.99,34.69,198.91,,48.2,Foil,"Whenever Leonin Warleader attacks, create two 1/1 white Cat creature tokens with lifelink that are tapped and attacking.",4,4,"<em>When one leonin hunts, many more are surely nearby.</em>"
+193329,Remorseful Cleric,Remorseful Cleric,https://tcgplayer-cdn.tcgplayer.com/product/193329_200w.jpg,1,2477,https://cpt.tcgcsv.com/Clz2,2026-05-08T19:33:22.153,1,R,33,Creature — Spirit Cleric,0.78,1.03,4.5,0.84,,Normal,"Flying
+<br>
+Sacrifice Remorseful Cleric: Exile all cards from target player's graveyard.",2,1,<em>A lifetime of keeping up appearances is not enough to earn an eternity of rest.</em>
+193329,Remorseful Cleric,Remorseful Cleric,https://tcgplayer-cdn.tcgplayer.com/product/193329_200w.jpg,1,2477,https://cpt.tcgcsv.com/Clz2,2026-05-08T19:33:22.153,1,R,33,Creature — Spirit Cleric,0.88,5.41,18.29,7.5,,Foil,"Flying
+<br>
+Sacrifice Remorseful Cleric: Exile all cards from target player's graveyard.",2,1,<em>A lifetime of keeping up appearances is not enough to earn an eternity of rest.</em>
+193330,Resplendent Angel,Resplendent Angel,https://tcgplayer-cdn.tcgplayer.com/product/193330_200w.jpg,1,2477,https://cpt.tcgcsv.com/Dlz2,2019-06-28T17:42:16.437,1,M,34,Creature — Angel,13.75,21.99,94.31,13.78,19.99,Normal,"Flying
+<br>At the beginning of each end step, if you gained 5 or more life this turn, create a 4/4 white Angel creature token with flying and vigilance.
+<br>3WWW: Until end of turn, Resplendent Angel gets +2/+2 and gains lifelink.",3,3,
+193330,Resplendent Angel,Resplendent Angel,https://tcgplayer-cdn.tcgplayer.com/product/193330_200w.jpg,1,2477,https://cpt.tcgcsv.com/Dlz2,2019-06-28T17:42:16.437,1,M,34,Creature — Angel,26.4,57.5,583.96,26.32,137.58,Foil,"Flying
+<br>At the beginning of each end step, if you gained 5 or more life this turn, create a 4/4 white Angel creature token with flying and vigilance.
+<br>3WWW: Until end of turn, Resplendent Angel gets +2/+2 and gains lifelink.",3,3,
+193331,"Sai, Master Thopterist",Sai Master Thopterist,https://tcgplayer-cdn.tcgplayer.com/product/193331_200w.jpg,1,2477,https://cpt.tcgcsv.com/Flz2,2026-05-08T19:42:43.933,1,R,69,Legendary Creature — Human Artificer,9.0,11.55,18.37,7.38,,Foil,"Whenever you cast an artifact spell, create a 1/1 colorless Thopter artifact creature token with flying.
+<br>
+1U, Sacrifice two artifacts: Draw a card.",1,4,"<em>""Industry without artistry is just a fancy way to fill the junkyard.""</em>"
+193331,"Sai, Master Thopterist",Sai Master Thopterist,https://tcgplayer-cdn.tcgplayer.com/product/193331_200w.jpg,1,2477,https://cpt.tcgcsv.com/Flz2,2026-05-08T19:42:43.933,1,R,69,Legendary Creature — Human Artificer,2.7,4.29,21.99,1.74,8.78,Normal,"Whenever you cast an artifact spell, create a 1/1 colorless Thopter artifact creature token with flying.
+<br>
+1U, Sacrifice two artifacts: Draw a card.",1,4,"<em>""Industry without artistry is just a fancy way to fill the junkyard.""</em>"
+193332,Supreme Phantom,Supreme Phantom,https://tcgplayer-cdn.tcgplayer.com/product/193332_200w.jpg,1,2477,https://cpt.tcgcsv.com/Glz2,2023-04-14T15:51:35.18,1,R,76,Creature — Spirit,3.59,4.99,17.6,3.38,,Foil,"Flying
+<br>Other Spirits you control get +1/+1.",1,3,<em>A king's knowledge does not vanish when the heart stops beating.</em>
+193332,Supreme Phantom,Supreme Phantom,https://tcgplayer-cdn.tcgplayer.com/product/193332_200w.jpg,1,2477,https://cpt.tcgcsv.com/Glz2,2023-04-14T15:51:35.18,1,R,76,Creature — Spirit,1.49,3.0,9999.0,,,Normal,"Flying
+<br>Other Spirits you control get +1/+1.",1,3,<em>A king's knowledge does not vanish when the heart stops beating.</em>
+193336,Death Baron,Death Baron,https://tcgplayer-cdn.tcgplayer.com/product/193336_200w.jpg,1,2477,https://cpt.tcgcsv.com/Llz2,2026-05-08T15:42:50.723,1,R,90,Creature — Zombie Wizard,6.36,10.89,15.21,8.4,,Foil,Skeletons you control and other Zombies you control get +1/+1 and have deathtouch.,2,2,"<em>For the necromancer barons, killing and recruitment are one and the same.</em>"
+193336,Death Baron,Death Baron,https://tcgplayer-cdn.tcgplayer.com/product/193336_200w.jpg,1,2477,https://cpt.tcgcsv.com/Llz2,2026-05-08T15:42:50.723,1,R,90,Creature — Zombie Wizard,5.0,6.89,9.41,6.65,6.89,Normal,Skeletons you control and other Zombies you control get +1/+1 and have deathtouch.,2,2,"<em>For the necromancer barons, killing and recruitment are one and the same.</em>"
+193337,Banefire,Banefire,https://tcgplayer-cdn.tcgplayer.com/product/193337_200w.jpg,1,2477,https://cpt.tcgcsv.com/Mlz2,2026-05-08T14:46:05.667,1,R,130,Sorcery,6.99,9.17,18.34,,,Foil,"Banefire deals X damage to any target.
+<br>
+If X is 5 or more, this spell can't be countered and the damage can't be prevented.",,,"<em>For Sarkhan Vol, the dragon is the purest expression of life's savage splendor.</em>"
+193337,Banefire,Banefire,https://tcgplayer-cdn.tcgplayer.com/product/193337_200w.jpg,1,2477,https://cpt.tcgcsv.com/Mlz2,2026-05-08T14:46:05.667,1,R,130,Sorcery,2.48,3.69,5.55,,,Normal,"Banefire deals X damage to any target.
+<br>
+If X is 5 or more, this spell can't be countered and the damage can't be prevented.",,,"<em>For Sarkhan Vol, the dragon is the purest expression of life's savage splendor.</em>"
+193338,Demanding Dragon,Demanding Dragon,https://tcgplayer-cdn.tcgplayer.com/product/193338_200w.jpg,1,2477,https://cpt.tcgcsv.com/Nlz2,2019-06-28T17:53:09.63,1,R,135,Creature — Dragon,3.49,5.02,8.27,4.95,,Foil,"Flying
+<br>
+When Demanding Dragon enters the battlefield, it deals 5 damage to target opponent unless that player sacrifices a creature.",5,5,<em>A knight’s devotion to their steed goes only so far.</em>
+193338,Demanding Dragon,Demanding Dragon,https://tcgplayer-cdn.tcgplayer.com/product/193338_200w.jpg,1,2477,https://cpt.tcgcsv.com/Nlz2,2019-06-28T17:53:09.63,1,R,135,Creature — Dragon,1.55,2.05,6.15,1.9,,Normal,"Flying
+<br>
+When Demanding Dragon enters the battlefield, it deals 5 damage to target opponent unless that player sacrifices a creature.",5,5,<em>A knight’s devotion to their steed goes only so far.</em>
+193339,Goblin Trashmaster,Goblin Trashmaster,https://tcgplayer-cdn.tcgplayer.com/product/193339_200w.jpg,1,2477,https://cpt.tcgcsv.com/Plz2,2026-05-08T18:04:55.37,1,R,144,Creature — Goblin Warrior,31.49,53.67,55.09,,,Normal,"Other Goblins you control get +1/+1.
+<br>
+Sacrifice a Goblin: Destroy target artifact.",3,3,"<em>""Folks 'round here are too in love with their contraptions. Does them some good if we smash one every so often.""</em>"
+193339,Goblin Trashmaster,Goblin Trashmaster,https://tcgplayer-cdn.tcgplayer.com/product/193339_200w.jpg,1,2477,https://cpt.tcgcsv.com/Plz2,2026-05-08T18:04:55.37,1,R,144,Creature — Goblin Warrior,16.0,16.8,20.6,16.0,,Foil,"Other Goblins you control get +1/+1.
+<br>
+Sacrifice a Goblin: Destroy target artifact.",3,3,"<em>""Folks 'round here are too in love with their contraptions. Does them some good if we smash one every so often.""</em>"
+193340,Elvish Clancaller,Elvish Clancaller,https://tcgplayer-cdn.tcgplayer.com/product/193340_200w.jpg,1,2477,https://cpt.tcgcsv.com/Qlz2,2019-06-28T17:54:18.737,1,R,179,Creature — Elf Druid,3.29,5.69,8.3,2.42,,Foil,"Other Elves you control get +1/+1.
+<br>4GG, T: Search your library for a card named Elvish Clancaller, put it onto the battlefield, then shuffle your library.",1,1,<em>No single root feeds the forest.</em>
+193340,Elvish Clancaller,Elvish Clancaller,https://tcgplayer-cdn.tcgplayer.com/product/193340_200w.jpg,1,2477,https://cpt.tcgcsv.com/Qlz2,2019-06-28T17:54:18.737,1,R,179,Creature — Elf Druid,1.54,3.66,10.04,3.1,,Normal,"Other Elves you control get +1/+1.
+<br>4GG, T: Search your library for a card named Elvish Clancaller, put it onto the battlefield, then shuffle your library.",1,1,<em>No single root feeds the forest.</em>
+193342,Gigantosaurus,Gigantosaurus,https://tcgplayer-cdn.tcgplayer.com/product/193342_200w.jpg,1,2477,https://cpt.tcgcsv.com/Slz2,2019-06-28T17:55:10.85,1,R,185,Creature — Dinosaur,11.83,14.0,15.99,,,Foil,,10,10,"<em>""Each tooth is the length of a horse, and new ones grow every sixteen days. Let's get a closer look!""<br>—Vivien Reid</em>"
+193342,Gigantosaurus,Gigantosaurus,https://tcgplayer-cdn.tcgplayer.com/product/193342_200w.jpg,1,2477,https://cpt.tcgcsv.com/Slz2,2019-06-28T17:55:10.85,1,R,185,Creature — Dinosaur,5.89,7.2,10.2,5.26,,Normal,,10,10,"<em>""Each tooth is the length of a horse, and new ones grow every sixteen days. Let's get a closer look!""<br>—Vivien Reid</em>"
+193343,"Goreclaw, Terror of Qal Sisma",Goreclaw Terror of Qal Sisma,https://tcgplayer-cdn.tcgplayer.com/product/193343_200w.jpg,1,2477,https://cpt.tcgcsv.com/Tlz2,2026-05-08T18:09:03.013,1,R,186,Legendary Creature — Bear,5.73,11.49,96.95,5.73,32.96,Normal,"Creature spells you cast with power 4 or greater cost 2 less to cast.
+<br>
+Whenever Goreclaw, Terror of Qal Sisma attacks, each creature you control with power 4 or greater gets +1/+1 and gains trample until end of turn.",4,3,<em>You don't want to know how she got that name.</em>
+193343,"Goreclaw, Terror of Qal Sisma",Goreclaw Terror of Qal Sisma,https://tcgplayer-cdn.tcgplayer.com/product/193343_200w.jpg,1,2477,https://cpt.tcgcsv.com/Tlz2,2026-05-08T18:09:03.013,1,R,186,Legendary Creature — Bear,9.99,12.5,15.99,8.64,,Foil,"Creature spells you cast with power 4 or greater cost 2 less to cast.
+<br>
+Whenever Goreclaw, Terror of Qal Sisma attacks, each creature you control with power 4 or greater gets +1/+1 and gains trample until end of turn.",4,3,<em>You don't want to know how she got that name.</em>
+193344,Thorn Lieutenant,Thorn Lieutenant,https://tcgplayer-cdn.tcgplayer.com/product/193344_200w.jpg,1,2477,https://cpt.tcgcsv.com/Vlz2,2026-05-11T16:44:10.593,1,R,203,Creature — Elf Warrior,0.28,0.69,1.97,0.38,,Normal,"Whenever Thorn Lieutenant becomes the target of a spell or ability an opponent controls, create a 1/1 green Elf Warrior creature token.
+<br>
+5G: Thorn Lieutenant gets +4/+4 until end of turn.",2,3,
+193344,Thorn Lieutenant,Thorn Lieutenant,https://tcgplayer-cdn.tcgplayer.com/product/193344_200w.jpg,1,2477,https://cpt.tcgcsv.com/Vlz2,2026-05-11T16:44:10.593,1,R,203,Creature — Elf Warrior,0.48,1.36,3.43,0.5,,Foil,"Whenever Thorn Lieutenant becomes the target of a spell or ability an opponent controls, create a 1/1 green Elf Warrior creature token.
+<br>
+5G: Thorn Lieutenant gets +4/+4 until end of turn.",2,3,
+193345,Vivien Reid,Vivien Reid,https://tcgplayer-cdn.tcgplayer.com/product/193345_200w.jpg,1,2477,https://cpt.tcgcsv.com/Wlz2,2026-07-09T23:56:26.737,1,M,208,Legendary Planeswalker — Vivien,6.99,8.7,36.78,8.0,,Foil,"[+1]: Look at the top four cards of your library. You may reveal a creature or land card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+<br>
+[-3]: Destroy target artifact, enchantment, or creature with flying.
+<br>
+[-8]: You get an emblem with ""Creatures you control get +2/+2 and have vigilance, trample, and indestructible.""",,,
+193345,Vivien Reid,Vivien Reid,https://tcgplayer-cdn.tcgplayer.com/product/193345_200w.jpg,1,2477,https://cpt.tcgcsv.com/Wlz2,2026-07-09T23:56:26.737,1,M,208,Legendary Planeswalker — Vivien,2.82,3.78,49.59,2.83,,Normal,"[+1]: Look at the top four cards of your library. You may reveal a creature or land card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+<br>
+[-3]: Destroy target artifact, enchantment, or creature with flying.
+<br>
+[-8]: You get an emblem with ""Creatures you control get +2/+2 and have vigilance, trample, and indestructible.""",,,
+193346,Radiant Destiny,Radiant Destiny,https://tcgplayer-cdn.tcgplayer.com/product/193346_200w.jpg,1,2477,https://cpt.tcgcsv.com/Xlz2,2026-05-08T19:24:10.63,1,R,18,Enchantment,0.45,1.06,3.39,1.06,,Normal,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>
+As Radiant Destiny enters the battlefield, choose a creature type.
+<br>
+Creatures you control of the chosen type get +1/+1. As long as you have the city's blessing, they also have vigilance.",,,
+193346,Radiant Destiny,Radiant Destiny,https://tcgplayer-cdn.tcgplayer.com/product/193346_200w.jpg,1,2477,https://cpt.tcgcsv.com/Xlz2,2026-05-08T19:24:10.63,1,R,18,Enchantment,6.73,8.09,9999.0,7.05,,Foil,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>
+As Radiant Destiny enters the battlefield, choose a creature type.
+<br>
+Creatures you control of the chosen type get +1/+1. As long as you have the city's blessing, they also have vigilance.",,,
+193347,Slaughter the Strong,Slaughter the Strong,https://tcgplayer-cdn.tcgplayer.com/product/193347_200w.jpg,1,2477,https://cpt.tcgcsv.com/Zlz2,2026-05-08T20:07:25.78,1,R,22,Sorcery,5.02,7.0,8.24,,,Foil,"Each player chooses any number of creatures he or she controls with total power 4 or less, then sacrifices all other creatures he or she controls.",,,"<em>""Cut the beasts out from under them and their strength is nothing.""
+<br>
+—Vona of Iedo, Butcher of Magan</em>"
+193347,Slaughter the Strong,Slaughter the Strong,https://tcgplayer-cdn.tcgplayer.com/product/193347_200w.jpg,1,2477,https://cpt.tcgcsv.com/Zlz2,2026-05-08T20:07:25.78,1,R,22,Sorcery,0.59,2.52,4.2,2.99,,Normal,"Each player chooses any number of creatures he or she controls with total power 4 or less, then sacrifices all other creatures he or she controls.",,,"<em>""Cut the beasts out from under them and their strength is nothing.""
+<br>
+—Vona of Iedo, Butcher of Magan</em>"
+193348,"Zetalpa, Primal Dawn",Zetalpa Primal Dawn,https://tcgplayer-cdn.tcgplayer.com/product/193348_200w.jpg,1,2477,https://cpt.tcgcsv.com/-lz2,2026-05-11T20:32:31.137,1,R,30,Legendary Creature — Elder Dinosaur,2.91,5.96,15.63,2.77,,Foil,"Flying, double strike, vigilance, trample, indestructible",4,8,<em>The sky takes flight and the earth trembles.</em>
+193348,"Zetalpa, Primal Dawn",Zetalpa Primal Dawn,https://tcgplayer-cdn.tcgplayer.com/product/193348_200w.jpg,1,2477,https://cpt.tcgcsv.com/-lz2,2026-05-11T20:32:31.137,1,R,30,Legendary Creature — Elder Dinosaur,2.8,3.7,4.22,3.55,,Normal,"Flying, double strike, vigilance, trample, indestructible",4,8,<em>The sky takes flight and the earth trembles.</em>
+193349,Admiral's Order,Admirals Order,https://tcgplayer-cdn.tcgplayer.com/product/193349_200w.jpg,1,2477,https://cpt.tcgcsv.com/_lz2,2026-05-08T14:23:08.583,1,R,31,Instant,0.49,1.54,3.49,0.96,,Normal,"<em>Raid</em> — If you attacked with a creature this turn, you may pay U rather than pay this spell's mana cost.
+<br>
+Counter target spell.",,,"<em>""Damn the cannons, mates. Charge!""</em>"
+193349,Admiral's Order,Admirals Order,https://tcgplayer-cdn.tcgplayer.com/product/193349_200w.jpg,1,2477,https://cpt.tcgcsv.com/_lz2,2026-05-08T14:23:08.583,1,R,31,Instant,1.92,2.52,5.0,3.0,,Foil,"<em>Raid</em> — If you attacked with a creature this turn, you may pay U rather than pay this spell's mana cost.
+<br>
+Counter target spell.",,,"<em>""Damn the cannons, mates. Charge!""</em>"
+193350,"Nezahal, Primal Tide",Nezahal Primal Tide,https://tcgplayer-cdn.tcgplayer.com/product/193350_200w.jpg,1,2477,https://cpt.tcgcsv.com/0mz2,2026-05-08T19:17:49.657,1,R,45,Legendary Creature — Elder Dinosaur,8.29,11.82,66.8,11.74,66.8,Normal,"Nezahal, Primal Tide can't be countered.
+<br>
+You have no maximum hand size.
+<br>
+Whenever an opponent casts a noncreature spell, draw a card.
+<br>
+Discard three cards: Exile Nezahal. Return it to the battlefield tapped under its owner's control at the beginning of the next end step.",7,7,
+193350,"Nezahal, Primal Tide",Nezahal Primal Tide,https://tcgplayer-cdn.tcgplayer.com/product/193350_200w.jpg,1,2477,https://cpt.tcgcsv.com/0mz2,2026-05-08T19:17:49.657,1,R,45,Legendary Creature — Elder Dinosaur,31.0,99.88,202923.04,28.21,,Foil,"Nezahal, Primal Tide can't be countered.
+<br>
+You have no maximum hand size.
+<br>
+Whenever an opponent casts a noncreature spell, draw a card.
+<br>
+Discard three cards: Exile Nezahal. Return it to the battlefield tapped under its owner's control at the beginning of the next end step.",7,7,
+193351,Seafloor Oracle,Seafloor Oracle,https://tcgplayer-cdn.tcgplayer.com/product/193351_200w.jpg,1,2477,https://cpt.tcgcsv.com/2mz2,2026-05-08T19:45:08.433,1,R,51,Creature — Merfolk Wizard,1.85,2.01,2.17,1.76,,Foil,"Whenever a Merfolk you control deals combat damage to a player, draw a card.",2,3,"<em>Where the light falls dim and blue on broken ships, secrets lie unclaimed.</em>"
+193351,Seafloor Oracle,Seafloor Oracle,https://tcgplayer-cdn.tcgplayer.com/product/193351_200w.jpg,1,2477,https://cpt.tcgcsv.com/2mz2,2026-05-08T19:45:08.433,1,R,51,Creature — Merfolk Wizard,0.65,1.56,2.94,1.1,,Normal,"Whenever a Merfolk you control deals combat damage to a player, draw a card.",2,3,"<em>Where the light falls dim and blue on broken ships, secrets lie unclaimed.</em>"
+193352,Warkite Marauder,Warkite Marauder,https://tcgplayer-cdn.tcgplayer.com/product/193352_200w.jpg,1,2477,https://cpt.tcgcsv.com/3mz2,2026-05-11T18:30:55.14,1,R,60,Creature — Human Pirate,2.04,5.75,6.1,,,Foil,"Flying
+<br>
+Whenever Warkite Marauder attacks, target creature defending player controls loses all abilities and has base power and toughness 0/1 until end of turn.",2,1,
+193352,Warkite Marauder,Warkite Marauder,https://tcgplayer-cdn.tcgplayer.com/product/193352_200w.jpg,1,2477,https://cpt.tcgcsv.com/3mz2,2026-05-11T18:30:55.14,1,R,60,Creature — Human Pirate,1.0,1.39,3.65,1.3,,Normal,"Flying
+<br>
+Whenever Warkite Marauder attacks, target creature defending player controls loses all abilities and has base power and toughness 0/1 until end of turn.",2,1,
+193353,Dire Fleet Poisoner,Dire Fleet Poisoner,https://tcgplayer-cdn.tcgplayer.com/product/193353_200w.jpg,1,2477,https://cpt.tcgcsv.com/5mz2,2026-05-08T15:45:55.22,1,R,68,Creature — Human Pirate,1.95,3.98,6.0,,,Foil,"Flash
+<br>
+Deathtouch
+<br>
+When Dire Fleet Poisoner enters the battlefield, target attacking Pirate you control gets +1/+1 and gains deathtouch until end of turn.",2,2,
+193353,Dire Fleet Poisoner,Dire Fleet Poisoner,https://tcgplayer-cdn.tcgplayer.com/product/193353_200w.jpg,1,2477,https://cpt.tcgcsv.com/5mz2,2026-05-08T15:45:55.22,1,R,68,Creature — Human Pirate,2.35,4.15,5.39,2.35,,Normal,"Flash
+<br>
+Deathtouch
+<br>
+When Dire Fleet Poisoner enters the battlefield, target attacking Pirate you control gets +1/+1 and gains deathtouch until end of turn.",2,2,
+193354,Mastermind's Acquisition,Masterminds Acquisition,https://tcgplayer-cdn.tcgplayer.com/product/193354_200w.jpg,1,2477,https://cpt.tcgcsv.com/6mz2,2026-05-08T19:08:45.373,1,R,77,Sorcery,8.48,13.99,14.0,5.24,,Foil,"Chose one —
+<br>
+• Search your library for a card, put it into your hand, then shuffle your library.
+<br>
+• Choose a card you own from outside the game and put it into your hand.",,,<em>Another piece of a nefarious puzzle.</em>
+193354,Mastermind's Acquisition,Masterminds Acquisition,https://tcgplayer-cdn.tcgplayer.com/product/193354_200w.jpg,1,2477,https://cpt.tcgcsv.com/6mz2,2026-05-08T19:08:45.373,1,R,77,Sorcery,3.94,5.68,6.15,4.65,,Normal,"Chose one —
+<br>
+• Search your library for a card, put it into your hand, then shuffle your library.
+<br>
+• Choose a card you own from outside the game and put it into your hand.",,,<em>Another piece of a nefarious puzzle.</em>
+193357,"Tetzimoc, Primal Death",Tetzimoc Primal Death,https://tcgplayer-cdn.tcgplayer.com/product/193357_200w.jpg,1,2477,https://cpt.tcgcsv.com/9mz2,2023-07-02T11:08:49.173,1,R,86,Legendary Creature — Elder Dinosaur,3.23,4.49,6.82,3.39,,Normal,"Deathtouch
+<br>B, Reveal Tetzimoc, Primal Death from your hand: Put a prey counter on target creature. Activate this ability only during your turn.
+<br>When Tetzimoc enters the battlefield, destroy each creature your opponents control with a prey counter on it.",6,6,
+193357,"Tetzimoc, Primal Death",Tetzimoc Primal Death,https://tcgplayer-cdn.tcgplayer.com/product/193357_200w.jpg,1,2477,https://cpt.tcgcsv.com/9mz2,2023-07-02T11:08:49.173,1,R,86,Legendary Creature — Elder Dinosaur,7.99,9.79,13.18,9.79,,Foil,"Deathtouch
+<br>B, Reveal Tetzimoc, Primal Death from your hand: Put a prey counter on target creature. Activate this ability only during your turn.
+<br>When Tetzimoc enters the battlefield, destroy each creature your opponents control with a prey counter on it.",6,6,
+193358,Vona's Hunger,Vonas Hunger,https://tcgplayer-cdn.tcgplayer.com/product/193358_200w.jpg,1,2477,https://cpt.tcgcsv.com/bmz2,2019-06-28T18:06:36.613,1,R,90,Instant,5.39,11.36,17.54,13.59,,Normal,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>Each opponent sacrifices a creature. If you have the city's blessing, instead each opponent sacrifices half the creatures he or she controls, rounded up.",,,
+193358,Vona's Hunger,Vonas Hunger,https://tcgplayer-cdn.tcgplayer.com/product/193358_200w.jpg,1,2477,https://cpt.tcgcsv.com/bmz2,2019-06-28T18:06:36.613,1,R,90,Instant,13.91,15.99,19.96,13.91,,Foil,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>Each opponent sacrifices a creature. If you have the city's blessing, instead each opponent sacrifices half the creatures he or she controls, rounded up.",,,
+193359,Blood Sun,Blood Sun,https://tcgplayer-cdn.tcgplayer.com/product/193359_200w.jpg,1,2477,https://cpt.tcgcsv.com/cmz2,2026-05-08T14:52:15.253,1,R,92,Enchantment,1.4,1.95,5.08,1.51,,Normal,"When Blood Sun enters the battlefield, draw a card.
+<br>
+All lands lose all abilities except mana abilities.",,,"<em>As the struggle raged for control of the Immortal Sun, the world grew dark under a blood-red sky.</em>"
+193359,Blood Sun,Blood Sun,https://tcgplayer-cdn.tcgplayer.com/product/193359_200w.jpg,1,2477,https://cpt.tcgcsv.com/cmz2,2026-05-08T14:52:15.253,1,R,92,Enchantment,4.94,6.24,8.7,6.24,,Foil,"When Blood Sun enters the battlefield, draw a card.
+<br>
+All lands lose all abilities except mana abilities.",,,"<em>As the struggle raged for control of the Immortal Sun, the world grew dark under a blood-red sky.</em>"
+193360,Dire Fleet Daredevil,Dire Fleet Daredevil,https://tcgplayer-cdn.tcgplayer.com/product/193360_200w.jpg,1,2477,https://cpt.tcgcsv.com/dmz2,2026-05-08T15:45:11.857,1,R,99,Creature — Human Pirate,3.99,5.0,7.7,1.42,,Foil,"First strike
+<br>
+When Dire Fleet Daredevil enters the battlefield, exile target instant or sorcery card from an opponent's graveyard. You may cast that card this turn, and you may spend mana as though it were mana of any type to cast that spell. If that card would be put into a graveyard this turn, exile it instead.",2,1,
+193360,Dire Fleet Daredevil,Dire Fleet Daredevil,https://tcgplayer-cdn.tcgplayer.com/product/193360_200w.jpg,1,2477,https://cpt.tcgcsv.com/dmz2,2026-05-08T15:45:11.857,1,R,99,Creature — Human Pirate,0.99,1.99,11.83,1.99,,Normal,"First strike
+<br>
+When Dire Fleet Daredevil enters the battlefield, exile target instant or sorcery card from an opponent's graveyard. You may cast that card this turn, and you may spend mana as though it were mana of any type to cast that spell. If that card would be put into a graveyard this turn, exile it instead.",2,1,
+193361,"Etali, Primal Storm",Etali Primal Storm,https://tcgplayer-cdn.tcgplayer.com/product/193361_200w.jpg,1,2477,https://cpt.tcgcsv.com/fmz2,2026-05-08T15:59:34.327,1,R,100,Legendary Creature — Elder Dinosaur,1.99,4.04,96.95,4.04,7.6,Normal,"Whenever Etali, Primal Storm attacks, exile the top card of each player's library, then you may cast any number of nonland cards exiled this way without paying their mana costs.",6,6,<em>The storm rages and the earth breaks.</em>
+193361,"Etali, Primal Storm",Etali Primal Storm,https://tcgplayer-cdn.tcgplayer.com/product/193361_200w.jpg,1,2477,https://cpt.tcgcsv.com/fmz2,2026-05-08T15:59:34.327,1,R,100,Legendary Creature — Elder Dinosaur,2.28,2.49,7.49,2.4,,Foil,"Whenever Etali, Primal Storm attacks, exile the top card of each player's library, then you may cast any number of nonland cards exiled this way without paying their mana costs.",6,6,<em>The storm rages and the earth breaks.</em>
+193362,Rekindling Phoenix,Rekindling Phoenix,https://tcgplayer-cdn.tcgplayer.com/product/193362_200w.jpg,1,2477,https://cpt.tcgcsv.com/gmz2,2026-05-08T19:32:43.153,1,M,111,Creature — Phoenix,3.05,5.37,49.44,3.6,,Foil,"Flying
+<br>
+When Rekindling Phoenix dies, create a 0/1 red Elemental creature token with ""At the beginning of your upkeep, sacrifice this creature and return target card named Rekindling Phoenix from your graveyard to the battlefield. It gains haste until end of turn.""",4,3,
+193362,Rekindling Phoenix,Rekindling Phoenix,https://tcgplayer-cdn.tcgplayer.com/product/193362_200w.jpg,1,2477,https://cpt.tcgcsv.com/gmz2,2026-05-08T19:32:43.153,1,M,111,Creature — Phoenix,1.07,1.64,19.58,1.21,,Normal,"Flying
+<br>
+When Rekindling Phoenix dies, create a 0/1 red Elemental creature token with ""At the beginning of your upkeep, sacrifice this creature and return target card named Rekindling Phoenix from your graveyard to the battlefield. It gains haste until end of turn.""",4,3,
+193363,Silverclad Ferocidons,Silverclad Ferocidons,https://tcgplayer-cdn.tcgplayer.com/product/193363_200w.jpg,1,2477,https://cpt.tcgcsv.com/hmz2,2026-05-08T20:04:17.183,1,R,115,Creature — Dinosaur,3.65,11.75,20.99,13.33,,Normal,"<em>Enrage</em> — Whenever Silverclad Ferocidons is dealt damage, each opponent sacrifices a permanent.",8,5,"<em>""Control them? No. I gird them in armor and let them loose.""
+<br>
+—Yacha, Otepec huntmaster</em>"
+193363,Silverclad Ferocidons,Silverclad Ferocidons,https://tcgplayer-cdn.tcgplayer.com/product/193363_200w.jpg,1,2477,https://cpt.tcgcsv.com/hmz2,2026-05-08T20:04:17.183,1,R,115,Creature — Dinosaur,14.33,15.86,24.95,,,Foil,"<em>Enrage</em> — Whenever Silverclad Ferocidons is dealt damage, each opponent sacrifices a permanent.",8,5,"<em>""Control them? No. I gird them in armor and let them loose.""
+<br>
+—Yacha, Otepec huntmaster</em>"
+193364,Tilonalli's Summoner,Tilonallis Summoner,https://tcgplayer-cdn.tcgplayer.com/product/193364_200w.jpg,1,2477,https://cpt.tcgcsv.com/jmz2,2026-05-11T18:01:07.6,1,R,121,Creature — Human Shaman,3.04,4.52,7.0,3.69,,Normal,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>
+Whenever Tilonalli's Summoner attacks, you may pay XR. If you do, create X 1/1 red Elemental creature tokens that are tapped and attacking. At the beginning of of the next end step, exile those tokens unless you have the city's blessing.",1,1,
+193364,Tilonalli's Summoner,Tilonallis Summoner,https://tcgplayer-cdn.tcgplayer.com/product/193364_200w.jpg,1,2477,https://cpt.tcgcsv.com/jmz2,2026-05-11T18:01:07.6,1,R,121,Creature — Human Shaman,2.16,7.11,10.5,,,Foil,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>
+Whenever Tilonalli's Summoner attacks, you may pay XR. If you do, create X 1/1 red Elemental creature tokens that are tapped and attacking. At the beginning of of the next end step, exile those tokens unless you have the city's blessing.",1,1,
+193365,Drawn from Dreams,Drawn from Dreams,https://tcgplayer-cdn.tcgplayer.com/product/193365_200w.jpg,1,2477,https://cpt.tcgcsv.com/kmz2,2024-11-27T15:15:09.02,1,R,56,Sorcery,0.25,1.02,2.02,0.39,,Foil,Look at the top seven cards of your library. Put two of them into your hand and the rest on the bottom of your library in a random order.,,,"<em>""From a sea of infinite possibilities, our choices create the future.""<br>—Mu Yanling</em>"
+193365,Drawn from Dreams,Drawn from Dreams,https://tcgplayer-cdn.tcgplayer.com/product/193365_200w.jpg,1,2477,https://cpt.tcgcsv.com/kmz2,2024-11-27T15:15:09.02,1,R,56,Sorcery,0.19,0.52,9999.0,0.29,,Normal,Look at the top seven cards of your library. Put two of them into your hand and the rest on the bottom of your library in a random order.,,,"<em>""From a sea of infinite possibilities, our choices create the future.""<br>—Mu Yanling</em>"
+193366,Deeproot Elite,Deeproot Elite,https://tcgplayer-cdn.tcgplayer.com/product/193366_200w.jpg,1,2477,https://cpt.tcgcsv.com/lmz2,2026-05-08T15:44:27.653,1,R,127,Creature — Merfolk Warrior,3.15,11.15,17.93,2.82,,Foil,"Whenever another Merfolk enters the battlefield under your control, put a +1/+1 counter on target Merfolk you control.",1,1,"<em>""You think I stand alone? I have the forest at my call, the waters at my back. I outnumber you.""</em>"
+193366,Deeproot Elite,Deeproot Elite,https://tcgplayer-cdn.tcgplayer.com/product/193366_200w.jpg,1,2477,https://cpt.tcgcsv.com/lmz2,2026-05-08T15:44:27.653,1,R,127,Creature — Merfolk Warrior,1.0,1.08,19.98,1.3,,Normal,"Whenever another Merfolk enters the battlefield under your control, put a +1/+1 counter on target Merfolk you control.",1,1,"<em>""You think I stand alone? I have the forest at my call, the waters at my back. I outnumber you.""</em>"
+193367,"Ghalta, Primal Hunger",Ghalta Primal Hunger,https://tcgplayer-cdn.tcgplayer.com/product/193367_200w.jpg,1,2477,https://cpt.tcgcsv.com/mmz2,2023-01-14T17:05:57.33,1,R,130,Legendary Creature — Elder Dinosaur,6.55,9.38,58.48,11.5,,Foil,"Ghalta, Primal Hunger costs X less to cast, where X is the total power of creatures you control.
+<br>Trample",12,12,"<em>The earth walks, strongest of all.</em>"
+193367,"Ghalta, Primal Hunger",Ghalta Primal Hunger,https://tcgplayer-cdn.tcgplayer.com/product/193367_200w.jpg,1,2477,https://cpt.tcgcsv.com/mmz2,2023-01-14T17:05:57.33,1,R,130,Legendary Creature — Elder Dinosaur,3.0,5.36,7.68,5.36,,Normal,"Ghalta, Primal Hunger costs X less to cast, where X is the total power of creatures you control.
+<br>Trample",12,12,"<em>The earth walks, strongest of all.</em>"
+193368,Path of Discovery,Path of Discovery,https://tcgplayer-cdn.tcgplayer.com/product/193368_200w.jpg,1,2477,https://cpt.tcgcsv.com/nmz2,2026-05-08T19:22:36.617,1,R,142,Enchantment,1.25,2.54,19.53,2.79,2.79,Foil,"Whenever a creature enters the battlefield under your control, it explores. <em>(Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on the creature, then put the card back or put it into your graveyard.)</em>",,,
+193368,Path of Discovery,Path of Discovery,https://tcgplayer-cdn.tcgplayer.com/product/193368_200w.jpg,1,2477,https://cpt.tcgcsv.com/nmz2,2026-05-08T19:22:36.617,1,R,142,Enchantment,0.5,1.0,7.17,0.84,0.84,Normal,"Whenever a creature enters the battlefield under your control, it explores. <em>(Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on the creature, then put the card back or put it into your graveyard.)</em>",,,
+193369,Jadelight Ranger,Jadelight Ranger,https://tcgplayer-cdn.tcgplayer.com/product/193369_200w.jpg,1,2477,https://cpt.tcgcsv.com/pmz2,2019-06-28T18:19:52.663,1,R,136,Creature — Merfolk Scout,0.69,1.47,2.99,1.47,,Normal,"When Jadelight Ranger enters the battlefield, it explores, then it explores again. <em>(Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard. Then repeat this process.)</em>",2,1,
+193369,Jadelight Ranger,Jadelight Ranger,https://tcgplayer-cdn.tcgplayer.com/product/193369_200w.jpg,1,2477,https://cpt.tcgcsv.com/pmz2,2019-06-28T18:19:52.663,1,R,136,Creature — Merfolk Scout,3.15,4.25,4.85,3.15,,Foil,"When Jadelight Ranger enters the battlefield, it explores, then it explores again. <em>(Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard. Then repeat this process.)</em>",2,1,
+193370,Tendershoot Dryad,Tendershoot Dryad,https://tcgplayer-cdn.tcgplayer.com/product/193370_200w.jpg,1,2477,https://cpt.tcgcsv.com/qmz2,2022-11-25T16:37:18.343,1,R,147,Creature — Dryad,7.51,8.69,25.69,8.43,,Foil,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>At the beginning of each upkeep, create a 1/1 green Saproling creature token.
+<br>Saprolings you control get +2/+2 as long as you have the city's blessing.",2,2,
+193370,Tendershoot Dryad,Tendershoot Dryad,https://tcgplayer-cdn.tcgplayer.com/product/193370_200w.jpg,1,2477,https://cpt.tcgcsv.com/qmz2,2022-11-25T16:37:18.343,1,R,147,Creature — Dryad,3.53,8.5,35.78,9.76,35.07,Normal,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>At the beginning of each upkeep, create a 1/1 green Saproling creature token.
+<br>Saprolings you control get +2/+2 as long as you have the city's blessing.",2,2,
+193371,Wayward Swordtooth,Wayward Swordtooth,https://tcgplayer-cdn.tcgplayer.com/product/193371_200w.jpg,1,2477,https://cpt.tcgcsv.com/rmz2,2021-09-19T02:50:51.29,1,R,150,Creature — Dinosaur,6.0,9.54,29.9,7.56,16.92,Foil,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>You may play an additional land on each of your turns.
+<br>Wayward Swordtooth can't attack or block unless you have the city's blessing.",5,5,
+193371,Wayward Swordtooth,Wayward Swordtooth,https://tcgplayer-cdn.tcgplayer.com/product/193371_200w.jpg,1,2477,https://cpt.tcgcsv.com/rmz2,2021-09-19T02:50:51.29,1,R,150,Creature — Dinosaur,4.0,5.48,15.0,4.1,,Normal,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>You may play an additional land on each of your turns.
+<br>Wayward Swordtooth can't attack or block unless you have the city's blessing.",5,5,
+193372,World Shaper,World Shaper,https://tcgplayer-cdn.tcgplayer.com/product/193372_200w.jpg,1,2477,https://cpt.tcgcsv.com/smz2,2026-05-11T20:23:22.81,1,R,151,Creature — Merfolk Shaman,8.23,12.66,19.66,12.66,,Foil,"When World Shaper attacks, you may put the top three cards of your library into your graveyard.
+<br>
+When World Shaper dies, put all land cards from your graveyard onto the battlefield tapped.",3,3,"<em>""The Great River will not be tamed.""</em>"
+193372,World Shaper,World Shaper,https://tcgplayer-cdn.tcgplayer.com/product/193372_200w.jpg,1,2477,https://cpt.tcgcsv.com/smz2,2026-05-11T20:23:22.81,1,R,151,Creature — Merfolk Shaman,6.5,9.65,34.99,9.38,,Normal,"When World Shaper attacks, you may put the top three cards of your library into your graveyard.
+<br>
+When World Shaper dies, put all land cards from your graveyard onto the battlefield tapped.",3,3,"<em>""The Great River will not be tamed.""</em>"
+193373,Siegehorn Ceratops,Siegehorn Ceratops,https://tcgplayer-cdn.tcgplayer.com/product/193373_200w.jpg,1,2477,https://cpt.tcgcsv.com/tmz2,2026-05-08T19:59:42.76,1,R,171,Creature — Dinosaur,4.69,4.7,6.0,2.66,,Foil,"<em>Enrage</em> — Whenever Siegehorn Ceratops is dealt damage, put two +1/+1 counters on it. <em>(It must survive the damage to get the counters.)</em>",2,2,"<em>To a siegehorn, there is no such thing as a dead end.</em>"
+193373,Siegehorn Ceratops,Siegehorn Ceratops,https://tcgplayer-cdn.tcgplayer.com/product/193373_200w.jpg,1,2477,https://cpt.tcgcsv.com/tmz2,2026-05-08T19:59:42.76,1,R,171,Creature — Dinosaur,2.99,3.81,5.3,3.81,,Normal,"<em>Enrage</em> — Whenever Siegehorn Ceratops is dealt damage, put two +1/+1 counters on it. <em>(It must survive the damage to get the counters.)</em>",2,2,"<em>To a siegehorn, there is no such thing as a dead end.</em>"
+193374,"Zacama, Primal Calamity",Zacama Primal Calamity,https://tcgplayer-cdn.tcgplayer.com/product/193374_200w.jpg,1,2477,https://cpt.tcgcsv.com/vmz2,2026-05-11T20:31:38.707,1,M,174,Legendary Creature — Elder Dinosaur,2.99,5.48,49.59,5.46,,Normal,"Vigilance, reach, trample
+<br>
+When Zacama, Primal Calamity enters the battlefield, if you cast it, untap all lands you control.
+<br>
+2R: Zacama deals 3 damage to target creature.
+<br>
+2G: Destroy target artifact or enchantment.
+<br>
+2W: You gain 3 life.",9,9,
+193374,"Zacama, Primal Calamity",Zacama Primal Calamity,https://tcgplayer-cdn.tcgplayer.com/product/193374_200w.jpg,1,2477,https://cpt.tcgcsv.com/vmz2,2026-05-11T20:31:38.707,1,M,174,Legendary Creature — Elder Dinosaur,5.19,23.62,96.95,1.2,50.13,Foil,"Vigilance, reach, trample
+<br>
+When Zacama, Primal Calamity enters the battlefield, if you cast it, untap all lands you control.
+<br>
+2R: Zacama deals 3 damage to target creature.
+<br>
+2G: Destroy target artifact or enchantment.
+<br>
+2W: You gain 3 life.",9,9,
+193375,The Immortal Sun,The Immortal Sun,https://tcgplayer-cdn.tcgplayer.com/product/193375_200w.jpg,1,2477,https://cpt.tcgcsv.com/wmz2,2024-02-16T17:55:23.353,1,M,180,Legendary Artifact,14.25,17.5,94.31,12.82,,Normal,"Players can't activate planeswalkers' loyal abilities.
+<br>At the beginning of your draw step, draw an additional card.
+<br>Spells you cast cost 1 less to cast.
+<br>Creatures you control get +1/+1.",,,
+193375,The Immortal Sun,The Immortal Sun,https://tcgplayer-cdn.tcgplayer.com/product/193375_200w.jpg,1,2477,https://cpt.tcgcsv.com/wmz2,2024-02-16T17:55:23.353,1,M,180,Legendary Artifact,20.66,30.23,433.46,22.16,,Foil,"Players can't activate planeswalkers' loyal abilities.
+<br>At the beginning of your draw step, draw an additional card.
+<br>Spells you cast cost 1 less to cast.
+<br>Creatures you control get +1/+1.",,,
+193376,Silent Gravestone,Silent Gravestone,https://tcgplayer-cdn.tcgplayer.com/product/193376_200w.jpg,1,2477,https://cpt.tcgcsv.com/xmz2,2026-05-08T20:03:02.053,1,R,182,Artifact,1.5,2.0,2.75,1.48,,Foil,"Cards in graveyards can't be the targets of spells or abilities.
+<br>
+4, T: Exile Silent Gravestone and all cards from all graveyards. Draw a card.",,,<em>Made to ward off the Grim Captain and silence the lure of undeath.</em>
+193376,Silent Gravestone,Silent Gravestone,https://tcgplayer-cdn.tcgplayer.com/product/193376_200w.jpg,1,2477,https://cpt.tcgcsv.com/xmz2,2026-05-08T20:03:02.053,1,R,182,Artifact,1.09,1.36,3.59,1.2,,Normal,"Cards in graveyards can't be the targets of spells or abilities.
+<br>
+4, T: Exile Silent Gravestone and all cards from all graveyards. Draw a card.",,,<em>Made to ward off the Grim Captain and silence the lure of undeath.</em>
+193377,Arch of Orazca,Arch of Orazca,https://tcgplayer-cdn.tcgplayer.com/product/193377_200w.jpg,1,2477,https://cpt.tcgcsv.com/zmz2,2026-05-08T14:35:40.99,1,R,185,Land,0.8,1.91,4.14,1.77,,Normal,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>
+T: Add C to your mana pool.
+<br>
+5, T: Draw a card. Activate this ability only if you have the city's blessing.",,,
+193377,Arch of Orazca,Arch of Orazca,https://tcgplayer-cdn.tcgplayer.com/product/193377_200w.jpg,1,2477,https://cpt.tcgcsv.com/zmz2,2026-05-08T14:35:40.99,1,R,185,Land,3.66,7.09,9.31,,,Foil,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>
+T: Add C to your mana pool.
+<br>
+5, T: Draw a card. Activate this ability only if you have the city's blessing.",,,
+193378,Benthic Biomancer,Benthic Biomancer,https://tcgplayer-cdn.tcgplayer.com/product/193378_200w.jpg,1,2477,https://cpt.tcgcsv.com/Bmz2,2026-05-08T14:49:53.893,1,R,32,Creature — Merfolk Wizard Mutant,0.92,1.65,2.4,0.94,,Normal,"1U: Adapt 1. <em>(If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.)</em>
+<br>
+Whenever one or more +1/+1 counters are put on Benthic Biomancer, draw a card, then discard a card.",1,1,"<em>""I am my life's work.""</em>"
+193378,Benthic Biomancer,Benthic Biomancer,https://tcgplayer-cdn.tcgplayer.com/product/193378_200w.jpg,1,2477,https://cpt.tcgcsv.com/Bmz2,2026-05-08T14:49:53.893,1,R,32,Creature — Merfolk Wizard Mutant,3.49,3.49,3.49,3.55,,Foil,"1U: Adapt 1. <em>(If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.)</em>
+<br>
+Whenever one or more +1/+1 counters are put on Benthic Biomancer, draw a card, then discard a card.",1,1,"<em>""I am my life's work.""</em>"
+193379,Gutterbones,Gutterbones,https://tcgplayer-cdn.tcgplayer.com/product/193379_200w.jpg,1,2477,https://cpt.tcgcsv.com/Cmz2,2026-05-08T18:12:15.11,1,R,76,Creature — Skeleton Warrior,0.54,1.13,4.99,1.25,,Normal,"Gutterbones enters the battlefield tapped.
+<br>
+1B: Return Gutterbones from your graveyard to your hand. Activate this ability only during your turn and only if an opponent lost life this turn.",2,1,"<em>“Down here, things don’t stay dead.”
+<br>
+—Lavinia</em>"
+193379,Gutterbones,Gutterbones,https://tcgplayer-cdn.tcgplayer.com/product/193379_200w.jpg,1,2477,https://cpt.tcgcsv.com/Cmz2,2026-05-08T18:12:15.11,1,R,76,Creature — Skeleton Warrior,0.56,3.55,4.92,3.66,,Foil,"Gutterbones enters the battlefield tapped.
+<br>
+1B: Return Gutterbones from your graveyard to your hand. Activate this ability only during your turn and only if an opponent lost life this turn.",2,1,"<em>“Down here, things don’t stay dead.”
+<br>
+—Lavinia</em>"
+193380,Skarrgan Hellkite,Skarrgan Hellkite,https://tcgplayer-cdn.tcgplayer.com/product/193380_200w.jpg,1,2477,https://cpt.tcgcsv.com/Dmz2,2026-05-08T20:06:23.65,1,M,114,Creature — Dragon,0.74,1.8,19.52,2.0,,Normal,"Riot <em>(This creature enters the battlefield with your choice of a +1/+1 counter or haste.)</em>
+<br>
+Flying
+<br>
+3R: Skarrgan Hellkite deals 2 damage divided as you choose among one or two targets. Activate this ability only if Skarrgan Hellkite has a +1/+1 counter on it.",4,4,
+193380,Skarrgan Hellkite,Skarrgan Hellkite,https://tcgplayer-cdn.tcgplayer.com/product/193380_200w.jpg,1,2477,https://cpt.tcgcsv.com/Dmz2,2026-05-08T20:06:23.65,1,M,114,Creature — Dragon,4.59,6.04,49.59,4.59,,Foil,"Riot <em>(This creature enters the battlefield with your choice of a +1/+1 counter or haste.)</em>
+<br>
+Flying
+<br>
+3R: Skarrgan Hellkite deals 2 damage divided as you choose among one or two targets. Activate this ability only if Skarrgan Hellkite has a +1/+1 counter on it.",4,4,
+193381,Incubation Druid,Incubation Druid,https://tcgplayer-cdn.tcgplayer.com/product/193381_200w.jpg,1,2477,https://cpt.tcgcsv.com/Fmz2,2023-07-21T07:30:58.983,1,R,131,Creature — Elf Druid,1.49,1.79,5.22,1.79,,Normal,"T: Add one mana of any type that a land you control could produce. If Incubation Druid has a +1/+1 counter on it, add three mana of that type instead.
+<br>3GG: Adapt 3. <em>(If this creature has no +1/+1 counters on it, put three +1/+1 counters on it.)</em>",0,2,
+193381,Incubation Druid,Incubation Druid,https://tcgplayer-cdn.tcgplayer.com/product/193381_200w.jpg,1,2477,https://cpt.tcgcsv.com/Fmz2,2023-07-21T07:30:58.983,1,R,131,Creature — Elf Druid,3.37,6.01,7.5,5.03,,Foil,"T: Add one mana of any type that a land you control could produce. If Incubation Druid has a +1/+1 counter on it, add three mana of that type instead.
+<br>3GG: Adapt 3. <em>(If this creature has no +1/+1 counters on it, put three +1/+1 counters on it.)</em>",0,2,
+193382,"Fblthp, the Lost",Fblthp the Lost,https://tcgplayer-cdn.tcgplayer.com/product/193382_200w.jpg,1,2477,https://cpt.tcgcsv.com/Gmz2,2026-03-18T22:49:12.037,1,R,50,Legendary Creature — Homunculus,0.17,0.4,7.17,0.23,0.5,Normal,"When Fblthp, the Lost enters the battlefield, draw a card. If it entered from your library or was cast from your library, draw two cards instead.
+<br>When Fblthp becomes the target of a spell, shuffle Fblthp into its owner's library.",1,1,
+193382,"Fblthp, the Lost",Fblthp the Lost,https://tcgplayer-cdn.tcgplayer.com/product/193382_200w.jpg,1,2477,https://cpt.tcgcsv.com/Gmz2,2026-03-18T22:49:12.037,1,R,50,Legendary Creature — Homunculus,0.34,0.67,7.3,0.43,,Foil,"When Fblthp, the Lost enters the battlefield, draw a card. If it entered from your library or was cast from your library, draw two cards instead.
+<br>When Fblthp becomes the target of a spell, shuffle Fblthp into its owner's library.",1,1,
+193383,"Nicol Bolas, Dragon-God",Nicol Bolas Dragon God,https://tcgplayer-cdn.tcgplayer.com/product/193383_200w.jpg,1,2477,https://cpt.tcgcsv.com/Hmz2,2023-06-16T13:15:18.71,1,M,207,Legendary Planeswalker — Bolas,40.0,67.5,94.0,13.99,,Foil,"Nicol Bolas, Dragon-God has all loyalty abilities of all other planeswalkers on the battlefield. 
+<br>[+1]: You draw a card. Each opponent exiles a card from their hand or a permanent they control. 
+<br>[-3]: Destroy target creature or planeswalker. 
+<br>[-8]: Each opponent who doesn't control a legendary creature or planeswalker loses the game.",,,
+193383,"Nicol Bolas, Dragon-God",Nicol Bolas Dragon God,https://tcgplayer-cdn.tcgplayer.com/product/193383_200w.jpg,1,2477,https://cpt.tcgcsv.com/Hmz2,2023-06-16T13:15:18.71,1,M,207,Legendary Planeswalker — Bolas,40.0,50.5,179.99,18.28,,Normal,"Nicol Bolas, Dragon-God has all loyalty abilities of all other planeswalkers on the battlefield. 
+<br>[+1]: You draw a card. Each opponent exiles a card from their hand or a permanent they control. 
+<br>[-3]: Destroy target creature or planeswalker. 
+<br>[-8]: Each opponent who doesn't control a legendary creature or planeswalker loses the game.",,,
+193384,Mobilized District,Mobilized District,https://tcgplayer-cdn.tcgplayer.com/product/193384_200w.jpg,1,2477,https://cpt.tcgcsv.com/Jmz2,2022-01-11T21:08:12.757,1,R,249,Land,0.24,0.5,2.07,0.3,,Normal,"T: Add C.
+<br>4: Mobilized District becomes a 3/3 Citizen creature with vigilance until end of turn. It's still a land. This ability costs 1 less to activate for each legendary creature and planeswalker you control.",,,<em>Sometimes the strongest weapon you can hold in your hand is another hand.</em>
+193384,Mobilized District,Mobilized District,https://tcgplayer-cdn.tcgplayer.com/product/193384_200w.jpg,1,2477,https://cpt.tcgcsv.com/Jmz2,2022-01-11T21:08:12.757,1,R,249,Land,0.5,1.12,3.0,,,Foil,"T: Add C.
+<br>4: Mobilized District becomes a 3/3 Citizen creature with vigilance until end of turn. It's still a land. This ability costs 1 less to activate for each legendary creature and planeswalker you control.",,,<em>Sometimes the strongest weapon you can hold in your hand is another hand.</em>
+193385,Ashes of the Abhorrent,Ashes of the Abhorrent,https://tcgplayer-cdn.tcgplayer.com/product/193385_200w.jpg,1,2477,https://cpt.tcgcsv.com/Kmz2,2020-02-06T13:22:15.23,1,R,2,Enchantment,10.0,10.23,39.8,10.01,,Foil,"Players can't cast spells from graveyards or activate abilities of cards in graveyards.
+<br>Whenever a creature dies, you gain 1 life.",,,"<em>""Let no trace of the vampires' foulness remain.""</em>"
+193385,Ashes of the Abhorrent,Ashes of the Abhorrent,https://tcgplayer-cdn.tcgplayer.com/product/193385_200w.jpg,1,2477,https://cpt.tcgcsv.com/Kmz2,2020-02-06T13:22:15.23,1,R,2,Enchantment,3.5,5.94,7.83,5.88,,Normal,"Players can't cast spells from graveyards or activate abilities of cards in graveyards.
+<br>Whenever a creature dies, you gain 1 life.",,,"<em>""Let no trace of the vampires' foulness remain.""</em>"
+193386,Kinjalli's Sunwing,Kinjallis Sunwing,https://tcgplayer-cdn.tcgplayer.com/product/193386_200w.jpg,1,2477,https://cpt.tcgcsv.com/Lmz2,2026-05-08T18:38:44.107,1,R,19,Creature — Dinosaur,1.65,2.61,5.0,1.65,,Normal,"Flying
+<br>
+Creatures your opponents control enter the battlefield tapped.",2,3,"<em>""There are moments when I feel I could fly like the sunwing. Far away I would soar, but always a golden gale pushes me back.""
+<br>
+—Huatli</em>"
+193386,Kinjalli's Sunwing,Kinjallis Sunwing,https://tcgplayer-cdn.tcgplayer.com/product/193386_200w.jpg,1,2477,https://cpt.tcgcsv.com/Lmz2,2026-05-08T18:38:44.107,1,R,19,Creature — Dinosaur,7.19,10.0,17.14,10.2,,Foil,"Flying
+<br>
+Creatures your opponents control enter the battlefield tapped.",2,3,"<em>""There are moments when I feel I could fly like the sunwing. Far away I would soar, but always a golden gale pushes me back.""
+<br>
+—Huatli</em>"
+193387,"Mavren Fein, Dusk Apostle",Mavren Fein Dusk Apostle,https://tcgplayer-cdn.tcgplayer.com/product/193387_200w.jpg,1,2477,https://cpt.tcgcsv.com/Mmz2,2019-06-28T18:27:27.42,1,R,24,Legendary Creature — Vampire Cleric,4.47,5.59,5.78,5.75,,Foil,"Whenever one or more nontoken Vampires you control attack, create a 1/1 white Vampire creature token with lifelink.",2,2,"<em>In the rapture of his Blood Fast, he destroyed the navigator's tools and steered the ship to shore by faith alone.</em>"
+193387,"Mavren Fein, Dusk Apostle",Mavren Fein Dusk Apostle,https://tcgplayer-cdn.tcgplayer.com/product/193387_200w.jpg,1,2477,https://cpt.tcgcsv.com/Mmz2,2019-06-28T18:27:27.42,1,R,24,Legendary Creature — Vampire Cleric,3.45,5.99,7.49,3.45,,Normal,"Whenever one or more nontoken Vampires you control attack, create a 1/1 white Vampire creature token with lifelink.",2,2,"<em>In the rapture of his Blood Fast, he destroyed the navigator's tools and steered the ship to shore by faith alone.</em>"
+193388,Settle the Wreckage,Settle the Wreckage,https://tcgplayer-cdn.tcgplayer.com/product/193388_200w.jpg,1,2477,https://cpt.tcgcsv.com/Nmz2,2026-05-08T19:48:12.397,1,R,34,Instant,3.99,5.34,7.92,5.5,,Normal,"Exile all attacking creatures target player controls. That player may search his or her library for that many basic land cards, put those cards onto the battlefield tapped, then shuffle his or her library.",,,
+193388,Settle the Wreckage,Settle the Wreckage,https://tcgplayer-cdn.tcgplayer.com/product/193388_200w.jpg,1,2477,https://cpt.tcgcsv.com/Nmz2,2026-05-08T19:48:12.397,1,R,34,Instant,2.19,6.5,11.7,,,Foil,"Exile all attacking creatures target player controls. That player may search his or her library for that many basic land cards, put those cards onto the battlefield tapped, then shuffle his or her library.",,,
+193389,Tocatli Honor Guard,Tocatli Honor Guard,https://tcgplayer-cdn.tcgplayer.com/product/193389_200w.jpg,1,2477,https://cpt.tcgcsv.com/Pmz2,2026-05-11T18:01:52.883,1,R,42,Creature — Human Soldier,3.81,4.27,6.22,,,Foil,Creatures entering the battlefield don't cause abilities to trigger.,1,3,"<em>The glorious city of Pachatupa is the center of the Sun Empire, and Tocatli, the emperor's palace, is its glowing heart.</em>"
+193389,Tocatli Honor Guard,Tocatli Honor Guard,https://tcgplayer-cdn.tcgplayer.com/product/193389_200w.jpg,1,2477,https://cpt.tcgcsv.com/Pmz2,2026-05-11T18:01:52.883,1,R,42,Creature — Human Soldier,0.69,1.32,2.69,0.34,,Normal,Creatures entering the battlefield don't cause abilities to trigger.,1,3,"<em>The glorious city of Pachatupa is the center of the Sun Empire, and Tocatli, the emperor's palace, is its glowing heart.</em>"
+193390,Arcane Adaptation,Arcane Adaptation,https://tcgplayer-cdn.tcgplayer.com/product/193390_200w.jpg,1,2477,https://cpt.tcgcsv.com/Qmz2,2026-05-08T14:32:08.043,1,R,46,Enchantment,6.13,6.46,7.88,6.32,7.88,Normal,"As Arcane Adaptation enters the battlefield, choose a creature type.
+<br>
+Creatures you control are the chosen type in addition to their other types. The same is true for creature spells you control and creature cards you own that aren't on the battlefield.",,,
+193390,Arcane Adaptation,Arcane Adaptation,https://tcgplayer-cdn.tcgplayer.com/product/193390_200w.jpg,1,2477,https://cpt.tcgcsv.com/Qmz2,2026-05-08T14:32:08.043,1,R,46,Enchantment,9.99,16.99,59.98,10.11,,Foil,"As Arcane Adaptation enters the battlefield, choose a creature type.
+<br>
+Creatures you control are the chosen type in addition to their other types. The same is true for creature spells you control and creature cards you own that aren't on the battlefield.",,,
+193391,Entrancing Melody,Entrancing Melody,https://tcgplayer-cdn.tcgplayer.com/product/193391_200w.jpg,1,2477,https://cpt.tcgcsv.com/Rmz2,2026-05-08T15:58:24.697,1,R,55,Sorcery,2.0,3.7,5.2,,,Foil,Gain control of target creature with converted mana cost X.,,,"<em>The stronger the will, the more bewitching the song.</em>"
+193391,Entrancing Melody,Entrancing Melody,https://tcgplayer-cdn.tcgplayer.com/product/193391_200w.jpg,1,2477,https://cpt.tcgcsv.com/Rmz2,2026-05-08T15:58:24.697,1,R,55,Sorcery,1.25,1.93,4.99,1.97,,Normal,Gain control of target creature with converted mana cost X.,,,"<em>The stronger the will, the more bewitching the song.</em>"
+193392,Herald of Secret Streams,Herald of Secret Streams,https://tcgplayer-cdn.tcgplayer.com/product/193392_200w.jpg,1,2477,https://cpt.tcgcsv.com/Smz2,2019-06-28T18:30:59.433,1,R,59,Creature — Merfolk Warrior,7.75,10.38,9999.0,11.38,,Normal,Creatures you control with +1/+1 counters on them can't be blocked.,2,3,"<em>""You might as well try to stop the waterfall.""</em>"
+193392,Herald of Secret Streams,Herald of Secret Streams,https://tcgplayer-cdn.tcgplayer.com/product/193392_200w.jpg,1,2477,https://cpt.tcgcsv.com/Smz2,2019-06-28T18:30:59.433,1,R,59,Creature — Merfolk Warrior,20.56,58.75,117.97,59.99,57.74,Foil,Creatures you control with +1/+1 counters on them can't be blocked.,2,3,"<em>""You might as well try to stop the waterfall.""</em>"
+193393,"Kopala, Warden of Waves",Kopala Warden of Waves,https://tcgplayer-cdn.tcgplayer.com/product/193393_200w.jpg,1,2477,https://cpt.tcgcsv.com/Tmz2,2019-06-28T18:31:02.27,1,R,61,Legendary Creature — Merfolk Wizard,4.25,12.69,20.32,7.14,,Normal,"Spells your opponents cast that target a Merfolk you control cost 2 more to cast.
+<br>Abilities your opponents activate that target a Merfolk you control cost 2 more to activate.",2,2,"<em>""I know these waters better than you know yourselves.""</em>"
+193393,"Kopala, Warden of Waves",Kopala Warden of Waves,https://tcgplayer-cdn.tcgplayer.com/product/193393_200w.jpg,1,2477,https://cpt.tcgcsv.com/Tmz2,2019-06-28T18:31:02.27,1,R,61,Legendary Creature — Merfolk Wizard,10.48,99.88,102.12,5.96,,Foil,"Spells your opponents cast that target a Merfolk you control cost 2 more to cast.
+<br>Abilities your opponents activate that target a Merfolk you control cost 2 more to activate.",2,2,"<em>""I know these waters better than you know yourselves.""</em>"
+193394,River's Rebuke,Rivers Rebuke,https://tcgplayer-cdn.tcgplayer.com/product/193394_200w.jpg,1,2477,https://cpt.tcgcsv.com/Vmz2,2026-05-08T19:38:42.837,1,R,71,Sorcery,7.5,9.1,11.99,,,Foil,Return all nonland permanents target player controls to their owner's hand.,,,"<em>Carefully following the thaumatic compass Bolas had given her, Vraska blundered straight into the River Heralds' trap.</em>"
+193394,River's Rebuke,Rivers Rebuke,https://tcgplayer-cdn.tcgplayer.com/product/193394_200w.jpg,1,2477,https://cpt.tcgcsv.com/Vmz2,2026-05-08T19:38:42.837,1,R,71,Sorcery,4.75,6.09,9.59,4.99,,Normal,Return all nonland permanents target player controls to their owner's hand.,,,"<em>Carefully following the thaumatic compass Bolas had given her, Vraska blundered straight into the River Heralds' trap.</em>"
+193395,Spell Swindle,Spell Swindle,https://tcgplayer-cdn.tcgplayer.com/product/193395_200w.jpg,1,2477,https://cpt.tcgcsv.com/Wmz2,2026-05-08T20:27:54.443,1,R,82,Instant,2.2,5.25,13.91,6.5,,Foil,"Counter target spell. Create X colorless Treasure artifact tokens, where X is that spell's converted mana cost. They have ""T, Sacrifice this artifact: Add one mana of any color to your mana pool.""",,,
+193395,Spell Swindle,Spell Swindle,https://tcgplayer-cdn.tcgplayer.com/product/193395_200w.jpg,1,2477,https://cpt.tcgcsv.com/Wmz2,2026-05-08T20:27:54.443,1,R,82,Instant,1.6,2.96,6.3,1.75,,Normal,"Counter target spell. Create X colorless Treasure artifact tokens, where X is that spell's converted mana cost. They have ""T, Sacrifice this artifact: Add one mana of any color to your mana pool.""",,,
+193396,Deadeye Tracker,Deadeye Tracker,https://tcgplayer-cdn.tcgplayer.com/product/193396_200w.jpg,1,2477,https://cpt.tcgcsv.com/Xmz2,2023-11-12T05:35:49.127,1,R,99,Creature — Human Pirate,2.13,2.39,2.69,,,Foil,"1B, T: Exile two target cards from an opponent's graveyard. Deadeye Tracker explores. <em>(Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)</em>",1,1,
+193396,Deadeye Tracker,Deadeye Tracker,https://tcgplayer-cdn.tcgplayer.com/product/193396_200w.jpg,1,2477,https://cpt.tcgcsv.com/Xmz2,2023-11-12T05:35:49.127,1,R,99,Creature — Human Pirate,0.5,1.29,1.79,1.29,,Normal,"1B, T: Exile two target cards from an opponent's graveyard. Deadeye Tracker explores. <em>(Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)</em>",1,1,
+193397,Fathom Fleet Captain,Fathom Fleet Captain,https://tcgplayer-cdn.tcgplayer.com/product/193397_200w.jpg,1,2477,https://cpt.tcgcsv.com/Zmz2,2019-06-28T18:33:22.83,1,R,106,Creature — Human Pirate,1.13,2.29,6.0,1.18,,Foil,"Menace
+<br>Whenever Fathom Fleet Captain attacks, if you control another nontoken Pirate, you may pay 2. If you do, create a 2/2 black Pirate creature token with menace.",2,1,"<em>""Join me, and take the world for yourself!""</em>"
+193397,Fathom Fleet Captain,Fathom Fleet Captain,https://tcgplayer-cdn.tcgplayer.com/product/193397_200w.jpg,1,2477,https://cpt.tcgcsv.com/Zmz2,2019-06-28T18:33:22.83,1,R,106,Creature — Human Pirate,0.99,2.32,3.89,1.79,,Normal,"Menace
+<br>Whenever Fathom Fleet Captain attacks, if you control another nontoken Pirate, you may pay 2. If you do, create a 2/2 black Pirate creature token with menace.",2,1,"<em>""Join me, and take the world for yourself!""</em>"
+193398,Revel in Riches,Revel in Riches,https://tcgplayer-cdn.tcgplayer.com/product/193398_200w.jpg,1,2477,https://cpt.tcgcsv.com/-mz2,2019-06-28T18:33:47.22,1,R,117,Enchantment,24.0,30.99,32.0,21.91,,Normal,"Whenever a creature an opponent controls dies, create a colorless Treasure artifact token with ""T, Sacrifice this artifact: Add one mana of any color to your mana pool.""
+<br>At the beginning of your upkeep, if you control ten or more Treasures, you win the game.",,,
+193398,Revel in Riches,Revel in Riches,https://tcgplayer-cdn.tcgplayer.com/product/193398_200w.jpg,1,2477,https://cpt.tcgcsv.com/-mz2,2019-06-28T18:33:47.22,1,R,117,Enchantment,57.99,122.75,157.97,,,Foil,"Whenever a creature an opponent controls dies, create a colorless Treasure artifact token with ""T, Sacrifice this artifact: Add one mana of any color to your mana pool.""
+<br>At the beginning of your upkeep, if you control ten or more Treasures, you win the game.",,,
+193399,Ruin Raider,Ruin Raider,https://tcgplayer-cdn.tcgplayer.com/product/193399_200w.jpg,1,2477,https://cpt.tcgcsv.com/_mz2,2026-01-19T19:36:34.973,1,R,118,Creature — Orc Pirate,0.25,0.88,9999.0,,,Normal,"<em>Raid</em> — At the beginning of your end step, if you attacked with a creature this turn, reveal the top card of your library and put it into your hand. You lose life equal to the card's converted mana cost.",3,2,
+193399,Ruin Raider,Ruin Raider,https://tcgplayer-cdn.tcgplayer.com/product/193399_200w.jpg,1,2477,https://cpt.tcgcsv.com/_mz2,2026-01-19T19:36:34.973,1,R,118,Creature — Orc Pirate,0.74,1.51,2.65,1.51,,Foil,"<em>Raid</em> — At the beginning of your end step, if you attacked with a creature this turn, reveal the top card of your library and put it into your hand. You lose life equal to the card's converted mana cost.",3,2,
+193400,Sanctum Seeker,Sanctum Seeker,https://tcgplayer-cdn.tcgplayer.com/product/193400_200w.jpg,1,2477,https://cpt.tcgcsv.com/0nz2,2026-05-08T19:43:12.043,1,R,120,Creature — Vampire Knight,13.0,14.83,15.0,13.0,,Foil,"Whenever a Vampire you control attacks, each opponent loses 1 life and you gain 1 life.",3,4,<em>The Sanctum Seekers were the first of the knightly orders to cross the sea and are still the most zealous.</em>
+193400,Sanctum Seeker,Sanctum Seeker,https://tcgplayer-cdn.tcgplayer.com/product/193400_200w.jpg,1,2477,https://cpt.tcgcsv.com/0nz2,2026-05-08T19:43:12.043,1,R,120,Creature — Vampire Knight,3.79,5.0,9999.0,3.79,,Normal,"Whenever a Vampire you control attacks, each opponent loses 1 life and you gain 1 life.",3,4,<em>The Sanctum Seekers were the first of the knightly orders to cross the sea and are still the most zealous.</em>
+193401,Sword-Point Diplomacy,Sword Point Diplomacy,https://tcgplayer-cdn.tcgplayer.com/product/193401_200w.jpg,1,2477,https://cpt.tcgcsv.com/2nz2,2026-05-11T13:40:19.877,1,R,126,Sorcery,0.37,0.55,2.21,0.4,,Normal,"Reveal the top three cards of your library. For each of those cards, put that card into your hand unless any opponent pays 3 life. Then exile the rest.",,,"<em>""Take my blood if you want. Just don't take my gold!""</em>"
+193401,Sword-Point Diplomacy,Sword Point Diplomacy,https://tcgplayer-cdn.tcgplayer.com/product/193401_200w.jpg,1,2477,https://cpt.tcgcsv.com/2nz2,2026-05-11T13:40:19.877,1,R,126,Sorcery,0.6,1.72,3.34,,,Foil,"Reveal the top three cards of your library. For each of those cards, put that card into your hand unless any opponent pays 3 life. Then exile the rest.",,,"<em>""Take my blood if you want. Just don't take my gold!""</em>"
+193402,Vraska's Contempt,Vraskas Contempt,https://tcgplayer-cdn.tcgplayer.com/product/193402_200w.jpg,1,2477,https://cpt.tcgcsv.com/3nz2,2026-05-11T18:27:01.33,1,R,129,Instant,1.41,2.55,3.37,1.41,,Normal,Exile target creature or planeswalker. You gain 2 life.,,,<em>It wasn't long before the taverns of High and Dry were full of whispers about a new captain who could turn a person to stone with a glance.</em>
+193402,Vraska's Contempt,Vraskas Contempt,https://tcgplayer-cdn.tcgplayer.com/product/193402_200w.jpg,1,2477,https://cpt.tcgcsv.com/3nz2,2026-05-11T18:27:01.33,1,R,129,Instant,1.5,3.68,8.99,,,Foil,Exile target creature or planeswalker. You gain 2 life.,,,<em>It wasn't long before the taverns of High and Dry were full of whispers about a new captain who could turn a person to stone with a glance.</em>
+193403,Captain Lannery Storm,Captain Lannery Storm,https://tcgplayer-cdn.tcgplayer.com/product/193403_200w.jpg,1,2477,https://cpt.tcgcsv.com/5nz2,2019-06-28T18:35:38.427,1,R,136,Legendary Creature — Human Pirate,5.02,5.96,8.49,,,Foil,"Haste
+<br>Whenever Captain Lannery Storm attacks, create a colorless Treasure artifact token with ""T, Sacrifice this artifact: Add one mana of any color to your mana pool.""
+<br>Whenever you sacrifice a Treasure, Captain Lannery Storm gets +1/+0 until end of turn.",2,2,
+193403,Captain Lannery Storm,Captain Lannery Storm,https://tcgplayer-cdn.tcgplayer.com/product/193403_200w.jpg,1,2477,https://cpt.tcgcsv.com/5nz2,2019-06-28T18:35:38.427,1,R,136,Legendary Creature — Human Pirate,0.97,4.72,29.92,4.79,4.72,Normal,"Haste
+<br>Whenever Captain Lannery Storm attacks, create a colorless Treasure artifact token with ""T, Sacrifice this artifact: Add one mana of any color to your mana pool.""
+<br>Whenever you sacrifice a Treasure, Captain Lannery Storm gets +1/+0 until end of turn.",2,2,
+193404,Captivating Crew,Captivating Crew,https://tcgplayer-cdn.tcgplayer.com/product/193404_200w.jpg,1,2477,https://cpt.tcgcsv.com/6nz2,2020-01-10T01:03:15.937,1,R,137,Creature — Human Pirate,6.0,7.69,15.99,,,Foil,3R: Gain control of target creature an opponent controls until end of turn. Untap that creature. It gains haste until end of turn. Activate this ability only any time you could cast a sorcery.,4,3,"<em>""We sail. We plunder. Then we dance.""</em>"
+193404,Captivating Crew,Captivating Crew,https://tcgplayer-cdn.tcgplayer.com/product/193404_200w.jpg,1,2477,https://cpt.tcgcsv.com/6nz2,2020-01-10T01:03:15.937,1,R,137,Creature — Human Pirate,1.49,2.53,5.95,2.53,,Normal,3R: Gain control of target creature an opponent controls until end of turn. Untap that creature. It gains haste until end of turn. Activate this ability only any time you could cast a sorcery.,4,3,"<em>""We sail. We plunder. Then we dance.""</em>"
+193405,Star of Extinction,Star of Extinction,https://tcgplayer-cdn.tcgplayer.com/product/193405_200w.jpg,1,2477,https://cpt.tcgcsv.com/7nz2,2026-05-11T13:27:50.37,1,M,161,Sorcery,6.77,17.39,55.78,17.19,17.39,Foil,Destroy target land. Star of Extinction deals 20 damage to each creature and each planeswalker.,,,"<em>""The visions haunt me. I see the end of the world, brought on by the search for the Immortal Sun.""
+<br>
+—Shaper Pashona</em>"
+193405,Star of Extinction,Star of Extinction,https://tcgplayer-cdn.tcgplayer.com/product/193405_200w.jpg,1,2477,https://cpt.tcgcsv.com/7nz2,2026-05-11T13:27:50.37,1,M,161,Sorcery,2.8,5.94,49.44,3.45,,Normal,Destroy target land. Star of Extinction deals 20 damage to each creature and each planeswalker.,,,"<em>""The visions haunt me. I see the end of the world, brought on by the search for the Immortal Sun.""
+<br>
+—Shaper Pashona</em>"
+193406,Sunbird's Invocation,Sunbirds Invocation,https://tcgplayer-cdn.tcgplayer.com/product/193406_200w.jpg,1,2477,https://cpt.tcgcsv.com/8nz2,2022-05-24T15:07:27.207,1,R,165,Enchantment,1.99,3.6,5.65,3.42,,Foil,"Whenever you cast a spell from your hand, reveal the top X cards of your library, where X is that spell's converted mana cost. You may cast a card revealed this way with converted mana cost X or less without paying its mana cost. Put the rest on the bottom of your library in a random order.",,,
+193406,Sunbird's Invocation,Sunbirds Invocation,https://tcgplayer-cdn.tcgplayer.com/product/193406_200w.jpg,1,2477,https://cpt.tcgcsv.com/8nz2,2022-05-24T15:07:27.207,1,R,165,Enchantment,0.6,0.85,9999.0,0.71,,Normal,"Whenever you cast a spell from your hand, reveal the top X cards of your library, where X is that spell's converted mana cost. You may cast a card revealed this way with converted mana cost X or less without paying its mana cost. Put the rest on the bottom of your library in a random order.",,,
+193407,Carnage Tyrant,Carnage Tyrant,https://tcgplayer-cdn.tcgplayer.com/product/193407_200w.jpg,1,2477,https://cpt.tcgcsv.com/9nz2,2026-05-08T14:56:28.067,1,M,179,Creature — Dinosaur,4.64,5.97,9999.0,6.0,5.91,Normal,"Carnage Tyrant can't be countered. 
+<br>
+Trample, hexproof",7,6,"<em>Sun Empire commanders are well versed in advanced martial strategy. Still, the correct maneuver is usually to deploy the giant, implacable death lizard.</em>"
+193407,Carnage Tyrant,Carnage Tyrant,https://tcgplayer-cdn.tcgplayer.com/product/193407_200w.jpg,1,2477,https://cpt.tcgcsv.com/9nz2,2026-05-08T14:56:28.067,1,M,179,Creature — Dinosaur,4.95,9.8,60.82,6.76,,Foil,"Carnage Tyrant can't be countered. 
+<br>
+Trample, hexproof",7,6,"<em>Sun Empire commanders are well versed in advanced martial strategy. Still, the correct maneuver is usually to deploy the giant, implacable death lizard.</em>"
+193408,Deathgorge Scavenger,Deathgorge Scavenger,https://tcgplayer-cdn.tcgplayer.com/product/193408_200w.jpg,1,2477,https://cpt.tcgcsv.com/bnz2,2026-05-08T15:43:24.997,1,R,184,Creature — Dinosaur,0.73,1.13,3.0,0.73,,Normal,"Whenever Deathgorge Scavenger enters the battlefield or attacks, you may exile target card from a graveyard. If a creature card is exiled this way, you gain 2 life. If a noncreature card is exiled this way, Deathgorge Scavenger gets +1/+1 until end of turn.",3,2,
+193408,Deathgorge Scavenger,Deathgorge Scavenger,https://tcgplayer-cdn.tcgplayer.com/product/193408_200w.jpg,1,2477,https://cpt.tcgcsv.com/bnz2,2026-05-08T15:43:24.997,1,R,184,Creature — Dinosaur,1.74,2.95,4.17,2.72,,Foil,"Whenever Deathgorge Scavenger enters the battlefield or attacks, you may exile target card from a graveyard. If a creature card is exiled this way, you gain 2 life. If a noncreature card is exiled this way, Deathgorge Scavenger gets +1/+1 until end of turn.",3,2,
+193409,Deeproot Champion,Deeproot Champion,https://tcgplayer-cdn.tcgplayer.com/product/193409_200w.jpg,1,2477,https://cpt.tcgcsv.com/cnz2,2026-05-08T15:44:04.02,1,R,185,Creature — Merfolk Shaman,0.75,1.19,1.88,0.95,,Foil,"Whenever you cast a noncreature spell, put a +1/+1 counter on Deeproot Champion.",1,1,"<em>""No good will come from what you seek. Turn back now or suffer an ignoble death far from your home."""
+193409,Deeproot Champion,Deeproot Champion,https://tcgplayer-cdn.tcgplayer.com/product/193409_200w.jpg,1,2477,https://cpt.tcgcsv.com/cnz2,2026-05-08T15:44:04.02,1,R,185,Creature — Merfolk Shaman,0.41,0.6,1.79,0.49,,Normal,"Whenever you cast a noncreature spell, put a +1/+1 counter on Deeproot Champion.",1,1,"<em>""No good will come from what you seek. Turn back now or suffer an ignoble death far from your home."""
+193410,Ripjaw Raptor,Ripjaw Raptor,https://tcgplayer-cdn.tcgplayer.com/product/193410_200w.jpg,1,2477,https://cpt.tcgcsv.com/dnz2,2026-05-08T19:37:06.193,1,R,203,Creature — Dinosaur,5.23,11.19,30.0,6.02,,Normal,"<em>Enrage</em> — Whenever Ripjaw Raptor is dealt damage, draw a card.",4,5,<em>Raptors are clever enough to tear away a hard metal shell to get at the tasty morsel inside.</em>
+193410,Ripjaw Raptor,Ripjaw Raptor,https://tcgplayer-cdn.tcgplayer.com/product/193410_200w.jpg,1,2477,https://cpt.tcgcsv.com/dnz2,2026-05-08T19:37:06.193,1,R,203,Creature — Dinosaur,12.5,13.39,14.27,11.39,,Foil,"<em>Enrage</em> — Whenever Ripjaw Raptor is dealt damage, draw a card.",4,5,<em>Raptors are clever enough to tear away a hard metal shell to get at the tasty morsel inside.</em>
+193411,Shapers' Sanctuary,Shapers Sanctuary,https://tcgplayer-cdn.tcgplayer.com/product/193411_200w.jpg,1,2477,https://cpt.tcgcsv.com/fnz2,2020-02-17T21:27:46.053,1,R,206,Enchantment,4.59,6.02,35.69,,,Foil,"Whenever a creature you control becomes the target of a spell or ability an opponent controls, you may draw a card.",,,<em>Protection is woven into every vine and branch.</em>
+193411,Shapers' Sanctuary,Shapers Sanctuary,https://tcgplayer-cdn.tcgplayer.com/product/193411_200w.jpg,1,2477,https://cpt.tcgcsv.com/fnz2,2020-02-17T21:27:46.053,1,R,206,Enchantment,3.48,5.0,500.0,4.99,,Normal,"Whenever a creature you control becomes the target of a spell or ability an opponent controls, you may draw a card.",,,<em>Protection is woven into every vine and branch.</em>
+193412,Verdant Sun's Avatar,Verdant Suns Avatar,https://tcgplayer-cdn.tcgplayer.com/product/193412_200w.jpg,1,2477,https://cpt.tcgcsv.com/gnz2,2026-05-11T18:05:29.833,1,R,213,Creature — Dinosaur Avatar,0.44,2.74,4.29,1.64,,Normal,"Whenever Verdant Sun's Avatar or another creature enters the battlefield under your control, you gain life equal to that creature's toughness.",5,5,"<em>""Ixalli's fertile rays enliven us all. Each of us is a testament to the sun's strength and love.""
+<br>
+—Chitlati, Lightning Rider</em>"
+193412,Verdant Sun's Avatar,Verdant Suns Avatar,https://tcgplayer-cdn.tcgplayer.com/product/193412_200w.jpg,1,2477,https://cpt.tcgcsv.com/gnz2,2026-05-11T18:05:29.833,1,R,213,Creature — Dinosaur Avatar,6.99,8.23,10.0,6.99,,Foil,"Whenever Verdant Sun's Avatar or another creature enters the battlefield under your control, you gain life equal to that creature's toughness.",5,5,"<em>""Ixalli's fertile rays enliven us all. Each of us is a testament to the sun's strength and love.""
+<br>
+—Chitlati, Lightning Rider</em>"
+193413,Regisaur Alpha,Regisaur Alpha,https://tcgplayer-cdn.tcgplayer.com/product/193413_200w.jpg,1,2477,https://cpt.tcgcsv.com/hnz2,2026-05-08T19:24:56.053,1,R,227,Creature — Dinosaur,4.55,5.96,13.56,5.38,,Normal,"Other Dinosaurs you control have haste.
+<br>
+When Regisaur Alpha enters the battlefield, create a 3/3 green Dinosaur creature token with trample.",4,4,"<em>""Seeing a pack of these monsters hunt together, I'm at a loss to imagine the size of their prey.""
+<br>
+—Adrian Adanto of Lujio</em>"
+193413,Regisaur Alpha,Regisaur Alpha,https://tcgplayer-cdn.tcgplayer.com/product/193413_200w.jpg,1,2477,https://cpt.tcgcsv.com/hnz2,2026-05-08T19:24:56.053,1,R,227,Creature — Dinosaur,9.3,10.9,15.0,9.3,,Foil,"Other Dinosaurs you control have haste.
+<br>
+When Regisaur Alpha enters the battlefield, create a 3/3 green Dinosaur creature token with trample.",4,4,"<em>""Seeing a pack of these monsters hunt together, I'm at a loss to imagine the size of their prey.""
+<br>
+—Adrian Adanto of Lujio</em>"
+193414,"Vraska, Relic Seeker",Vraska Relic Seeker,https://tcgplayer-cdn.tcgplayer.com/product/193414_200w.jpg,1,2477,https://cpt.tcgcsv.com/jnz2,2026-05-11T18:25:15.327,1,M,232,Legendary Planeswalker — Vraska,16.85,20.98,293.32,13.75,,Foil,"[+2]: Create a 2/2 black Pirate creature token with menace.
+<br>
+[-3]: Destroy target artifact, creature, or enchantment. Create a colorless Treasure artifact token with ""T, Sacrifice this artifact: Add one mana of any color to your mana pool.""
+<br>
+[-10]: Target player's life total becomes 1.",,,
+193414,"Vraska, Relic Seeker",Vraska Relic Seeker,https://tcgplayer-cdn.tcgplayer.com/product/193414_200w.jpg,1,2477,https://cpt.tcgcsv.com/jnz2,2026-05-11T18:25:15.327,1,M,232,Legendary Planeswalker — Vraska,5.66,8.48,94.31,7.55,,Normal,"[+2]: Create a 2/2 black Pirate creature token with menace.
+<br>
+[-3]: Destroy target artifact, creature, or enchantment. Create a colorless Treasure artifact token with ""T, Sacrifice this artifact: Add one mana of any color to your mana pool.""
+<br>
+[-10]: Target player's life total becomes 1.",,,
+193415,Sorcerous Spyglass,Sorcerous Spyglass,https://tcgplayer-cdn.tcgplayer.com/product/193415_200w.jpg,1,2477,https://cpt.tcgcsv.com/knz2,2019-06-28T18:39:46.56,1,R,248,Artifact,0.36,0.74,9999.0,0.55,,Normal,"As Sorcerous Spyglass enters the battlefield, look at an opponent's hand, then choose any card name.
+<br>Activated abilities of sources with the chosen name can't be activated unless they're mana abilities.",,,
+193415,Sorcerous Spyglass,Sorcerous Spyglass,https://tcgplayer-cdn.tcgplayer.com/product/193415_200w.jpg,1,2477,https://cpt.tcgcsv.com/knz2,2019-06-28T18:39:46.56,1,R,248,Artifact,1.98,2.31,4.69,2.2,,Foil,"As Sorcerous Spyglass enters the battlefield, look at an opponent's hand, then choose any card name.
+<br>Activated abilities of sources with the chosen name can't be activated unless they're mana abilities.",,,
+193416,Vanquisher's Banner,Vanquishers Banner,https://tcgplayer-cdn.tcgplayer.com/product/193416_200w.jpg,1,2477,https://cpt.tcgcsv.com/lnz2,2026-05-11T18:03:28.103,1,R,251,Artifact,18.99,24.5,98.4,19.59,19.96,Foil,"As Vanquisher's Banner enters the battlefield, choose a creature type.
+<br>
+Creatures you control of the chosen type get +1/+1.
+<br>
+Whenever you cast a creature spell of the chosen type, draw a card.",,,
+193416,Vanquisher's Banner,Vanquishers Banner,https://tcgplayer-cdn.tcgplayer.com/product/193416_200w.jpg,1,2477,https://cpt.tcgcsv.com/lnz2,2026-05-11T18:03:28.103,1,R,251,Artifact,5.35,6.15,19.94,5.35,,Normal,"As Vanquisher's Banner enters the battlefield, choose a creature type.
+<br>
+Creatures you control of the chosen type get +1/+1.
+<br>
+Whenever you cast a creature spell of the chosen type, draw a card.",,,
+193417,Dragonskull Summit,Dragonskull Summit,https://tcgplayer-cdn.tcgplayer.com/product/193417_200w.jpg,1,2477,https://cpt.tcgcsv.com/mnz2,2026-05-08T15:53:33.52,1,R,252,Land,3.81,4.58,6.89,4.01,,Normal,"Dragonskull Summit enters the battlefield tapped unless you control a Swamp or a Mountain. 
+<br>
+T: Add B or R to your mana pool.",,,"<em>When the Planeswalker Angrath called dinosaurs ""dragons,"" the name stuck in certain pirate circles.</em>"
+193417,Dragonskull Summit,Dragonskull Summit,https://tcgplayer-cdn.tcgplayer.com/product/193417_200w.jpg,1,2477,https://cpt.tcgcsv.com/mnz2,2026-05-08T15:53:33.52,1,R,252,Land,5.55,6.49,8.1,9.99,,Foil,"Dragonskull Summit enters the battlefield tapped unless you control a Swamp or a Mountain. 
+<br>
+T: Add B or R to your mana pool.",,,"<em>When the Planeswalker Angrath called dinosaurs ""dragons,"" the name stuck in certain pirate circles.</em>"
+193418,Drowned Catacomb,Drowned Catacomb,https://tcgplayer-cdn.tcgplayer.com/product/193418_200w.jpg,1,2477,https://cpt.tcgcsv.com/nnz2,2026-05-08T15:55:46.68,1,R,253,Land,4.44,6.4,9.49,6.4,5.27,Normal,"Drowned Catacomb enters the battlefield tapped unless you control an Island or a Swamp.
+<br>
+T: Add U or B to your mana pool.",,,<em>None can tell how many vessels are tangled up on the sea floor—or how much treasure remains unclaimed.</em>
+193418,Drowned Catacomb,Drowned Catacomb,https://tcgplayer-cdn.tcgplayer.com/product/193418_200w.jpg,1,2477,https://cpt.tcgcsv.com/nnz2,2026-05-08T15:55:46.68,1,R,253,Land,6.92,13.1,24.99,6.92,,Foil,"Drowned Catacomb enters the battlefield tapped unless you control an Island or a Swamp.
+<br>
+T: Add U or B to your mana pool.",,,<em>None can tell how many vessels are tangled up on the sea floor—or how much treasure remains unclaimed.</em>
+193419,Glacial Fortress,Glacial Fortress,https://tcgplayer-cdn.tcgplayer.com/product/193419_200w.jpg,1,2477,https://cpt.tcgcsv.com/pnz2,2026-05-08T17:55:34.577,1,R,255,Land,6.67,8.79,17.95,2.71,,Foil,"Glacial Fortress enters the battlefield tapped unless you control a Plains or an Island.
+<br>
+T: Add W or U to your mana pool.",,,<em>Ships blown north in their voyage across the Stormwreck Sea become trapped in the unmelting ice.</em>
+193419,Glacial Fortress,Glacial Fortress,https://tcgplayer-cdn.tcgplayer.com/product/193419_200w.jpg,1,2477,https://cpt.tcgcsv.com/pnz2,2026-05-08T17:55:34.577,1,R,255,Land,3.08,4.5,7.99,3.69,,Normal,"Glacial Fortress enters the battlefield tapped unless you control a Plains or an Island.
+<br>
+T: Add W or U to your mana pool.",,,<em>Ships blown north in their voyage across the Stormwreck Sea become trapped in the unmelting ice.</em>
+193420,Rootbound Crag,Rootbound Crag,https://tcgplayer-cdn.tcgplayer.com/product/193420_200w.jpg,1,2477,https://cpt.tcgcsv.com/qnz2,2026-05-08T19:39:26.813,1,R,256,Land,3.73,4.63,29.14,4.14,,Normal,"Rootbound Crag enters the battlefield tapped unless you control a Mountain or a Forest.
+<br>
+T: Add R or G to your mana pool.",,,<em>Cliffs echo and branches quake at the roar of life.</em>
+193420,Rootbound Crag,Rootbound Crag,https://tcgplayer-cdn.tcgplayer.com/product/193420_200w.jpg,1,2477,https://cpt.tcgcsv.com/qnz2,2026-05-08T19:39:26.813,1,R,256,Land,8.86,11.4,14.09,10.5,,Foil,"Rootbound Crag enters the battlefield tapped unless you control a Mountain or a Forest.
+<br>
+T: Add R or G to your mana pool.",,,<em>Cliffs echo and branches quake at the roar of life.</em>
+193421,Sunpetal Grove,Sunpetal Grove,https://tcgplayer-cdn.tcgplayer.com/product/193421_200w.jpg,1,2477,https://cpt.tcgcsv.com/rnz2,2026-05-11T13:37:18.793,1,R,257,Land,6.23,8.99,12.5,,,Normal,"Sunpetal Grove enters the battlefield tapped unless you control a Forest or a Plains.
+<br>
+T: Add G or W to your mana pool.",,,"<em>To the Sun Empire, any place where daylight brightens the jungle floor is sacred ground.</em>"
+193421,Sunpetal Grove,Sunpetal Grove,https://tcgplayer-cdn.tcgplayer.com/product/193421_200w.jpg,1,2477,https://cpt.tcgcsv.com/rnz2,2026-05-11T13:37:18.793,1,R,257,Land,6.99,9.5,9999.0,9.25,,Foil,"Sunpetal Grove enters the battlefield tapped unless you control a Forest or a Plains.
+<br>
+T: Add G or W to your mana pool.",,,"<em>To the Sun Empire, any place where daylight brightens the jungle floor is sacred ground.</em>"
+193422,History of Benalia,History of Benalia,https://tcgplayer-cdn.tcgplayer.com/product/193422_200w.jpg,1,2477,https://cpt.tcgcsv.com/snz2,2026-05-08T18:25:20.997,1,M,21,Enchantment — Saga,6.5,9.41,94.31,8.17,,Foil,"<em>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)</em>
+<br>
+[I] [II] Create a 2/2 white Knight creature token with vigilance.
+<br>
+[III] Knights you control get +2/+1 until end of turn.",,,
+193422,History of Benalia,History of Benalia,https://tcgplayer-cdn.tcgplayer.com/product/193422_200w.jpg,1,2477,https://cpt.tcgcsv.com/snz2,2026-05-08T18:25:20.997,1,M,21,Enchantment — Saga,3.45,5.67,49.44,5.76,9.99,Normal,"<em>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)</em>
+<br>
+[I] [II] Create a 2/2 white Knight creature token with vigilance.
+<br>
+[III] Knights you control get +2/+1 until end of turn.",,,
+193423,The Antiquities War,The Antiquities War,https://tcgplayer-cdn.tcgplayer.com/product/193423_200w.jpg,1,2477,https://cpt.tcgcsv.com/tnz2,2026-05-11T16:42:23.497,1,R,42,Enchantment — Saga,0.2,0.73,2.19,0.6,,Normal,"<em>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)</em>
+<br>
+[I] [II] Look at the top five cards of your library. You may reveal an artifact card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+<br>
+[III] Artifacts you control become artifact creatures with base power and toughness 5/5 until end of turn.",,,
+193423,The Antiquities War,The Antiquities War,https://tcgplayer-cdn.tcgplayer.com/product/193423_200w.jpg,1,2477,https://cpt.tcgcsv.com/tnz2,2026-05-11T16:42:23.497,1,R,42,Enchantment — Saga,1.25,2.32,4.19,2.42,,Foil,"<em>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)</em>
+<br>
+[I] [II] Look at the top five cards of your library. You may reveal an artifact card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+<br>
+[III] Artifacts you control become artifact creatures with base power and toughness 5/5 until end of turn.",,,
+193424,Bedeck // Bedazzle,Bedeck Bedazzle,https://tcgplayer-cdn.tcgplayer.com/product/193424_200w.jpg,1,2477,https://cpt.tcgcsv.com/vnz2,2026-05-08T14:47:29.497,1,R,221,Instant,0.49,0.99,5.0,0.42,,Foil,"<strong>Bedeck</strong>
+<br>
+Target creature gets +3/-3 until end of turn.
+<br>/<br>
+<strong>Bedazzle</strong>
+<br>
+Destroy target nonbasic land. Bedazzle deals 2 damage to target opponent or planeswalker.",,,
+193424,Bedeck // Bedazzle,Bedeck Bedazzle,https://tcgplayer-cdn.tcgplayer.com/product/193424_200w.jpg,1,2477,https://cpt.tcgcsv.com/vnz2,2026-05-08T14:47:29.497,1,R,221,Instant,0.15,0.5,2.07,0.19,,Normal,"<strong>Bedeck</strong>
+<br>
+Target creature gets +3/-3 until end of turn.
+<br>/<br>
+<strong>Bedazzle</strong>
+<br>
+Destroy target nonbasic land. Bedazzle deals 2 damage to target opponent or planeswalker.",,,
+193428,Cavalier of Thorns,Cavalier of Thorns,https://tcgplayer-cdn.tcgplayer.com/product/193428_200w.jpg,1,2477,https://cpt.tcgcsv.com/Bnz2,2021-08-30T18:15:11.513,1,M,167,Creature — Elemental Knight,4.99,6.17,94.31,6.15,,Foil,"Reach
+<br>When Cavalier of Thorns enters the battlefield, reveal the top five cards of your library. Put a land card from among them onto the battlefield and the rest into your graveyard.
+<br>When Cavalier of Thorns dies, you may exile it. If you do, put another target card from your graveyard on top of your library.",5,6,
+193428,Cavalier of Thorns,Cavalier of Thorns,https://tcgplayer-cdn.tcgplayer.com/product/193428_200w.jpg,1,2477,https://cpt.tcgcsv.com/Bnz2,2021-08-30T18:15:11.513,1,M,167,Creature — Elemental Knight,1.43,3.1,21.99,1.54,1.82,Normal,"Reach
+<br>When Cavalier of Thorns enters the battlefield, reveal the top five cards of your library. Put a land card from among them onto the battlefield and the rest into your graveyard.
+<br>When Cavalier of Thorns dies, you may exile it. If you do, put another target card from your graveyard on top of your library.",5,6,
+193429,Icon of Ancestry,Icon of Ancestry,https://tcgplayer-cdn.tcgplayer.com/product/193429_200w.jpg,1,2477,https://cpt.tcgcsv.com/Cnz2,2026-05-08T18:26:01.583,1,R,229,Artifact,0.99,1.36,3.99,1.36,,Normal,"As Icon of Ancestry enters the battlefield, choose a creature type.
+<br>
+Creatures you control of the chosen type get +1/+1.
+<br>
+3, T: Look at the top three cards of your library. You may reveal a creature card of the chosen type from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",,,
+193429,Icon of Ancestry,Icon of Ancestry,https://tcgplayer-cdn.tcgplayer.com/product/193429_200w.jpg,1,2477,https://cpt.tcgcsv.com/Cnz2,2026-05-08T18:26:01.583,1,R,229,Artifact,1.34,3.09,10.0,2.84,,Foil,"As Icon of Ancestry enters the battlefield, choose a creature type.
+<br>
+Creatures you control of the chosen type get +1/+1.
+<br>
+3, T: Look at the top three cards of your library. You may reveal a creature card of the chosen type from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",,,
+193430,"Omnath, Locus of the Roil",Omnath Locus of the Roil,https://tcgplayer-cdn.tcgplayer.com/product/193430_200w.jpg,1,2477,https://cpt.tcgcsv.com/Dnz2,2026-02-09T14:50:37.667,1,M,216,Legendary Creature — Elemental,2.69,7.84,94.31,7.88,9.12,Normal,"When Omnath, Locus of the Roil enters the battlefield, it deals damage to any target equal to the number of Elementals you control.
+<br>Whenever a land enters the battlefield under your control, put +1/+1 counter on target Elemental you control. If you control eight or more lands, draw a card.",3,3,
+193430,"Omnath, Locus of the Roil",Omnath Locus of the Roil,https://tcgplayer-cdn.tcgplayer.com/product/193430_200w.jpg,1,2477,https://cpt.tcgcsv.com/Dnz2,2026-02-09T14:50:37.667,1,M,216,Legendary Creature — Elemental,7.13,16.99,95.07,6.36,15.21,Foil,"When Omnath, Locus of the Roil enters the battlefield, it deals damage to any target equal to the number of Elementals you control.
+<br>Whenever a land enters the battlefield under your control, put +1/+1 counter on target Elemental you control. If you control eight or more lands, draw a card.",3,3,
+193431,Leyline of Abundance,Leyline of Abundance,https://tcgplayer-cdn.tcgplayer.com/product/193431_200w.jpg,1,2477,https://cpt.tcgcsv.com/Fnz2,2026-05-08T18:55:14.073,1,R,179,Enchantment,2.92,4.52,14.0,3.63,,Foil,"If Leyline of Abundance is in your opening hand, you may begin the game with it on the battlefield.
+<br>
+Whenever you tap a creature for mana, add an additional G.
+<br>
+6GG: Put a +1/+1 counter on each creature you control.",,,
+193431,Leyline of Abundance,Leyline of Abundance,https://tcgplayer-cdn.tcgplayer.com/product/193431_200w.jpg,1,2477,https://cpt.tcgcsv.com/Fnz2,2026-05-08T18:55:14.073,1,R,179,Enchantment,1.57,5.99,9999.0,1.85,,Normal,"If Leyline of Abundance is in your opening hand, you may begin the game with it on the battlefield.
+<br>
+Whenever you tap a creature for mana, add an additional G.
+<br>
+6GG: Put a +1/+1 counter on each creature you control.",,,
+193432,Shifting Ceratops,Shifting Ceratops,https://tcgplayer-cdn.tcgplayer.com/product/193432_200w.jpg,1,2477,https://cpt.tcgcsv.com/Gnz2,2026-05-08T19:51:34.207,1,R,194,Creature — Dinosaur,0.25,0.56,2.92,0.44,,Normal,"This spell can't be countered. 
+<br>
+Protection from blue <em>(This creature can't be blocked, targeted, dealt damage, enchanted, or equipped by anything blue.)</em>
+<br>
+G: Shifting Ceratops gains your choice of reach, trample, or haste until end of turn.",5,4,
+193432,Shifting Ceratops,Shifting Ceratops,https://tcgplayer-cdn.tcgplayer.com/product/193432_200w.jpg,1,2477,https://cpt.tcgcsv.com/Gnz2,2026-05-08T19:51:34.207,1,R,194,Creature — Dinosaur,0.6,0.99,9999.0,0.76,,Foil,"This spell can't be countered. 
+<br>
+Protection from blue <em>(This creature can't be blocked, targeted, dealt damage, enchanted, or equipped by anything blue.)</em>
+<br>
+G: Shifting Ceratops gains your choice of reach, trample, or haste until end of turn.",5,4,
+193444,"Kethis, the Hidden Hand",Kethis the Hidden Hand,https://tcgplayer-cdn.tcgplayer.com/product/193444_200w.jpg,1,2477,https://cpt.tcgcsv.com/Vnz2,2026-05-08T18:37:50.27,1,M,211,Legendary Creature — Elf Advisor,4.6,10.86,49.72,5.68,,Normal,"Legendary spells you cast cost 1 less to cast.
+<br>
+Exile two legendary cards from your graveyard: Until end of turn, each legendary card in your graveyard gains ""You may play this card from your graveyard.""",3,4,"<em>""The pen is mightier than the crown.""</em>"
+193444,"Kethis, the Hidden Hand",Kethis the Hidden Hand,https://tcgplayer-cdn.tcgplayer.com/product/193444_200w.jpg,1,2477,https://cpt.tcgcsv.com/Vnz2,2026-05-08T18:37:50.27,1,M,211,Legendary Creature — Elf Advisor,11.43,14.0,94.31,9.52,,Foil,"Legendary spells you cast cost 1 less to cast.
+<br>
+Exile two legendary cards from your graveyard: Until end of turn, each legendary card in your graveyard gains ""You may play this card from your graveyard.""",3,4,"<em>""The pen is mightier than the crown.""</em>"
+193445,"Kykar, Wind's Fury",Kykar Winds Fury,https://tcgplayer-cdn.tcgplayer.com/product/193445_200w.jpg,1,2477,https://cpt.tcgcsv.com/Wnz2,2026-05-08T18:46:06.043,1,M,212,Legendary Creature — Bird Wizard,5.0,7.65,49.59,,,Foil,"Flying
+<br>
+Whenever you cast a noncreature spell, create a 1/1 white Spirit creature token with flying.
+<br>
+Sacrifice a Spirit: Add R.",3,3,"<em>""The raging gale fans the flames of righteous wrath.""</em>"
+193445,"Kykar, Wind's Fury",Kykar Winds Fury,https://tcgplayer-cdn.tcgplayer.com/product/193445_200w.jpg,1,2477,https://cpt.tcgcsv.com/Wnz2,2026-05-08T18:46:06.043,1,M,212,Legendary Creature — Bird Wizard,1.36,2.81,19.52,1.29,,Normal,"Flying
+<br>
+Whenever you cast a noncreature spell, create a 1/1 white Spirit creature token with flying.
+<br>
+Sacrifice a Spirit: Add R.",3,3,"<em>""The raging gale fans the flames of righteous wrath.""</em>"
+193447,Starfield Mystic,Starfield Mystic,https://tcgplayer-cdn.tcgplayer.com/product/193447_200w.jpg,1,2477,https://cpt.tcgcsv.com/Znz2,2019-06-28T20:05:02.727,1,R,39,Creature — Human Cleric,0.68,1.2,14.99,0.88,,Normal,"Enchantment spells you cast cost 1 less to cast.
+<br>Whenever an enchantment you control is put into a graveyard from the battlefield, put a +1/+1 counter on Starfield Mystic.",2,2,"<em>""The realm of the gods opens before me!""</em>"
+193447,Starfield Mystic,Starfield Mystic,https://tcgplayer-cdn.tcgplayer.com/product/193447_200w.jpg,1,2477,https://cpt.tcgcsv.com/Znz2,2019-06-28T20:05:02.727,1,R,39,Creature — Human Cleric,2.55,2.91,8.86,2.74,,Foil,"Enchantment spells you cast cost 1 less to cast.
+<br>Whenever an enchantment you control is put into a graveyard from the battlefield, put a +1/+1 counter on Starfield Mystic.",2,2,"<em>""The realm of the gods opens before me!""</em>"
+193448,Shared Summons,Shared Summons,https://tcgplayer-cdn.tcgplayer.com/product/193448_200w.jpg,1,2477,https://cpt.tcgcsv.com/-nz2,2026-05-08T19:50:38.207,1,R,193,Instant,1.77,2.22,16.54,2.22,,Normal,"Search your library for up to two creature cards with different names, reveal them, put them into your hand, then shuffle your library.",,,"<em>""In times of need, the forest creates its own protectors.""
+<br>
+—Vivien Reid</em>"
+193448,Shared Summons,Shared Summons,https://tcgplayer-cdn.tcgplayer.com/product/193448_200w.jpg,1,2477,https://cpt.tcgcsv.com/-nz2,2026-05-08T19:50:38.207,1,R,193,Instant,3.64,4.45,7.01,3.83,,Foil,"Search your library for up to two creature cards with different names, reveal them, put them into your hand, then shuffle your library.",,,"<em>""In times of need, the forest creates its own protectors.""
+<br>
+—Vivien Reid</em>"
+193450,"Sorin, Imperious Bloodlord",Sorin Imperious Bloodlord,https://tcgplayer-cdn.tcgplayer.com/product/193450_200w.jpg,1,2477,https://cpt.tcgcsv.com/0pz2,2026-05-08T20:26:52.997,1,M,115,Legendary Planeswalker — Sorin,6.38,15.24,94.31,7.04,,Foil,"[+1]: Target creature you control gains deathtouch and lifelink until end of turn. If it’s a Vampire, put a +1/+1 counter on it.
+<br>
+[+1]: You may sacrifice a Vampire. When you do, Sorin, Imperious Bloodlord deals 3 damage to any target and you gain 3 life.
+<br>
+[-3]: You may put a Vampire creature card from your hand onto the battlefield.",,,
+193450,"Sorin, Imperious Bloodlord",Sorin Imperious Bloodlord,https://tcgplayer-cdn.tcgplayer.com/product/193450_200w.jpg,1,2477,https://cpt.tcgcsv.com/0pz2,2026-05-08T20:26:52.997,1,M,115,Legendary Planeswalker — Sorin,6.25,7.96,195.95,6.89,,Normal,"[+1]: Target creature you control gains deathtouch and lifelink until end of turn. If it’s a Vampire, put a +1/+1 counter on it.
+<br>
+[+1]: You may sacrifice a Vampire. When you do, Sorin, Imperious Bloodlord deals 3 damage to any target and you gain 3 life.
+<br>
+[-3]: You may put a Vampire creature card from your hand onto the battlefield.",,,
+193451,"Vivien, Arkbow Ranger",Vivien Arkbow Ranger,https://tcgplayer-cdn.tcgplayer.com/product/193451_200w.jpg,1,2477,https://cpt.tcgcsv.com/2pz2,2020-12-29T21:36:02.147,1,M,199,Legendary Planeswalker — Vivien,2.31,4.13,49.44,2.67,,Foil,"[+1]: Distribute two +1/+1 counters among up to two target creatures. They gain trample until end of turn.
+<br>
+[-3]: Target creature you control deals damage equal to its power to target creature or planeswalker.
+<br>
+[-5]: You may choose a creature card you own from outside the game, reveal it, and put it into your hand.",,,
+193451,"Vivien, Arkbow Ranger",Vivien Arkbow Ranger,https://tcgplayer-cdn.tcgplayer.com/product/193451_200w.jpg,1,2477,https://cpt.tcgcsv.com/2pz2,2020-12-29T21:36:02.147,1,M,199,Legendary Planeswalker — Vivien,1.0,2.18,9999.0,2.05,1.81,Normal,"[+1]: Distribute two +1/+1 counters among up to two target creatures. They gain trample until end of turn.
+<br>
+[-3]: Target creature you control deals damage equal to its power to target creature or planeswalker.
+<br>
+[-5]: You may choose a creature card you own from outside the game, reveal it, and put it into your hand.",,,
+193452,Cavalier of Gales,Cavalier of Gales,https://tcgplayer-cdn.tcgplayer.com/product/193452_200w.jpg,1,2477,https://cpt.tcgcsv.com/3pz2,2021-06-01T17:09:28.61,1,M,52,Creature — Elemental Knight,3.25,4.44,49.59,4.2,,Normal,"Flying
+<br>When Cavalier of Gales enters the battlefield, draw three cards, then put two cards from your hand on top of your library in any order.
+<br>When Cavalier of Gales dies, shuffle it into its owner's library, then scry 2.",5,5,
+193452,Cavalier of Gales,Cavalier of Gales,https://tcgplayer-cdn.tcgplayer.com/product/193452_200w.jpg,1,2477,https://cpt.tcgcsv.com/3pz2,2021-06-01T17:09:28.61,1,M,52,Creature — Elemental Knight,6.47,8.35,96.98,8.52,,Foil,"Flying
+<br>When Cavalier of Gales enters the battlefield, draw three cards, then put two cards from your hand on top of your library in any order.
+<br>When Cavalier of Gales dies, shuffle it into its owner's library, then scry 2.",5,5,
+193453,Agent of Treachery,Agent of Treachery,https://tcgplayer-cdn.tcgplayer.com/product/193453_200w.jpg,1,2477,https://cpt.tcgcsv.com/5pz2,2026-05-08T14:26:18.723,1,R,43,Creature — Human Rogue,6.5,8.8,19.99,7.95,,Foil,"When Agent of Treachery enters the battlefield, gain control of target permanent. 
+<br>
+At the beginning of your end step, if you control three or more permanents you don't own, draw three cards.",2,3,"<em>""The more secrets you have, the more easily you become my pawn.""</em>"
+193453,Agent of Treachery,Agent of Treachery,https://tcgplayer-cdn.tcgplayer.com/product/193453_200w.jpg,1,2477,https://cpt.tcgcsv.com/5pz2,2026-05-08T14:26:18.723,1,R,43,Creature — Human Rogue,6.0,7.37,42.0,6.98,14.16,Normal,"When Agent of Treachery enters the battlefield, gain control of target permanent. 
+<br>
+At the beginning of your end step, if you control three or more permanents you don't own, draw three cards.",2,3,"<em>""The more secrets you have, the more easily you become my pawn.""</em>"
+193455,"Drakuseth, Maw of Flames",Drakuseth Maw of Flames,https://tcgplayer-cdn.tcgplayer.com/product/193455_200w.jpg,1,2477,https://cpt.tcgcsv.com/7pz2,2026-05-08T15:54:06.613,1,R,136,Legendary Creature — Dragon,2.99,3.44,10.0,3.0,,Foil,"Flying
+<br>
+Whenever Drakuseth, Maw of Flames attacks, it deals 4 damage to any target and 3 damage to each of up to two other targets.",7,7,"<em>“Spread out, you idiots! Spread out!”
+<br>
+—Marsden, party leader, last words</em>"
+193455,"Drakuseth, Maw of Flames",Drakuseth Maw of Flames,https://tcgplayer-cdn.tcgplayer.com/product/193455_200w.jpg,1,2477,https://cpt.tcgcsv.com/7pz2,2026-05-08T15:54:06.613,1,R,136,Legendary Creature — Dragon,1.08,2.0,9999.0,1.9,,Normal,"Flying
+<br>
+Whenever Drakuseth, Maw of Flames attacks, it deals 4 damage to any target and 3 damage to each of up to two other targets.",7,7,"<em>“Spread out, you idiots! Spread out!”
+<br>
+—Marsden, party leader, last words</em>"
+193456,Leyline of Anticipation,Leyline of Anticipation,https://tcgplayer-cdn.tcgplayer.com/product/193456_200w.jpg,1,2477,https://cpt.tcgcsv.com/8pz2,2026-05-08T18:55:41.813,1,R,64,Enchantment,5.55,18.96,55.39,20.98,8.18,Foil,"If Leyline of Anticipation is in your opening hand, you may begin the game with it on the battlefield.
+<br>
+You may cast spells as though they had flash.",,,
+193456,Leyline of Anticipation,Leyline of Anticipation,https://tcgplayer-cdn.tcgplayer.com/product/193456_200w.jpg,1,2477,https://cpt.tcgcsv.com/8pz2,2026-05-08T18:55:41.813,1,R,64,Enchantment,6.0,9.16,21.91,7.98,,Normal,"If Leyline of Anticipation is in your opening hand, you may begin the game with it on the battlefield.
+<br>
+You may cast spells as though they had flash.",,,
+193459,"Kaalia, Zenith Seeker",Kaalia Zenith Seeker,https://tcgplayer-cdn.tcgplayer.com/product/193459_200w.jpg,1,2477,https://cpt.tcgcsv.com/cpz2,2026-05-08T18:35:15.873,1,M,210,Legendary Creature — Human Cleric,16.39,23.55,94.31,12.97,,Normal,"Flying, vigilance
+<br>
+When Kaalia, Zenith Seeker enters the battlefield, look at the top six cards of your library. You may reveal an Angel card, a Demon card, and/or a Dragon card from among them into your hand. Put the rest on the bottom of your library in a random order.",3,3,
+193459,"Kaalia, Zenith Seeker",Kaalia Zenith Seeker,https://tcgplayer-cdn.tcgplayer.com/product/193459_200w.jpg,1,2477,https://cpt.tcgcsv.com/cpz2,2026-05-08T18:35:15.873,1,M,210,Legendary Creature — Human Cleric,27.22,32.0,475.32,28.0,,Foil,"Flying, vigilance
+<br>
+When Kaalia, Zenith Seeker enters the battlefield, look at the top six cards of your library. You may reveal an Angel card, a Demon card, and/or a Dragon card from among them into your hand. Put the rest on the bottom of your library in a random order.",3,3,
+193460,"Ajani, Strength of the Pride",Ajani Strength of the Pride,https://tcgplayer-cdn.tcgplayer.com/product/193460_200w.jpg,1,2477,https://cpt.tcgcsv.com/dpz2,2026-05-08T14:30:08.91,1,M,2,Legendary Planeswalker — Ajani,94.61,363.31,453.33,173.44,,Foil,"[+1]: You gain life equal to the number of creatures you control plus the number of planeswalkers you control.
+<br>
+[-2]: Create a 2/2 white Cat Soldier creature token named Ajani's Pridemate with ""Whenever you gain life, put a +1/+1 counter on Ajani's Pridemate.""
+<br>
+[0]: If you have at least 15 life more than your starting life total, exile Ajani, Strength of the Pride and each artifact and creature your opponents control.",,,
+193460,"Ajani, Strength of the Pride",Ajani Strength of the Pride,https://tcgplayer-cdn.tcgplayer.com/product/193460_200w.jpg,1,2477,https://cpt.tcgcsv.com/dpz2,2026-05-08T14:30:08.91,1,M,2,Legendary Planeswalker — Ajani,19.0,56.66,94.31,11.71,,Normal,"[+1]: You gain life equal to the number of creatures you control plus the number of planeswalkers you control.
+<br>
+[-2]: Create a 2/2 white Cat Soldier creature token named Ajani's Pridemate with ""Whenever you gain life, put a +1/+1 counter on Ajani's Pridemate.""
+<br>
+[0]: If you have at least 15 life more than your starting life total, exile Ajani, Strength of the Pride and each artifact and creature your opponents control.",,,
+193462,Scheming Symmetry,Scheming Symmetry,https://tcgplayer-cdn.tcgplayer.com/product/193462_200w.jpg,1,2477,https://cpt.tcgcsv.com/gpz2,2026-05-08T19:44:12.747,1,R,113,Sorcery,91.85,96.94,195.78,12.06,96.94,Foil,"Choose two target players. Each of them searches their library for a card, then shuffles their library and puts that card on top of it.",,,"<em>“One for you, one for me. What could be more fair?”
+<br>
+—Kethis, the Hidden Hand</em>"
+193462,Scheming Symmetry,Scheming Symmetry,https://tcgplayer-cdn.tcgplayer.com/product/193462_200w.jpg,1,2477,https://cpt.tcgcsv.com/gpz2,2026-05-08T19:44:12.747,1,R,113,Sorcery,8.64,10.28,88.01,10.28,24.93,Normal,"Choose two target players. Each of them searches their library for a card, then shuffles their library and puts that card on top of it.",,,"<em>“One for you, one for me. What could be more fair?”
+<br>
+—Kethis, the Hidden Hand</em>"
+193463,Steel Overseer,Steel Overseer,https://tcgplayer-cdn.tcgplayer.com/product/193463_200w.jpg,1,2477,https://cpt.tcgcsv.com/hpz2,2026-05-11T13:34:11.437,1,R,239,Artifact Creature — Construct,1.99,2.66,5.0,2.63,,Foil,T: Put a +1/+1 counter on each artifact creature you control.,1,1,"<em>""The world is already run by all manner of machines. One day, they'll remind us of that fact.""
+<br>
+—Sargis Haz, artificer</em>"
+193463,Steel Overseer,Steel Overseer,https://tcgplayer-cdn.tcgplayer.com/product/193463_200w.jpg,1,2477,https://cpt.tcgcsv.com/hpz2,2026-05-11T13:34:11.437,1,R,239,Artifact Creature — Construct,0.45,1.4,8.68,1.35,,Normal,T: Put a +1/+1 counter on each artifact creature you control.,1,1,"<em>""The world is already run by all manner of machines. One day, they'll remind us of that fact.""
+<br>
+—Sargis Haz, artificer</em>"
+193464,Legion's End,Legions End,https://tcgplayer-cdn.tcgplayer.com/product/193464_200w.jpg,1,2477,https://cpt.tcgcsv.com/jpz2,2026-05-08T18:50:13.28,1,R,106,Sorcery,0.25,0.6,7.17,0.45,0.39,Normal,Exile target creature an opponent controls with converted mana cost 2 or less and all other creatures that player controls with the same name as that creature. Then that player reveals their hand and exiles all cards with that name from their hand and graveyard.,,,"<em>“With a single word, they were unmade.”
+<br>
+—Krinnea,</em> Siege of the Bone Spire"
+193464,Legion's End,Legions End,https://tcgplayer-cdn.tcgplayer.com/product/193464_200w.jpg,1,2477,https://cpt.tcgcsv.com/jpz2,2026-05-08T18:50:13.28,1,R,106,Sorcery,0.3,1.0,4.24,,,Foil,Exile target creature an opponent controls with converted mana cost 2 or less and all other creatures that player controls with the same name as that creature. Then that player reveals their hand and exiles all cards with that name from their hand and graveyard.,,,"<em>“With a single word, they were unmade.”
+<br>
+—Krinnea,</em> Siege of the Bone Spire"
+193465,Field of the Dead,Field of the Dead,https://tcgplayer-cdn.tcgplayer.com/product/193465_200w.jpg,1,2477,https://cpt.tcgcsv.com/kpz2,2026-03-23T22:12:57.823,1,R,247,Land,28.45,37.0,9999.0,29.67,,Normal,"Field of the Dead enters the battlefield tapped.
+<br>Add C.
+<br>Whenever Field of the Dead or another land enters the battlefield under your control, if you control seven or more lands with different names, create a 2/2 black Zombie creature token.",,,
+193465,Field of the Dead,Field of the Dead,https://tcgplayer-cdn.tcgplayer.com/product/193465_200w.jpg,1,2477,https://cpt.tcgcsv.com/kpz2,2026-03-23T22:12:57.823,1,R,247,Land,32.0,35.9,135.0,33.65,,Foil,"Field of the Dead enters the battlefield tapped.
+<br>Add C.
+<br>Whenever Field of the Dead or another land enters the battlefield under your control, if you control seven or more lands with different names, create a 2/2 black Zombie creature token.",,,
+193466,Thunderkin Awakener,Thunderkin Awakener,https://tcgplayer-cdn.tcgplayer.com/product/193466_200w.jpg,1,2477,https://cpt.tcgcsv.com/lpz2,2022-07-22T14:16:40.69,1,R,162,Creature — Elemental Shaman,0.25,0.66,7.17,0.6,0.86,Normal,"Haste
+<br>Whenever Thunderkin Awakener attacks, choose target Elemental creature card in your graveyard with toughness less than Thunderkin Awakener’s toughness. Return that card to the battlefield tapped and attacking. Sacrifice it at the beginning of the next end step.",1,2,
+193466,Thunderkin Awakener,Thunderkin Awakener,https://tcgplayer-cdn.tcgplayer.com/product/193466_200w.jpg,1,2477,https://cpt.tcgcsv.com/lpz2,2022-07-22T14:16:40.69,1,R,162,Creature — Elemental Shaman,0.39,1.56,7.17,0.39,0.95,Foil,"Haste
+<br>Whenever Thunderkin Awakener attacks, choose target Elemental creature card in your graveyard with toughness less than Thunderkin Awakener’s toughness. Return that card to the battlefield tapped and attacking. Sacrifice it at the beginning of the next end step.",1,2,
+193467,Embodiment of Agonies,Embodiment of Agonies,https://tcgplayer-cdn.tcgplayer.com/product/193467_200w.jpg,1,2477,https://cpt.tcgcsv.com/mpz2,2022-10-25T14:34:24.083,1,R,98,Creature — Demon,0.27,0.64,2.28,0.58,,Foil,"Flying, deathtouch
+<br>Embodiment of Agonies enters the battlefield with a +1/+1 counter on it for each different mana cost among nonland cards in your graveyard.<em> (For example, 2B and 1BB are different mana costs.)</em>",0,0,"<em>""I feel your pain. It's exquisite.""</em>"
+193467,Embodiment of Agonies,Embodiment of Agonies,https://tcgplayer-cdn.tcgplayer.com/product/193467_200w.jpg,1,2477,https://cpt.tcgcsv.com/mpz2,2022-10-25T14:34:24.083,1,R,98,Creature — Demon,0.24,0.5,3.55,0.48,0.5,Normal,"Flying, deathtouch
+<br>Embodiment of Agonies enters the battlefield with a +1/+1 counter on it for each different mana cost among nonland cards in your graveyard.<em> (For example, 2B and 1BB are different mana costs.)</em>",0,0,"<em>""I feel your pain. It's exquisite.""</em>"
+193469,"Sephara, Sky's Blade",Sephara Skys Blade,https://tcgplayer-cdn.tcgplayer.com/product/193469_200w.jpg,1,2477,https://cpt.tcgcsv.com/ppz2,2023-06-01T11:52:39.5,1,R,36,Legendary Creature — Angel,5.6,6.99,12.19,5.75,,Foil,"You may pay W and tap four untapped creatures you control with flying rather than pay this spell's mana cost.
+<br>Flying, lifelink
+<br>Other creatures you control with flying have indestructible. <em>(Damage and effects that say ""destroy"" don't destroy them.)</em>",7,7,
+193469,"Sephara, Sky's Blade",Sephara Skys Blade,https://tcgplayer-cdn.tcgplayer.com/product/193469_200w.jpg,1,2477,https://cpt.tcgcsv.com/ppz2,2023-06-01T11:52:39.5,1,R,36,Legendary Creature — Angel,3.66,4.9,13.98,4.6,,Normal,"You may pay W and tap four untapped creatures you control with flying rather than pay this spell's mana cost.
+<br>Flying, lifelink
+<br>Other creatures you control with flying have indestructible. <em>(Damage and effects that say ""destroy"" don't destroy them.)</em>",7,7,
+193470,Tale's End,Tales End,https://tcgplayer-cdn.tcgplayer.com/product/193470_200w.jpg,1,2477,https://cpt.tcgcsv.com/qpz2,2026-05-11T13:45:15.69,1,R,77,Instant,3.99,4.54,13.69,4.54,,Foil,"Counter target activated ability, triggered ability, or legendary spell.",,,"<em>""When you are gone, will anyone remember your story?""
+<br>
+—Unknown</em>"
+193470,Tale's End,Tales End,https://tcgplayer-cdn.tcgplayer.com/product/193470_200w.jpg,1,2477,https://cpt.tcgcsv.com/qpz2,2026-05-11T13:45:15.69,1,R,77,Instant,2.4,3.77,9.99,3.45,4.49,Normal,"Counter target activated ability, triggered ability, or legendary spell.",,,"<em>""When you are gone, will anyone remember your story?""
+<br>
+—Unknown</em>"
+193471,Repeated Reverberation,Repeated Reverberation,https://tcgplayer-cdn.tcgplayer.com/product/193471_200w.jpg,1,2477,https://cpt.tcgcsv.com/rpz2,2019-06-28T20:23:38.68,1,R,156,Instant,0.45,0.82,9999.0,0.66,,Normal,"When you next cast an instant spell, cast a sorcery spell, or activate a loyalty ability this turn, copy that spell or ability twice. You may choose new targets for the copies.",,,<em>It’s in the nature of fire to grow.</em>
+193471,Repeated Reverberation,Repeated Reverberation,https://tcgplayer-cdn.tcgplayer.com/product/193471_200w.jpg,1,2477,https://cpt.tcgcsv.com/rpz2,2019-06-28T20:23:38.68,1,R,156,Instant,0.84,1.08,2.99,0.98,,Foil,"When you next cast an instant spell, cast a sorcery spell, or activate a loyalty ability this turn, copy that spell or ability twice. You may choose new targets for the copies.",,,<em>It’s in the nature of fire to grow.</em>
+193472,Masterful Replication,Masterful Replication,https://tcgplayer-cdn.tcgplayer.com/product/193472_200w.jpg,1,2477,https://cpt.tcgcsv.com/spz2,2026-05-08T19:06:55.51,1,R,65,Instant,0.08,0.75,9999.0,0.56,,Normal,"Choose one — 
+<br>
+• Create two 3/3 colorless Golem artifact creature tokens.
+<br>
+• Choose target artifact you control. Each other artifact you control becomes a copy of that artifact until end of turn.",,,
+193472,Masterful Replication,Masterful Replication,https://tcgplayer-cdn.tcgplayer.com/product/193472_200w.jpg,1,2477,https://cpt.tcgcsv.com/spz2,2026-05-08T19:06:55.51,1,R,65,Instant,0.45,1.1,2.54,0.79,,Foil,"Choose one — 
+<br>
+• Create two 3/3 colorless Golem artifact creature tokens.
+<br>
+• Choose target artifact you control. Each other artifact you control becomes a copy of that artifact until end of turn.",,,
+193473,Mystic Forge,Mystic Forge,https://tcgplayer-cdn.tcgplayer.com/product/193473_200w.jpg,1,2477,https://cpt.tcgcsv.com/tpz2,2026-03-16T11:28:31.69,1,R,233,Artifact,3.66,4.2,99.8,3.8,8.69,Normal,"You may look at the top card of your library any time.
+<br>You may cast the top card of your library if it’s an artifact card or a colorless nonland card.
+<br>T, Pay 1 life: Exile the top card of your library.",,,
+193473,Mystic Forge,Mystic Forge,https://tcgplayer-cdn.tcgplayer.com/product/193473_200w.jpg,1,2477,https://cpt.tcgcsv.com/tpz2,2026-03-16T11:28:31.69,1,R,233,Artifact,8.0,18.0,22.0,3.74,,Foil,"You may look at the top card of your library any time.
+<br>You may cast the top card of your library if it’s an artifact card or a colorless nonland card.
+<br>T, Pay 1 life: Exile the top card of your library.",,,
+193474,Elvish Reclaimer,Elvish Reclaimer,https://tcgplayer-cdn.tcgplayer.com/product/193474_200w.jpg,1,2477,https://cpt.tcgcsv.com/vpz2,2026-01-01T23:45:42.477,1,R,169,Creature — Elf Warrior,9.25,13.27,96.95,13.11,13.1,Foil,"Elvish Reclaimer gets +2/+2 as long as there are three or more land cards in your graveyard. 
+<br>2, T, Sacrifice a land: Search your library for a land card, put it onto the battlefield tapped, then shuffle your library.",1,2,
+193474,Elvish Reclaimer,Elvish Reclaimer,https://tcgplayer-cdn.tcgplayer.com/product/193474_200w.jpg,1,2477,https://cpt.tcgcsv.com/vpz2,2026-01-01T23:45:42.477,1,R,169,Creature — Elf Warrior,3.44,6.79,31.02,6.5,6.75,Normal,"Elvish Reclaimer gets +2/+2 as long as there are three or more land cards in your graveyard. 
+<br>2, T, Sacrifice a land: Search your library for a land card, put it onto the battlefield tapped, then shuffle your library.",1,2,
+193476,Rotting Regisaur,Rotting Regisaur,https://tcgplayer-cdn.tcgplayer.com/product/193476_200w.jpg,1,2477,https://cpt.tcgcsv.com/xpz2,2026-05-08T19:40:01.263,1,R,111,Creature — Zombie Dinosaur,1.99,2.7,29.65,2.2,,Normal,"At the beginning of your upkeep, discard a card.",7,6,"<em>""Now,</em> that's <em>a zombie!""
+<br>
+—Modriss of Zargoth Fen</em>"
+193476,Rotting Regisaur,Rotting Regisaur,https://tcgplayer-cdn.tcgplayer.com/product/193476_200w.jpg,1,2477,https://cpt.tcgcsv.com/xpz2,2026-05-08T19:40:01.263,1,R,111,Creature — Zombie Dinosaur,2.99,5.29,29.65,5.33,,Foil,"At the beginning of your upkeep, discard a card.",7,6,"<em>""Now,</em> that's <em>a zombie!""
+<br>
+—Modriss of Zargoth Fen</em>"
+193477,"Chandra, Awakened Inferno",Chandra Awakened Inferno,https://tcgplayer-cdn.tcgplayer.com/product/193477_200w.jpg,1,2477,https://cpt.tcgcsv.com/zpz2,2026-02-16T12:07:11.887,1,M,127,Legendary Planeswalker — Chandra,8.75,11.55,96.95,11.69,11.0,Normal,"This spell can’t be countered.
+<br>[+2]: Each opponent gets an emblem with “At the beginning of your upkeep, this emblem deals 1 damage to you.”
+<br>[-3]: Chandra, Awakened Inferno deals 3 damage to each non-Elemental creature.
+<br>[-X]: Chandra, Awakened Inferno deals X damage to target creature or planeswalker. If a permanent dealt damage this way would die this turn, exile it instead.",,,
+193477,"Chandra, Awakened Inferno",Chandra Awakened Inferno,https://tcgplayer-cdn.tcgplayer.com/product/193477_200w.jpg,1,2477,https://cpt.tcgcsv.com/zpz2,2026-02-16T12:07:11.887,1,M,127,Legendary Planeswalker — Chandra,16.0,20.0,94.31,16.19,,Foil,"This spell can’t be countered.
+<br>[+2]: Each opponent gets an emblem with “At the beginning of your upkeep, this emblem deals 1 damage to you.”
+<br>[-3]: Chandra, Awakened Inferno deals 3 damage to each non-Elemental creature.
+<br>[-X]: Chandra, Awakened Inferno deals X damage to target creature or planeswalker. If a permanent dealt damage this way would die this turn, exile it instead.",,,
+193478,"Yarok, the Desecrated",Yarok the Desecrated,https://tcgplayer-cdn.tcgplayer.com/product/193478_200w.jpg,1,2477,https://cpt.tcgcsv.com/Bpz2,2026-05-11T20:25:43.867,1,M,220,Legendary Creature — Elemental Horror,5.74,12.2,94.59,,,Foil,"Deathtouch, lifelink
+<br>
+If a permanent entering the battlefield causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",3,5,"<em>“Yarok grieves within the waste
+<br>
+Of Bala Ged’s corrupted land.”</em>
+<br>
+—Lament for Bala Ged, <em>stanza 1</em>"
+193478,"Yarok, the Desecrated",Yarok the Desecrated,https://tcgplayer-cdn.tcgplayer.com/product/193478_200w.jpg,1,2477,https://cpt.tcgcsv.com/Bpz2,2026-05-11T20:25:43.867,1,M,220,Legendary Creature — Elemental Horror,1.77,2.99,49.59,1.78,,Normal,"Deathtouch, lifelink
+<br>
+If a permanent entering the battlefield causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",3,5,"<em>“Yarok grieves within the waste
+<br>
+Of Bala Ged’s corrupted land.”</em>
+<br>
+—Lament for Bala Ged, <em>stanza 1</em>"
+193479,Leyline of the Void,Leyline of the Void,https://tcgplayer-cdn.tcgplayer.com/product/193479_200w.jpg,1,2477,https://cpt.tcgcsv.com/Cpz2,2026-03-17T04:13:58.197,1,R,107,Enchantment,1.17,1.82,39.99,1.64,1.3,Foil,"If Leyline of the Void is in your opening hand, you may begin the game with it on the battlefield.
+<br>If a card would be put into an opponent's graveyard from anywhere, exile it instead.",,,
+193479,Leyline of the Void,Leyline of the Void,https://tcgplayer-cdn.tcgplayer.com/product/193479_200w.jpg,1,2477,https://cpt.tcgcsv.com/Cpz2,2026-03-17T04:13:58.197,1,R,107,Enchantment,0.73,1.2,8.49,1.1,,Normal,"If Leyline of the Void is in your opening hand, you may begin the game with it on the battlefield.
+<br>If a card would be put into an opponent's graveyard from anywhere, exile it instead.",,,
+193480,Hanged Executioner,Hanged Executioner,https://tcgplayer-cdn.tcgplayer.com/product/193480_200w.jpg,1,2477,https://cpt.tcgcsv.com/Dpz2,2023-05-21T18:15:13.963,1,R,22,Creature — Spirit,0.23,0.62,9999.0,0.58,,Normal,"Flying
+<br>When Hanged Executioner enters the battlefield, create a 1/1 white Spirit creature token with flying.
+<br>3W, Exile Hanged Executioner: Exile target creature.",1,1,
+193480,Hanged Executioner,Hanged Executioner,https://tcgplayer-cdn.tcgplayer.com/product/193480_200w.jpg,1,2477,https://cpt.tcgcsv.com/Dpz2,2023-05-21T18:15:13.963,1,R,22,Creature — Spirit,0.05,0.59,2.99,0.32,,Foil,"Flying
+<br>When Hanged Executioner enters the battlefield, create a 1/1 white Spirit creature token with flying.
+<br>3W, Exile Hanged Executioner: Exile target creature.",1,1,
+193481,Planar Cleansing,Planar Cleansing,https://tcgplayer-cdn.tcgplayer.com/product/193481_200w.jpg,1,2477,https://cpt.tcgcsv.com/Fpz2,2026-03-20T00:31:18.193,1,R,33,Sorcery,0.21,0.92,2.68,0.92,1.31,Normal,Destroy all nonland permanents.,,,
+193481,Planar Cleansing,Planar Cleansing,https://tcgplayer-cdn.tcgplayer.com/product/193481_200w.jpg,1,2477,https://cpt.tcgcsv.com/Fpz2,2026-03-20T00:31:18.193,1,R,33,Sorcery,0.4,0.75,5.0,0.44,,Foil,Destroy all nonland permanents.,,,
+193482,Brought Back,Brought Back,https://tcgplayer-cdn.tcgplayer.com/product/193482_200w.jpg,1,2477,https://cpt.tcgcsv.com/Gpz2,2026-05-08T14:52:53.673,1,R,9,Instant,5.47,24.75,96.95,5.62,41.61,Foil,Choose up to two target permanent cards in your graveyard that were put there from the battlefield this turn. Return them to the battlefield tapped.,,,"<em>""As long as your courage remains, your life will not falter.""
+<br>
+—Sephara, Sky's Blade</em>"
+193482,Brought Back,Brought Back,https://tcgplayer-cdn.tcgplayer.com/product/193482_200w.jpg,1,2477,https://cpt.tcgcsv.com/Gpz2,2026-05-08T14:52:53.673,1,R,9,Instant,1.0,2.49,4.89,2.41,,Normal,Choose up to two target permanent cards in your graveyard that were put there from the battlefield this turn. Return them to the battlefield tapped.,,,"<em>""As long as your courage remains, your life will not falter.""
+<br>
+—Sephara, Sky's Blade</em>"
+193483,Grafdigger's Cage,Grafdiggers Cage,https://tcgplayer-cdn.tcgplayer.com/product/193483_200w.jpg,1,2477,https://cpt.tcgcsv.com/Hpz2,2026-05-08T18:09:31.587,1,R,227,Artifact,6.73,9.0,20.67,9.68,,Foil,"Creature cards in graveyards and libraries can't enter the battlefield.
+<br>
+Players can't cast spells from graveyards or libraries.",,,"<em>""Best bury them right. We don't want any gruesome encores.""
+<br>
+—Constable Trosk</em>"
+193483,Grafdigger's Cage,Grafdiggers Cage,https://tcgplayer-cdn.tcgplayer.com/product/193483_200w.jpg,1,2477,https://cpt.tcgcsv.com/Hpz2,2026-05-08T18:09:31.587,1,R,227,Artifact,2.71,3.01,20.46,3.01,8.9,Normal,"Creature cards in graveyards and libraries can't enter the battlefield.
+<br>
+Players can't cast spells from graveyards or libraries.",,,"<em>""Best bury them right. We don't want any gruesome encores.""
+<br>
+—Constable Trosk</em>"
+193485,Lotus Field,Lotus Field,https://tcgplayer-cdn.tcgplayer.com/product/193485_200w.jpg,1,2477,https://cpt.tcgcsv.com/Kpz2,2026-03-28T00:20:55.013,1,R,249,Land,11.28,13.69,77.35,11.65,24.99,Foil,"Hexproof
+<br>Lotus Field enters the battlefield tapped.
+<br>When Lotus Field enters the battlefield, sacrifice two lands.
+<br>T: Add three mana of any one color.",,,
+193485,Lotus Field,Lotus Field,https://tcgplayer-cdn.tcgplayer.com/product/193485_200w.jpg,1,2477,https://cpt.tcgcsv.com/Kpz2,2026-03-28T00:20:55.013,1,R,249,Land,4.2,7.39,29.56,6.28,10.0,Normal,"Hexproof
+<br>Lotus Field enters the battlefield tapped.
+<br>When Lotus Field enters the battlefield, sacrifice two lands.
+<br>T: Add three mana of any one color.",,,
+193486,Dungeon Geists,Dungeon Geists,https://tcgplayer-cdn.tcgplayer.com/product/193486_200w.jpg,1,2477,https://cpt.tcgcsv.com/Lpz2,2025-12-02T18:25:49.9,1,R,57,Creature — Spirit,0.25,0.59,9999.0,0.4,,Foil,"Flying
+<br>
+When Dungeon Geists enters the battlefield, tap target creature an opponent controls. That creature doesn’t untap during its controller’s untap step for as long as you control Dungeon Geists.",3,3,
+193486,Dungeon Geists,Dungeon Geists,https://tcgplayer-cdn.tcgplayer.com/product/193486_200w.jpg,1,2477,https://cpt.tcgcsv.com/Lpz2,2025-12-02T18:25:49.9,1,R,57,Creature — Spirit,0.1,0.4,9999.0,0.25,,Normal,"Flying
+<br>
+When Dungeon Geists enters the battlefield, tap target creature an opponent controls. That creature doesn’t untap during its controller’s untap step for as long as you control Dungeon Geists.",3,3,
+193487,"Mu Yanling, Sky Dancer",Mu Yanling Sky Dancer,https://tcgplayer-cdn.tcgplayer.com/product/193487_200w.jpg,1,2477,https://cpt.tcgcsv.com/Mpz2,2026-05-08T19:14:47.21,1,M,68,Legendary Planeswalker — Yanling,0.99,1.92,19.52,1.64,,Normal,"[+2]: Until your next turn, up to one target creature gets -2/-0 and loses flying.
+<br>
+[-3]: Create a 4/4 blue Elemental Bird creature token with flying.
+<br>
+[-8]: You get an emblem with ""Islands you control have 'T: Draw a card.'""",,,
+193487,"Mu Yanling, Sky Dancer",Mu Yanling Sky Dancer,https://tcgplayer-cdn.tcgplayer.com/product/193487_200w.jpg,1,2477,https://cpt.tcgcsv.com/Mpz2,2026-05-08T19:14:47.21,1,M,68,Legendary Planeswalker — Yanling,5.85,8.18,94.31,8.98,,Foil,"[+2]: Until your next turn, up to one target creature gets -2/-0 and loses flying.
+<br>
+[-3]: Create a 4/4 blue Elemental Bird creature token with flying.
+<br>
+[-8]: You get an emblem with ""Islands you control have 'T: Draw a card.'""",,,
+193488,Flood of Tears,Flood of Tears,https://tcgplayer-cdn.tcgplayer.com/product/193488_200w.jpg,1,2477,https://cpt.tcgcsv.com/Npz2,2026-05-08T16:30:59.72,1,R,59,Sorcery,0.99,1.96,3.89,2.64,,Normal,"Return all nonland permanents to their owners' hands. If you return four or more nontoken permanents this way, you may put a permanent card from your hand onto the battlefield.",,,"<em>""I have wept such a torrent as to scour the land clean.""
+<br>
+—Mu Yanling</em>"
+193488,Flood of Tears,Flood of Tears,https://tcgplayer-cdn.tcgplayer.com/product/193488_200w.jpg,1,2477,https://cpt.tcgcsv.com/Npz2,2026-05-08T16:30:59.72,1,R,59,Sorcery,2.57,3.63,5.74,2.57,,Foil,"Return all nonland permanents to their owners' hands. If you return four or more nontoken permanents this way, you may put a permanent card from your hand onto the battlefield.",,,"<em>""I have wept such a torrent as to scour the land clean.""
+<br>
+—Mu Yanling</em>"
+193489,"Gargos, Vicious Watcher",Gargos Vicious Watcher,https://tcgplayer-cdn.tcgplayer.com/product/193489_200w.jpg,1,2477,https://cpt.tcgcsv.com/Ppz2,2023-08-07T03:24:25.543,1,R,172,Legendary Creature — Hydra,0.49,1.49,3.12,1.41,,Normal,"Vigilance
+<br>Hydra spells you cast cost 4 less to cast.
+<br>Whenever a creature you control becomes the target of a spell, Gargos, Vicious Watcher fights up to one target creature you don't control.",8,7,
+193489,"Gargos, Vicious Watcher",Gargos Vicious Watcher,https://tcgplayer-cdn.tcgplayer.com/product/193489_200w.jpg,1,2477,https://cpt.tcgcsv.com/Ppz2,2023-08-07T03:24:25.543,1,R,172,Legendary Creature — Hydra,1.08,1.5,2.74,1.14,,Foil,"Vigilance
+<br>Hydra spells you cast cost 4 less to cast.
+<br>Whenever a creature you control becomes the target of a spell, Gargos, Vicious Watcher fights up to one target creature you don't control.",8,7,
+193490,Bishop of Wings,Bishop of Wings,https://tcgplayer-cdn.tcgplayer.com/product/193490_200w.jpg,1,2477,https://cpt.tcgcsv.com/Qpz2,2023-06-12T18:10:46.573,1,R,8,Creature — Human Cleric,7.43,13.5,99.8,13.5,,Foil,"Whenever an Angel enters the battlefield under your control, you gain 4 life.
+<br>
+Whenever an Angel you control dies, create a 1/1 white Spirit creature token with flying.",1,4,<em>“Within every angel is a spirit of light that will fight as long as there is darkness.”</em>
+193490,Bishop of Wings,Bishop of Wings,https://tcgplayer-cdn.tcgplayer.com/product/193490_200w.jpg,1,2477,https://cpt.tcgcsv.com/Qpz2,2023-06-12T18:10:46.573,1,R,8,Creature — Human Cleric,3.65,5.49,15.99,5.53,5.53,Normal,"Whenever an Angel enters the battlefield under your control, you gain 4 life.
+<br>
+Whenever an Angel you control dies, create a 1/1 white Spirit creature token with flying.",1,4,<em>“Within every angel is a spirit of light that will fight as long as there is darkness.”</em>
+193491,Leyline of Sanctity,Leyline of Sanctity,https://tcgplayer-cdn.tcgplayer.com/product/193491_200w.jpg,1,2477,https://cpt.tcgcsv.com/Rpz2,2022-03-01T22:01:55.257,1,R,26,Enchantment,0.86,1.5,16.4,1.06,5.49,Foil,"If Leyline of Sanctity is in your opening hand, you may begin the game with it on the battlefield. 
+<br>You have hexproof. <em>(You can't be the target spells or abilities your opponents control.) </em>",,,
+193491,Leyline of Sanctity,Leyline of Sanctity,https://tcgplayer-cdn.tcgplayer.com/product/193491_200w.jpg,1,2477,https://cpt.tcgcsv.com/Rpz2,2022-03-01T22:01:55.257,1,R,26,Enchantment,0.71,1.07,9999.0,1.04,,Normal,"If Leyline of Sanctity is in your opening hand, you may begin the game with it on the battlefield. 
+<br>You have hexproof. <em>(You can't be the target spells or abilities your opponents control.) </em>",,,
+193492,Glint-Horn Buccaneer,Glint Horn Buccaneer,https://tcgplayer-cdn.tcgplayer.com/product/193492_200w.jpg,1,2477,https://cpt.tcgcsv.com/Spz2,2022-07-07T18:02:51.603,1,R,141,Creature — Minotaur Pirate,11.5,35.0,200.38,35.5,36.0,Foil,"Haste
+<br>Whenever you discard a card, Glint-Horn Buccaneer deals 1 damage to each opponent.
+<br>1R, Discard a card: Draw a card. Activate this ability if Glint-Horn Buccaneer is attacking.",2,4,
+193492,Glint-Horn Buccaneer,Glint Horn Buccaneer,https://tcgplayer-cdn.tcgplayer.com/product/193492_200w.jpg,1,2477,https://cpt.tcgcsv.com/Spz2,2022-07-07T18:02:51.603,1,R,141,Creature — Minotaur Pirate,7.3,14.24,74.48,11.34,18.97,Normal,"Haste
+<br>Whenever you discard a card, Glint-Horn Buccaneer deals 1 damage to each opponent.
+<br>1R, Discard a card: Draw a card. Activate this ability if Glint-Horn Buccaneer is attacking.",2,4,
+193493,Loxodon Lifechanter,Loxodon Lifechanter,https://tcgplayer-cdn.tcgplayer.com/product/193493_200w.jpg,1,2477,https://cpt.tcgcsv.com/Tpz2,2021-03-25T14:12:44.143,1,R,27,Creature — Elephant Cleric,0.25,0.59,7.17,0.5,0.5,Normal,"When Loxodon Lifechanter enters the battlefield, you may have your life total become the total toughness of creatures you control.
+<br>5W: Loxodon Lifechanter gets +X/+X until end of turn, where X is your life total.",4,6,
+193493,Loxodon Lifechanter,Loxodon Lifechanter,https://tcgplayer-cdn.tcgplayer.com/product/193493_200w.jpg,1,2477,https://cpt.tcgcsv.com/Tpz2,2021-03-25T14:12:44.143,1,R,27,Creature — Elephant Cleric,0.35,0.82,20.6,,,Foil,"When Loxodon Lifechanter enters the battlefield, you may have your life total become the total toughness of creatures you control.
+<br>5W: Loxodon Lifechanter gets +X/+X until end of turn, where X is your life total.",4,6,
+193494,Temple of Epiphany,Temple of Epiphany,https://tcgplayer-cdn.tcgplayer.com/product/193494_200w.jpg,1,2477,https://cpt.tcgcsv.com/Vpz2,2026-05-11T13:52:31.52,1,R,253,Land,0.25,0.74,4.17,0.25,,Foil,"Temple of Epiphany enters the battlefield tapped.
+<br>
+When Temple of Epiphany enters the battlefield, scry 1.
+<br>
+T: Add U or R.",,,
+193494,Temple of Epiphany,Temple of Epiphany,https://tcgplayer-cdn.tcgplayer.com/product/193494_200w.jpg,1,2477,https://cpt.tcgcsv.com/Vpz2,2026-05-11T13:52:31.52,1,R,253,Land,0.24,0.5,7.17,0.32,0.32,Normal,"Temple of Epiphany enters the battlefield tapped.
+<br>
+When Temple of Epiphany enters the battlefield, scry 1.
+<br>
+T: Add U or R.",,,
+193496,Marauding Raptor,Marauding Raptor,https://tcgplayer-cdn.tcgplayer.com/product/193496_200w.jpg,1,2477,https://cpt.tcgcsv.com/Xpz2,2026-05-08T19:03:57.163,1,R,150,Creature — Dinosaur,0.98,1.64,5.25,1.59,,Normal,"Creature spells you cast cost 1 less to cast.
+<br>
+Whenever another creature enters the battlefield under your control, Marauding Raptor deals 2 damage to it. If a Dinosaur is dealt damage this way, Marauding Raptor gets +2/+0 until end of turn.",2,3,"<em>""Stand still and try not to look like prey!""
+<br>
+—Skerk Hobnett, wilderness guide</em>"
+193496,Marauding Raptor,Marauding Raptor,https://tcgplayer-cdn.tcgplayer.com/product/193496_200w.jpg,1,2477,https://cpt.tcgcsv.com/Xpz2,2026-05-08T19:03:57.163,1,R,150,Creature — Dinosaur,3.37,5.21,8.99,3.25,,Foil,"Creature spells you cast cost 1 less to cast.
+<br>
+Whenever another creature enters the battlefield under your control, Marauding Raptor deals 2 damage to it. If a Dinosaur is dealt damage this way, Marauding Raptor gets +2/+0 until end of turn.",2,3,"<em>""Stand still and try not to look like prey!""
+<br>
+—Skerk Hobnett, wilderness guide</em>"
+193497,Nightpack Ambusher,Nightpack Ambusher,https://tcgplayer-cdn.tcgplayer.com/product/193497_200w.jpg,1,2477,https://cpt.tcgcsv.com/Zpz2,2022-09-13T06:02:46.79,1,R,185,Creature — Wolf,0.25,1.3,4.95,0.89,,Normal,"Flash
+<br>Other Wolves and Werewolves you control get +1/+1.
+<br>At the beginning of your end step, if you didn't cast a spell this turn, create a 2/2 green Wolf creature token.",4,4,<em>A strong leader means a growing pack.</em>
+193497,Nightpack Ambusher,Nightpack Ambusher,https://tcgplayer-cdn.tcgplayer.com/product/193497_200w.jpg,1,2477,https://cpt.tcgcsv.com/Zpz2,2022-09-13T06:02:46.79,1,R,185,Creature — Wolf,1.79,2.7,9.95,1.79,,Foil,"Flash
+<br>Other Wolves and Werewolves you control get +1/+1.
+<br>At the beginning of your end step, if you didn't cast a spell this turn, create a 2/2 green Wolf creature token.",4,4,<em>A strong leader means a growing pack.</em>
+193498,Voracious Hydra,Voracious Hydra,https://tcgplayer-cdn.tcgplayer.com/product/193498_200w.jpg,1,2477,https://cpt.tcgcsv.com/-pz2,2026-05-11T18:19:12.473,1,R,200,Creature — Hydra,4.14,5.47,10.66,4.96,,Foil,"Trample
+<br>
+Voracious Hydra enters the battlefield with X +1/+1 counters on it.
+<br>
+When Voracious Hydra enters the battlefield, choose one —
+<br>
+• Double the number of +1/+1 counters on Voracious Hydra.
+<br>
+• Voracious Hydra fights target creature you don’t control.",0,1,
+193498,Voracious Hydra,Voracious Hydra,https://tcgplayer-cdn.tcgplayer.com/product/193498_200w.jpg,1,2477,https://cpt.tcgcsv.com/-pz2,2026-05-11T18:19:12.473,1,R,200,Creature — Hydra,3.49,5.66,129.59,5.4,6.49,Normal,"Trample
+<br>
+Voracious Hydra enters the battlefield with X +1/+1 counters on it.
+<br>
+When Voracious Hydra enters the battlefield, choose one —
+<br>
+• Double the number of +1/+1 counters on Voracious Hydra.
+<br>
+• Voracious Hydra fights target creature you don’t control.",0,1,
+193499,Temple of Triumph,Temple of Triumph,https://tcgplayer-cdn.tcgplayer.com/product/193499_200w.jpg,1,2477,https://cpt.tcgcsv.com/_pz2,2026-05-11T15:14:01.007,1,R,257,Land,0.35,0.73,2.49,0.35,,Foil,"Temple of Triumph enters the battlefield tapped.
+<br>
+When Temple of Triumph enters the battlefield, scry 1.
+<br>
+T: Add R or W.",,,
+193499,Temple of Triumph,Temple of Triumph,https://tcgplayer-cdn.tcgplayer.com/product/193499_200w.jpg,1,2477,https://cpt.tcgcsv.com/_pz2,2026-05-11T15:14:01.007,1,R,257,Land,0.14,0.47,3.0,0.33,,Normal,"Temple of Triumph enters the battlefield tapped.
+<br>
+When Temple of Triumph enters the battlefield, scry 1.
+<br>
+T: Add R or W.",,,
+193500,Bag of Holding,Bag of Holding,https://tcgplayer-cdn.tcgplayer.com/product/193500_200w.jpg,1,2477,https://cpt.tcgcsv.com/0qz2,2026-05-08T14:45:16.113,1,R,222,Artifact,0.35,0.93,9999.0,0.89,,Normal,"Whenever you discard a card, exile that card from your graveyard.
+<br>
+2, T: Draw a card, then discard a card.
+<br>
+4, T, Sacrifice Bag of Holding: Return all cards exiled with Bag of Holding to their owner’s hand.",,,<em>There’s no prepared like overprepared.</em>
+193500,Bag of Holding,Bag of Holding,https://tcgplayer-cdn.tcgplayer.com/product/193500_200w.jpg,1,2477,https://cpt.tcgcsv.com/0qz2,2026-05-08T14:45:16.113,1,R,222,Artifact,1.89,2.45,2.89,2.5,,Foil,"Whenever you discard a card, exile that card from your graveyard.
+<br>
+2, T: Draw a card, then discard a card.
+<br>
+4, T, Sacrifice Bag of Holding: Return all cards exiled with Bag of Holding to their owner’s hand.",,,<em>There’s no prepared like overprepared.</em>
+193501,"Vilis, Broker of Blood",Vilis Broker of Blood,https://tcgplayer-cdn.tcgplayer.com/product/193501_200w.jpg,1,2477,https://cpt.tcgcsv.com/2qz2,2022-09-06T21:37:07.983,1,R,122,Legendary Creature — Demon,7.85,10.76,19.68,10.65,,Normal,"Flying
+<br>B, Pay 2 life: Target creature gets -1/-1 until end of turn.
+<br>Whenever you lose life, draw that many cards. <em>(Damage causes loss of life.)</em>",8,8,"<em>""You can sign, or you can spend your life imagining what might have been yours.""</em>"
+193501,"Vilis, Broker of Blood",Vilis Broker of Blood,https://tcgplayer-cdn.tcgplayer.com/product/193501_200w.jpg,1,2477,https://cpt.tcgcsv.com/2qz2,2022-09-06T21:37:07.983,1,R,122,Legendary Creature — Demon,10.85,15.04,297.02,15.24,,Foil,"Flying
+<br>B, Pay 2 life: Target creature gets -1/-1 until end of turn.
+<br>Whenever you lose life, draw that many cards. <em>(Damage causes loss of life.)</em>",8,8,"<em>""You can sign, or you can spend your life imagining what might have been yours.""</em>"
+193503,Dread Presence,Dread Presence,https://tcgplayer-cdn.tcgplayer.com/product/193503_200w.jpg,1,2477,https://cpt.tcgcsv.com/5qz2,2020-07-15T14:02:19.163,1,R,96,Creature — Nightmare,2.97,3.83,19.99,3.72,,Normal,"Whenever a Swamp enters the battlefield under your control, choose one —
+<br>• You draw a card and you lose 1 life.
+<br>• Dread Presence deals 2 damage to any target and you gain 2 life.",3,3,"<em>It beckons silently, waiting in the darkness.</em>"
+193503,Dread Presence,Dread Presence,https://tcgplayer-cdn.tcgplayer.com/product/193503_200w.jpg,1,2477,https://cpt.tcgcsv.com/5qz2,2020-07-15T14:02:19.163,1,R,96,Creature — Nightmare,3.7,10.69,51.72,10.69,21.05,Foil,"Whenever a Swamp enters the battlefield under your control, choose one —
+<br>• You draw a card and you lose 1 life.
+<br>• Dread Presence deals 2 damage to any target and you gain 2 life.",3,3,"<em>It beckons silently, waiting in the darkness.</em>"
+193504,Chandra's Regulator,Chandras Regulator,https://tcgplayer-cdn.tcgplayer.com/product/193504_200w.jpg,1,2477,https://cpt.tcgcsv.com/6qz2,2023-01-07T07:55:22.46,1,R,131,Legendary Artifact,0.3,0.98,7.17,0.7,0.49,Foil,"Whenever you activate a loyalty ability of a Chandra planeswalker, you may pay 1. If you do, copy that ability. You may choose new targets for the copy.
+<br>1, T, Discard a Mountain card or a red card: Draw a card.",,,
+193504,Chandra's Regulator,Chandras Regulator,https://tcgplayer-cdn.tcgplayer.com/product/193504_200w.jpg,1,2477,https://cpt.tcgcsv.com/6qz2,2023-01-07T07:55:22.46,1,R,131,Legendary Artifact,0.2,0.5,5.0,0.43,,Normal,"Whenever you activate a loyalty ability of a Chandra planeswalker, you may pay 1. If you do, copy that ability. You may choose new targets for the copy.
+<br>1, T, Discard a Mountain card or a red card: Draw a card.",,,
+193505,Cavalier of Dawn,Cavalier of Dawn,https://tcgplayer-cdn.tcgplayer.com/product/193505_200w.jpg,1,2477,https://cpt.tcgcsv.com/7qz2,2026-05-08T14:57:07.81,1,M,10,Creature — Elemental Knight,12.79,14.47,355.25,12.8,,Normal,"Vigilance
+<br>
+When Cavalier of Dawn enters the battlefield, destroy up to one target nonland permanent. It's controller creates a 3/3 colorless Golem artifact creature token.
+<br>
+When Cavalier of Dawn dies, return target artifact or enchantment card from your graveyard to your hand.",4,6,
+193505,Cavalier of Dawn,Cavalier of Dawn,https://tcgplayer-cdn.tcgplayer.com/product/193505_200w.jpg,1,2477,https://cpt.tcgcsv.com/7qz2,2026-05-08T14:57:07.81,1,M,10,Creature — Elemental Knight,11.75,13.17,645.84,11.85,,Foil,"Vigilance
+<br>
+When Cavalier of Dawn enters the battlefield, destroy up to one target nonland permanent. It's controller creates a 3/3 colorless Golem artifact creature token.
+<br>
+When Cavalier of Dawn dies, return target artifact or enchantment card from your graveyard to your hand.",4,6,
+193506,"Chandra, Acolyte of Flame",Chandra Acolyte of Flame,https://tcgplayer-cdn.tcgplayer.com/product/193506_200w.jpg,1,2477,https://cpt.tcgcsv.com/8qz2,2022-02-24T18:35:20.217,1,R,126,Legendary Planeswalker — Chandra,3.0,4.78,25.4,4.03,4.29,Foil,"[0]: Put a loyalty counter on each red planeswalker you control.
+<br>[0]: Create two 1/1 red Elemental creature tokens. They gain haste. Sacrifice them at the beginning of the next end step.
+<br>[-2]: You may cast target instant or sorcery card with converted mana cost 3 or less from your graveyard. If that card would be put into your graveyard this turn, exile it instead.",,,
+193506,"Chandra, Acolyte of Flame",Chandra Acolyte of Flame,https://tcgplayer-cdn.tcgplayer.com/product/193506_200w.jpg,1,2477,https://cpt.tcgcsv.com/8qz2,2022-02-24T18:35:20.217,1,R,126,Legendary Planeswalker — Chandra,0.75,1.19,15.0,1.18,,Normal,"[0]: Put a loyalty counter on each red planeswalker you control.
+<br>[0]: Create two 1/1 red Elemental creature tokens. They gain haste. Sacrifice them at the beginning of the next end step.
+<br>[-2]: You may cast target instant or sorcery card with converted mana cost 3 or less from your graveyard. If that card would be put into your graveyard this turn, exile it instead.",,,
+193507,Knight of the Ebon Legion,Knight of the Ebon Legion,https://tcgplayer-cdn.tcgplayer.com/product/193507_200w.jpg,1,2477,https://cpt.tcgcsv.com/9qz2,2026-05-08T18:43:10.737,1,R,105,Creature — Vampire Knight,4.09,6.24,19.99,5.45,,Foil,"2B: Knight of the Ebon Legion gets +3/+3 and gains deathtouch until end of turn. 
+<br>
+At the beginning of your end step, if a player lost 4 or more life this turn, put a +1/+1 counter on Knight of the Ebon Legion. <em>(Damage causes loss of life.)</em>",1,2,
+193507,Knight of the Ebon Legion,Knight of the Ebon Legion,https://tcgplayer-cdn.tcgplayer.com/product/193507_200w.jpg,1,2477,https://cpt.tcgcsv.com/9qz2,2026-05-08T18:43:10.737,1,R,105,Creature — Vampire Knight,2.3,3.24,9999.0,3.15,,Normal,"2B: Knight of the Ebon Legion gets +3/+3 and gains deathtouch until end of turn. 
+<br>
+At the beginning of your end step, if a player lost 4 or more life this turn, put a +1/+1 counter on Knight of the Ebon Legion. <em>(Damage causes loss of life.)</em>",1,2,
+193508,"Golos, Tireless Pilgrim",Golos Tireless Pilgrim,https://tcgplayer-cdn.tcgplayer.com/product/193508_200w.jpg,1,2477,https://cpt.tcgcsv.com/bqz2,2026-05-08T18:08:16.853,1,R,226,Legendary Artifact Creature — Scout,3.18,4.52,27.56,4.38,,Normal,"When Golos, Tireless Pilgrim enters the battlefield, you may search your library for a land card, put that card onto the battlefield tapped, then shuffle your library. 
+<br>
+2WUBRG: Exile the top three cards of your library. You may play them this turn without paying their mana costs.",3,5,
+193508,"Golos, Tireless Pilgrim",Golos Tireless Pilgrim,https://tcgplayer-cdn.tcgplayer.com/product/193508_200w.jpg,1,2477,https://cpt.tcgcsv.com/bqz2,2026-05-08T18:08:16.853,1,R,226,Legendary Artifact Creature — Scout,8.73,12.42,39.99,9.47,,Foil,"When Golos, Tireless Pilgrim enters the battlefield, you may search your library for a land card, put that card onto the battlefield tapped, then shuffle your library. 
+<br>
+2WUBRG: Exile the top three cards of your library. You may play them this turn without paying their mana costs.",3,5,
+193509,Wakeroot Elemental,Wakeroot Elemental,https://tcgplayer-cdn.tcgplayer.com/product/193509_200w.jpg,1,2477,https://cpt.tcgcsv.com/cqz2,2026-05-11T18:29:31.303,1,R,202,Creature — Elemental,0.25,0.99,2.85,0.75,,Foil,GGGGG: Untap a target land you control. It becomes a 5/5 Elemental creature with haste. It's still a land. <em>(This effect lasts as long as that land remains on the battlefield.)</em>,5,5,"<em>""When the forest walks, it's too late to run.""
+<br>
+—Horent, Khalni druid</em>"
+193509,Wakeroot Elemental,Wakeroot Elemental,https://tcgplayer-cdn.tcgplayer.com/product/193509_200w.jpg,1,2477,https://cpt.tcgcsv.com/cqz2,2026-05-11T18:29:31.303,1,R,202,Creature — Elemental,0.25,0.5,7.3,0.5,,Normal,GGGGG: Untap a target land you control. It becomes a 5/5 Elemental creature with haste. It's still a land. <em>(This effect lasts as long as that land remains on the battlefield.)</em>,5,5,"<em>""When the forest walks, it's too late to run.""
+<br>
+—Horent, Khalni druid</em>"
+193510,Leyline of Combustion,Leyline of Combustion,https://tcgplayer-cdn.tcgplayer.com/product/193510_200w.jpg,1,2477,https://cpt.tcgcsv.com/dqz2,2023-07-12T21:07:32.627,1,R,148,Enchantment,0.77,1.05,7.51,1.05,1.02,Normal,"If Leyline of Combustion is in your opening hand, you may begin the game with it on the battlefield.
+<br>Whenever you and/or at least one permanent you control becomes the target of a spell or ability an opponent controls, Leyline of Combustion deals 2 damage to that player.",,,
+193510,Leyline of Combustion,Leyline of Combustion,https://tcgplayer-cdn.tcgplayer.com/product/193510_200w.jpg,1,2477,https://cpt.tcgcsv.com/dqz2,2023-07-12T21:07:32.627,1,R,148,Enchantment,2.0,3.1,16.68,3.19,3.18,Foil,"If Leyline of Combustion is in your opening hand, you may begin the game with it on the battlefield.
+<br>Whenever you and/or at least one permanent you control becomes the target of a spell or ability an opponent controls, Leyline of Combustion deals 2 damage to that player.",,,
+193511,Temple of Malady,Temple of Malady,https://tcgplayer-cdn.tcgplayer.com/product/193511_200w.jpg,1,2477,https://cpt.tcgcsv.com/fqz2,2026-05-11T13:57:20.203,1,R,254,Land,0.48,1.2,7.17,1.2,1.2,Foil,"Temple of Malady enters the battlefield tapped.
+<br>
+When Temple of Malady enters the battlefield, scry 1.
+<br>
+T: Add B or G.",,,
+193511,Temple of Malady,Temple of Malady,https://tcgplayer-cdn.tcgplayer.com/product/193511_200w.jpg,1,2477,https://cpt.tcgcsv.com/fqz2,2026-05-11T13:57:20.203,1,R,254,Land,0.25,0.55,7.17,0.37,0.4,Normal,"Temple of Malady enters the battlefield tapped.
+<br>
+When Temple of Malady enters the battlefield, scry 1.
+<br>
+T: Add B or G.",,,
+193512,Temple of Mystery,Temple of Mystery,https://tcgplayer-cdn.tcgplayer.com/product/193512_200w.jpg,1,2477,https://cpt.tcgcsv.com/gqz2,2026-05-11T13:57:50.873,1,R,255,Land,0.29,0.86,5.25,,,Foil,"Temple of Mystery enters the battlefield tapped.
+<br>
+When Temple of Mystery enters the battlefield, scry 1.
+<br>
+T: Add G or U.",,,
+193512,Temple of Mystery,Temple of Mystery,https://tcgplayer-cdn.tcgplayer.com/product/193512_200w.jpg,1,2477,https://cpt.tcgcsv.com/gqz2,2026-05-11T13:57:50.873,1,R,255,Land,0.14,0.65,7.17,0.4,0.28,Normal,"Temple of Mystery enters the battlefield tapped.
+<br>
+When Temple of Mystery enters the battlefield, scry 1.
+<br>
+T: Add G or U.",,,
+193514,Cavalier of Flame,Cavalier of Flame,https://tcgplayer-cdn.tcgplayer.com/product/193514_200w.jpg,1,2477,https://cpt.tcgcsv.com/jqz2,2026-05-08T14:57:57.56,1,M,125,Creature — Elemental Knight,5.37,6.81,94.31,6.1,,Normal,"1R: Creatures you control get +1/+0 and gain haste until end of turn.
+<br>
+When Cavalier of Flame enters the battlefield, discard any number of cards, then draw that many cards.
+<br>
+When Cavalier of Flame dies, it deals X damage to each opponent and each planeswalker they control, where X is the number of land cards in your graveyard.",6,5,
+193514,Cavalier of Flame,Cavalier of Flame,https://tcgplayer-cdn.tcgplayer.com/product/193514_200w.jpg,1,2477,https://cpt.tcgcsv.com/jqz2,2026-05-08T14:57:57.56,1,M,125,Creature — Elemental Knight,12.5,23.27,496.23,15.6,,Foil,"1R: Creatures you control get +1/+0 and gain haste until end of turn.
+<br>
+When Cavalier of Flame enters the battlefield, discard any number of cards, then draw that many cards.
+<br>
+When Cavalier of Flame dies, it deals X damage to each opponent and each planeswalker they control, where X is the number of land cards in your graveyard.",6,5,
+193515,Temple of Silence,Temple of Silence,https://tcgplayer-cdn.tcgplayer.com/product/193515_200w.jpg,1,2477,https://cpt.tcgcsv.com/kqz2,2026-05-11T15:00:56.29,1,R,256,Land,0.66,1.15,3.49,0.7,,Foil,"Temple of Silence enters the battlefield tapped.
+<br>
+When Temple of Silence enters the battlefield, scry 1.
+<br>
+T: Add W or B.",,,
+193515,Temple of Silence,Temple of Silence,https://tcgplayer-cdn.tcgplayer.com/product/193515_200w.jpg,1,2477,https://cpt.tcgcsv.com/kqz2,2026-05-11T15:00:56.29,1,R,256,Land,0.25,0.56,7.3,0.41,,Normal,"Temple of Silence enters the battlefield tapped.
+<br>
+When Temple of Silence enters the battlefield, scry 1.
+<br>
+T: Add W or B.",,,
+193516,Cavalier of Night,Cavalier of Night,https://tcgplayer-cdn.tcgplayer.com/product/193516_200w.jpg,1,2477,https://cpt.tcgcsv.com/lqz2,2026-05-08T15:14:14.063,1,M,94,Creature — Elemental Knight,6.91,8.55,303.19,8.6,,Normal,"Lifelink 
+<br>
+When Cavalier of Night enters the battlefield, you may sacrifice another creature. When you do, destroy target creature an opponent controls. 
+<br>
+When Cavalier of Night dies, return target creature card with converted mana cost 3 or less from your graveyard to the battlefield.",4,5,
+193516,Cavalier of Night,Cavalier of Night,https://tcgplayer-cdn.tcgplayer.com/product/193516_200w.jpg,1,2477,https://cpt.tcgcsv.com/lqz2,2026-05-08T15:14:14.063,1,M,94,Creature — Elemental Knight,19.98,20.2,22.49,17.76,,Foil,"Lifelink 
+<br>
+When Cavalier of Night enters the battlefield, you may sacrifice another creature. When you do, destroy target creature an opponent controls. 
+<br>
+When Cavalier of Night dies, return target creature card with converted mana cost 3 or less from your graveyard to the battlefield.",4,5,
+193517,"Atemsis, All-Seeing",Atemsis All Seeing,https://tcgplayer-cdn.tcgplayer.com/product/193517_200w.jpg,1,2477,https://cpt.tcgcsv.com/mqz2,2026-05-08T14:42:02.477,1,R,46,Legendary Sphinx — Sphinx,0.86,1.07,2.62,0.89,,Normal,"Flying
+<br>
+2U, T: Draw two cards, then discard a card.
+<br>
+Whenever Atemsis, All-Seeing deals damage to an opponent, you may reveal your hand. If cards with at least six different converted mana costs are revealed this way, that player loses the game.",4,5,
+193517,"Atemsis, All-Seeing",Atemsis All Seeing,https://tcgplayer-cdn.tcgplayer.com/product/193517_200w.jpg,1,2477,https://cpt.tcgcsv.com/mqz2,2026-05-08T14:42:02.477,1,R,46,Legendary Sphinx — Sphinx,2.84,3.2,6.33,2.24,,Foil,"Flying
+<br>
+2U, T: Draw two cards, then discard a card.
+<br>
+Whenever Atemsis, All-Seeing deals damage to an opponent, you may reveal your hand. If cards with at least six different converted mana costs are revealed this way, that player loses the game.",4,5,
+193778,Thrashing Brontodon,Thrashing Brontodon,https://tcgplayer-cdn.tcgplayer.com/product/193778_200w.jpg,1,2477,https://cpt.tcgcsv.com/Bwz2,2026-05-11T17:55:43.123,1,P,197,Creature — Dinoasaur,0.25,0.94,3.2,0.99,,Foil,"1, Sacrifice Thrashing Brontodon: Destroy target artifact or enchantment.",3,4,<em>It cares more about preserving the herd's territory than about preserving itself.</em>
+193778,Thrashing Brontodon,Thrashing Brontodon,https://tcgplayer-cdn.tcgplayer.com/product/193778_200w.jpg,1,2477,https://cpt.tcgcsv.com/Bwz2,2026-05-11T17:55:43.123,1,P,197,Creature — Dinoasaur,0.14,0.38,5.0,0.25,,Normal,"1, Sacrifice Thrashing Brontodon: Destroy target artifact or enchantment.",3,4,<em>It cares more about preserving the herd's territory than about preserving itself.</em>
+193779,Corpse Knight,Corpse Knight,https://tcgplayer-cdn.tcgplayer.com/product/193779_200w.jpg,1,2477,https://cpt.tcgcsv.com/Cwz2,2026-06-17T16:58:33.937,1,P,206,Creature — Zombie Knight,3.99,6.38,9999.0,6.35,,Foil,"Whenever another creature enters the battlefield under your control, each opponent loses 1 life.",2,2,"<em>""With each knight that rode out from the bone-white keep, the queen's soldiers felt their courage failing.""
+<br>
+—Krinnea,</em> Siege of the Bone Spire"
+193779,Corpse Knight,Corpse Knight,https://tcgplayer-cdn.tcgplayer.com/product/193779_200w.jpg,1,2477,https://cpt.tcgcsv.com/Cwz2,2026-06-17T16:58:33.937,1,P,206,Creature — Zombie Knight,0.99,1.99,4.5,1.99,,Normal,"Whenever another creature enters the battlefield under your control, each opponent loses 1 life.",2,2,"<em>""With each knight that rode out from the bone-white keep, the queen's soldiers felt their courage failing.""
+<br>
+—Krinnea,</em> Siege of the Bone Spire"
+193780,Negate,Negate,https://tcgplayer-cdn.tcgplayer.com/product/193780_200w.jpg,1,2477,https://cpt.tcgcsv.com/Dwz2,2026-05-08T19:16:04.583,1,P,69,Instant,0.99,1.76,9.22,1.73,1.99,Normal,Counter target noncreature spell.,,,"<em>""As one, nature lifts its voice to tell you this: 'No.'""</em>"
+193780,Negate,Negate,https://tcgplayer-cdn.tcgplayer.com/product/193780_200w.jpg,1,2477,https://cpt.tcgcsv.com/Dwz2,2026-05-08T19:16:04.583,1,P,69,Instant,4.5,5.21,19.59,4.89,,Foil,Counter target noncreature spell.,,,"<em>""As one, nature lifts its voice to tell you this: 'No.'""</em>"
+193781,Disfigure,Disfigure,https://tcgplayer-cdn.tcgplayer.com/product/193781_200w.jpg,1,2477,https://cpt.tcgcsv.com/Fwz2,2026-05-08T15:46:30.867,1,P,95,Instant,0.2,0.66,9.13,0.42,,Foil,Target creature gets -2/-2 until end of turn.,,,"<em>""Let this serve as a reminder of your failure.""
+<br>
+—Exdratha, bog witch</em>"
+193781,Disfigure,Disfigure,https://tcgplayer-cdn.tcgplayer.com/product/193781_200w.jpg,1,2477,https://cpt.tcgcsv.com/Fwz2,2026-05-08T15:46:30.867,1,P,95,Instant,0.1,0.45,7.17,0.34,0.1,Normal,Target creature gets -2/-2 until end of turn.,,,"<em>""Let this serve as a reminder of your failure.""
+<br>
+—Exdratha, bog witch</em>"
+193782,Flame Sweep,Flame Sweep,https://tcgplayer-cdn.tcgplayer.com/product/193782_200w.jpg,1,2477,https://cpt.tcgcsv.com/Gwz2,2026-09-19T16:30:40.657,1,P,139,Instant,0.25,0.52,2.43,0.37,0.35,Foil,Flame Sweep deals 2 damage to each creature except for creatures you control with flying.,,,"<em>""I have calculated that a dragon in flight, in a single strafing run, can cover an area of—""
+<br>
+—Thaedus the Clever, last words</em>"
+193782,Flame Sweep,Flame Sweep,https://tcgplayer-cdn.tcgplayer.com/product/193782_200w.jpg,1,2477,https://cpt.tcgcsv.com/Gwz2,2026-09-19T16:30:40.657,1,P,139,Instant,0.05,0.36,2.98,0.29,0.2,Normal,Flame Sweep deals 2 damage to each creature except for creatures you control with flying.,,,"<em>""I have calculated that a dragon in flight, in a single strafing run, can cover an area of—""
+<br>
+—Thaedus the Clever, last words</em>"

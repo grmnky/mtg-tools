@@ -1,0 +1,568 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extOracleText,extFlavorText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extP,extT
+7121,Accumulated Knowledge,Accumulated Knowledge,https://tcgplayer-cdn.tcgplayer.com/product/7121_200w.jpg,1,78,https://cpt.tcgcsv.com/rS3,2026-03-26T15:40:01.653,1,C,26,Instant,"Draw a card, then draw cards equal to the number of Accumulated Knowledge cards in all graveyards.","<em>""I have seen and heard much here. There are secrets within secrets. Let me show you.""<br>—Takara, to Eladamri</em>",0.3,1.09,19.99,1.07,,Normal,,
+7121,Accumulated Knowledge,Accumulated Knowledge,https://tcgplayer-cdn.tcgplayer.com/product/7121_200w.jpg,1,78,https://cpt.tcgcsv.com/rS3,2026-03-26T15:40:01.653,1,C,26,Instant,"Draw a card, then draw cards equal to the number of Accumulated Knowledge cards in all graveyards.","<em>""I have seen and heard much here. There are secrets within secrets. Let me show you.""<br>—Takara, to Eladamri</em>",41.0,90.0,149.99,64.27,,Foil,,
+7122,Air Bladder,Air Bladder,https://tcgplayer-cdn.tcgplayer.com/product/7122_200w.jpg,1,78,https://cpt.tcgcsv.com/sS3,2023-09-30T15:47:45.953,1,C,28,Enchant Creature,"Enchanted creature has flying.
+<br>
+Enchanted creature can block only creatures with flying.",<em>Random mutations among Rootwater merfolk were common—and disturbing.</em>,0.01,0.25,2.99,0.09,,Normal,,
+7122,Air Bladder,Air Bladder,https://tcgplayer-cdn.tcgplayer.com/product/7122_200w.jpg,1,78,https://cpt.tcgcsv.com/sS3,2023-09-30T15:47:45.953,1,C,28,Enchant Creature,"Enchanted creature has flying.
+<br>
+Enchanted creature can block only creatures with flying.",<em>Random mutations among Rootwater merfolk were common—and disturbing.</em>,0.32,0.64,4.99,0.73,,Foil,,
+7123,Ancient Hydra,Ancient Hydra,https://tcgplayer-cdn.tcgplayer.com/product/7123_200w.jpg,1,78,https://cpt.tcgcsv.com/tS3,2023-09-30T15:48:11.727,1,U,76,Creature — Hydra,"Fading 5 <em>(This creature comes into play with five fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+1, Remove a fade counter from Ancient Hydra: Ancient Hydra deals 1 damage to target creature or player.",,0.05,0.29,7.17,0.29,0.29,Normal,5,1
+7123,Ancient Hydra,Ancient Hydra,https://tcgplayer-cdn.tcgplayer.com/product/7123_200w.jpg,1,78,https://cpt.tcgcsv.com/tS3,2023-09-30T15:48:11.727,1,U,76,Creature — Hydra,"Fading 5 <em>(This creature comes into play with five fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+1, Remove a fade counter from Ancient Hydra: Ancient Hydra deals 1 damage to target creature or player.",,3.0,5.4,29.87,4.92,4.69,Foil,5,1
+7124,Angelic Favor,Angelic Favor,https://tcgplayer-cdn.tcgplayer.com/product/7124_200w.jpg,1,78,https://cpt.tcgcsv.com/vS3,2023-09-30T15:49:01.4,1,U,1,Instant,"If you control a plains, you may tap an untapped creature you control instead of paying Angelic Favor’s mana cost. Play Angelic Favor only during combat.
+<br>
+Put a 4/4 white Angel creature token with flying into play. Remove it from the game at end of turn.",,0.04,0.25,4.99,0.15,,Normal,,
+7124,Angelic Favor,Angelic Favor,https://tcgplayer-cdn.tcgplayer.com/product/7124_200w.jpg,1,78,https://cpt.tcgcsv.com/vS3,2023-09-30T15:49:01.4,1,U,1,Instant,"If you control a plains, you may tap an untapped creature you control instead of paying Angelic Favor’s mana cost. Play Angelic Favor only during combat.
+<br>
+Put a 4/4 white Angel creature token with flying into play. Remove it from the game at end of turn.",,3.5,4.2,9.95,4.0,,Foil,,
+7125,Animate Land,Animate Land,https://tcgplayer-cdn.tcgplayer.com/product/7125_200w.jpg,1,78,https://cpt.tcgcsv.com/wS3,2024-08-20T15:53:39.447,1,U,101,Instant,"Until end of turn, target land is a 3/3 creature that’s still a land.",<em>Irony is getting walked on by the earth instead of the other way around.</em>,0.07,0.29,5.0,0.26,,Normal,,
+7125,Animate Land,Animate Land,https://tcgplayer-cdn.tcgplayer.com/product/7125_200w.jpg,1,78,https://cpt.tcgcsv.com/wS3,2024-08-20T15:53:39.447,1,U,101,Instant,"Until end of turn, target land is a 3/3 creature that’s still a land.",<em>Irony is getting walked on by the earth instead of the other way around.</em>,2.97,4.15,29.98,5.44,,Foil,,
+7126,Arc Mage,Arc Mage,https://tcgplayer-cdn.tcgplayer.com/product/7126_200w.jpg,1,78,https://cpt.tcgcsv.com/xS3,2023-09-30T15:49:52.36,1,U,77,Creature — Spellshaper,"2R, T, Discard a card from your hand: Arc Mage deals 2 damage divided as you choose among any number of target creatures and/or players.",,0.02,0.25,7.17,0.13,0.02,Normal,2,2
+7126,Arc Mage,Arc Mage,https://tcgplayer-cdn.tcgplayer.com/product/7126_200w.jpg,1,78,https://cpt.tcgcsv.com/xS3,2023-09-30T15:49:52.36,1,U,77,Creature — Spellshaper,"2R, T, Discard a card from your hand: Arc Mage deals 2 damage divided as you choose among any number of target creatures and/or players.",,0.67,5.97,34.24,0.53,,Foil,2,2
+7127,Ascendant Evincar,Ascendant Evincar,https://tcgplayer-cdn.tcgplayer.com/product/7127_200w.jpg,1,78,https://cpt.tcgcsv.com/zS3,2023-09-30T15:50:27.773,1,R,51,Creature — Legend,"Flying
+<br>
+Other black creatures get +1/+1.
+<br>
+Nonblack creatures get -1/-1.","<em>""Things are going to change around here.""<br>—Crovax</em>",2.34,4.99,13.26,6.91,4.77,Normal,3,3
+7127,Ascendant Evincar,Ascendant Evincar,https://tcgplayer-cdn.tcgplayer.com/product/7127_200w.jpg,1,78,https://cpt.tcgcsv.com/zS3,2023-09-30T15:50:27.773,1,R,51,Creature — Legend,"Flying
+<br>
+Other black creatures get +1/+1.
+<br>
+Nonblack creatures get -1/-1.","<em>""Things are going to change around here.""<br>—Crovax</em>",24.74,39.3,99.99,36.81,,Foil,3,3
+7128,Avenger en-Dal,Avenger en Dal,https://tcgplayer-cdn.tcgplayer.com/product/7128_200w.jpg,1,78,https://cpt.tcgcsv.com/BS3,2023-09-30T15:51:18.64,1,R,2,Creature — Spellshaper,"2W, T, Discard a card from your hand: Remove target attacking creature from the game. Its controller gains life equal to its toughness.",,0.24,0.48,5.0,0.32,,Normal,1,1
+7128,Avenger en-Dal,Avenger en Dal,https://tcgplayer-cdn.tcgplayer.com/product/7128_200w.jpg,1,78,https://cpt.tcgcsv.com/BS3,2023-09-30T15:51:18.64,1,R,2,Creature — Spellshaper,"2W, T, Discard a card from your hand: Remove target attacking creature from the game. Its controller gains life equal to its toughness.",,3.09,11.0,115.0,11.99,6.03,Foil,1,1
+7129,Battlefield Percher,Battlefield Percher,https://tcgplayer-cdn.tcgplayer.com/product/7129_200w.jpg,1,78,https://cpt.tcgcsv.com/CS3,2023-09-30T15:52:14.587,1,U,52,Creature — Bird,"Flying
+<br>
+Battlefield Percher can block only creatures with flying.
+<br>
+1B: Battlefield Percher gets +1/+1 until end of turn.",,0.01,0.25,1.79,0.13,,Normal,2,2
+7129,Battlefield Percher,Battlefield Percher,https://tcgplayer-cdn.tcgplayer.com/product/7129_200w.jpg,1,78,https://cpt.tcgcsv.com/CS3,2023-09-30T15:52:14.587,1,U,52,Creature — Bird,"Flying
+<br>
+Battlefield Percher can block only creatures with flying.
+<br>
+1B: Battlefield Percher gets +1/+1 until end of turn.",,0.25,0.5,7.17,0.32,0.49,Foil,2,2
+7130,Belbe's Armor,Belbes Armor,https://tcgplayer-cdn.tcgplayer.com/product/7130_200w.jpg,1,78,https://cpt.tcgcsv.com/DS3,2023-09-30T15:52:41.59,1,U,126,Artifact,"X, T: Target creature gets -X/+X until end of turn.",<em>It protects her from the ravages of Phyrexia and the savages of Rath.</em>,0.09,0.3,2.0,0.3,,Normal,,
+7130,Belbe's Armor,Belbes Armor,https://tcgplayer-cdn.tcgplayer.com/product/7130_200w.jpg,1,78,https://cpt.tcgcsv.com/DS3,2023-09-30T15:52:41.59,1,U,126,Artifact,"X, T: Target creature gets -X/+X until end of turn.",<em>It protects her from the ravages of Phyrexia and the savages of Rath.</em>,4.21,6.89,39.99,6.38,,Foil,,
+7131,Belbe's Percher,Belbes Percher,https://tcgplayer-cdn.tcgplayer.com/product/7131_200w.jpg,1,78,https://cpt.tcgcsv.com/FS3,2023-09-30T15:54:10.24,1,C,53,Creature — Bird,"Flying
+<br>
+Belbe’s Percher can block only creatures with flying.","<em>Long and powerful, these birds were used to carry messages to and from the evincar.</em>",0.01,0.25,4.99,0.05,,Normal,2,2
+7131,Belbe's Percher,Belbes Percher,https://tcgplayer-cdn.tcgplayer.com/product/7131_200w.jpg,1,78,https://cpt.tcgcsv.com/FS3,2023-09-30T15:54:10.24,1,C,53,Creature — Bird,"Flying
+<br>
+Belbe’s Percher can block only creatures with flying.","<em>Long and powerful, these birds were used to carry messages to and from the evincar.</em>",0.29,0.5,20.0,0.39,,Foil,2,2
+7132,Belbe's Portal,Belbes Portal,https://tcgplayer-cdn.tcgplayer.com/product/7132_200w.jpg,1,78,https://cpt.tcgcsv.com/GS3,2023-09-30T15:54:37.883,1,R,127,Artifact,"As Belbe’s Portal comes into play, choose a creature type.
+<br>
+3, T: Put a creature card of the chosen type from your hand into play.",<em>The fight will continue on a new battlefield.</em>,1.0,1.52,38.0,1.46,,Normal,,
+7132,Belbe's Portal,Belbes Portal,https://tcgplayer-cdn.tcgplayer.com/product/7132_200w.jpg,1,78,https://cpt.tcgcsv.com/GS3,2023-09-30T15:54:37.883,1,R,127,Artifact,"As Belbe’s Portal comes into play, choose a creature type.
+<br>
+3, T: Put a creature card of the chosen type from your hand into play.",<em>The fight will continue on a new battlefield.</em>,19.39,24.03,69.69,19.99,,Foil,,
+7133,Blastoderm,Blastoderm,https://tcgplayer-cdn.tcgplayer.com/product/7133_200w.jpg,1,78,https://cpt.tcgcsv.com/HS3,2023-09-30T15:55:02.053,1,C,102,Creature — Beast,"Fading 3 <em>(This creature comes into play with three fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Blastoderm can’t be the target of spells or abilities.",,0.07,0.26,4.99,0.26,,Normal,5,5
+7133,Blastoderm,Blastoderm,https://tcgplayer-cdn.tcgplayer.com/product/7133_200w.jpg,1,78,https://cpt.tcgcsv.com/HS3,2023-09-30T15:55:02.053,1,C,102,Creature — Beast,"Fading 3 <em>(This creature comes into play with three fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Blastoderm can’t be the target of spells or abilities.",,16.77,23.1,139.77,22.0,,Foil,5,5
+7134,Blinding Angel,Blinding Angel,https://tcgplayer-cdn.tcgplayer.com/product/7134_200w.jpg,1,78,https://cpt.tcgcsv.com/JS3,2023-09-30T15:56:32.54,1,R,3,Creature — Angel,"Flying
+<br>
+Whenever Blinding Angel deals combat damage to a player, that player skips his or her next combat phase.",<em>Their eyes will shrivel and blacken before faith's true light.<em>,3.66,7.17,151.4,7.26,,Normal,2,4
+7134,Blinding Angel,Blinding Angel,https://tcgplayer-cdn.tcgplayer.com/product/7134_200w.jpg,1,78,https://cpt.tcgcsv.com/JS3,2023-09-30T15:56:32.54,1,R,3,Creature — Angel,"Flying
+<br>
+Whenever Blinding Angel deals combat damage to a player, that player skips his or her next combat phase.",<em>Their eyes will shrivel and blacken before faith's true light.<em>,64.99,83.17,176.78,119.99,,Foil,2,4
+7135,Bola Warrior,Bola Warrior,https://tcgplayer-cdn.tcgplayer.com/product/7135_200w.jpg,1,78,https://cpt.tcgcsv.com/KS3,2023-09-30T15:57:05.08,1,C,78,Creature — Spellshaper,"R, T, Discard a card from your hand: Target creature can’t block this turn.","<em>The ingredients for panic include equal parts danger, uncertainty, and helplessness.</em>",0.01,0.25,4.99,0.05,,Normal,1,1
+7135,Bola Warrior,Bola Warrior,https://tcgplayer-cdn.tcgplayer.com/product/7135_200w.jpg,1,78,https://cpt.tcgcsv.com/KS3,2023-09-30T15:57:05.08,1,C,78,Creature — Spellshaper,"R, T, Discard a card from your hand: Target creature can’t block this turn.","<em>The ingredients for panic include equal parts danger, uncertainty, and helplessness.</em>",0.34,0.67,20.0,0.36,0.49,Foil,1,1
+7136,Carrion Wall,Carrion Wall,https://tcgplayer-cdn.tcgplayer.com/product/7136_200w.jpg,1,78,https://cpt.tcgcsv.com/LS3,2023-09-30T15:58:23.423,1,U,54,Creature — Wall,"<em>(Walls can’t attack.)</em>
+<br>
+1B: Regenerate Carrion Wall.",<em>A wall built from the bodies of the enemy will never lack building material in times of war.</em>,0.04,0.25,1.7,0.16,,Normal,3,2
+7136,Carrion Wall,Carrion Wall,https://tcgplayer-cdn.tcgplayer.com/product/7136_200w.jpg,1,78,https://cpt.tcgcsv.com/LS3,2023-09-30T15:58:23.423,1,U,54,Creature — Wall,"<em>(Walls can’t attack.)</em>
+<br>
+1B: Regenerate Carrion Wall.",<em>A wall built from the bodies of the enemy will never lack building material in times of war.</em>,0.35,0.94,2.71,0.98,,Foil,3,2
+7137,Chieftain en-Dal,Chieftain en Dal,https://tcgplayer-cdn.tcgplayer.com/product/7137_200w.jpg,1,78,https://cpt.tcgcsv.com/MS3,2023-09-30T15:59:00.68,1,U,4,Creature — Knight,"Whenever Chieftain <em>en</em>-Dal attacks, attacking creatures gain first strike until end of turn.",<em>The clearest commands are practical examples.</em>,0.02,0.25,2.0,0.23,,Normal,2,2
+7137,Chieftain en-Dal,Chieftain en Dal,https://tcgplayer-cdn.tcgplayer.com/product/7137_200w.jpg,1,78,https://cpt.tcgcsv.com/MS3,2023-09-30T15:59:00.68,1,U,4,Creature — Knight,"Whenever Chieftain <em>en</em>-Dal attacks, attacking creatures gain first strike until end of turn.",<em>The clearest commands are practical examples.</em>,1.3,2.14,20.0,1.38,,Foil,2,2
+7138,Cloudskate,Cloudskate,https://tcgplayer-cdn.tcgplayer.com/product/7138_200w.jpg,1,78,https://cpt.tcgcsv.com/NS3,2023-09-30T16:00:02.513,1,C,29,Creature — Illusion,"Flying
+<br>
+Fading 3 <em>(This creature comes into play with three fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>",,0.01,0.25,7.17,0.14,0.07,Normal,2,2
+7138,Cloudskate,Cloudskate,https://tcgplayer-cdn.tcgplayer.com/product/7138_200w.jpg,1,78,https://cpt.tcgcsv.com/NS3,2023-09-30T16:00:02.513,1,C,29,Creature — Illusion,"Flying
+<br>
+Fading 3 <em>(This creature comes into play with three fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>",,0.25,0.75,7.3,0.77,,Foil,2,2
+7139,Coiling Woodworm,Coiling Woodworm,https://tcgplayer-cdn.tcgplayer.com/product/7139_200w.jpg,1,78,https://cpt.tcgcsv.com/PS3,2023-09-30T16:00:22.443,1,U,103,Creature — Insect,Coiling Woodworm’s power is equal to the number of forests in play.,<em>Only the elves know where the woods end and the woodworm begins.</em>,0.02,0.25,4.99,0.18,,Normal,*,1
+7139,Coiling Woodworm,Coiling Woodworm,https://tcgplayer-cdn.tcgplayer.com/product/7139_200w.jpg,1,78,https://cpt.tcgcsv.com/PS3,2023-09-30T16:00:22.443,1,U,103,Creature — Insect,Coiling Woodworm’s power is equal to the number of forests in play.,<em>Only the elves know where the woods end and the woodworm begins.</em>,0.77,1.5,5.77,0.85,,Foil,*,1
+7140,Complex Automaton,Complex Automaton,https://tcgplayer-cdn.tcgplayer.com/product/7140_200w.jpg,1,78,https://cpt.tcgcsv.com/QS3,2023-09-30T16:00:54.457,1,R,128,Artifact Creature — Golem,"At the beginning of your upkeep, if you control seven or more permanents, return Complex Automaton to its owner’s hand.","<em>""This wasteful design cannot possibly be Phyrexian.""<br>—Belbe</em>",0.1,0.4,38.0,0.24,,Normal,4,4
+7140,Complex Automaton,Complex Automaton,https://tcgplayer-cdn.tcgplayer.com/product/7140_200w.jpg,1,78,https://cpt.tcgcsv.com/QS3,2023-09-30T16:00:54.457,1,R,128,Artifact Creature — Golem,"At the beginning of your upkeep, if you control seven or more permanents, return Complex Automaton to its owner’s hand.","<em>""This wasteful design cannot possibly be Phyrexian.""<br>—Belbe</em>",1.85,3.86,29.99,3.86,,Foil,4,4
+7141,Dark Triumph,Dark Triumph,https://tcgplayer-cdn.tcgplayer.com/product/7141_200w.jpg,1,78,https://cpt.tcgcsv.com/RS3,2023-09-30T16:02:19.343,1,U,55,Instant,"If you control a swamp, you may sacrifice a creature instead of paying Dark Triumph’s mana cost.
+<br>
+Creatures you control get +2/+0 until end of turn.",<em>All that's left is the coronation.</em>,0.01,0.28,1.76,0.26,,Normal,,
+7141,Dark Triumph,Dark Triumph,https://tcgplayer-cdn.tcgplayer.com/product/7141_200w.jpg,1,78,https://cpt.tcgcsv.com/RS3,2023-09-30T16:02:19.343,1,U,55,Instant,"If you control a swamp, you may sacrifice a creature instead of paying Dark Triumph’s mana cost.
+<br>
+Creatures you control get +2/+0 until end of turn.",<em>All that's left is the coronation.</em>,5.0,6.0,13.0,5.9,,Foil,,
+7142,Daze,Daze,https://tcgplayer-cdn.tcgplayer.com/product/7142_200w.jpg,1,78,https://cpt.tcgcsv.com/SS3,2026-03-16T15:25:19.533,1,C,30,Instant,"You may return an island you control to its owner’s hand instead of paying Daze’s mana cost.
+<br>
+Counter target spell unless its controller pays 1.",,1.24,2.26,29.0,2.02,,Normal,,
+7142,Daze,Daze,https://tcgplayer-cdn.tcgplayer.com/product/7142_200w.jpg,1,78,https://cpt.tcgcsv.com/SS3,2026-03-16T15:25:19.533,1,C,30,Instant,"You may return an island you control to its owner’s hand instead of paying Daze’s mana cost.
+<br>
+Counter target spell unless its controller pays 1.",,368.57,399.99,444.12,400.75,,Foil,,
+7143,Death Pit Offering,Death Pit Offering,https://tcgplayer-cdn.tcgplayer.com/product/7143_200w.jpg,1,78,https://cpt.tcgcsv.com/TS3,2023-09-30T16:04:19.723,1,R,56,Enchantment,"When Death Pit Offering comes into play, sacrifice all creatures you control.
+<br>
+Creatures you control get +2/+2.","<em>""Kill them all and feed them to the new recruits.""<br>—Crovax</em>",0.3,0.67,16.79,0.59,,Normal,,
+7143,Death Pit Offering,Death Pit Offering,https://tcgplayer-cdn.tcgplayer.com/product/7143_200w.jpg,1,78,https://cpt.tcgcsv.com/TS3,2023-09-30T16:04:19.723,1,R,56,Enchantment,"When Death Pit Offering comes into play, sacrifice all creatures you control.
+<br>
+Creatures you control get +2/+2.","<em>""Kill them all and feed them to the new recruits.""<br>—Crovax</em>",11.2,14.25,75.23,15.66,,Foil,,
+7144,Defender en-Vec,Defender en Vec,https://tcgplayer-cdn.tcgplayer.com/product/7144_200w.jpg,1,78,https://cpt.tcgcsv.com/VS3,2023-09-30T16:04:52.28,1,C,5,Creature — Cleric,"Fading 4 <em>(This creature comes into play with four fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Remove a fade counter from Defender <em>en</em>-Vec: Prevent the next 2 damage that would be dealt to target creature or player this turn.",,0.01,0.25,7.17,0.05,0.04,Normal,2,4
+7144,Defender en-Vec,Defender en Vec,https://tcgplayer-cdn.tcgplayer.com/product/7144_200w.jpg,1,78,https://cpt.tcgcsv.com/VS3,2023-09-30T16:04:52.28,1,C,5,Creature — Cleric,"Fading 4 <em>(This creature comes into play with four fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Remove a fade counter from Defender <em>en</em>-Vec: Prevent the next 2 damage that would be dealt to target creature or player this turn.",,0.25,0.52,5.99,0.43,,Foil,2,4
+7145,Defiant Falcon,Defiant Falcon,https://tcgplayer-cdn.tcgplayer.com/product/7145_200w.jpg,1,78,https://cpt.tcgcsv.com/WS3,2023-09-30T16:05:36.707,1,C,6,Creature — Rebel Bird,"Flying
+<br>
+4, T: Search your library for a Rebel card with converted mana cost 3 or less and put that card into play. Then shuffle your library.",,0.04,0.25,7.3,0.16,,Normal,1,1
+7145,Defiant Falcon,Defiant Falcon,https://tcgplayer-cdn.tcgplayer.com/product/7145_200w.jpg,1,78,https://cpt.tcgcsv.com/WS3,2023-09-30T16:05:36.707,1,C,6,Creature — Rebel Bird,"Flying
+<br>
+4, T: Search your library for a Rebel card with converted mana cost 3 or less and put that card into play. Then shuffle your library.",,2.78,3.13,9.0,2.94,,Foil,1,1
+7146,Defiant Vanguard,Defiant Vanguard,https://tcgplayer-cdn.tcgplayer.com/product/7146_200w.jpg,1,78,https://cpt.tcgcsv.com/XS3,2023-09-30T16:06:58.46,1,U,7,Creature — Rebel,"When Defiant Vanguard blocks, at end of combat, destroy it and all creatures it blocked this turn.
+<br>
+5, T: Search your library for a Rebel card with converted mana cost 4 or less and put that card into play. Then shuffle your library.",,0.01,0.25,5.0,0.2,,Normal,2,2
+7146,Defiant Vanguard,Defiant Vanguard,https://tcgplayer-cdn.tcgplayer.com/product/7146_200w.jpg,1,78,https://cpt.tcgcsv.com/XS3,2023-09-30T16:06:58.46,1,U,7,Creature — Rebel,"When Defiant Vanguard blocks, at end of combat, destroy it and all creatures it blocked this turn.
+<br>
+5, T: Search your library for a Rebel card with converted mana cost 4 or less and put that card into play. Then shuffle your library.",,0.86,2.06,9.95,2.82,,Foil,2,2
+7147,Divining Witch,Divining Witch,https://tcgplayer-cdn.tcgplayer.com/product/7147_200w.jpg,1,78,https://cpt.tcgcsv.com/ZS3,2023-09-30T16:07:26.3,1,R,57,Creature — Spellshaper,"1B, T, Discard a card from your hand: Name a card. Remove the top six cards of your library from the game. Reveal cards from the top of your library until you reveal the named card, then put that card into your hand. Remove all other cards revealed this way from the game.",,0.5,0.9,12.99,0.87,,Normal,1,1
+7147,Divining Witch,Divining Witch,https://tcgplayer-cdn.tcgplayer.com/product/7147_200w.jpg,1,78,https://cpt.tcgcsv.com/ZS3,2023-09-30T16:07:26.3,1,R,57,Creature — Spellshaper,"1B, T, Discard a card from your hand: Name a card. Remove the top six cards of your library from the game. Reveal cards from the top of your library until you reveal the named card, then put that card into your hand. Remove all other cards revealed this way from the game.",,22.0,23.42,60.38,31.57,,Foil,1,1
+7148,Dominate,Dominate,https://tcgplayer-cdn.tcgplayer.com/product/7148_200w.jpg,1,78,https://cpt.tcgcsv.com/-S3,2026-09-18T02:36:54.44,1,U,31,Instant,Gain control of target creature with converted mana cost X or less. <em>(This spell’s effect doesn’t end at end of turn.)</em>,"<em>""I've come to reclaim what is mine. And you, Greven, are mine.""<br>—Volrath</em>",0.25,1.62,44.0,3.84,,Normal,,
+7148,Dominate,Dominate,https://tcgplayer-cdn.tcgplayer.com/product/7148_200w.jpg,1,78,https://cpt.tcgcsv.com/-S3,2026-09-18T02:36:54.44,1,U,31,Instant,Gain control of target creature with converted mana cost X or less. <em>(This spell’s effect doesn’t end at end of turn.)</em>,"<em>""I've come to reclaim what is mine. And you, Greven, are mine.""<br>—Volrath</em>",27.92,31.38,125.0,28.53,,Foil,,
+7149,Downhill Charge,Downhill Charge,https://tcgplayer-cdn.tcgplayer.com/product/7149_200w.jpg,1,78,https://cpt.tcgcsv.com/_S3,2023-09-30T16:08:35.077,1,C,79,Instant,"You may sacrifice a mountain instead of paying Downhill Charge’s mana cost.
+<br>
+Target creature gets +X/+0 until end of turn, where X is the number of mountains you control.",,0.1,0.32,20.0,0.33,,Normal,,
+7149,Downhill Charge,Downhill Charge,https://tcgplayer-cdn.tcgplayer.com/product/7149_200w.jpg,1,78,https://cpt.tcgcsv.com/_S3,2023-09-30T16:08:35.077,1,C,79,Instant,"You may sacrifice a mountain instead of paying Downhill Charge’s mana cost.
+<br>
+Target creature gets +X/+0 until end of turn, where X is the number of mountains you control.",,3.01,5.18,20.0,5.52,,Foil,,
+7150,Ensnare,Ensnare,https://tcgplayer-cdn.tcgplayer.com/product/7150_200w.jpg,1,78,https://cpt.tcgcsv.com/0T3,2026-05-15T02:17:34.75,1,U,32,Instant,You may return two islands you control to their owner’s hand instead of paying Ensnare’s mana cost. Tap all creatures.,<em>Rootwater has become as dangerous to its denizens as to its enemies.</em>,0.25,0.59,7.3,0.59,0.61,Normal,,
+7150,Ensnare,Ensnare,https://tcgplayer-cdn.tcgplayer.com/product/7150_200w.jpg,1,78,https://cpt.tcgcsv.com/0T3,2026-05-15T02:17:34.75,1,U,32,Instant,You may return two islands you control to their owner’s hand instead of paying Ensnare’s mana cost. Tap all creatures.,<em>Rootwater has become as dangerous to its denizens as to its enemies.</em>,14.99,26.89,94.99,27.75,,Foil,,
+7151,Eye of Yawgmoth,Eye of Yawgmoth,https://tcgplayer-cdn.tcgplayer.com/product/7151_200w.jpg,1,78,https://cpt.tcgcsv.com/2T3,2023-09-30T16:10:20.363,1,R,129,Artifact,"3, T, Sacrifice a creature: Reveal cards from the top of your library equal to the sacrificed creature’s power. Put one into your hand and remove the rest from the game.",,0.15,0.43,9.99,0.31,0.19,Normal,,
+7151,Eye of Yawgmoth,Eye of Yawgmoth,https://tcgplayer-cdn.tcgplayer.com/product/7151_200w.jpg,1,78,https://cpt.tcgcsv.com/2T3,2023-09-30T16:10:20.363,1,R,129,Artifact,"3, T, Sacrifice a creature: Reveal cards from the top of your library equal to the sacrificed creature’s power. Put one into your hand and remove the rest from the game.",,2.13,7.07,35.0,6.66,,Foil,,
+7152,Fanatical Devotion,Fanatical Devotion,https://tcgplayer-cdn.tcgplayer.com/product/7152_200w.jpg,1,78,https://cpt.tcgcsv.com/3T3,2026-05-02T04:48:02.39,1,C,8,Enchantment,Sacrifice a creature: Regenerate target creature.,<em>The Oracle told Eladamri he would save his people by abandoning them. His followers adopted that ideal.</em>,0.27,0.85,7.75,0.84,0.8,Normal,,
+7152,Fanatical Devotion,Fanatical Devotion,https://tcgplayer-cdn.tcgplayer.com/product/7152_200w.jpg,1,78,https://cpt.tcgcsv.com/3T3,2026-05-02T04:48:02.39,1,C,8,Enchantment,Sacrifice a creature: Regenerate target creature.,<em>The Oracle told Eladamri he would save his people by abandoning them. His followers adopted that ideal.</em>,12.35,15.43,197.95,16.14,16.1,Foil,,
+7153,Flame Rift,Flame Rift,https://tcgplayer-cdn.tcgplayer.com/product/7153_200w.jpg,1,78,https://cpt.tcgcsv.com/5T3,2023-09-30T16:11:10.893,1,C,80,Sorcery,Flame Rift deals 4 damage to each player.,"<em>Crovax hungered for power, and the stronghold devoured the sky.</em>",0.2,0.5,7.17,1.06,2.27,Normal,,
+7153,Flame Rift,Flame Rift,https://tcgplayer-cdn.tcgplayer.com/product/7153_200w.jpg,1,78,https://cpt.tcgcsv.com/5T3,2023-09-30T16:11:10.893,1,C,80,Sorcery,Flame Rift deals 4 damage to each player.,"<em>Crovax hungered for power, and the stronghold devoured the sky.</em>",17.99,22.0,39.76,17.18,,Foil,,
+7154,Flint Golem,Flint Golem,https://tcgplayer-cdn.tcgplayer.com/product/7154_200w.jpg,1,78,https://cpt.tcgcsv.com/6T3,2023-09-30T16:11:33.48,1,U,130,Artifact Creature — Golem,"Whenever Flint Golem becomes blocked, defending player puts the top three cards of his or her library into his or her graveyard.",,0.01,0.25,4.99,0.08,,Normal,2,3
+7154,Flint Golem,Flint Golem,https://tcgplayer-cdn.tcgplayer.com/product/7154_200w.jpg,1,78,https://cpt.tcgcsv.com/6T3,2023-09-30T16:11:33.48,1,U,130,Artifact Creature — Golem,"Whenever Flint Golem becomes blocked, defending player puts the top three cards of his or her library into his or her graveyard.",,0.42,0.7,9.99,0.5,,Foil,2,3
+7155,Flowstone Armor,Flowstone Armor,https://tcgplayer-cdn.tcgplayer.com/product/7155_200w.jpg,1,78,https://cpt.tcgcsv.com/7T3,2023-09-30T16:11:53.85,1,U,131,Artifact,"You may choose not to untap Flowstone Armor during your untap step.
+<br>
+3, T: Target creature gets +1/-1 as long as Flowstone Armor remains tapped.",,0.01,0.25,4.99,0.13,,Normal,,
+7155,Flowstone Armor,Flowstone Armor,https://tcgplayer-cdn.tcgplayer.com/product/7155_200w.jpg,1,78,https://cpt.tcgcsv.com/7T3,2023-09-30T16:11:53.85,1,U,131,Artifact,"You may choose not to untap Flowstone Armor during your untap step.
+<br>
+3, T: Target creature gets +1/-1 as long as Flowstone Armor remains tapped.",,0.7,0.99,20.0,0.89,,Foil,,
+7156,Flowstone Crusher,Flowstone Crusher,https://tcgplayer-cdn.tcgplayer.com/product/7156_200w.jpg,1,78,https://cpt.tcgcsv.com/8T3,2023-09-30T16:12:23.09,1,C,81,Creature — Beast,R: Flowstone Crusher gets +1/-1 until end of turn.,"<em>""Someone must have done something very bad to make a rock that angry.""<br>—Rebel scout</em>",0.01,0.25,7.17,0.08,0.08,Normal,4,4
+7156,Flowstone Crusher,Flowstone Crusher,https://tcgplayer-cdn.tcgplayer.com/product/7156_200w.jpg,1,78,https://cpt.tcgcsv.com/8T3,2023-09-30T16:12:23.09,1,C,81,Creature — Beast,R: Flowstone Crusher gets +1/-1 until end of turn.,"<em>""Someone must have done something very bad to make a rock that angry.""<br>—Rebel scout</em>",0.3,0.54,20.0,0.36,0.54,Foil,4,4
+7157,Flowstone Overseer,Flowstone Overseer,https://tcgplayer-cdn.tcgplayer.com/product/7157_200w.jpg,1,78,https://cpt.tcgcsv.com/9T3,2023-09-30T16:13:28.107,1,R,82,Creature — Beast,RR: Target creature gets +1/-1 until end of turn.,<em>The rebels couldn't see where the roar was coming from. Then they saw it was coming from everywhere.</em>,0.05,0.41,7.17,0.31,0.29,Normal,4,4
+7157,Flowstone Overseer,Flowstone Overseer,https://tcgplayer-cdn.tcgplayer.com/product/7157_200w.jpg,1,78,https://cpt.tcgcsv.com/9T3,2023-09-30T16:13:28.107,1,R,82,Creature — Beast,RR: Target creature gets +1/-1 until end of turn.,<em>The rebels couldn't see where the roar was coming from. Then they saw it was coming from everywhere.</em>,1.99,6.5,115.0,5.75,3.48,Foil,4,4
+7158,Flowstone Slide,Flowstone Slide,https://tcgplayer-cdn.tcgplayer.com/product/7158_200w.jpg,1,78,https://cpt.tcgcsv.com/bT3,2023-09-30T16:13:53.377,1,R,83,Sorcery,All creatures get +X/-X until end of turn.,"<em>It may look like soil, but its nature is malice.</em>",0.05,0.4,7.3,0.3,,Normal,,
+7158,Flowstone Slide,Flowstone Slide,https://tcgplayer-cdn.tcgplayer.com/product/7158_200w.jpg,1,78,https://cpt.tcgcsv.com/bT3,2023-09-30T16:13:53.377,1,R,83,Sorcery,All creatures get +X/-X until end of turn.,"<em>It may look like soil, but its nature is malice.</em>",1.13,5.13,40.0,5.19,,Foil,,
+7159,Flowstone Strike,Flowstone Strike,https://tcgplayer-cdn.tcgplayer.com/product/7159_200w.jpg,1,78,https://cpt.tcgcsv.com/cT3,2023-09-30T16:14:20.537,1,C,84,Instant,Target creature gets +1/-1 and gains haste until end of turn. <em>(It may attack and ocT the turn it comes under your control.)</em>,<em>Aggression exact its toll.</em>,0.01,0.24,7.17,0.06,0.02,Normal,,
+7159,Flowstone Strike,Flowstone Strike,https://tcgplayer-cdn.tcgplayer.com/product/7159_200w.jpg,1,78,https://cpt.tcgcsv.com/cT3,2023-09-30T16:14:20.537,1,C,84,Instant,Target creature gets +1/-1 and gains haste until end of turn. <em>(It may attack and ocT the turn it comes under your control.)</em>,<em>Aggression exact its toll.</em>,0.3,0.54,2.17,0.59,,Foil,,
+7160,Flowstone Surge,Flowstone Surge,https://tcgplayer-cdn.tcgplayer.com/product/7160_200w.jpg,1,78,https://cpt.tcgcsv.com/dT3,2023-09-30T16:14:46.42,1,U,85,Enchantment,Creatures you control get +1/-1.,<em>The army was never at a loss for weapons; Crovax was their forge.</em>,0.04,0.26,1.85,0.25,0.24,Normal,,
+7160,Flowstone Surge,Flowstone Surge,https://tcgplayer-cdn.tcgplayer.com/product/7160_200w.jpg,1,78,https://cpt.tcgcsv.com/dT3,2023-09-30T16:14:46.42,1,U,85,Enchantment,Creatures you control get +1/-1.,<em>The army was never at a loss for weapons; Crovax was their forge.</em>,0.45,0.75,4.99,0.99,,Foil,,
+7161,Flowstone Thopter,Flowstone Thopter,https://tcgplayer-cdn.tcgplayer.com/product/7161_200w.jpg,1,78,https://cpt.tcgcsv.com/fT3,2023-09-30T16:15:48.177,1,U,132,Artifact Creature,1: Flowstone Thopter gets +1/-1 and gains flying until end of turn.,"<em>Airborne flowstone isn't less dangerous, only less common.</em>",0.01,0.25,1.67,0.17,,Normal,4,4
+7161,Flowstone Thopter,Flowstone Thopter,https://tcgplayer-cdn.tcgplayer.com/product/7161_200w.jpg,1,78,https://cpt.tcgcsv.com/fT3,2023-09-30T16:15:48.177,1,U,132,Artifact Creature,1: Flowstone Thopter gets +1/-1 and gains flying until end of turn.,"<em>Airborne flowstone isn't less dangerous, only less common.</em>",0.25,0.5,4.99,0.48,,Foil,4,4
+7162,Flowstone Wall,Flowstone Wall,https://tcgplayer-cdn.tcgplayer.com/product/7162_200w.jpg,1,78,https://cpt.tcgcsv.com/gT3,2023-09-30T16:16:28.05,1,C,80,Creature — Wall,"<em>(Walls can’t attack.)</em>
+<br>
+R: Flowstone Wall gets +1/-1 until end of turn.","<em>The rebels assaulted the wall, never suspecting the wall would assault back.</em>",0.01,0.25,4.99,0.08,,Normal,0,6
+7162,Flowstone Wall,Flowstone Wall,https://tcgplayer-cdn.tcgplayer.com/product/7162_200w.jpg,1,78,https://cpt.tcgcsv.com/gT3,2023-09-30T16:16:28.05,1,C,80,Creature — Wall,"<em>(Walls can’t attack.)</em>
+<br>
+R: Flowstone Wall gets +1/-1 until end of turn.","<em>The rebels assaulted the wall, never suspecting the wall would assault back.</em>",0.23,0.57,20.0,0.57,,Foil,0,6
+7163,Fog Patch,Fog Patch,https://tcgplayer-cdn.tcgplayer.com/product/7163_200w.jpg,1,78,https://cpt.tcgcsv.com/hT3,2024-08-20T15:53:39.523,1,C,104,Instant,"Play Fog Patch only during the declare blockers step.
+<br>
+Attacking creatures become blocked. <em>(This spell works on unblockable creatures.)</em>","<em>Realizing they weren't getting past the fog, the elves did the only thing they could do: wait.</em>",0.05,0.25,1.72,0.22,,Normal,,
+7163,Fog Patch,Fog Patch,https://tcgplayer-cdn.tcgplayer.com/product/7163_200w.jpg,1,78,https://cpt.tcgcsv.com/hT3,2024-08-20T15:53:39.523,1,C,104,Instant,"Play Fog Patch only during the declare blockers step.
+<br>
+Attacking creatures become blocked. <em>(This spell works on unblockable creatures.)</em>","<em>Realizing they weren't getting past the fog, the elves did the only thing they could do: wait.</em>",2.99,9.21,39.99,9.86,,Foil,,
+7164,Harvest Mage,Harvest Mage,https://tcgplayer-cdn.tcgplayer.com/product/7164_200w.jpg,1,78,https://cpt.tcgcsv.com/jT3,2023-09-30T16:17:55.103,1,C,105,Creature — Spellshaper,"G, T, Discard a card from your hand: Until end of turn, if you tap a land for mana, it produces one mana of any color instead of its normal type and amount.","<em>""Why should one limit oneself to the resources at hand?""</em>",0.01,0.25,7.17,0.09,0.02,Normal,1,1
+7164,Harvest Mage,Harvest Mage,https://tcgplayer-cdn.tcgplayer.com/product/7164_200w.jpg,1,78,https://cpt.tcgcsv.com/jT3,2023-09-30T16:17:55.103,1,C,105,Creature — Spellshaper,"G, T, Discard a card from your hand: Until end of turn, if you tap a land for mana, it produces one mana of any color instead of its normal type and amount.","<em>""Why should one limit oneself to the resources at hand?""</em>",0.49,1.06,14.95,1.49,,Foil,1,1
+7165,Infiltrate,Infiltrate,https://tcgplayer-cdn.tcgplayer.com/product/7165_200w.jpg,1,78,https://cpt.tcgcsv.com/kT3,2023-09-30T16:18:26.303,1,C,33,Instant,Target creature is unblockable this turn.,<em>Getting in was the easy part. Getting out proved to be more difficult.</em>,0.06,0.25,1.87,0.18,,Normal,,
+7165,Infiltrate,Infiltrate,https://tcgplayer-cdn.tcgplayer.com/product/7165_200w.jpg,1,78,https://cpt.tcgcsv.com/kT3,2023-09-30T16:18:26.303,1,C,33,Instant,Target creature is unblockable this turn.,<em>Getting in was the easy part. Getting out proved to be more difficult.</em>,1.03,3.37,20.0,2.58,,Foil,,
+7166,Jolting Merfolk,Jolting Merfolk,https://tcgplayer-cdn.tcgplayer.com/product/7166_200w.jpg,1,78,https://cpt.tcgcsv.com/lT3,2026-03-23T18:18:57.973,1,U,34,Creature — Merfolk,"Fading 4 <em>(This creature comes into play with four fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Remove a fade counter from Jolting Merfolk: Tap target creature.",,0.04,0.25,99.99,0.14,0.08,Normal,2,2
+7166,Jolting Merfolk,Jolting Merfolk,https://tcgplayer-cdn.tcgplayer.com/product/7166_200w.jpg,1,78,https://cpt.tcgcsv.com/lT3,2026-03-23T18:18:57.973,1,U,34,Creature — Merfolk,"Fading 4 <em>(This creature comes into play with four fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Remove a fade counter from Jolting Merfolk: Tap target creature.",,0.58,1.49,5.0,2.79,,Foil,2,2
+7167,Kill Switch,Kill Switch,https://tcgplayer-cdn.tcgplayer.com/product/7167_200w.jpg,1,78,https://cpt.tcgcsv.com/mT3,2023-09-30T16:19:17.04,1,R,133,Artifact,"2, T: Tap all other artifacts. They don’t untap during their controllers’ untap steps as long as Kill Switch remains tapped.",<em>Success is largely a matter of knowing which lever to pull.</em>,2.2,4.06,99.65,4.0,3.81,Normal,,
+7167,Kill Switch,Kill Switch,https://tcgplayer-cdn.tcgplayer.com/product/7167_200w.jpg,1,78,https://cpt.tcgcsv.com/mT3,2023-09-30T16:19:17.04,1,R,133,Artifact,"2, T: Tap all other artifacts. They don’t untap during their controllers’ untap steps as long as Kill Switch remains tapped.",<em>Success is largely a matter of knowing which lever to pull.</em>,24.99,40.93,177.97,38.95,,Foil,,
+7168,Kor Haven,Kor Haven,https://tcgplayer-cdn.tcgplayer.com/product/7168_200w.jpg,1,78,https://cpt.tcgcsv.com/nT3,2026-02-17T06:11:57.227,1,R,141,Legendary Land,"T: Add one colorless mana to your mana pool.
+<br>
+1W, T: Prevent all combat damage that would be dealt by target attacking creature this turn.",,13.99,18.66,379.99,18.46,,Normal,,
+7168,Kor Haven,Kor Haven,https://tcgplayer-cdn.tcgplayer.com/product/7168_200w.jpg,1,78,https://cpt.tcgcsv.com/nT3,2026-02-17T06:11:57.227,1,R,141,Legendary Land,"T: Add one colorless mana to your mana pool.
+<br>
+1W, T: Prevent all combat damage that would be dealt by target attacking creature this turn.",,77.66,92.4,697.97,99.64,,Foil,,
+7169,Laccolith Grunt,Laccolith Grunt,https://tcgplayer-cdn.tcgplayer.com/product/7169_200w.jpg,1,78,https://cpt.tcgcsv.com/pT3,2026-03-10T04:47:24.397,1,C,87,Creature — Beast,"Whenever Laccolith Grunt becomes blocked, you may have it deal damage equal to its power to target creature. If you do, Laccolith Grunt deals no combat damage this turn.",<em>They leave a trail of ash and sorrow.</em>,0.01,0.25,7.17,0.07,0.02,Normal,2,2
+7169,Laccolith Grunt,Laccolith Grunt,https://tcgplayer-cdn.tcgplayer.com/product/7169_200w.jpg,1,78,https://cpt.tcgcsv.com/pT3,2026-03-10T04:47:24.397,1,C,87,Creature — Beast,"Whenever Laccolith Grunt becomes blocked, you may have it deal damage equal to its power to target creature. If you do, Laccolith Grunt deals no combat damage this turn.",<em>They leave a trail of ash and sorrow.</em>,0.13,0.66,24.95,0.74,0.72,Foil,2,2
+7170,Laccolith Rig,Laccolith Rig,https://tcgplayer-cdn.tcgplayer.com/product/7170_200w.jpg,1,78,https://cpt.tcgcsv.com/qT3,2023-10-02T18:48:20.627,1,C,88,Enchant Creature,"Whenever enchanted creature becomes blocked, you may have it deal damage equal to its power to target creature. If you do, enchanted creature deals no combat damage this turn.",,0.04,0.25,1.72,0.22,,Normal,,
+7170,Laccolith Rig,Laccolith Rig,https://tcgplayer-cdn.tcgplayer.com/product/7170_200w.jpg,1,78,https://cpt.tcgcsv.com/qT3,2023-10-02T18:48:20.627,1,C,88,Enchant Creature,"Whenever enchanted creature becomes blocked, you may have it deal damage equal to its power to target creature. If you do, enchanted creature deals no combat damage this turn.",,1.82,2.48,1000.0,2.42,,Foil,,
+7171,Laccolith Titan,Laccolith Titan,https://tcgplayer-cdn.tcgplayer.com/product/7171_200w.jpg,1,78,https://cpt.tcgcsv.com/rT3,2023-10-02T18:49:17.543,1,R,89,Creature — Beast,"Whenever Laccolith Titan becomes blocked, you may have it deal damage equal to its power to target creature. If you do, Laccolith Titan deals no combat damage this turn.",<em>Proximity guarantees injury or death.</em>,0.05,0.47,6.99,0.4,,Normal,6,6
+7171,Laccolith Titan,Laccolith Titan,https://tcgplayer-cdn.tcgplayer.com/product/7171_200w.jpg,1,78,https://cpt.tcgcsv.com/rT3,2023-10-02T18:49:17.543,1,R,89,Creature — Beast,"Whenever Laccolith Titan becomes blocked, you may have it deal damage equal to its power to target creature. If you do, Laccolith Titan deals no combat damage this turn.",<em>Proximity guarantees injury or death.</em>,3.18,6.05,115.0,7.0,3.49,Foil,6,6
+7172,Laccolith Warrior,Laccolith Warrior,https://tcgplayer-cdn.tcgplayer.com/product/7172_200w.jpg,1,78,https://cpt.tcgcsv.com/sT3,2023-10-02T18:49:49.453,1,U,90,Creature — Beast,"Whenever Laccolith Warrior becomes blocked, you may have it deal damage equal to its power to target creature. If you do, Laccolith Warrior deals no combat damage this turn.",<em>The screams are brief. The silence lingers.</em>,0.02,0.25,7.17,0.2,0.02,Normal,3,3
+7172,Laccolith Warrior,Laccolith Warrior,https://tcgplayer-cdn.tcgplayer.com/product/7172_200w.jpg,1,78,https://cpt.tcgcsv.com/sT3,2023-10-02T18:49:49.453,1,U,90,Creature — Beast,"Whenever Laccolith Warrior becomes blocked, you may have it deal damage equal to its power to target creature. If you do, Laccolith Warrior deals no combat damage this turn.",<em>The screams are brief. The silence lingers.</em>,0.33,0.67,20.0,0.67,,Foil,3,3
+7173,Laccolith Whelp,Laccolith Whelp,https://tcgplayer-cdn.tcgplayer.com/product/7173_200w.jpg,1,78,https://cpt.tcgcsv.com/tT3,2023-10-02T18:50:22.39,1,C,91,Creature — Beast,"Whenever Laccolith Whelp becomes blocked, you may have it deal damage equal to its power to target creature. If you do, Laccolith Whelp deals no combat damage this turn.",<em>They don't feed; they stoke.</em>,0.01,0.25,4.99,0.13,,Normal,1,1
+7173,Laccolith Whelp,Laccolith Whelp,https://tcgplayer-cdn.tcgplayer.com/product/7173_200w.jpg,1,78,https://cpt.tcgcsv.com/tT3,2023-10-02T18:50:22.39,1,C,91,Creature — Beast,"Whenever Laccolith Whelp becomes blocked, you may have it deal damage equal to its power to target creature. If you do, Laccolith Whelp deals no combat damage this turn.",<em>They don't feed; they stoke.</em>,0.4,0.88,13.59,0.55,,Foil,1,1
+7174,Lashknife,Lashknife,https://tcgplayer-cdn.tcgplayer.com/product/7174_200w.jpg,1,78,https://cpt.tcgcsv.com/vT3,2023-10-02T18:51:43.88,1,C,9,Enchant Creature,"If you control a plains, you may tap an untapped creature you control instead of paying Lashknife’s mana cost.
+<br>
+Enchanted creature has first strike.","<em>Those it won't scare, it scars.</em>",0.06,0.25,4.99,0.21,,Normal,,
+7174,Lashknife,Lashknife,https://tcgplayer-cdn.tcgplayer.com/product/7174_200w.jpg,1,78,https://cpt.tcgcsv.com/vT3,2023-10-02T18:51:43.88,1,C,9,Enchant Creature,"If you control a plains, you may tap an untapped creature you control instead of paying Lashknife’s mana cost.
+<br>
+Enchanted creature has first strike.","<em>Those it won't scare, it scars.</em>",2.0,6.19,29.95,6.46,,Foil,,
+7175,Lawbringer,Lawbringer,https://tcgplayer-cdn.tcgplayer.com/product/7175_200w.jpg,1,78,https://cpt.tcgcsv.com/wT3,2023-10-02T18:52:18.253,1,C,10,Creature — Rebel,"T, Sacrifice Lawbringer: Remove target red creature from the game.",<em>One injustice starts a thousand riots. One law stops a thousand crimes.<br>—Lawbringer creed</em>,0.01,0.25,7.17,0.09,0.02,Normal,2,2
+7175,Lawbringer,Lawbringer,https://tcgplayer-cdn.tcgplayer.com/product/7175_200w.jpg,1,78,https://cpt.tcgcsv.com/wT3,2023-10-02T18:52:18.253,1,C,10,Creature — Rebel,"T, Sacrifice Lawbringer: Remove target red creature from the game.",<em>One injustice starts a thousand riots. One law stops a thousand crimes.<br>—Lawbringer creed</em>,0.55,1.87,20.0,1.7,,Foil,2,2
+7176,Lightbringer,Lightbringer,https://tcgplayer-cdn.tcgplayer.com/product/7176_200w.jpg,1,78,https://cpt.tcgcsv.com/xT3,2023-10-02T18:53:55.733,1,C,11,Creature — Rebel,"T, Sacrifice Lightbringer: Remove target black creature from the game.",<em>One thought opens a thousand eyes. One sun brings a thousand dawns.<br>—Lightbringer creed</em>,0.01,0.25,2.99,0.1,,Normal,2,2
+7176,Lightbringer,Lightbringer,https://tcgplayer-cdn.tcgplayer.com/product/7176_200w.jpg,1,78,https://cpt.tcgcsv.com/xT3,2023-10-02T18:53:55.733,1,C,11,Creature — Rebel,"T, Sacrifice Lightbringer: Remove target black creature from the game.",<em>One thought opens a thousand eyes. One sun brings a thousand dawns.<br>—Lightbringer creed</em>,0.55,2.99,20.0,2.99,,Foil,2,2
+7177,"Lin Sivvi, Defiant Hero",Lin Sivvi Defiant Hero,https://tcgplayer-cdn.tcgplayer.com/product/7177_200w.jpg,1,78,https://cpt.tcgcsv.com/zT3,2023-10-02T18:54:25.973,1,R,12,Creature — Rebel Legend,"X, T: Search your library for a Rebel card with converted mana cost X or less and put that card into play. Then shuffle your library.
+<br>
+3: Put target Rebel card from your graveyard on the bottom of your library.",,0.76,2.22,12.98,2.27,,Normal,1,3
+7177,"Lin Sivvi, Defiant Hero",Lin Sivvi Defiant Hero,https://tcgplayer-cdn.tcgplayer.com/product/7177_200w.jpg,1,78,https://cpt.tcgcsv.com/zT3,2023-10-02T18:54:25.973,1,R,12,Creature — Rebel Legend,"X, T: Search your library for a Rebel card with converted mana cost X or less and put that card into play. Then shuffle your library.
+<br>
+3: Put target Rebel card from your graveyard on the bottom of your library.",,56.0,67.52,112.0,66.94,,Foil,1,3
+7178,Mana Cache,Mana Cache,https://tcgplayer-cdn.tcgplayer.com/product/7178_200w.jpg,1,78,https://cpt.tcgcsv.com/BT3,2023-10-02T18:55:29.51,1,R,92,Enchantment,"At the end of each player’s turn, put a charge counter on Mana Cache for each untapped land that player controls.
+<br>
+Remove a charge counter from Mana Cache: Add one colorless mana to your mana pool. Any player may play this ability but only during his or her turn before the end phase.",,0.29,0.71,5.99,0.72,,Normal,,
+7178,Mana Cache,Mana Cache,https://tcgplayer-cdn.tcgplayer.com/product/7178_200w.jpg,1,78,https://cpt.tcgcsv.com/BT3,2023-10-02T18:55:29.51,1,R,92,Enchantment,"At the end of each player’s turn, put a charge counter on Mana Cache for each untapped land that player controls.
+<br>
+Remove a charge counter from Mana Cache: Add one colorless mana to your mana pool. Any player may play this ability but only during his or her turn before the end phase.",,9.8,21.97,31.12,10.69,,Foil,,
+7179,Massacre,Massacre,https://tcgplayer-cdn.tcgplayer.com/product/7179_200w.jpg,1,78,https://cpt.tcgcsv.com/CT3,2026-01-23T23:12:10.487,1,U,58,Sorcery,"If an opponent controls a plains and you control a swamp, you may play Massacre without paying its mana cost.
+<br>
+All creatures get -2/-2 until end of turn.",,0.35,1.48,13.51,3.77,8.19,Normal,,
+7179,Massacre,Massacre,https://tcgplayer-cdn.tcgplayer.com/product/7179_200w.jpg,1,78,https://cpt.tcgcsv.com/CT3,2026-01-23T23:12:10.487,1,U,58,Sorcery,"If an opponent controls a plains and you control a swamp, you may play Massacre without paying its mana cost.
+<br>
+All creatures get -2/-2 until end of turn.",,119.7,189.99,288.88,73.21,,Foil,,
+7180,Mind Slash,Mind Slash,https://tcgplayer-cdn.tcgplayer.com/product/7180_200w.jpg,1,78,https://cpt.tcgcsv.com/DT3,2023-10-02T18:56:29.08,1,U,59,Enchantment,"B, Sacrifice a creature: Look at target opponent’s hand and choose a card from it. That player discards that card. Play this ability only if you could play a sorcery.","<em>""I can't think with all that screaming.""</em>",0.14,0.5,34.95,0.51,0.25,Normal,,
+7180,Mind Slash,Mind Slash,https://tcgplayer-cdn.tcgplayer.com/product/7180_200w.jpg,1,78,https://cpt.tcgcsv.com/DT3,2023-10-02T18:56:29.08,1,U,59,Enchantment,"B, Sacrifice a creature: Look at target opponent’s hand and choose a card from it. That player discards that card. Play this ability only if you could play a sorcery.","<em>""I can't think with all that screaming.""</em>",12.0,17.06,79.93,14.98,31.67,Foil,,
+7181,Mind Swords,Mind Swords,https://tcgplayer-cdn.tcgplayer.com/product/7181_200w.jpg,1,78,https://cpt.tcgcsv.com/FT3,2024-08-20T15:53:39.553,1,C,60,Sorcery,"If you control a swamp, you may sacrifice a creature instead of paying Mind Swords’s mana cost.
+<br>
+Each player removes two cards in his or her hand from the game.",,0.03,0.25,7.17,0.16,0.19,Normal,,
+7181,Mind Swords,Mind Swords,https://tcgplayer-cdn.tcgplayer.com/product/7181_200w.jpg,1,78,https://cpt.tcgcsv.com/FT3,2024-08-20T15:53:39.553,1,C,60,Sorcery,"If you control a swamp, you may sacrifice a creature instead of paying Mind Swords’s mana cost.
+<br>
+Each player removes two cards in his or her hand from the game.",,4.69,5.95,39.05,5.95,,Foil,,
+7182,Mogg Alarm,Mogg Alarm,https://tcgplayer-cdn.tcgplayer.com/product/7182_200w.jpg,1,78,https://cpt.tcgcsv.com/GT3,2023-10-02T18:57:31.25,1,U,93,Sorcery,"You may sacrifice two mountains instead of paying Mogg Alarm’s mana cost.
+<br>
+Put two 1/1 red Goblin creature tokens into play.",<em>They make mountains into mogg holes.</em>,0.07,0.31,9.99,0.2,,Normal,,
+7182,Mogg Alarm,Mogg Alarm,https://tcgplayer-cdn.tcgplayer.com/product/7182_200w.jpg,1,78,https://cpt.tcgcsv.com/GT3,2023-10-02T18:57:31.25,1,U,93,Sorcery,"You may sacrifice two mountains instead of paying Mogg Alarm’s mana cost.
+<br>
+Put two 1/1 red Goblin creature tokens into play.",<em>They make mountains into mogg holes.</em>,3.65,5.95,19.99,5.92,,Foil,,
+7183,Mogg Salvage,Mogg Salvage,https://tcgplayer-cdn.tcgplayer.com/product/7183_200w.jpg,1,78,https://cpt.tcgcsv.com/HT3,2023-10-02T18:57:58.057,1,U,94,Instant,"If an opponent controls an island and you control a mountain, you may play Mogg Salvage without paying its mana cost.
+<br>
+Destroy target artifact.","<em>Three moggs, one treasure, too bad.</em>",0.22,0.74,42.99,1.2,,Normal,,
+7183,Mogg Salvage,Mogg Salvage,https://tcgplayer-cdn.tcgplayer.com/product/7183_200w.jpg,1,78,https://cpt.tcgcsv.com/HT3,2023-10-02T18:57:58.057,1,U,94,Instant,"If an opponent controls an island and you control a mountain, you may play Mogg Salvage without paying its mana cost.
+<br>
+Destroy target artifact.","<em>Three moggs, one treasure, too bad.</em>",60.0,63.99,124.99,60.43,,Foil,,
+7184,Mogg Toady,Mogg Toady,https://tcgplayer-cdn.tcgplayer.com/product/7184_200w.jpg,1,78,https://cpt.tcgcsv.com/JT3,2023-10-02T18:59:05.37,1,C,95,Creature — Goblin,"Mogg Toady can’t attack unless you control more creatures than defending player.
+<br>
+Mogg Toady can’t block unless you control more creatures than attacking player.",,0.01,0.25,4.99,0.1,,Normal,2,2
+7184,Mogg Toady,Mogg Toady,https://tcgplayer-cdn.tcgplayer.com/product/7184_200w.jpg,1,78,https://cpt.tcgcsv.com/JT3,2023-10-02T18:59:05.37,1,C,95,Creature — Goblin,"Mogg Toady can’t attack unless you control more creatures than defending player.
+<br>
+Mogg Toady can’t block unless you control more creatures than attacking player.",,0.4,0.89,20.0,0.75,,Foil,2,2
+7185,Moggcatcher,Moggcatcher,https://tcgplayer-cdn.tcgplayer.com/product/7185_200w.jpg,1,78,https://cpt.tcgcsv.com/KT3,2026-06-03T04:45:57.663,1,R,96,Creature — Mercenary,"3, T: Search your library for a Goblin card and put that card into play. Then shuffle your library.","<em>""They're not worth much, but they're easy to catch.""</em>",5.06,11.83,96.95,11.83,10.0,Normal,2,2
+7185,Moggcatcher,Moggcatcher,https://tcgplayer-cdn.tcgplayer.com/product/7185_200w.jpg,1,78,https://cpt.tcgcsv.com/KT3,2026-06-03T04:45:57.663,1,R,96,Creature — Mercenary,"3, T: Search your library for a Goblin card and put that card into play. Then shuffle your library.","<em>""They're not worth much, but they're easy to catch.""</em>",71.61,91.39,437.77,97.96,79.99,Foil,2,2
+7186,Mossdog,Mossdog,https://tcgplayer-cdn.tcgplayer.com/product/7186_200w.jpg,1,78,https://cpt.tcgcsv.com/LT3,2023-10-02T19:00:09.063,1,C,106,Creature — Hound,"Whenever Mossdog becomes the target of a spell or ability an opponent controls, put a +1/+1 counter on Mossdog.","<em>The more you look at it, the more dangerous it becomes.</em>",0.01,0.24,1.79,0.12,,Normal,1,1
+7186,Mossdog,Mossdog,https://tcgplayer-cdn.tcgplayer.com/product/7186_200w.jpg,1,78,https://cpt.tcgcsv.com/LT3,2023-10-02T19:00:09.063,1,C,106,Creature — Hound,"Whenever Mossdog becomes the target of a spell or ability an opponent controls, put a +1/+1 counter on Mossdog.","<em>The more you look at it, the more dangerous it becomes.</em>",0.47,1.0,4.99,0.97,,Foil,1,1
+7187,Murderous Betrayal,Murderous Betrayal,https://tcgplayer-cdn.tcgplayer.com/product/7187_200w.jpg,1,78,https://cpt.tcgcsv.com/MT3,2023-10-02T19:01:20.44,1,R,61,Enchantment,"BB, Pay half your life rounded up: Destroy target nonblack creature. It can’t be regenerated.","<em>In darkness, the assassin sneaked into the village and destroyed what Eladamri loved most: his daughter.</em>",0.19,0.45,9.99,0.33,0.22,Normal,,
+7187,Murderous Betrayal,Murderous Betrayal,https://tcgplayer-cdn.tcgplayer.com/product/7187_200w.jpg,1,78,https://cpt.tcgcsv.com/MT3,2023-10-02T19:01:20.44,1,R,61,Enchantment,"BB, Pay half your life rounded up: Destroy target nonblack creature. It can’t be regenerated.","<em>In darkness, the assassin sneaked into the village and destroyed what Eladamri loved most: his daughter.</em>",3.08,7.09,124.99,6.46,,Foil,,
+7188,Nesting Wurm,Nesting Wurm,https://tcgplayer-cdn.tcgplayer.com/product/7188_200w.jpg,1,78,https://cpt.tcgcsv.com/NT3,2024-08-20T15:53:39.643,1,U,107,Creature — Wurm,"Trample
+<br>
+When Nesting Wurm comes into play, you may search your library for up to three Nesting Wurm cards, reveal them, and put them into your hand. If you do, shuffle your library.",,0.01,0.27,7.17,0.27,0.2,Normal,4,3
+7188,Nesting Wurm,Nesting Wurm,https://tcgplayer-cdn.tcgplayer.com/product/7188_200w.jpg,1,78,https://cpt.tcgcsv.com/NT3,2024-08-20T15:53:39.643,1,U,107,Creature — Wurm,"Trample
+<br>
+When Nesting Wurm comes into play, you may search your library for up to three Nesting Wurm cards, reveal them, and put them into your hand. If you do, shuffle your library.",,0.97,1.79,9.65,1.82,,Foil,4,3
+7189,Netter en-Dal,Netter en Dal,https://tcgplayer-cdn.tcgplayer.com/product/7189_200w.jpg,1,78,https://cpt.tcgcsv.com/PT3,2024-08-20T15:53:39.72,1,C,13,Creature — Spellshaper,"W, T, Discard a card from your hand: Target creature can’t attack this turn.",<em>The wizard's vocabulary of mogg profanities increased with every net she cast.</em>,0.01,0.25,1.5,0.07,,Normal,1,1
+7189,Netter en-Dal,Netter en Dal,https://tcgplayer-cdn.tcgplayer.com/product/7189_200w.jpg,1,78,https://cpt.tcgcsv.com/PT3,2024-08-20T15:53:39.72,1,C,13,Creature — Spellshaper,"W, T, Discard a card from your hand: Target creature can’t attack this turn.",<em>The wizard's vocabulary of mogg profanities increased with every net she cast.</em>,0.25,0.74,20.0,0.5,,Foil,1,1
+7190,Noble Stand,Noble Stand,https://tcgplayer-cdn.tcgplayer.com/product/7190_200w.jpg,1,78,https://cpt.tcgcsv.com/QT3,2024-08-20T15:53:39.793,1,U,14,Enchantment,"Whenever a creature you control blocks, you gain 2 life.",<em>Soldiers will always endanger their lives to defend many other lives.</em>,0.01,0.25,7.17,0.11,0.02,Normal,,
+7190,Noble Stand,Noble Stand,https://tcgplayer-cdn.tcgplayer.com/product/7190_200w.jpg,1,78,https://cpt.tcgcsv.com/QT3,2024-08-20T15:53:39.793,1,U,14,Enchantment,"Whenever a creature you control blocks, you gain 2 life.",<em>Soldiers will always endanger their lives to defend many other lives.</em>,0.41,1.74,3.67,1.74,,Foil,,
+7191,Off Balance,Off Balance,https://tcgplayer-cdn.tcgplayer.com/product/7191_200w.jpg,1,78,https://cpt.tcgcsv.com/RT3,2023-10-02T19:05:24.773,1,C,15,Instant,Target creature can’t attack or block this turn.,<em>A heavy weapon deals plenty of damage—but it does have to hit.</em>,0.01,0.23,4.99,0.08,,Normal,,
+7191,Off Balance,Off Balance,https://tcgplayer-cdn.tcgplayer.com/product/7191_200w.jpg,1,78,https://cpt.tcgcsv.com/RT3,2023-10-02T19:05:24.773,1,C,15,Instant,Target creature can’t attack or block this turn.,<em>A heavy weapon deals plenty of damage—but it does have to hit.</em>,0.25,0.62,5.99,0.6,,Foil,,
+7192,Oracle's Attendants,Oracles Attendants,https://tcgplayer-cdn.tcgplayer.com/product/7192_200w.jpg,1,78,https://cpt.tcgcsv.com/ST3,2023-10-02T19:07:00.177,1,R,16,Creature — Soldier,T: All damage that would be dealt to target creature this turn by a source of your choice is dealt to Oracle’s Attendants instead.,"<em>The future isn't sacred, but its speaker is.</em>",0.07,0.4,16.99,0.19,,Normal,1,5
+7192,Oracle's Attendants,Oracles Attendants,https://tcgplayer-cdn.tcgplayer.com/product/7192_200w.jpg,1,78,https://cpt.tcgcsv.com/ST3,2023-10-02T19:07:00.177,1,R,16,Creature — Soldier,T: All damage that would be dealt to target creature this turn by a source of your choice is dealt to Oracle’s Attendants instead.,"<em>The future isn't sacred, but its speaker is.</em>",1.2,2.64,6.3,1.49,,Foil,1,5
+7193,Oraxid,Oraxid,https://tcgplayer-cdn.tcgplayer.com/product/7193_200w.jpg,1,78,https://cpt.tcgcsv.com/TT3,2023-10-02T19:07:38.887,1,C,35,Creature — Beast,Protection from red,"<em>""I'm constantly amazed by the tenacity of living creatures on this plane. Even in the stronghold's white-hot core, life persists.""<br>—Ertai</em>",0.01,0.25,4.99,0.1,,Normal,2,3
+7193,Oraxid,Oraxid,https://tcgplayer-cdn.tcgplayer.com/product/7193_200w.jpg,1,78,https://cpt.tcgcsv.com/TT3,2023-10-02T19:07:38.887,1,C,35,Creature — Beast,Protection from red,"<em>""I'm constantly amazed by the tenacity of living creatures on this plane. Even in the stronghold's white-hot core, life persists.""<br>—Ertai</em>",0.35,0.75,20.0,0.5,,Foil,2,3
+7194,Overlaid Terrain,Overlaid Terrain,https://tcgplayer-cdn.tcgplayer.com/product/7194_200w.jpg,1,78,https://cpt.tcgcsv.com/VT3,2023-10-02T19:08:15.597,1,R,108,Enchantment,"When Overlaid Terrain comes into play, sacrifice all lands you control.
+<br>
+Lands you control have “T: Add two mana of any one color to your mana pool.”",<em>One must reap before one can sow.</em>,0.72,1.59,10.99,2.06,2.06,Normal,,
+7194,Overlaid Terrain,Overlaid Terrain,https://tcgplayer-cdn.tcgplayer.com/product/7194_200w.jpg,1,78,https://cpt.tcgcsv.com/VT3,2023-10-02T19:08:15.597,1,R,108,Enchantment,"When Overlaid Terrain comes into play, sacrifice all lands you control.
+<br>
+Lands you control have “T: Add two mana of any one color to your mana pool.”",<em>One must reap before one can sow.</em>,21.42,35.5,443.99,41.0,,Foil,,
+7195,Pack Hunt,Pack Hunt,https://tcgplayer-cdn.tcgplayer.com/product/7195_200w.jpg,1,78,https://cpt.tcgcsv.com/WT3,2023-10-02T19:08:41.57,1,R,109,Sorcery,"Search your library for up to three copies of target creature, reveal them, and put them into your hand. Then shuffle your library.",<em>The one you see is just a diversion.</em>,0.22,0.5,9.99,0.41,,Normal,,
+7195,Pack Hunt,Pack Hunt,https://tcgplayer-cdn.tcgplayer.com/product/7195_200w.jpg,1,78,https://cpt.tcgcsv.com/WT3,2023-10-02T19:08:41.57,1,R,109,Sorcery,"Search your library for up to three copies of target creature, reveal them, and put them into your hand. Then shuffle your library.",<em>The one you see is just a diversion.</em>,4.99,10.0,59.98,7.84,6.49,Foil,,
+7196,Pale Moon,Pale Moon,https://tcgplayer-cdn.tcgplayer.com/product/7196_200w.jpg,1,78,https://cpt.tcgcsv.com/XT3,2024-03-06T05:52:58.78,1,R,36,Instant,"Until end of turn, if a player taps a nonbasic land for mana, it produces colorless mana instead of its normal type.","<em>Denizens of Rath had never seen the moon before. It was a symbol of change, not constancy.</em>",0.15,0.5,7.29,0.47,0.4,Normal,,
+7196,Pale Moon,Pale Moon,https://tcgplayer-cdn.tcgplayer.com/product/7196_200w.jpg,1,78,https://cpt.tcgcsv.com/XT3,2024-03-06T05:52:58.78,1,R,36,Instant,"Until end of turn, if a player taps a nonbasic land for mana, it produces colorless mana instead of its normal type.","<em>Denizens of Rath had never seen the moon before. It was a symbol of change, not constancy.</em>",4.99,20.8,115.0,10.99,16.62,Foil,,
+7197,Parallax Dementia,Parallax Dementia,https://tcgplayer-cdn.tcgplayer.com/product/7197_200w.jpg,1,78,https://cpt.tcgcsv.com/ZT3,2023-10-02T19:10:48.81,1,C,62,Enchant Creature,"Fading 1 <em>(This enchantment comes into play with one fade counter on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Enchanted creature gets +3/+2.
+<br>
+When Parallax Dementia leaves play, destroy enchanted creature. That creature can’t be regenerated.",,0.02,0.25,3.0,0.09,,Normal,,
+7197,Parallax Dementia,Parallax Dementia,https://tcgplayer-cdn.tcgplayer.com/product/7197_200w.jpg,1,78,https://cpt.tcgcsv.com/ZT3,2023-10-02T19:10:48.81,1,C,62,Enchant Creature,"Fading 1 <em>(This enchantment comes into play with one fade counter on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Enchanted creature gets +3/+2.
+<br>
+When Parallax Dementia leaves play, destroy enchanted creature. That creature can’t be regenerated.",,0.42,1.1,9.99,0.98,,Foil,,
+7198,Parallax Inhibitor,Parallax Inhibitor,https://tcgplayer-cdn.tcgplayer.com/product/7198_200w.jpg,1,78,https://cpt.tcgcsv.com/-T3,2023-10-02T19:12:04.353,1,R,134,Artifact,"1, T, Sacrifice Parallax Inhibitor: Put a fade counter on each permanent with fading you control.","<em>""The best I can offer is a temporary reprieve.""<br>—Belbe</em>",0.07,0.4,16.99,0.25,0.07,Normal,,
+7198,Parallax Inhibitor,Parallax Inhibitor,https://tcgplayer-cdn.tcgplayer.com/product/7198_200w.jpg,1,78,https://cpt.tcgcsv.com/-T3,2023-10-02T19:12:04.353,1,R,134,Artifact,"1, T, Sacrifice Parallax Inhibitor: Put a fade counter on each permanent with fading you control.","<em>""The best I can offer is a temporary reprieve.""<br>—Belbe</em>",3.05,7.17,115.0,3.5,6.17,Foil,,
+7199,Parallax Nexus,Parallax Nexus,https://tcgplayer-cdn.tcgplayer.com/product/7199_200w.jpg,1,78,https://cpt.tcgcsv.com/_T3,2023-10-02T19:12:31.37,1,R,63,Enchantment,"Fading 5
+<br>Remove a fade counter from Parallax Nexus: Target opponent removes a card in his or her hand from the game. Play this ability only if you could play a sorcery.
+<br>
+When Parallax Nexus leaves play, each player returns to his or her hand all cards he or she owns removed from the game with Parallax Nexus.",,0.2,0.75,9.99,0.73,,Normal,,
+7199,Parallax Nexus,Parallax Nexus,https://tcgplayer-cdn.tcgplayer.com/product/7199_200w.jpg,1,78,https://cpt.tcgcsv.com/_T3,2023-10-02T19:12:31.37,1,R,63,Enchantment,"Fading 5
+<br>Remove a fade counter from Parallax Nexus: Target opponent removes a card in his or her hand from the game. Play this ability only if you could play a sorcery.
+<br>
+When Parallax Nexus leaves play, each player returns to his or her hand all cards he or she owns removed from the game with Parallax Nexus.",,85.04,94.49,211.79,20.68,,Foil,,
+7200,Parallax Tide,Parallax Tide,https://tcgplayer-cdn.tcgplayer.com/product/7200_200w.jpg,1,78,https://cpt.tcgcsv.com/0V3,2023-10-02T19:14:02.993,1,R,37,Enchantment,"Fading 5
+<br>
+Remove a fade counter from Parallax Tide: Remove target land from the game.
+<br>
+When Parallax Tide leaves play, each player returns to play all cards he or she owns removed from the game with Parallax Tide.",,4.38,11.15,96.95,11.12,6.73,Normal,,
+7200,Parallax Tide,Parallax Tide,https://tcgplayer-cdn.tcgplayer.com/product/7200_200w.jpg,1,78,https://cpt.tcgcsv.com/0V3,2023-10-02T19:14:02.993,1,R,37,Enchantment,"Fading 5
+<br>
+Remove a fade counter from Parallax Tide: Remove target land from the game.
+<br>
+When Parallax Tide leaves play, each player returns to play all cards he or she owns removed from the game with Parallax Tide.",,160.52,208.33,330.99,199.99,,Foil,,
+7201,Parallax Wave,Parallax Wave,https://tcgplayer-cdn.tcgplayer.com/product/7201_200w.jpg,1,78,https://cpt.tcgcsv.com/2V3,2023-10-02T19:14:23.203,1,R,17,Enchantment,"Fading 5
+<br>
+Remove a fade counter from Parallax Wave: Remove target creature from the game.
+<br>
+When Parallax Wave leaves play, each player returns to play all cards he or she owns removed from the game with Parallax Wave.",,22.25,30.19,67.73,31.78,24.96,Normal,,
+7201,Parallax Wave,Parallax Wave,https://tcgplayer-cdn.tcgplayer.com/product/7201_200w.jpg,1,78,https://cpt.tcgcsv.com/2V3,2023-10-02T19:14:23.203,1,R,17,Enchantment,"Fading 5
+<br>
+Remove a fade counter from Parallax Wave: Remove target creature from the game.
+<br>
+When Parallax Wave leaves play, each player returns to play all cards he or she owns removed from the game with Parallax Wave.",,489.99,601.0,1299.99,468.5,,Foil,,
+7202,Phyrexian Driver,Phyrexian Driver,https://tcgplayer-cdn.tcgplayer.com/product/7202_200w.jpg,1,78,https://cpt.tcgcsv.com/3V3,2023-10-02T19:14:56.25,1,C,64,Creature — Mercenary,"When Phyrexian Driver comes into play, all other Mercenaries get +1/+1 until end of turn.","<em>Although the abuse was initially effective, the troops soon became numb to it.</em>",0.01,0.25,7.17,0.2,0.02,Normal,1,1
+7202,Phyrexian Driver,Phyrexian Driver,https://tcgplayer-cdn.tcgplayer.com/product/7202_200w.jpg,1,78,https://cpt.tcgcsv.com/3V3,2023-10-02T19:14:56.25,1,C,64,Creature — Mercenary,"When Phyrexian Driver comes into play, all other Mercenaries get +1/+1 until end of turn.","<em>Although the abuse was initially effective, the troops soon became numb to it.</em>",0.4,0.51,20.0,0.61,,Foil,1,1
+7203,Phyrexian Prowler,Phyrexian Prowler,https://tcgplayer-cdn.tcgplayer.com/product/7203_200w.jpg,1,78,https://cpt.tcgcsv.com/5V3,2026-05-23T04:11:40.24,1,U,65,Creature — Mercenary,"Fading 3 <em>(This creature comes into play with three fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Remove a fade counter from Phyrexian Prowler: Phyrexian Prowler gets +1/+1 until end of turn.",,0.01,0.29,6.99,0.31,,Normal,3,3
+7203,Phyrexian Prowler,Phyrexian Prowler,https://tcgplayer-cdn.tcgplayer.com/product/7203_200w.jpg,1,78,https://cpt.tcgcsv.com/5V3,2026-05-23T04:11:40.24,1,U,65,Creature — Mercenary,"Fading 3 <em>(This creature comes into play with three fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Remove a fade counter from Phyrexian Prowler: Phyrexian Prowler gets +1/+1 until end of turn.",,0.53,0.76,20.0,3.49,,Foil,3,3
+7204,Plague Witch,Plague Witch,https://tcgplayer-cdn.tcgplayer.com/product/7204_200w.jpg,1,78,https://cpt.tcgcsv.com/6V3,2023-10-02T19:15:57.28,1,C,66,Creature — Spellshaper,"B, T, Discard a card from your hand: Target creature gets -1/-1 until end of turn.","<em>""I can ail what cures you.""</em>",0.02,0.25,3.05,0.15,,Normal,1,1
+7204,Plague Witch,Plague Witch,https://tcgplayer-cdn.tcgplayer.com/product/7204_200w.jpg,1,78,https://cpt.tcgcsv.com/6V3,2023-10-02T19:15:57.28,1,C,66,Creature — Spellshaper,"B, T, Discard a card from your hand: Target creature gets -1/-1 until end of turn.","<em>""I can ail what cures you.""</em>",2.43,3.95,32.07,7.81,,Foil,1,1
+7205,"Predator, Flagship",Predator Flagship,https://tcgplayer-cdn.tcgplayer.com/product/7205_200w.jpg,1,78,https://cpt.tcgcsv.com/7V3,2023-10-02T19:17:00.63,1,R,135,Legendary Artifact,"2: Target creature gains flying until end of turn.
+<br>
+5, T: Destroy target creature with flying.","<em>""The scourge of Skyshroud is airborne once more.""<br>—Oracle</em> en-<em>Vec</em>",0.29,0.74,7.98,0.75,1.21,Normal,,
+7205,"Predator, Flagship",Predator Flagship,https://tcgplayer-cdn.tcgplayer.com/product/7205_200w.jpg,1,78,https://cpt.tcgcsv.com/7V3,2023-10-02T19:17:00.63,1,R,135,Legendary Artifact,"2: Target creature gains flying until end of turn.
+<br>
+5, T: Destroy target creature with flying.","<em>""The scourge of Skyshroud is airborne once more.""<br>—Oracle</em> en-<em>Vec</em>",17.0,25.99,299.95,18.03,,Foil,,
+7206,Rackling,Rackling,https://tcgplayer-cdn.tcgplayer.com/product/7206_200w.jpg,1,78,https://cpt.tcgcsv.com/8V3,2023-10-02T19:20:57.48,1,U,136,Artifact Creature,"At the beginning of each opponent’s upkeep, Rackling deals X damage to that player, where X is the number of cards in his or her hand fewer than three.","<em>""This may hurt a little.""</em>",0.04,0.29,4.99,0.21,,Normal,2,2
+7206,Rackling,Rackling,https://tcgplayer-cdn.tcgplayer.com/product/7206_200w.jpg,1,78,https://cpt.tcgcsv.com/8V3,2023-10-02T19:20:57.48,1,U,136,Artifact Creature,"At the beginning of each opponent’s upkeep, Rackling deals X damage to that player, where X is the number of cards in his or her hand fewer than three.","<em>""This may hurt a little.""</em>",1.1,5.28,10.99,5.28,,Foil,2,2
+7207,Rath's Edge,Raths Edge,https://tcgplayer-cdn.tcgplayer.com/product/7207_200w.jpg,1,78,https://cpt.tcgcsv.com/9V3,2025-12-09T20:09:08.22,1,R,142,Legendary Land,"T: Add one colorless mana to your mana pool.
+<br>
+4, T, Sacrifice a land: Rath’s Edge deals 1 damage to target creature or player.",,0.42,0.84,40.99,0.84,,Normal,,
+7207,Rath's Edge,Raths Edge,https://tcgplayer-cdn.tcgplayer.com/product/7207_200w.jpg,1,78,https://cpt.tcgcsv.com/9V3,2025-12-09T20:09:08.22,1,R,142,Legendary Land,"T: Add one colorless mana to your mana pool.
+<br>
+4, T, Sacrifice a land: Rath’s Edge deals 1 damage to target creature or player.",,29.99,39.51,103.53,32.15,96.87,Foil,,
+7208,Rathi Assassin,Rathi Assassin,https://tcgplayer-cdn.tcgplayer.com/product/7208_200w.jpg,1,78,https://cpt.tcgcsv.com/bV3,2023-10-02T19:21:47,1,R,67,Creature — Mercenary,"1BB, T: Destroy target tapped nonblack creature.
+<br>
+3, T: Search your library for a Mercenary card with converted mana cost 3 or less and put that card into play. Then shuffle your library.",,0.15,0.48,7.17,0.29,0.34,Normal,2,2
+7208,Rathi Assassin,Rathi Assassin,https://tcgplayer-cdn.tcgplayer.com/product/7208_200w.jpg,1,78,https://cpt.tcgcsv.com/bV3,2023-10-02T19:21:47,1,R,67,Creature — Mercenary,"1BB, T: Destroy target tapped nonblack creature.
+<br>
+3, T: Search your library for a Mercenary card with converted mana cost 3 or less and put that card into play. Then shuffle your library.",,6.98,7.8,12.99,6.98,,Foil,2,2
+7209,Rathi Fiend,Rathi Fiend,https://tcgplayer-cdn.tcgplayer.com/product/7209_200w.jpg,1,78,https://cpt.tcgcsv.com/cV3,2023-10-02T19:22:21.223,1,U,68,Creature — Mercenary,"When Rathi Fiend comes into play, each player loses 3 life.
+<br>
+3, T: Search your library for a Mercenary card with converted mana cost 3 or less and put that card into play. Then shuffle your library.",,0.02,0.25,2.0,0.2,,Normal,2,2
+7209,Rathi Fiend,Rathi Fiend,https://tcgplayer-cdn.tcgplayer.com/product/7209_200w.jpg,1,78,https://cpt.tcgcsv.com/cV3,2023-10-02T19:22:21.223,1,U,68,Creature — Mercenary,"When Rathi Fiend comes into play, each player loses 3 life.
+<br>
+3, T: Search your library for a Mercenary card with converted mana cost 3 or less and put that card into play. Then shuffle your library.",,0.3,3.59,59.83,3.59,,Foil,2,2
+7210,Rathi Intimidator,Rathi Intimidator,https://tcgplayer-cdn.tcgplayer.com/product/7210_200w.jpg,1,78,https://cpt.tcgcsv.com/dV3,2023-10-02T19:31:28.16,1,C,69,Creature — Mercenary,"Rathi Intimidator can’t be blocked except by artifact creatures and black creatures. 
+<br>
+2, T: Search your library for a Mercenary card with converted mana cost 2 or less and put that card into play. Then shuffle your library.",,0.01,0.25,2.99,0.15,,Normal,2,1
+7210,Rathi Intimidator,Rathi Intimidator,https://tcgplayer-cdn.tcgplayer.com/product/7210_200w.jpg,1,78,https://cpt.tcgcsv.com/dV3,2023-10-02T19:31:28.16,1,C,69,Creature — Mercenary,"Rathi Intimidator can’t be blocked except by artifact creatures and black creatures. 
+<br>
+2, T: Search your library for a Mercenary card with converted mana cost 2 or less and put that card into play. Then shuffle your library.",,1.24,3.39,20.0,5.1,2.75,Foil,2,1
+7211,Refreshing Rain,Refreshing Rain,https://tcgplayer-cdn.tcgplayer.com/product/7211_200w.jpg,1,78,https://cpt.tcgcsv.com/fV3,2023-10-02T19:31:52.403,1,U,110,Instant,"If an opponent controls a swamp and you control a forest, you may play Refreshing Rain without paying its mana cost.
+<br>
+Target player gains 6 life.",,0.03,0.25,2.0,0.17,,Normal,,
+7211,Refreshing Rain,Refreshing Rain,https://tcgplayer-cdn.tcgplayer.com/product/7211_200w.jpg,1,78,https://cpt.tcgcsv.com/fV3,2023-10-02T19:31:52.403,1,U,110,Instant,"If an opponent controls a swamp and you control a forest, you may play Refreshing Rain without paying its mana cost.
+<br>
+Target player gains 6 life.",,1.39,2.89,89.99,3.15,,Foil,,
+7212,Rejuvenation Chamber,Rejuvenation Chamber,https://tcgplayer-cdn.tcgplayer.com/product/7212_200w.jpg,1,78,https://cpt.tcgcsv.com/gV3,2023-10-02T19:34:10.533,1,U,137,Artifact,"Fading 2 <em>(This artifact comes into play with two fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+T: You gain 2 life.",,0.09,0.3,7.26,0.29,,Normal,,
+7212,Rejuvenation Chamber,Rejuvenation Chamber,https://tcgplayer-cdn.tcgplayer.com/product/7212_200w.jpg,1,78,https://cpt.tcgcsv.com/gV3,2023-10-02T19:34:10.533,1,U,137,Artifact,"Fading 2 <em>(This artifact comes into play with two fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+T: You gain 2 life.",,8.12,24.06,39.99,10.99,,Foil,,
+7213,Reverent Silence,Reverent Silence,https://tcgplayer-cdn.tcgplayer.com/product/7213_200w.jpg,1,78,https://cpt.tcgcsv.com/hV3,2024-08-20T15:53:39.85,1,C,111,Sorcery,"If you control a forest, you may have each other player gain 6 life instead of paying Reverent Silence’s mana cost.
+<br>
+Destroy all enchantments.",,0.17,0.4,7.17,0.31,0.25,Normal,,
+7213,Reverent Silence,Reverent Silence,https://tcgplayer-cdn.tcgplayer.com/product/7213_200w.jpg,1,78,https://cpt.tcgcsv.com/hV3,2024-08-20T15:53:39.85,1,C,111,Sorcery,"If you control a forest, you may have each other player gain 6 life instead of paying Reverent Silence’s mana cost.
+<br>
+Destroy all enchantments.",,28.76,35.59,169.87,35.95,36.98,Foil,,
+7214,Rhox,Rhox,https://tcgplayer-cdn.tcgplayer.com/product/7214_200w.jpg,1,78,https://cpt.tcgcsv.com/jV3,2025-01-10T11:01:26.287,1,R,112,Creature — Beast,"You may have Rhox deal combat damage to defending player as though it weren’t blocked.
+<br>
+2G: Regenerate Rhox.",,0.2,0.5,7.17,0.45,0.24,Normal,5,5
+7214,Rhox,Rhox,https://tcgplayer-cdn.tcgplayer.com/product/7214_200w.jpg,1,78,https://cpt.tcgcsv.com/jV3,2025-01-10T11:01:26.287,1,R,112,Creature — Beast,"You may have Rhox deal combat damage to defending player as though it weren’t blocked.
+<br>
+2G: Regenerate Rhox.",,1.4,1.71,35.0,3.05,,Foil,5,5
+7215,Rising Waters,Rising Waters,https://tcgplayer-cdn.tcgplayer.com/product/7215_200w.jpg,1,78,https://cpt.tcgcsv.com/kV3,2023-10-02T19:35:43.16,1,R,38,Enchantment,"Lands don’t untap during their controllers’ untap steps.
+<br>
+At the beginning of each player’s upkeep, that player untaps a land he or she controls.","<em>Rising waters, sinking hope.</em>",1.28,2.07,56.79,2.08,1.78,Normal,,
+7215,Rising Waters,Rising Waters,https://tcgplayer-cdn.tcgplayer.com/product/7215_200w.jpg,1,78,https://cpt.tcgcsv.com/kV3,2023-10-02T19:35:43.16,1,R,38,Enchantment,"Lands don’t untap during their controllers’ untap steps.
+<br>
+At the beginning of each player’s upkeep, that player untaps a land he or she controls.","<em>Rising waters, sinking hope.</em>",22.99,37.34,92.25,35.15,,Foil,,
+7216,Rootwater Commando,Rootwater Commando,https://tcgplayer-cdn.tcgplayer.com/product/7216_200w.jpg,1,78,https://cpt.tcgcsv.com/lV3,2023-10-02T19:36:26.647,1,C,39,Creature — Merfolk,Islandwalk <em>(This creature is unblockable as long as defending player controls an island.)</em>,"<em>Rootwater merfolk are seldom seen these days, but elf corpses are as numerous as ever.</em>",0.01,0.25,7.17,0.15,0.03,Normal,2,2
+7216,Rootwater Commando,Rootwater Commando,https://tcgplayer-cdn.tcgplayer.com/product/7216_200w.jpg,1,78,https://cpt.tcgcsv.com/lV3,2023-10-02T19:36:26.647,1,C,39,Creature — Merfolk,Islandwalk <em>(This creature is unblockable as long as defending player controls an island.)</em>,"<em>Rootwater merfolk are seldom seen these days, but elf corpses are as numerous as ever.</em>",0.28,0.51,20.0,0.74,,Foil,2,2
+7217,Rootwater Thief,Rootwater Thief,https://tcgplayer-cdn.tcgplayer.com/product/7217_200w.jpg,1,78,https://cpt.tcgcsv.com/mV3,2023-10-02T19:37:02.813,1,R,40,Creature — Merfolk,"U: Rootwater Thief gains flying until end of turn.
+<br>
+Whenever Rootwater Thief deals combat damage to a player, you may pay 2. If you do, search that player’s library for a card and remove that card from the game, then the player shuffles his or her library.",,1.33,2.31,20.0,2.45,,Normal,1,2
+7217,Rootwater Thief,Rootwater Thief,https://tcgplayer-cdn.tcgplayer.com/product/7217_200w.jpg,1,78,https://cpt.tcgcsv.com/mV3,2023-10-02T19:37:02.813,1,R,40,Creature — Merfolk,"U: Rootwater Thief gains flying until end of turn.
+<br>
+Whenever Rootwater Thief deals combat damage to a player, you may pay 2. If you do, search that player’s library for a card and remove that card from the game, then the player shuffles his or her library.",,29.25,43.07,84.02,41.44,,Foil,1,2
+7218,Rupture,Rupture,https://tcgplayer-cdn.tcgplayer.com/product/7218_200w.jpg,1,78,https://cpt.tcgcsv.com/nV3,2025-02-08T20:42:41.913,1,U,97,Sorcery,Sacrifice a creature. Rupture deals damage equal to that creature’s power to each creature without flying and each player.,<em>All creatures have an inner fire. Releasing it can be dangerous.</em>,0.1,0.3,7.3,0.26,,Normal,,
+7218,Rupture,Rupture,https://tcgplayer-cdn.tcgplayer.com/product/7218_200w.jpg,1,78,https://cpt.tcgcsv.com/nV3,2025-02-08T20:42:41.913,1,U,97,Sorcery,Sacrifice a creature. Rupture deals damage equal to that creature’s power to each creature without flying and each player.,<em>All creatures have an inner fire. Releasing it can be dangerous.</em>,6.84,10.93,96.95,12.98,28.66,Foil,,
+7219,Rusting Golem,Rusting Golem,https://tcgplayer-cdn.tcgplayer.com/product/7219_200w.jpg,1,78,https://cpt.tcgcsv.com/pV3,2023-10-02T19:40:03.707,1,U,138,Artifact Creature — Golem,"Fading 5 <em>(This creature comes into play with five fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Rusting Golem’s power and toughness are each equal to the number of fade counters on it.",,0.02,0.25,7.17,0.22,0.15,Normal,*,*
+7219,Rusting Golem,Rusting Golem,https://tcgplayer-cdn.tcgplayer.com/product/7219_200w.jpg,1,78,https://cpt.tcgcsv.com/pV3,2023-10-02T19:40:03.707,1,U,138,Artifact Creature — Golem,"Fading 5 <em>(This creature comes into play with five fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Rusting Golem’s power and toughness are each equal to the number of fade counters on it.",,0.32,0.54,5.0,0.32,,Foil,*,*
+7220,Saproling Burst,Saproling Burst,https://tcgplayer-cdn.tcgplayer.com/product/7220_200w.jpg,1,78,https://cpt.tcgcsv.com/qV3,2023-10-02T19:41:11.533,1,R,113,Enchantment,"Fading 7
+<br>
+Remove a fade counter from Saproling Burst: Put a green Saproling creature token into play. It has “This creature’s power and toughness are each equal to the number of fade counters on Saproling Burst.”
+<br>
+When Saproling Burst leaves play, destroy all tokens put into play with Saproling Burst. They can’t be regenerated.",,2.42,6.39,99.49,7.11,5.98,Normal,,
+7220,Saproling Burst,Saproling Burst,https://tcgplayer-cdn.tcgplayer.com/product/7220_200w.jpg,1,78,https://cpt.tcgcsv.com/qV3,2023-10-02T19:41:11.533,1,R,113,Enchantment,"Fading 7
+<br>
+Remove a fade counter from Saproling Burst: Put a green Saproling creature token into play. It has “This creature’s power and toughness are each equal to the number of fade counters on Saproling Burst.”
+<br>
+When Saproling Burst leaves play, destroy all tokens put into play with Saproling Burst. They can’t be regenerated.",,64.35,136.68,270.9,51.49,,Foil,,
+7221,Saproling Cluster,Saproling Cluster,https://tcgplayer-cdn.tcgplayer.com/product/7221_200w.jpg,1,78,https://cpt.tcgcsv.com/rV3,2023-10-02T19:41:34.307,1,R,114,Enchantment,"1, Discard a card from your hand: Put a 1/1 green Saproling creature token into play. Any player may play this ability.",,0.4,0.69,9.82,0.69,,Normal,,
+7221,Saproling Cluster,Saproling Cluster,https://tcgplayer-cdn.tcgplayer.com/product/7221_200w.jpg,1,78,https://cpt.tcgcsv.com/rV3,2023-10-02T19:41:34.307,1,R,114,Enchantment,"1, Discard a card from your hand: Put a 1/1 green Saproling creature token into play. Any player may play this ability.",,16.9,50.0,398.67,23.52,49.94,Foil,,
+7222,Seahunter,Seahunter,https://tcgplayer-cdn.tcgplayer.com/product/7222_200w.jpg,1,78,https://cpt.tcgcsv.com/sV3,2023-10-02T19:42:16.383,1,R,41,Creature — Mercenary,"3, T: Search your library for a Merfolk card and put that card into play. Then shuffle your library.","<em>""They can't feel pain. They just wiggle 'cause they're scared.""</em>",2.49,4.57,49.99,3.93,3.39,Normal,2,2
+7222,Seahunter,Seahunter,https://tcgplayer-cdn.tcgplayer.com/product/7222_200w.jpg,1,78,https://cpt.tcgcsv.com/sV3,2023-10-02T19:42:16.383,1,R,41,Creature — Mercenary,"3, T: Search your library for a Merfolk card and put that card into play. Then shuffle your library.","<em>""They can't feel pain. They just wiggle 'cause they're scared.""</em>",33.33,50.31,97.97,42.19,,Foil,2,2
+7223,Seal of Cleansing,Seal of Cleansing,https://tcgplayer-cdn.tcgplayer.com/product/7223_200w.jpg,1,78,https://cpt.tcgcsv.com/tV3,2023-10-02T19:42:44.363,1,C,18,Enchantment,Sacrifice Seal of Cleansing: Destroy target artifact or enchantment.,"<em>""I am the purifier, the light that clears all shadows.""<br>—Seal inscription</em>",0.19,0.57,20.0,0.63,,Normal,,
+7223,Seal of Cleansing,Seal of Cleansing,https://tcgplayer-cdn.tcgplayer.com/product/7223_200w.jpg,1,78,https://cpt.tcgcsv.com/tV3,2023-10-02T19:42:44.363,1,C,18,Enchantment,Sacrifice Seal of Cleansing: Destroy target artifact or enchantment.,"<em>""I am the purifier, the light that clears all shadows.""<br>—Seal inscription</em>",39.99,54.73,59.0,53.49,,Foil,,
+7224,Seal of Doom,Seal of Doom,https://tcgplayer-cdn.tcgplayer.com/product/7224_200w.jpg,1,78,https://cpt.tcgcsv.com/vV3,2023-10-02T19:43:16.07,1,C,70,Enchantment,Sacrifice Seal of Doom: Destroy target nonblack creature. It can’t be regenerated.,"<em>""I am the banisher, the ill will that snuffs the final candle.""<br>—Seal inscription</em>",0.05,0.25,1.98,0.15,,Normal,,
+7224,Seal of Doom,Seal of Doom,https://tcgplayer-cdn.tcgplayer.com/product/7224_200w.jpg,1,78,https://cpt.tcgcsv.com/vV3,2023-10-02T19:43:16.07,1,C,70,Enchantment,Sacrifice Seal of Doom: Destroy target nonblack creature. It can’t be regenerated.,"<em>""I am the banisher, the ill will that snuffs the final candle.""<br>—Seal inscription</em>",4.06,6.74,23.31,6.74,,Foil,,
+7225,Seal of Fire,Seal of Fire,https://tcgplayer-cdn.tcgplayer.com/product/7225_200w.jpg,1,78,https://cpt.tcgcsv.com/wV3,2023-10-02T19:45:24.147,1,C,98,Enchantment,Sacrifice Seal of Fire: Seal of Fire deals 2 damage to target creature or player.,"<em>""I am the romancer, the passion that consumes the flesh.""<br>—Seal inscription</em>",0.17,0.48,7.3,0.48,,Normal,,
+7225,Seal of Fire,Seal of Fire,https://tcgplayer-cdn.tcgplayer.com/product/7225_200w.jpg,1,78,https://cpt.tcgcsv.com/wV3,2023-10-02T19:45:24.147,1,C,98,Enchantment,Sacrifice Seal of Fire: Seal of Fire deals 2 damage to target creature or player.,"<em>""I am the romancer, the passion that consumes the flesh.""<br>—Seal inscription</em>",41.04,49.95,108.55,56.59,,Foil,,
+7226,Seal of Removal,Seal of Removal,https://tcgplayer-cdn.tcgplayer.com/product/7226_200w.jpg,1,78,https://cpt.tcgcsv.com/xV3,2025-10-28T20:46:49.993,1,C,42,Enchantment,Sacrifice Seal of Removal: Return target creature to its owner’s hand.,"<em>""I am the unraveler, the loosened thread that will not hold.""<br>—Seal inscription</em>",0.09,0.35,15.22,0.32,0.25,Normal,,
+7226,Seal of Removal,Seal of Removal,https://tcgplayer-cdn.tcgplayer.com/product/7226_200w.jpg,1,78,https://cpt.tcgcsv.com/xV3,2025-10-28T20:46:49.993,1,C,42,Enchantment,Sacrifice Seal of Removal: Return target creature to its owner’s hand.,"<em>""I am the unraveler, the loosened thread that will not hold.""<br>—Seal inscription</em>",12.85,18.13,27.98,15.42,,Foil,,
+7227,Seal of Strength,Seal of Strength,https://tcgplayer-cdn.tcgplayer.com/product/7227_200w.jpg,1,78,https://cpt.tcgcsv.com/zV3,2023-10-02T19:46:22.64,1,C,115,Enchantment,Sacrifice Seal of Strength: Target creature gets +3/+3 until end of turn.,"<em>""I am the feeder, the morsel that revives the starving.""<br>—Seal inscription</em>",0.03,0.25,1.99,0.22,0.2,Normal,,
+7227,Seal of Strength,Seal of Strength,https://tcgplayer-cdn.tcgplayer.com/product/7227_200w.jpg,1,78,https://cpt.tcgcsv.com/zV3,2023-10-02T19:46:22.64,1,C,115,Enchantment,Sacrifice Seal of Strength: Target creature gets +3/+3 until end of turn.,"<em>""I am the feeder, the morsel that revives the starving.""<br>—Seal inscription</em>",4.0,5.32,50.2,3.88,4.5,Foil,,
+7228,Shrieking Mogg,Shrieking Mogg,https://tcgplayer-cdn.tcgplayer.com/product/7228_200w.jpg,1,78,https://cpt.tcgcsv.com/BV3,2024-08-20T15:53:39.94,1,R,99,Creature — Goblin,"Haste <em>(This creature may attack and T the turn it comes under your control.)</em>
+<br>
+When Shrieking Mogg comes into play, tap all other creatures.",<em>You have to admire its enthusiasm.</em>,0.23,0.5,14.99,0.45,0.45,Normal,1,1
+7228,Shrieking Mogg,Shrieking Mogg,https://tcgplayer-cdn.tcgplayer.com/product/7228_200w.jpg,1,78,https://cpt.tcgcsv.com/BV3,2024-08-20T15:53:39.94,1,R,99,Creature — Goblin,"Haste <em>(This creature may attack and T the turn it comes under your control.)</em>
+<br>
+When Shrieking Mogg comes into play, tap all other creatures.",<em>You have to admire its enthusiasm.</em>,6.69,9.77,99.99,9.53,,Foil,1,1
+7229,Silkenfist Fighter,Silkenfist Fighter,https://tcgplayer-cdn.tcgplayer.com/product/7229_200w.jpg,1,78,https://cpt.tcgcsv.com/CV3,2023-10-02T19:48:02.477,1,C,19,Creature — Soldier,"Whenever Silkenfist Fighter becomes blocked, untap it.","<em>Simple wooden staff<br>Made from life, protecting life,<br>Stronger than cold steel.</em>",0.01,0.25,7.17,0.08,0.06,Normal,1,3
+7229,Silkenfist Fighter,Silkenfist Fighter,https://tcgplayer-cdn.tcgplayer.com/product/7229_200w.jpg,1,78,https://cpt.tcgcsv.com/CV3,2023-10-02T19:48:02.477,1,C,19,Creature — Soldier,"Whenever Silkenfist Fighter becomes blocked, untap it.","<em>Simple wooden staff<br>Made from life, protecting life,<br>Stronger than cold steel.</em>",0.3,0.5,4.95,0.5,,Foil,1,3
+7230,Silkenfist Order,Silkenfist Order,https://tcgplayer-cdn.tcgplayer.com/product/7230_200w.jpg,1,78,https://cpt.tcgcsv.com/DV3,2024-07-06T04:52:35.08,1,U,20,Creature — Soldier,"Whenever Silkenfist Order becomes blocked, untap it.",<em>Hands weave life and death;<br>Intertwining spirits knit<br>Tapestries and shrouds.</em>,0.01,0.25,7.17,0.1,0.06,Normal,3,5
+7230,Silkenfist Order,Silkenfist Order,https://tcgplayer-cdn.tcgplayer.com/product/7230_200w.jpg,1,78,https://cpt.tcgcsv.com/DV3,2024-07-06T04:52:35.08,1,U,20,Creature — Soldier,"Whenever Silkenfist Order becomes blocked, untap it.",<em>Hands weave life and death;<br>Intertwining spirits knit<br>Tapestries and shrouds.</em>,0.36,0.5,4.99,0.55,,Foil,3,5
+7231,Sivvi's Ruse,Sivvis Ruse,https://tcgplayer-cdn.tcgplayer.com/product/7231_200w.jpg,1,78,https://cpt.tcgcsv.com/FV3,2023-10-02T19:48:53.4,1,U,21,Instant,"If an opponent controls a mountain and you control a plains, you may play Sivvi’s Ruse without paying its mana cost.
+<br>
+Prevent all damage that would be dealt this turn to creatures you control.",,0.04,0.25,7.3,0.17,,Normal,,
+7231,Sivvi's Ruse,Sivvis Ruse,https://tcgplayer-cdn.tcgplayer.com/product/7231_200w.jpg,1,78,https://cpt.tcgcsv.com/FV3,2023-10-02T19:48:53.4,1,U,21,Instant,"If an opponent controls a mountain and you control a plains, you may play Sivvi’s Ruse without paying its mana cost.
+<br>
+Prevent all damage that would be dealt this turn to creatures you control.",,1.5,3.94,14.99,3.79,,Foil,,
+7232,Sivvi's Valor,Sivvis Valor,https://tcgplayer-cdn.tcgplayer.com/product/7232_200w.jpg,1,78,https://cpt.tcgcsv.com/GV3,2024-08-20T15:53:40.003,1,R,22,Instant,"If you control a plains, you may tap an untapped creature you control instead of paying the mana cost of Sivvi’s Valor.
+<br>
+All damage that would be dealt to target creature this turn is dealt to you instead.",,0.25,0.5,35.0,0.4,0.35,Normal,,
+7232,Sivvi's Valor,Sivvis Valor,https://tcgplayer-cdn.tcgplayer.com/product/7232_200w.jpg,1,78,https://cpt.tcgcsv.com/GV3,2024-08-20T15:53:40.003,1,R,22,Instant,"If you control a plains, you may tap an untapped creature you control instead of paying the mana cost of Sivvi’s Valor.
+<br>
+All damage that would be dealt to target creature this turn is dealt to you instead.",,4.56,10.13,30.25,5.04,,Foil,,
+7233,Skyshroud Behemoth,Skyshroud Behemoth,https://tcgplayer-cdn.tcgplayer.com/product/7233_200w.jpg,1,78,https://cpt.tcgcsv.com/HV3,2023-10-02T19:50:01.69,1,R,116,Creature — Beast,"Fading 2 <em>(This creature comes into play with two fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Skyshroud Behemoth comes into play tapped.",,0.1,0.45,7.98,0.33,0.36,Normal,10,10
+7233,Skyshroud Behemoth,Skyshroud Behemoth,https://tcgplayer-cdn.tcgplayer.com/product/7233_200w.jpg,1,78,https://cpt.tcgcsv.com/HV3,2023-10-02T19:50:01.69,1,R,116,Creature — Beast,"Fading 2 <em>(This creature comes into play with two fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+Skyshroud Behemoth comes into play tapped.",,4.89,10.36,45.0,5.62,42.28,Foil,10,10
+7234,Skyshroud Claim,Skyshroud Claim,https://tcgplayer-cdn.tcgplayer.com/product/7234_200w.jpg,1,78,https://cpt.tcgcsv.com/JV3,2026-05-08T18:05:13.99,1,C,117,Sorcery,Search your library for up to two forest cards and put them into play. Then shuffle your library.,<em>The forest's constant struggle is to keep the spreading flowstone at bay.</em>,0.68,1.7,17.99,1.61,,Normal,,
+7234,Skyshroud Claim,Skyshroud Claim,https://tcgplayer-cdn.tcgplayer.com/product/7234_200w.jpg,1,78,https://cpt.tcgcsv.com/JV3,2026-05-08T18:05:13.99,1,C,117,Sorcery,Search your library for up to two forest cards and put them into play. Then shuffle your library.,<em>The forest's constant struggle is to keep the spreading flowstone at bay.</em>,39.99,56.93,149.11,69.99,46.73,Foil,,
+7235,Skyshroud Cutter,Skyshroud Cutter,https://tcgplayer-cdn.tcgplayer.com/product/7235_200w.jpg,1,78,https://cpt.tcgcsv.com/KV3,2023-10-02T19:50:47.047,1,C,118,Creature — Beast,"If you control a forest, you may have each other player gain 5 life instead of paying Skyshroud Cutter’s mana cost.",,0.01,0.25,7.3,0.17,,Normal,2,2
+7235,Skyshroud Cutter,Skyshroud Cutter,https://tcgplayer-cdn.tcgplayer.com/product/7235_200w.jpg,1,78,https://cpt.tcgcsv.com/KV3,2023-10-02T19:50:47.047,1,C,118,Creature — Beast,"If you control a forest, you may have each other player gain 5 life instead of paying Skyshroud Cutter’s mana cost.",,4.3,6.94,11.2,6.9,,Foil,2,2
+7236,Skyshroud Poacher,Skyshroud Poacher,https://tcgplayer-cdn.tcgplayer.com/product/7236_200w.jpg,1,78,https://cpt.tcgcsv.com/LV3,2026-03-21T03:15:27.767,1,R,119,Creature — Rebel,"3, T: Search your library for an Elf card and put that card into play. Then shuffle your library.","<em>""It's OK. They're just elves.""</em>",5.99,9.39,53.79,9.82,9.92,Normal,2,2
+7236,Skyshroud Poacher,Skyshroud Poacher,https://tcgplayer-cdn.tcgplayer.com/product/7236_200w.jpg,1,78,https://cpt.tcgcsv.com/LV3,2026-03-21T03:15:27.767,1,R,119,Creature — Rebel,"3, T: Search your library for an Elf card and put that card into play. Then shuffle your library.","<em>""It's OK. They're just elves.""</em>",92.23,102.94,176.93,83.33,,Foil,2,2
+7237,Skyshroud Ridgeback,Skyshroud Ridgeback,https://tcgplayer-cdn.tcgplayer.com/product/7237_200w.jpg,1,78,https://cpt.tcgcsv.com/MV3,2024-08-20T15:53:40.05,1,C,120,Creature — Beast,"Fading 2 <em>(This creature comes into play with two fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>",,0.01,0.25,7.3,0.1,,Normal,2,3
+7237,Skyshroud Ridgeback,Skyshroud Ridgeback,https://tcgplayer-cdn.tcgplayer.com/product/7237_200w.jpg,1,78,https://cpt.tcgcsv.com/MV3,2024-08-20T15:53:40.05,1,C,120,Creature — Beast,"Fading 2 <em>(This creature comes into play with two fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>",,0.49,0.8,4.95,0.8,,Foil,2,3
+7238,Skyshroud Sentinel,Skyshroud Sentinel,https://tcgplayer-cdn.tcgplayer.com/product/7238_200w.jpg,1,78,https://cpt.tcgcsv.com/NV3,2023-10-02T19:52:29.087,1,C,121,Creature — Elf,"When Skyshroud Sentinel comes into play, you may search your library for up to three Skyshroud Sentinel cards, reveal them, and put them into your hand. If you do, shuffle your library.",,0.01,0.25,1.79,0.08,,Normal,1,1
+7238,Skyshroud Sentinel,Skyshroud Sentinel,https://tcgplayer-cdn.tcgplayer.com/product/7238_200w.jpg,1,78,https://cpt.tcgcsv.com/NV3,2023-10-02T19:52:29.087,1,C,121,Creature — Elf,"When Skyshroud Sentinel comes into play, you may search your library for up to three Skyshroud Sentinel cards, reveal them, and put them into your hand. If you do, shuffle your library.",,0.49,0.78,20.0,0.7,,Foil,1,1
+7239,Sliptide Serpent,Sliptide Serpent,https://tcgplayer-cdn.tcgplayer.com/product/7239_200w.jpg,1,78,https://cpt.tcgcsv.com/PV3,2025-10-22T04:22:11.227,1,R,43,Creature — Serpent,3U: Return Sliptide Serpent to its owner’s hand.,<em>It's futile to fight something you can see only in the corner of your eye.</em>,0.14,0.46,17.99,0.3,,Normal,4,4
+7239,Sliptide Serpent,Sliptide Serpent,https://tcgplayer-cdn.tcgplayer.com/product/7239_200w.jpg,1,78,https://cpt.tcgcsv.com/PV3,2025-10-22T04:22:11.227,1,R,43,Creature — Serpent,3U: Return Sliptide Serpent to its owner’s hand.,<em>It's futile to fight something you can see only in the corner of your eye.</em>,4.85,6.65,89.99,5.85,,Foil,4,4
+7240,Sneaky Homunculus,Sneaky Homunculus,https://tcgplayer-cdn.tcgplayer.com/product/7240_200w.jpg,1,78,https://cpt.tcgcsv.com/QV3,2026-03-16T12:54:09.03,1,C,44,Creature — Illusion,Sneaky Homunculus can’t block or be blocked by creatures with power 2 or greater.,<em>Keep watch only for the giants and you'll be eaten by the ants.</em>,0.01,0.25,1.81,0.26,,Normal,1,1
+7240,Sneaky Homunculus,Sneaky Homunculus,https://tcgplayer-cdn.tcgplayer.com/product/7240_200w.jpg,1,78,https://cpt.tcgcsv.com/QV3,2026-03-16T12:54:09.03,1,C,44,Creature — Illusion,Sneaky Homunculus can’t block or be blocked by creatures with power 2 or greater.,<em>Keep watch only for the giants and you'll be eaten by the ants.</em>,1.0,2.51,19.99,2.82,1.98,Foil,1,1
+7241,Spineless Thug,Spineless Thug,https://tcgplayer-cdn.tcgplayer.com/product/7241_200w.jpg,1,78,https://cpt.tcgcsv.com/RV3,2023-10-02T19:54:13.377,1,C,71,Creature — Mercenary,Spineless Thug can’t block.,<em>These troops are only as strong as the evincar's control.</em>,0.01,0.25,2.99,0.11,,Normal,2,2
+7241,Spineless Thug,Spineless Thug,https://tcgplayer-cdn.tcgplayer.com/product/7241_200w.jpg,1,78,https://cpt.tcgcsv.com/RV3,2023-10-02T19:54:13.377,1,C,71,Creature — Mercenary,Spineless Thug can’t block.,<em>These troops are only as strong as the evincar's control.</em>,0.3,0.5,20.0,0.4,,Foil,2,2
+7242,Spiritual Asylum,Spiritual Asylum,https://tcgplayer-cdn.tcgplayer.com/product/7242_200w.jpg,1,78,https://cpt.tcgcsv.com/SV3,2023-10-02T19:55:04.383,1,R,23,Enchantment,"Creatures and lands you control can't be the target of spells or abilities.
+<br>
+When a creature you control attacks, sacrifice Spiritual Asylum.",<em>Trapped in safety is still trapped.</em>,0.5,0.75,5.0,0.77,,Normal,,
+7242,Spiritual Asylum,Spiritual Asylum,https://tcgplayer-cdn.tcgplayer.com/product/7242_200w.jpg,1,78,https://cpt.tcgcsv.com/SV3,2023-10-02T19:55:04.383,1,R,23,Enchantment,"Creatures and lands you control can't be the target of spells or abilities.
+<br>
+When a creature you control attacks, sacrifice Spiritual Asylum.",<em>Trapped in safety is still trapped.</em>,7.49,12.5,17.36,17.36,,Foil,,
+7243,Spiteful Bully,Spiteful Bully,https://tcgplayer-cdn.tcgplayer.com/product/7243_200w.jpg,1,78,https://cpt.tcgcsv.com/TV3,2024-08-20T15:53:40.17,1,C,72,Creature — Mercenary,"At the beginning of your upkeep, Spiteful Bully deals 3 damage to target creature you control.","<em>Like most creatures bent on total destruction, they rarely bother to double-check their targets.</em>",0.01,0.25,2.66,0.15,,Normal,3,3
+7243,Spiteful Bully,Spiteful Bully,https://tcgplayer-cdn.tcgplayer.com/product/7243_200w.jpg,1,78,https://cpt.tcgcsv.com/TV3,2024-08-20T15:53:40.17,1,C,72,Creature — Mercenary,"At the beginning of your upkeep, Spiteful Bully deals 3 damage to target creature you control.","<em>Like most creatures bent on total destruction, they rarely bother to double-check their targets.</em>",0.46,1.34,20.0,1.4,,Foil,3,3
+7244,Stampede Driver,Stampede Driver,https://tcgplayer-cdn.tcgplayer.com/product/7244_200w.jpg,1,78,https://cpt.tcgcsv.com/VV3,2023-10-02T19:56:49.8,1,U,122,Creature — Spellshaper,"1G, T, Discard a card from your hand: Creatures you control get +1/+1 and gain trample until end of turn.","<em>""The thunder of hooves is music to my ears.""</em>",0.01,0.25,1.65,0.09,,Normal,1,1
+7244,Stampede Driver,Stampede Driver,https://tcgplayer-cdn.tcgplayer.com/product/7244_200w.jpg,1,78,https://cpt.tcgcsv.com/VV3,2023-10-02T19:56:49.8,1,U,122,Creature — Spellshaper,"1G, T, Discard a card from your hand: Creatures you control get +1/+1 and gain trample until end of turn.","<em>""The thunder of hooves is music to my ears.""</em>",0.3,1.64,5.69,2.13,,Foil,1,1
+7245,Stronghold Biologist,Stronghold Biologist,https://tcgplayer-cdn.tcgplayer.com/product/7245_200w.jpg,1,78,https://cpt.tcgcsv.com/WV3,2024-08-20T15:53:40.25,1,U,45,Creature — Spellshaper,"UU, T, Discard a card from your hand: Counter target creature spell.",<em>He twists the laws of nature until they scream.</em>,0.08,0.31,48.88,0.32,0.08,Normal,1,1
+7245,Stronghold Biologist,Stronghold Biologist,https://tcgplayer-cdn.tcgplayer.com/product/7245_200w.jpg,1,78,https://cpt.tcgcsv.com/WV3,2024-08-20T15:53:40.25,1,U,45,Creature — Spellshaper,"UU, T, Discard a card from your hand: Counter target creature spell.",<em>He twists the laws of nature until they scream.</em>,0.99,2.48,19.99,2.63,1.5,Foil,1,1
+7246,Stronghold Discipline,Stronghold Discipline,https://tcgplayer-cdn.tcgplayer.com/product/7246_200w.jpg,1,78,https://cpt.tcgcsv.com/XV3,2023-10-02T19:57:57.62,1,C,73,Sorcery,Each player loses 1 life for each creature he or she controls.,"<em>""Crovax never passes up an opportunity to cause widespread misery.""<br>—Belbe</em>",0.01,0.25,18.0,0.11,,Normal,,
+7246,Stronghold Discipline,Stronghold Discipline,https://tcgplayer-cdn.tcgplayer.com/product/7246_200w.jpg,1,78,https://cpt.tcgcsv.com/XV3,2023-10-02T19:57:57.62,1,C,73,Sorcery,Each player loses 1 life for each creature he or she controls.,"<em>""Crovax never passes up an opportunity to cause widespread misery.""<br>—Belbe</em>",0.47,0.75,4.0,1.87,,Foil,,
+7247,Stronghold Gambit,Stronghold Gambit,https://tcgplayer-cdn.tcgplayer.com/product/7247_200w.jpg,1,78,https://cpt.tcgcsv.com/ZV3,2023-10-02T19:58:14.13,1,R,100,Sorcery,"Each player chooses a card in his or her hand. Then each player reveals his or her chosen card. The owner of the creature card revealed this way with the lowest converted mana cost puts that card into play. If two or more creature cards are tied for lowest cost, those cards are put into play.",,4.0,9.53,96.95,9.71,6.5,Normal,,
+7247,Stronghold Gambit,Stronghold Gambit,https://tcgplayer-cdn.tcgplayer.com/product/7247_200w.jpg,1,78,https://cpt.tcgcsv.com/ZV3,2023-10-02T19:58:14.13,1,R,100,Sorcery,"Each player chooses a card in his or her hand. Then each player reveals his or her chosen card. The owner of the creature card revealed this way with the lowest converted mana cost puts that card into play. If two or more creature cards are tied for lowest cost, those cards are put into play.",,64.13,122.98,171.71,60.25,,Foil,,
+7248,Stronghold Machinist,Stronghold Machinist,https://tcgplayer-cdn.tcgplayer.com/product/7248_200w.jpg,1,78,https://cpt.tcgcsv.com/-V3,2023-10-02T19:58:39.71,1,U,46,Creature — Spellshaper,"UU, T, Discard a card from your hand: Counter target noncreature spell.",<em>She stretches the laws of physics until they snap.</em>,0.07,0.29,7.17,0.28,0.24,Normal,1,1
+7248,Stronghold Machinist,Stronghold Machinist,https://tcgplayer-cdn.tcgplayer.com/product/7248_200w.jpg,1,78,https://cpt.tcgcsv.com/-V3,2023-10-02T19:58:39.71,1,U,46,Creature — Spellshaper,"UU, T, Discard a card from your hand: Counter target noncreature spell.",<em>She stretches the laws of physics until they snap.</em>,2.3,6.3,33.0,7.08,,Foil,1,1
+7249,Stronghold Zeppelin,Stronghold Zeppelin,https://tcgplayer-cdn.tcgplayer.com/product/7249_200w.jpg,1,78,https://cpt.tcgcsv.com/_V3,2023-10-02T20:02:40.26,1,U,47,Creature — Ship,"Flying
+<br>
+Stronghold Zeppelin can block only creatures with flying.","<em>As long as the stronghold controlled the sky, the rebels were doomed.</em>",0.03,0.25,3.02,0.13,,Normal,3,3
+7249,Stronghold Zeppelin,Stronghold Zeppelin,https://tcgplayer-cdn.tcgplayer.com/product/7249_200w.jpg,1,78,https://cpt.tcgcsv.com/_V3,2023-10-02T20:02:40.26,1,U,47,Creature — Ship,"Flying
+<br>
+Stronghold Zeppelin can block only creatures with flying.","<em>As long as the stronghold controlled the sky, the rebels were doomed.</em>",0.21,0.49,4.99,0.35,,Foil,3,3
+7250,Submerge,Submerge,https://tcgplayer-cdn.tcgplayer.com/product/7250_200w.jpg,1,78,https://cpt.tcgcsv.com/0W3,2026-02-18T23:41:08.583,1,U,48,Instant,"If an opponent controls a forest and you control an island, you may play Submerge without paying its mana cost.
+<br>
+Put target creature on top of its owner’s library.",,2.29,5.99,129.99,6.21,6.19,Normal,,
+7250,Submerge,Submerge,https://tcgplayer-cdn.tcgplayer.com/product/7250_200w.jpg,1,78,https://cpt.tcgcsv.com/0W3,2026-02-18T23:41:08.583,1,U,48,Instant,"If an opponent controls a forest and you control an island, you may play Submerge without paying its mana cost.
+<br>
+Put target creature on top of its owner’s library.",,114.91,124.18,1250.0,124.18,,Foil,,
+7251,Tangle Wire,Tangle Wire,https://tcgplayer-cdn.tcgplayer.com/product/7251_200w.jpg,1,78,https://cpt.tcgcsv.com/2W3,2023-10-02T20:03:41.397,1,R,139,Artifact,"Fading 4 <em>(This artifact comes into play with four fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+At the beginning of each player’s upkeep, that player taps an untapped artifact, creature, or land he or she controls for each fade counter on Tangle Wire.",,19.5,26.63,64.25,25.13,,Normal,,
+7251,Tangle Wire,Tangle Wire,https://tcgplayer-cdn.tcgplayer.com/product/7251_200w.jpg,1,78,https://cpt.tcgcsv.com/2W3,2023-10-02T20:03:41.397,1,R,139,Artifact,"Fading 4 <em>(This artifact comes into play with four fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+At the beginning of each player’s upkeep, that player taps an untapped artifact, creature, or land he or she controls for each fade counter on Tangle Wire.",,399.99,452.48,899.98,318.23,,Foil,,
+7252,Terrain Generator,Terrain Generator,https://tcgplayer-cdn.tcgplayer.com/product/7252_200w.jpg,1,78,https://cpt.tcgcsv.com/3W3,2023-10-02T20:04:05.637,1,U,143,Land,"T: Add one colorless mana to your mana pool.
+<br>
+2, T: Put a basic land card from your hand into play tapped.",,1.38,2.97,16.49,3.39,,Normal,,
+7252,Terrain Generator,Terrain Generator,https://tcgplayer-cdn.tcgplayer.com/product/7252_200w.jpg,1,78,https://cpt.tcgcsv.com/3W3,2023-10-02T20:04:05.637,1,U,143,Land,"T: Add one colorless mana to your mana pool.
+<br>
+2, T: Put a basic land card from your hand into play tapped.",,24.99,37.8,163.14,38.88,32.29,Foil,,
+7253,Topple,Topple,https://tcgplayer-cdn.tcgplayer.com/product/7253_200w.jpg,1,78,https://cpt.tcgcsv.com/5W3,2023-10-02T20:04:36.517,1,C,24,Sorcery,"Remove target creature with the greatest power from the game. <em>(If two or more creatures are tied for greatest power, target only one of them.)</em>","<em>""Let all witness the fate of those who defy me.""<br>—Crovax</em>",0.01,0.24,4.99,0.14,0.05,Normal,,
+7253,Topple,Topple,https://tcgplayer-cdn.tcgplayer.com/product/7253_200w.jpg,1,78,https://cpt.tcgcsv.com/5W3,2023-10-02T20:04:36.517,1,C,24,Sorcery,"Remove target creature with the greatest power from the game. <em>(If two or more creatures are tied for greatest power, target only one of them.)</em>","<em>""Let all witness the fate of those who defy me.""<br>—Crovax</em>",0.68,1.25,20.0,0.75,0.75,Foil,,
+7254,Treetop Bracers,Treetop Bracers,https://tcgplayer-cdn.tcgplayer.com/product/7254_200w.jpg,1,78,https://cpt.tcgcsv.com/6W3,2023-10-02T20:05:00.063,1,C,123,Enchant Creature,Enchanted creature gets +1/+1 and can be blocked only by creatures with flying.,<em>Gravity is truly what you make of it.</em>,0.02,0.25,7.3,0.08,,Normal,,
+7254,Treetop Bracers,Treetop Bracers,https://tcgplayer-cdn.tcgplayer.com/product/7254_200w.jpg,1,78,https://cpt.tcgcsv.com/6W3,2023-10-02T20:05:00.063,1,C,123,Enchant Creature,Enchanted creature gets +1/+1 and can be blocked only by creatures with flying.,<em>Gravity is truly what you make of it.</em>,0.26,0.9,20.0,0.9,,Foil,,
+7255,Trickster Mage,Trickster Mage,https://tcgplayer-cdn.tcgplayer.com/product/7255_200w.jpg,1,78,https://cpt.tcgcsv.com/7W3,2023-10-02T20:05:37.287,1,C,49,Creature — Spellshaper,"U, T, Discard a card from your hand: Tap or untap target artifact, creature, or land.","<em>""If it ain't broke, I'll break it. If it</em> is <em>broke, I'll fix it.""</em>",0.02,0.25,7.29,0.23,,Normal,1,1
+7255,Trickster Mage,Trickster Mage,https://tcgplayer-cdn.tcgplayer.com/product/7255_200w.jpg,1,78,https://cpt.tcgcsv.com/7W3,2023-10-02T20:05:37.287,1,C,49,Creature — Spellshaper,"U, T, Discard a card from your hand: Tap or untap target artifact, creature, or land.","<em>""If it ain't broke, I'll break it. If it</em> is <em>broke, I'll fix it.""</em>",1.72,3.69,5.6,3.62,,Foil,1,1
+7256,Vicious Hunger,Vicious Hunger,https://tcgplayer-cdn.tcgplayer.com/product/7256_200w.jpg,1,78,https://cpt.tcgcsv.com/8W3,2023-10-02T20:06:49.387,1,C,74,Sorcery,Vicious Hunger deals 2 damage to target creature. You gain 2 life.,"<em>""Blood is foul, the flesh dross. My ascendance thirsts for life itself.""<br>—Crovax</em>",0.01,0.25,1.8,0.13,,Normal,,
+7256,Vicious Hunger,Vicious Hunger,https://tcgplayer-cdn.tcgplayer.com/product/7256_200w.jpg,1,78,https://cpt.tcgcsv.com/8W3,2023-10-02T20:06:49.387,1,C,74,Sorcery,Vicious Hunger deals 2 damage to target creature. You gain 2 life.,"<em>""Blood is foul, the flesh dross. My ascendance thirsts for life itself.""<br>—Crovax</em>",1.06,1.49,20.0,1.07,,Foil,,
+7257,Viseling,Viseling,https://tcgplayer-cdn.tcgplayer.com/product/7257_200w.jpg,1,78,https://cpt.tcgcsv.com/9W3,2023-10-02T20:09:08.52,1,U,140,Artifact Creature,"At the beginning of each opponent’s upkeep, Viseling deals X damage to that player, where X is the number of cards in his or her hand minus four.","<em>""This may hurt a lot.""</em>",0.25,0.41,1.97,0.38,,Normal,2,2
+7257,Viseling,Viseling,https://tcgplayer-cdn.tcgplayer.com/product/7257_200w.jpg,1,78,https://cpt.tcgcsv.com/9W3,2023-10-02T20:09:08.52,1,U,140,Artifact Creature,"At the beginning of each opponent’s upkeep, Viseling deals X damage to that player, where X is the number of cards in his or her hand minus four.","<em>""This may hurt a lot.""</em>",13.47,16.99,90.49,16.29,,Foil,2,2
+7258,Voice of Truth,Voice of Truth,https://tcgplayer-cdn.tcgplayer.com/product/7258_200w.jpg,1,78,https://cpt.tcgcsv.com/bW3,2023-10-02T20:10:07.957,1,U,25,Creature — Angel,"Flying, protection from white","<em>""Above them all is Truth, and Truth must be set free. If the wings of Truth are clipped, the voices will fall silent.""</em><br>—Song of All, <em>canto 167</em>",0.01,0.31,7.17,0.31,0.02,Normal,2,2
+7258,Voice of Truth,Voice of Truth,https://tcgplayer-cdn.tcgplayer.com/product/7258_200w.jpg,1,78,https://cpt.tcgcsv.com/bW3,2023-10-02T20:10:07.957,1,U,25,Creature — Angel,"Flying, protection from white","<em>""Above them all is Truth, and Truth must be set free. If the wings of Truth are clipped, the voices will fall silent.""</em><br>—Song of All, <em>canto 167</em>",2.0,4.03,11.71,4.04,3.97,Foil,2,2
+7259,Volrath the Fallen,Volrath the Fallen,https://tcgplayer-cdn.tcgplayer.com/product/7259_200w.jpg,1,78,https://cpt.tcgcsv.com/cW3,2023-10-02T20:10:36.31,1,R,75,Creature — Legend,"1B, Discard a creature card from your hand: Volrath the Fallen gets +X/+X until end of turn, where X is the discarded card’s converted mana cost.","<em>""I stepped out. I did not step down.""</em>",0.64,1.24,7.99,2.93,,Normal,6,4
+7259,Volrath the Fallen,Volrath the Fallen,https://tcgplayer-cdn.tcgplayer.com/product/7259_200w.jpg,1,78,https://cpt.tcgcsv.com/cW3,2023-10-02T20:10:36.31,1,R,75,Creature — Legend,"1B, Discard a creature card from your hand: Volrath the Fallen gets +X/+X until end of turn, where X is the discarded card’s converted mana cost.","<em>""I stepped out. I did not step down.""</em>",82.0,90.46,195.99,83.6,,Foil,6,4
+7260,Wandering Eye,Wandering Eye,https://tcgplayer-cdn.tcgplayer.com/product/7260_200w.jpg,1,78,https://cpt.tcgcsv.com/dW3,2023-10-02T20:11:03.633,1,C,50,Creature — Illusion,"Flying
+<br>
+All players play with their hands revealed.",<em>The evincar has many ways of keeping track of his subjects.</em>,0.02,0.25,4.99,0.16,,Normal,1,3
+7260,Wandering Eye,Wandering Eye,https://tcgplayer-cdn.tcgplayer.com/product/7260_200w.jpg,1,78,https://cpt.tcgcsv.com/dW3,2023-10-02T20:11:03.633,1,C,50,Creature — Illusion,"Flying
+<br>
+All players play with their hands revealed.",<em>The evincar has many ways of keeping track of his subjects.</em>,0.65,1.79,5.59,2.54,,Foil,1,3
+7261,Wild Mammoth,Wild Mammoth,https://tcgplayer-cdn.tcgplayer.com/product/7261_200w.jpg,1,78,https://cpt.tcgcsv.com/fW3,2023-10-02T20:11:35.317,1,U,124,Creature — Elephant,"At the beginning of your upkeep, if a player controls more creatures than any other, that player gains control of Wild Mammoth.","<em>""Sit. Heel! Down! HELP!""</em>",0.02,0.25,1.79,0.2,,Normal,3,4
+7261,Wild Mammoth,Wild Mammoth,https://tcgplayer-cdn.tcgplayer.com/product/7261_200w.jpg,1,78,https://cpt.tcgcsv.com/fW3,2023-10-02T20:11:35.317,1,U,124,Creature — Elephant,"At the beginning of your upkeep, if a player controls more creatures than any other, that player gains control of Wild Mammoth.","<em>""Sit. Heel! Down! HELP!""</em>",0.24,0.66,5.99,0.63,,Foil,3,4
+7262,Woodripper,Woodripper,https://tcgplayer-cdn.tcgplayer.com/product/7262_200w.jpg,1,78,https://cpt.tcgcsv.com/gW3,2024-08-20T15:53:40.297,1,U,125,Creature — Beast,"Fading 3 <em>(This creature comes into play with three fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+1, Remove a fade counter from Woodripper: Destroy target artifact.",,0.01,0.25,1.7,0.24,,Normal,4,6
+7262,Woodripper,Woodripper,https://tcgplayer-cdn.tcgplayer.com/product/7262_200w.jpg,1,78,https://cpt.tcgcsv.com/gW3,2024-08-20T15:53:40.297,1,U,125,Creature — Beast,"Fading 3 <em>(This creature comes into play with three fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)</em>
+<br>
+1, Remove a fade counter from Woodripper: Destroy target artifact.",,1.75,6.45,15.01,6.99,1.78,Foil,4,6
+7263,Aether Barrier,Aether Barrier,https://tcgplayer-cdn.tcgplayer.com/product/7263_200w.jpg,1,78,https://cpt.tcgcsv.com/hW3,2023-09-30T15:47:15.647,1,R,27,Enchantment,"Whenever a player plays a creature spell, that player sacrifices a permanent unless he or she pays 1.","<em>""Creatures fade in and out of existence. It's an unfortunate side effect. The losses are tolerable.""<br>—Belbe</em>",3.23,4.86,26.45,5.19,,Normal,,
+7263,Aether Barrier,Aether Barrier,https://tcgplayer-cdn.tcgplayer.com/product/7263_200w.jpg,1,78,https://cpt.tcgcsv.com/hW3,2023-09-30T15:47:15.647,1,R,27,Enchantment,"Whenever a player plays a creature spell, that player sacrifices a permanent unless he or she pays 1.","<em>""Creatures fade in and out of existence. It's an unfortunate side effect. The losses are tolerable.""<br>—Belbe</em>",34.99,40.13,47.48,44.98,,Foil,,
+27293,Nemesis - Booster Box,Nemesis Booster Box,https://tcgplayer-cdn.tcgplayer.com/product/27293_200w.jpg,1,78,https://cpt.tcgcsv.com/TWd,2013-05-09T12:13:41.653,1,,,,,,1150.0,1154.49,2500.0,1061.69,,Normal,,
+27355,Nemesis - Booster Pack,Nemesis Booster Pack,https://tcgplayer-cdn.tcgplayer.com/product/27355_200w.jpg,1,78,https://cpt.tcgcsv.com/7Zd,2013-05-09T12:13:41.653,1,,,,,,30.0,37.0,69.98,34.05,,Normal,,
+78322,Nemesis - Fat Pack,Nemesis Fat Pack,https://tcgplayer-cdn.tcgplayer.com/product/78322_200w.jpg,1,78,https://cpt.tcgcsv.com/slF,2014-01-07T15:35:26.207,0,,,,,,,,,,,,,
+116042,Nemesis Theme Deck - Breakdown,Nemesis Theme Deck Breakdown,https://tcgplayer-cdn.tcgplayer.com/product/116042_200w.jpg,1,78,https://cpt.tcgcsv.com/SqX,2016-03-23T17:04:44.907,1,,,,,,,,,,,,,
+116043,Nemesis Theme Deck - Eruption,Nemesis Theme Deck Eruption,https://tcgplayer-cdn.tcgplayer.com/product/116043_200w.jpg,1,78,https://cpt.tcgcsv.com/TqX,2016-03-23T17:05:03.367,1,,,,,,,,,,,,,
+116044,Nemesis Theme Deck - Mercenaries,Nemesis Theme Deck Mercenaries,https://tcgplayer-cdn.tcgplayer.com/product/116044_200w.jpg,1,78,https://cpt.tcgcsv.com/VqX,2016-03-23T17:05:41.75,1,,,,,,295.0,295.0,295.0,,,Normal,,
+116045,Nemesis Theme Deck - Replicator,Nemesis Theme Deck Replicator,https://tcgplayer-cdn.tcgplayer.com/product/116045_200w.jpg,1,78,https://cpt.tcgcsv.com/WqX,2016-03-23T17:06:19.71,1,,,,,,,,,,,,,

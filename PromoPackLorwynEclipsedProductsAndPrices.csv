@@ -1,0 +1,608 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extP,extT,extFlavorText
+671009,Personify,Personify,https://tcgplayer-cdn.tcgplayer.com/product/671009_200w.jpg,1,24465,https://cpt.tcgcsv.com/cqn7,2026-01-23T05:11:10.443,1,P,402,Instant,"Exile target creature you control, then return that card to the battlefield under its owner's control. Create a 1/1 colorless Shapeshifter creature token with changeling.",0.1,0.4,9.99,0.27,,Normal,,,
+671009,Personify,Personify,https://tcgplayer-cdn.tcgplayer.com/product/671009_200w.jpg,1,24465,https://cpt.tcgcsv.com/cqn7,2026-01-23T05:11:10.443,1,P,402,Instant,"Exile target creature you control, then return that card to the battlefield under its owner's control. Create a 1/1 colorless Shapeshifter creature token with changeling.",0.2,0.52,4.99,0.35,,Foil,,,
+671026,Iron-Shield Elf,Iron Shield Elf,https://tcgplayer-cdn.tcgplayer.com/product/671026_200w.jpg,1,24465,https://cpt.tcgcsv.com/xqn7,2026-06-05T20:17:09.977,1,P,404,Creature — Elf Warrior,Discard a card: This creature gains indestructible until end of turn. Tap it.,0.25,0.85,3.0,0.69,,Foil,3,1,
+671026,Iron-Shield Elf,Iron Shield Elf,https://tcgplayer-cdn.tcgplayer.com/product/671026_200w.jpg,1,24465,https://cpt.tcgcsv.com/xqn7,2026-06-05T20:17:09.977,1,P,404,Creature — Elf Warrior,Discard a card: This creature gains indestructible until end of turn. Tap it.,0.15,0.47,3.45,0.37,,Normal,3,1,
+671079,Sear,Sear,https://tcgplayer-cdn.tcgplayer.com/product/671079_200w.jpg,1,24465,https://cpt.tcgcsv.com/Crn7,2026-01-23T05:11:10.443,1,P,405,Instant,Sear deals 4 damage to target creature or planeswalker.,0.2,0.47,2.22,0.33,,Normal,,,
+671079,Sear,Sear,https://tcgplayer-cdn.tcgplayer.com/product/671079_200w.jpg,1,24465,https://cpt.tcgcsv.com/Crn7,2026-01-23T05:11:10.443,1,P,405,Instant,Sear deals 4 damage to target creature or planeswalker.,0.3,0.86,5.36,0.71,,Foil,,,
+671089,Virulent Emissary,Virulent Emissary,https://tcgplayer-cdn.tcgplayer.com/product/671089_200w.jpg,1,24465,https://cpt.tcgcsv.com/Prn7,2026-06-09T20:12:03.313,1,P,406,Creature — Elf Assassin,"Deathtouch
+<br>
+Whenever another creature you control enters, you gain 1 life.",0.4,1.0,14.99,0.96,,Normal,1,1,
+671089,Virulent Emissary,Virulent Emissary,https://tcgplayer-cdn.tcgplayer.com/product/671089_200w.jpg,1,24465,https://cpt.tcgcsv.com/Prn7,2026-06-09T20:12:03.313,1,P,406,Creature — Elf Assassin,"Deathtouch
+<br>
+Whenever another creature you control enters, you gain 1 life.",0.95,1.5,5.99,1.5,,Foil,1,1,
+671090,Silvergill Mentor,Silvergill Mentor,https://tcgplayer-cdn.tcgplayer.com/product/671090_200w.jpg,1,24465,https://cpt.tcgcsv.com/Qrn7,2026-01-23T05:11:10.443,1,P,403,Creature — Merfolk Wizard,"As an additional cost to cast this spell, behold a Merfolk or pay 2.
+<br>When this creature enters, create a 1/1 white and blue Merfolk creature token.",0.1,0.55,5.25,0.55,,Foil,2,1,
+671090,Silvergill Mentor,Silvergill Mentor,https://tcgplayer-cdn.tcgplayer.com/product/671090_200w.jpg,1,24465,https://cpt.tcgcsv.com/Qrn7,2026-01-23T05:11:10.443,1,P,403,Creature — Merfolk Wizard,"As an additional cost to cast this spell, behold a Merfolk or pay 2.
+<br>When this creature enters, create a 1/1 white and blue Merfolk creature token.",0.04,0.35,50.0,0.2,,Normal,2,1,
+672197,Adept Watershaper,Adept Watershaper,https://tcgplayer-cdn.tcgplayer.com/product/672197_200w.jpg,1,24465,https://cpt.tcgcsv.com/ZTn7,2026-01-23T05:11:10.443,1,R,3,Creature — Merfolk Cleric,Other tapped creatures you control have indestructible.,0.29,0.69,5.0,0.69,,Normal,3,4,"<em>""If even the simplest land-dweller can divert the river with no more than a shovel, just imagine what I can do.""</em>"
+672197,Adept Watershaper,Adept Watershaper,https://tcgplayer-cdn.tcgplayer.com/product/672197_200w.jpg,1,24465,https://cpt.tcgcsv.com/ZTn7,2026-01-23T05:11:10.443,1,R,3,Creature — Merfolk Cleric,Other tapped creatures you control have indestructible.,1.0,1.65,4.28,1.65,,Foil,3,4,"<em>""If even the simplest land-dweller can divert the river with no more than a shovel, just imagine what I can do.""</em>"
+672199,Champion of the Clachan,Champion of the Clachan,https://tcgplayer-cdn.tcgplayer.com/product/672199_200w.jpg,1,24465,https://cpt.tcgcsv.com/_Tn7,2026-01-26T15:11:37.423,1,R,9,Creature — Kithkin Knight,"Flash
+<br>As an additional cost to cast this spell, behold a Kithkin and exile it. <em>(Exile a Kithkin you control or a Kithkin card from your hand.)</em>
+<br>Other Kithkin you control get +1/+1.
+<br>When this creature leaves the battlefield, return the exiled card to its owner's hand.",0.1,0.35,3.35,0.26,,Normal,4,5,
+672199,Champion of the Clachan,Champion of the Clachan,https://tcgplayer-cdn.tcgplayer.com/product/672199_200w.jpg,1,24465,https://cpt.tcgcsv.com/_Tn7,2026-01-26T15:11:37.423,1,R,9,Creature — Kithkin Knight,"Flash
+<br>As an additional cost to cast this spell, behold a Kithkin and exile it. <em>(Exile a Kithkin you control or a Kithkin card from your hand.)</em>
+<br>Other Kithkin you control get +1/+1.
+<br>When this creature leaves the battlefield, return the exiled card to its owner's hand.",0.36,0.5,2.03,0.42,,Foil,4,5,
+672200,Kinbinding,Kinbinding,https://tcgplayer-cdn.tcgplayer.com/product/672200_200w.jpg,1,24465,https://cpt.tcgcsv.com/0Vn7,2026-01-26T15:23:10.763,1,R,20,Enchantment,"Creatures you control get +X/+X, where X is the number of creatures that entered the battlefield under your control this turn.
+<br>At the beginning of combat on your turn, create a 1/1 green and white Kithkin creature token.",0.2,0.39,3.01,0.23,,Normal,,,<em>Kithkin are bound through the thoughtweft—mind to mind and heart to heart.</em>
+672200,Kinbinding,Kinbinding,https://tcgplayer-cdn.tcgplayer.com/product/672200_200w.jpg,1,24465,https://cpt.tcgcsv.com/0Vn7,2026-01-26T15:23:10.763,1,R,20,Enchantment,"Creatures you control get +X/+X, where X is the number of creatures that entered the battlefield under your control this turn.
+<br>At the beginning of combat on your turn, create a 1/1 green and white Kithkin creature token.",0.43,0.74,1.5,0.65,,Foil,,,<em>Kithkin are bound through the thoughtweft—mind to mind and heart to heart.</em>
+672201,Kinscaer Sentry,Kinscaer Sentry,https://tcgplayer-cdn.tcgplayer.com/product/672201_200w.jpg,1,24465,https://cpt.tcgcsv.com/2Vn7,2026-01-26T15:29:41.587,1,R,22,Creature — Kithkin Soldier,"First strike, lifelink
+<br>Whenever this creature attacks, you may put a creature card with mana value X or less from your hand onto the battlefield tapped and attacking, where X is the number of attacking creatures you control.",0.99,1.35,8.0,1.17,,Foil,2,2,
+672201,Kinscaer Sentry,Kinscaer Sentry,https://tcgplayer-cdn.tcgplayer.com/product/672201_200w.jpg,1,24465,https://cpt.tcgcsv.com/2Vn7,2026-01-26T15:29:41.587,1,R,22,Creature — Kithkin Soldier,"First strike, lifelink
+<br>Whenever this creature attacks, you may put a creature card with mana value X or less from your hand onto the battlefield tapped and attacking, where X is the number of attacking creatures you control.",0.28,0.78,5.65,0.65,,Normal,2,2,
+672202,"Rhys, the Evermore",Rhys the Evermore,https://tcgplayer-cdn.tcgplayer.com/product/672202_200w.jpg,1,24465,https://cpt.tcgcsv.com/3Vn7,2026-01-26T15:46:57.217,1,R,32,Legendary Creature — Elf Warrior,"Flash
+<br>When Rhys enters, another target creature you control gains persist until end of turn. <em>(When it dies, if it had no -1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it.)</em>
+<br>W, T: Remove any number of counters from target creature you control. Activate only as a sorcery.",0.5,1.02,5.0,1.02,,Normal,2,2,
+672202,"Rhys, the Evermore",Rhys the Evermore,https://tcgplayer-cdn.tcgplayer.com/product/672202_200w.jpg,1,24465,https://cpt.tcgcsv.com/3Vn7,2026-01-26T15:46:57.217,1,R,32,Legendary Creature — Elf Warrior,"Flash
+<br>When Rhys enters, another target creature you control gains persist until end of turn. <em>(When it dies, if it had no -1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it.)</em>
+<br>W, T: Remove any number of counters from target creature you control. Activate only as a sorcery.",0.4,1.5,5.0,1.5,,Foil,2,2,
+672203,Slumbering Walker,Slumbering Walker,https://tcgplayer-cdn.tcgplayer.com/product/672203_200w.jpg,1,24465,https://cpt.tcgcsv.com/5Vn7,2026-01-26T15:49:07.897,1,R,35,Creature — Giant Warrior,"This creature enters with two -1/-1 counters on it.
+<br>At the beginning of your end step, you may remove a counter from this creature. When you do, return target creature card with power 2 or less from your graveyard to the battlefield.",0.25,0.89,7.0,0.89,,Foil,4,7,
+672203,Slumbering Walker,Slumbering Walker,https://tcgplayer-cdn.tcgplayer.com/product/672203_200w.jpg,1,24465,https://cpt.tcgcsv.com/5Vn7,2026-01-26T15:49:07.897,1,R,35,Creature — Giant Warrior,"This creature enters with two -1/-1 counters on it.
+<br>At the beginning of your end step, you may remove a counter from this creature. When you do, return target creature card with power 2 or less from your graveyard to the battlefield.",0.15,0.56,3.01,0.56,,Normal,4,7,
+672204,Winnowing,Winnowing,https://tcgplayer-cdn.tcgplayer.com/product/672204_200w.jpg,1,24465,https://cpt.tcgcsv.com/6Vn7,2026-06-09T20:13:08.813,1,R,43,Sorcery,"Convoke <em>(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for 1 or one mana of that creature's color.)</em>
+<br>
+For each player, you choose a creature that player controls. Then each player sacrifices all other creatures they control that don't share a creature type with the chosen creature they control.",0.68,1.19,3.0,1.19,,Foil,,,
+672204,Winnowing,Winnowing,https://tcgplayer-cdn.tcgplayer.com/product/672204_200w.jpg,1,24465,https://cpt.tcgcsv.com/6Vn7,2026-06-09T20:13:08.813,1,R,43,Sorcery,"Convoke <em>(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for 1 or one mana of that creature's color.)</em>
+<br>
+For each player, you choose a creature that player controls. Then each player sacrifices all other creatures they control that don't share a creature type with the chosen creature they control.",0.35,0.82,5.99,0.8,,Normal,,,
+672205,Champions of the Shoal,Champions of the Shoal,https://tcgplayer-cdn.tcgplayer.com/product/672205_200w.jpg,1,24465,https://cpt.tcgcsv.com/7Vn7,2026-01-26T15:14:47.967,1,R,46,Creature — Merfolk Soldier,"As an additional cost to cast this spell, behold a Merfolk and exile it. <em>(Exile a Merfolk you control or a Merfolk card from your hand.)</em>
+<br>Whenever this creature enters or becomes tapped, tap up to one target creature and put a stun counter on it.
+<br>When this creature leaves the battlefield, return the exiled card to its owner's hand.",0.25,0.6,2.87,0.65,,Foil,4,6,
+672205,Champions of the Shoal,Champions of the Shoal,https://tcgplayer-cdn.tcgplayer.com/product/672205_200w.jpg,1,24465,https://cpt.tcgcsv.com/7Vn7,2026-01-26T15:14:47.967,1,R,46,Creature — Merfolk Soldier,"As an additional cost to cast this spell, behold a Merfolk and exile it. <em>(Exile a Merfolk you control or a Merfolk card from your hand.)</em>
+<br>Whenever this creature enters or becomes tapped, tap up to one target creature and put a stun counter on it.
+<br>When this creature leaves the battlefield, return the exiled card to its owner's hand.",0.19,0.65,2.2,0.59,,Normal,4,6,
+672206,Disruptor of Currents,Disruptor of Currents,https://tcgplayer-cdn.tcgplayer.com/product/672206_200w.jpg,1,24465,https://cpt.tcgcsv.com/8Vn7,2026-01-26T15:18:43.763,1,R,47,Creature — Merfolk Wizard,"Flash
+<br>Convoke <em>(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for 1 or one mana of that creature's color.)</em>
+<br>When this creature enters, return up to one other target nonland permanent to its owner's hand",0.46,0.77,3.99,0.75,,Foil,3,3,
+672206,Disruptor of Currents,Disruptor of Currents,https://tcgplayer-cdn.tcgplayer.com/product/672206_200w.jpg,1,24465,https://cpt.tcgcsv.com/8Vn7,2026-01-26T15:18:43.763,1,R,47,Creature — Merfolk Wizard,"Flash
+<br>Convoke <em>(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for 1 or one mana of that creature's color.)</em>
+<br>When this creature enters, return up to one other target nonland permanent to its owner's hand",0.19,0.74,3.76,0.74,,Normal,3,3,
+672207,Flitterwing Nuisance,Flitterwing Nuisance,https://tcgplayer-cdn.tcgplayer.com/product/672207_200w.jpg,1,24465,https://cpt.tcgcsv.com/9Vn7,2026-01-26T15:20:38.66,1,R,48,Creature — Faerie Rogue,"Flying
+<br>This creature enters with a -1/-1 counter on it.
+<br>2U, Remove a counter from this creature: Whenever a creature you control deals combat damage to a player or planeswalker this turn, draw a card.",0.5,0.82,5.25,0.82,,Foil,2,2,
+672207,Flitterwing Nuisance,Flitterwing Nuisance,https://tcgplayer-cdn.tcgplayer.com/product/672207_200w.jpg,1,24465,https://cpt.tcgcsv.com/9Vn7,2026-01-26T15:20:38.66,1,R,48,Creature — Faerie Rogue,"Flying
+<br>This creature enters with a -1/-1 counter on it.
+<br>2U, Remove a counter from this creature: Whenever a creature you control deals combat damage to a player or planeswalker this turn, draw a card.",0.25,0.65,3.01,0.65,,Normal,2,2,
+672208,Glen Elendra Guardian,Glen Elendra Guardian,https://tcgplayer-cdn.tcgplayer.com/product/672208_200w.jpg,1,24465,https://cpt.tcgcsv.com/bVn7,2026-01-26T15:26:33.007,1,R,51,Creature — Faerie Wizard,"Flash
+<br>Flying
+<br>This creature enters with a -1/-1 counter on it.
+<br>1U, Remove a counter from this creature: Counter target noncreature spell. Its controller draws a card.",0.6,1.11,3.2,1.09,,Normal,3,4,"<em>""The home of the fae must be protected.""</em>"
+672208,Glen Elendra Guardian,Glen Elendra Guardian,https://tcgplayer-cdn.tcgplayer.com/product/672208_200w.jpg,1,24465,https://cpt.tcgcsv.com/bVn7,2026-01-26T15:26:33.007,1,R,51,Creature — Faerie Wizard,"Flash
+<br>Flying
+<br>This creature enters with a -1/-1 counter on it.
+<br>1U, Remove a counter from this creature: Counter target noncreature spell. Its controller draws a card.",0.88,1.0,5.0,0.98,,Foil,3,4,"<em>""The home of the fae must be protected.""</em>"
+672209,Mirrorform,Mirrorform,https://tcgplayer-cdn.tcgplayer.com/product/672209_200w.jpg,1,24465,https://cpt.tcgcsv.com/cVn7,2026-01-23T05:11:10.443,1,R,59,Instant,Each nonland permanent you control becomes a copy of target non-Aura permanent.,2.99,3.7,9.98,3.61,,Foil,,,"<em>If you stare long enough at your reflection, your reflection starts staring back.</em>"
+672209,Mirrorform,Mirrorform,https://tcgplayer-cdn.tcgplayer.com/product/672209_200w.jpg,1,24465,https://cpt.tcgcsv.com/cVn7,2026-01-23T05:11:10.443,1,R,59,Instant,Each nonland permanent you control becomes a copy of target non-Aura permanent.,1.63,4.0,13.0,3.45,,Normal,,,"<em>If you stare long enough at your reflection, your reflection starts staring back.</em>"
+672210,Rimefire Torque,Rimefire Torque,https://tcgplayer-cdn.tcgplayer.com/product/672210_200w.jpg,1,24465,https://cpt.tcgcsv.com/dVn7,2026-01-26T15:47:16.667,1,R,65,Artifact,"As this artifact enters, choose a creature type.
+<br>Whenever a permanent you control of the chosen type enters, put a charge counter on this artifact.
+<br>T, Remove three charge counters from this artifact: When you next cast an instant or sorcery spell this turn, copy it. You may choose new targets for the copy.",0.28,0.67,2.2,0.62,,Normal,,,
+672210,Rimefire Torque,Rimefire Torque,https://tcgplayer-cdn.tcgplayer.com/product/672210_200w.jpg,1,24465,https://cpt.tcgcsv.com/dVn7,2026-01-26T15:47:16.667,1,R,65,Artifact,"As this artifact enters, choose a creature type.
+<br>Whenever a permanent you control of the chosen type enters, put a charge counter on this artifact.
+<br>T, Remove three charge counters from this artifact: When you next cast an instant or sorcery spell this turn, copy it. You may choose new targets for the copy.",0.37,0.83,4.99,0.83,,Foil,,,
+672211,Sunderflock,Sunderflock,https://tcgplayer-cdn.tcgplayer.com/product/672211_200w.jpg,1,24465,https://cpt.tcgcsv.com/fVn7,2026-10-22T16:15:05.1,1,R,74,Creature — Elemental,"This spell costs X less to cast, where X is the greatest mana value among Elementals you control.
+<br>Flying
+<br>When this creature enters, if you cast it, return all non-Elemental creatures to their owners' hands.",1.23,1.94,24.95,1.68,,Normal,5,5,
+672211,Sunderflock,Sunderflock,https://tcgplayer-cdn.tcgplayer.com/product/672211_200w.jpg,1,24465,https://cpt.tcgcsv.com/fVn7,2026-10-22T16:15:05.1,1,R,74,Creature — Elemental,"This spell costs X less to cast, where X is the greatest mana value among Elementals you control.
+<br>Flying
+<br>When this creature enters, if you cast it, return all non-Elemental creatures to their owners' hands.",2.49,4.05,15.69,4.01,,Foil,5,5,
+672214,Bloodline Bidding,Bloodline Bidding,https://tcgplayer-cdn.tcgplayer.com/product/672214_200w.jpg,1,24465,https://cpt.tcgcsv.com/jVn7,2026-01-26T15:08:14.707,1,R,91,Sorcery,"Convoke <em>(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for 1 or one mana of that creature's color.)</em>
+<br>Choose a creature type. Return all creature cards of the chosen type from your graveyard to the battlefield.",2.03,3.13,5.0,2.99,,Foil,,,
+672214,Bloodline Bidding,Bloodline Bidding,https://tcgplayer-cdn.tcgplayer.com/product/672214_200w.jpg,1,24465,https://cpt.tcgcsv.com/jVn7,2026-01-26T15:08:14.707,1,R,91,Sorcery,"Convoke <em>(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for 1 or one mana of that creature's color.)</em>
+<br>Choose a creature type. Return all creature cards of the chosen type from your graveyard to the battlefield.",1.6,2.53,17.8,2.41,,Normal,,,
+672215,Champion of the Weird,Champion of the Weird,https://tcgplayer-cdn.tcgplayer.com/product/672215_200w.jpg,1,24465,https://cpt.tcgcsv.com/kVn7,2026-06-05T19:13:43.707,1,R,95,Creature — Goblin Berserker,"As an additional cost to cast this spell, behold a Goblin and exile it. <em>(Exile a Goblin you control or a Goblin card from your hand.)</em>
+<br>
+Pay 1 life, Blight 2: Target opponent blights 2. Activate only as a sorcery.
+<br>
+When this creature leaves the battlefield, return the exiled card to its owner's hand.",0.19,1.38,3.61,1.7,,Foil,5,5,
+672215,Champion of the Weird,Champion of the Weird,https://tcgplayer-cdn.tcgplayer.com/product/672215_200w.jpg,1,24465,https://cpt.tcgcsv.com/kVn7,2026-06-05T19:13:43.707,1,R,95,Creature — Goblin Berserker,"As an additional cost to cast this spell, behold a Goblin and exile it. <em>(Exile a Goblin you control or a Goblin card from your hand.)</em>
+<br>
+Pay 1 life, Blight 2: Target opponent blights 2. Activate only as a sorcery.
+<br>
+When this creature leaves the battlefield, return the exiled card to its owner's hand.",0.15,0.35,1.53,0.31,,Normal,5,5,
+672216,Dawnhand Dissident,Dawnhand Dissident,https://tcgplayer-cdn.tcgplayer.com/product/672216_200w.jpg,1,24465,https://cpt.tcgcsv.com/lVn7,2026-01-26T15:17:26.503,1,R,98,Creature — Elf Warlock,"T, Blight 1: Surveil 1.
+<br>
+T, Blight 2: Exile target card from a graveyard.<br>
+During your turn, you may cast creature spells from among cards you own exiled with this creature by removing three counters from among creatures you control in addition to paying their other costs.",0.17,0.72,10.0,0.5,,Normal,1,2,
+672216,Dawnhand Dissident,Dawnhand Dissident,https://tcgplayer-cdn.tcgplayer.com/product/672216_200w.jpg,1,24465,https://cpt.tcgcsv.com/lVn7,2026-01-26T15:17:26.503,1,R,98,Creature — Elf Warlock,"T, Blight 1: Surveil 1.
+<br>
+T, Blight 2: Exile target card from a graveyard.<br>
+During your turn, you may cast creature spells from among cards you own exiled with this creature by removing three counters from among creatures you control in addition to paying their other costs.",0.45,0.76,3.01,0.67,,Foil,1,2,
+672217,Gloom Ripper,Gloom Ripper,https://tcgplayer-cdn.tcgplayer.com/product/672217_200w.jpg,1,24465,https://cpt.tcgcsv.com/mVn7,2026-01-23T05:11:10.443,1,R,102,Creature — Elf Assassin,"When this creature enters, target creature you control gets +X/+0 until end of turn and up to one target creature an opponent controls gets -0/-X until end of turn, where X is the number of Elves you control plus the number of Elf cards in your graveyard.",0.33,0.95,2.99,0.95,,Foil,,,"<em>""I will not rest until I have excised the rot from this land.""</em>"
+672217,Gloom Ripper,Gloom Ripper,https://tcgplayer-cdn.tcgplayer.com/product/672217_200w.jpg,1,24465,https://cpt.tcgcsv.com/mVn7,2026-01-23T05:11:10.443,1,R,102,Creature — Elf Assassin,"When this creature enters, target creature you control gets +X/+0 until end of turn and up to one target creature an opponent controls gets -0/-X until end of turn, where X is the number of Elves you control plus the number of Elf cards in your graveyard.",0.24,0.4,5.0,0.36,,Normal,,,"<em>""I will not rest until I have excised the rot from this land.""</em>"
+672219,Mornsong Aria,Mornsong Aria,https://tcgplayer-cdn.tcgplayer.com/product/672219_200w.jpg,1,24465,https://cpt.tcgcsv.com/pVn7,2026-06-05T20:35:31.853,1,R,111,Legendary Enchantment,"Players can't draw cards or gain life.
+<br>
+At the beginning of each player's draw step, that player loses 3 life, searches their library for a card, puts it into their hand, then shuffles.",0.44,0.99,4.0,0.86,,Normal,,,"<em>Maralen is more forgiving than Oona was, but her rule is no less absolute.</em>"
+672219,Mornsong Aria,Mornsong Aria,https://tcgplayer-cdn.tcgplayer.com/product/672219_200w.jpg,1,24465,https://cpt.tcgcsv.com/pVn7,2026-06-05T20:35:31.853,1,R,111,Legendary Enchantment,"Players can't draw cards or gain life.
+<br>
+At the beginning of each player's draw step, that player loses 3 life, searches their library for a card, puts it into their hand, then shuffles.",0.6,1.08,6.08,1.01,,Foil,,,"<em>Maralen is more forgiving than Oona was, but her rule is no less absolute.</em>"
+672220,Taster of Wares,Taster of Wares,https://tcgplayer-cdn.tcgplayer.com/product/672220_200w.jpg,1,24465,https://cpt.tcgcsv.com/qVn7,2026-01-23T05:11:10.443,1,R,121,Creature — Goblin Warlock,"When this creature enters, target opponent reveals X cards from their hand, where X is the number of Goblins you control. You choose one of those cards. That player exiles it. If an instant or sorcery card is exiled this way, you may cast it for as long as you control this creature, and mana of any type can be spent to cast that spell.",0.15,0.48,3.01,0.31,,Normal,,,
+672220,Taster of Wares,Taster of Wares,https://tcgplayer-cdn.tcgplayer.com/product/672220_200w.jpg,1,24465,https://cpt.tcgcsv.com/qVn7,2026-01-23T05:11:10.443,1,R,121,Creature — Goblin Warlock,"When this creature enters, target opponent reveals X cards from their hand, where X is the number of Goblins you control. You choose one of those cards. That player exiles it. If an instant or sorcery card is exiled this way, you may cast it for as long as you control this creature, and mana of any type can be spent to cast that spell.",0.38,0.6,5.0,0.58,,Foil,,,
+672221,Twilight Diviner,Twilight Diviner,https://tcgplayer-cdn.tcgplayer.com/product/672221_200w.jpg,1,24465,https://cpt.tcgcsv.com/rVn7,2026-11-30T16:05:59.073,1,R,122,Creature — Elf Cleric,"When this creature enters, surveil 2. <em>(Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</em>
+<br>
+Whenever one or more other creatures you control enter, if they entered or were cast from a graveyard, create a token that's a copy of one of them. This ability triggers only once each turn.",2.5,3.03,10.0,2.95,,Normal,3,3,
+672221,Twilight Diviner,Twilight Diviner,https://tcgplayer-cdn.tcgplayer.com/product/672221_200w.jpg,1,24465,https://cpt.tcgcsv.com/rVn7,2026-11-30T16:05:59.073,1,R,122,Creature — Elf Cleric,"When this creature enters, surveil 2. <em>(Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</em>
+<br>
+Whenever one or more other creatures you control enter, if they entered or were cast from a graveyard, create a token that's a copy of one of them. This ability triggers only once each turn.",3.0,5.74,33.95,5.57,,Foil,3,3,
+672223,Champion of the Path,Champion of the Path,https://tcgplayer-cdn.tcgplayer.com/product/672223_200w.jpg,1,24465,https://cpt.tcgcsv.com/tVn7,2026-05-07T22:46:52.847,1,R,130,Creature — Elemental Sorcerer,"As an additional cost to cast this spell, behold an Elemental and exile it. <em>(Exile an Elemental you control or an Elemental card from your hand.)</em>
+<br>Whenever another Elemental you control enters, it deals damage equal to its power to each opponent.
+<br>When this creature leaves the battlefield, return the exiled card to its owner's hand.",0.25,0.61,9.99,0.43,,Normal,7,3,
+672223,Champion of the Path,Champion of the Path,https://tcgplayer-cdn.tcgplayer.com/product/672223_200w.jpg,1,24465,https://cpt.tcgcsv.com/tVn7,2026-05-07T22:46:52.847,1,R,130,Creature — Elemental Sorcerer,"As an additional cost to cast this spell, behold an Elemental and exile it. <em>(Exile an Elemental you control or an Elemental card from your hand.)</em>
+<br>Whenever another Elemental you control enters, it deals damage equal to its power to each opponent.
+<br>When this creature leaves the battlefield, return the exiled card to its owner's hand.",0.48,1.46,11.41,1.33,,Foil,7,3,
+672224,Collective Inferno,Collective Inferno,https://tcgplayer-cdn.tcgplayer.com/product/672224_200w.jpg,1,24465,https://cpt.tcgcsv.com/vVn7,2026-01-26T15:16:38.617,1,R,132,Enchantment,"Convoke <em>(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for 1 or one mana of that creature's color.)</em>
+<br>As this enchantment enters, choose a creature type.
+<br>Double all damage that sources you control of the chosen type would deal.",2.7,3.0,6.63,3.06,,Foil,,,
+672224,Collective Inferno,Collective Inferno,https://tcgplayer-cdn.tcgplayer.com/product/672224_200w.jpg,1,24465,https://cpt.tcgcsv.com/vVn7,2026-01-26T15:16:38.617,1,R,132,Enchantment,"Convoke <em>(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for 1 or one mana of that creature's color.)</em>
+<br>As this enchantment enters, choose a creature type.
+<br>Double all damage that sources you control of the chosen type would deal.",1.69,1.75,4.22,1.73,,Normal,,,
+672225,End-Blaze Epiphany,End Blaze Epiphany,https://tcgplayer-cdn.tcgplayer.com/product/672225_200w.jpg,1,24465,https://cpt.tcgcsv.com/wVn7,2026-01-23T05:11:10.443,1,R,134,Instant,"End-Blaze Epiphany deals X damage to target creature. When that creature dies this turn, exile a number of cards from the top of your library equal to its power, then choose a card exiled this way. Until the end of your next turn, you may play that card.",0.4,0.69,3.1,0.59,,Foil,,,
+672225,End-Blaze Epiphany,End Blaze Epiphany,https://tcgplayer-cdn.tcgplayer.com/product/672225_200w.jpg,1,24465,https://cpt.tcgcsv.com/wVn7,2026-01-23T05:11:10.443,1,R,134,Instant,"End-Blaze Epiphany deals X damage to target creature. When that creature dies this turn, exile a number of cards from the top of your library equal to its power, then choose a card exiled this way. Until the end of your next turn, you may play that card.",0.14,0.43,3.34,0.24,,Normal,,,
+672226,Goliath Daydreamer,Goliath Daydreamer,https://tcgplayer-cdn.tcgplayer.com/product/672226_200w.jpg,1,24465,https://cpt.tcgcsv.com/xVn7,2026-01-26T15:26:51.56,1,R,143,Creature — Giant Wizard,"Whenever you cast an instant or sorcery spell from your hand, exile that card with a dream counter on it instead of putting it into your graveyard as it resolves.
+<br>
+Whenever this creature attacks, you may cast a spell from among cards you own in exile with dream counters on them without paying its mana cost.",0.26,0.57,2.3,0.5,,Normal,4,4,
+672226,Goliath Daydreamer,Goliath Daydreamer,https://tcgplayer-cdn.tcgplayer.com/product/672226_200w.jpg,1,24465,https://cpt.tcgcsv.com/xVn7,2026-01-26T15:26:51.56,1,R,143,Creature — Giant Wizard,"Whenever you cast an instant or sorcery spell from your hand, exile that card with a dream counter on it instead of putting it into your graveyard as it resolves.
+<br>
+Whenever this creature attacks, you may cast a spell from among cards you own in exile with dream counters on them without paying its mana cost.",1.58,2.5,10.0,2.34,,Foil,4,4,
+672227,Hexing Squelcher,Hexing Squelcher,https://tcgplayer-cdn.tcgplayer.com/product/672227_200w.jpg,1,24465,https://cpt.tcgcsv.com/zVn7,2026-01-26T15:28:54.77,1,R,145,Creature — Goblin Sorcerer,"This spell can't be countered.
+<br>
+Ward—Pay 2 life.
+<br>
+Spells you control can't be countered.
+<br>
+Other creatures you control have ""Ward—Pay 2 life.""",23.6,30.0,49.99,25.63,,Foil,2,2,"<em>""Finally, a place where the ingredients are as potent as my magics!""</em>"
+672227,Hexing Squelcher,Hexing Squelcher,https://tcgplayer-cdn.tcgplayer.com/product/672227_200w.jpg,1,24465,https://cpt.tcgcsv.com/zVn7,2026-01-26T15:28:54.77,1,R,145,Creature — Goblin Sorcerer,"This spell can't be countered.
+<br>
+Ward—Pay 2 life.
+<br>
+Spells you control can't be countered.
+<br>
+Other creatures you control have ""Ward—Pay 2 life.""",22.38,25.11,35.97,22.38,,Normal,2,2,"<em>""Finally, a place where the ingredients are as potent as my magics!""</em>"
+672228,Lavaleaper,Lavaleaper,https://tcgplayer-cdn.tcgplayer.com/product/672228_200w.jpg,1,24465,https://cpt.tcgcsv.com/BVn7,2026-01-26T15:29:55.377,1,R,150,Creature — Elemental,"All creatures have haste.
+<br>
+Whenever a player taps a basic land for mana, that player adds one mana of any type that land produced.",0.61,0.75,4.99,0.72,,Normal,4,4,<em>Flamekin believe it knows the slopes of Mount Kulrath even better than they do.</em>
+672228,Lavaleaper,Lavaleaper,https://tcgplayer-cdn.tcgplayer.com/product/672228_200w.jpg,1,24465,https://cpt.tcgcsv.com/BVn7,2026-01-26T15:29:55.377,1,R,150,Creature — Elemental,"All creatures have haste.
+<br>
+Whenever a player taps a basic land for mana, that player adds one mana of any type that land produced.",0.64,0.75,3.31,0.67,,Foil,4,4,<em>Flamekin believe it knows the slopes of Mount Kulrath even better than they do.</em>
+672229,Scuzzback Scrounger,Scuzzback Scrounger,https://tcgplayer-cdn.tcgplayer.com/product/672229_200w.jpg,1,24465,https://cpt.tcgcsv.com/CVn7,2026-06-08T16:24:20.283,1,R,153,Creature — Goblin Warrior,"At the beginning of your first main phase, you may blight 1. If you do, create a Treasure token. <em>(To blight 1, put a -1/-1 counter on a creature you control. A Treasure token is an artifact with ""T, Sacrifice this token: Add one mana of any color."")</em>",0.99,1.19,5.52,1.14,,Foil,3,2,<em>The only metal polish he uses is blood.</em>
+672229,Scuzzback Scrounger,Scuzzback Scrounger,https://tcgplayer-cdn.tcgplayer.com/product/672229_200w.jpg,1,24465,https://cpt.tcgcsv.com/CVn7,2026-06-08T16:24:20.283,1,R,153,Creature — Goblin Warrior,"At the beginning of your first main phase, you may blight 1. If you do, create a Treasure token. <em>(To blight 1, put a -1/-1 counter on a creature you control. A Treasure token is an artifact with ""T, Sacrifice this token: Add one mana of any color."")</em>",0.4,1.06,2.26,0.78,,Normal,3,2,<em>The only metal polish he uses is blood.</em>
+672230,Champions of the Perfect,Champions of the Perfect,https://tcgplayer-cdn.tcgplayer.com/product/672230_200w.jpg,1,24465,https://cpt.tcgcsv.com/DVn7,2026-01-26T15:12:35.797,1,R,171,Creature — Elf Warrior,"As an additional cost to cast this spell, behold an Elf and exile it. <em>(Exile an Elf you control or an Elf card from your hand.)</em>
+<br>
+Whenever you cast a creature spell, draw a card.
+<br>
+When this creature leaves the battlefield, return the exiled card to its owner's hand.",0.4,1.18,5.0,1.07,,Normal,6,6,
+672230,Champions of the Perfect,Champions of the Perfect,https://tcgplayer-cdn.tcgplayer.com/product/672230_200w.jpg,1,24465,https://cpt.tcgcsv.com/DVn7,2026-01-26T15:12:35.797,1,R,171,Creature — Elf Warrior,"As an additional cost to cast this spell, behold an Elf and exile it. <em>(Exile an Elf you control or an Elf card from your hand.)</em>
+<br>
+Whenever you cast a creature spell, draw a card.
+<br>
+When this creature leaves the battlefield, return the exiled card to its owner's hand.",0.4,1.98,3.65,1.93,,Foil,6,6,
+672231,Formidable Speaker,Formidable Speaker,https://tcgplayer-cdn.tcgplayer.com/product/672231_200w.jpg,1,24465,https://cpt.tcgcsv.com/FVn7,2026-07-15T17:07:44.68,1,R,176,Creature — Elf Druid,"When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle.
+<br>1, T: Untap another target permanent.",9.17,10.34,35.98,9.37,,Normal,2,4,"<em>Jean-Emmanuel Depraz, World Champion XXIX</em>"
+672231,Formidable Speaker,Formidable Speaker,https://tcgplayer-cdn.tcgplayer.com/product/672231_200w.jpg,1,24465,https://cpt.tcgcsv.com/FVn7,2026-07-15T17:07:44.68,1,R,176,Creature — Elf Druid,"When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle.
+<br>1, T: Untap another target permanent.",12.0,17.78,60.0,15.9,,Foil,2,4,"<em>Jean-Emmanuel Depraz, World Champion XXIX</em>"
+672232,Mutable Explorer,Mutable Explorer,https://tcgplayer-cdn.tcgplayer.com/product/672232_200w.jpg,1,24465,https://cpt.tcgcsv.com/GVn7,2026-01-26T15:44:57.47,1,R,186,Creature — Shapeshifter,"Changeling <em>(This card is every creature type.)</em>
+<br>When this creature enters, create a tapped Mutavault token. <em>(It's a land with ""T: Add C"" and ""1: This token becomes a 2/2 creature with all creature types until end of turn. It's still a land."")</em>",1.6,2.18,8.33,1.81,,Normal,1,1,
+672232,Mutable Explorer,Mutable Explorer,https://tcgplayer-cdn.tcgplayer.com/product/672232_200w.jpg,1,24465,https://cpt.tcgcsv.com/GVn7,2026-01-26T15:44:57.47,1,R,186,Creature — Shapeshifter,"Changeling <em>(This card is every creature type.)</em>
+<br>When this creature enters, create a tapped Mutavault token. <em>(It's a land with ""T: Add C"" and ""1: This token becomes a 2/2 creature with all creature types until end of turn. It's still a land."")</em>",1.89,4.8,9.5,3.55,,Foil,1,1,
+672233,Sapling Nursery,Sapling Nursery,https://tcgplayer-cdn.tcgplayer.com/product/672233_200w.jpg,1,24465,https://cpt.tcgcsv.com/HVn7,2026-01-26T15:47:40.017,1,R,192,Enchantment,"Affinity for Forests <em>(This spell costs 1 less to cast for each Forest you control.)</em>
+<br><em>Landfall</em> — Whenever a land you control enters, create a 3/4 green Treefolk creature token with reach.
+<br>1G, Exile this enchantment: Treefolk and Forests you control gain indestructible until end of turn.",1.63,3.1,5.0,1.8,,Normal,,,
+672233,Sapling Nursery,Sapling Nursery,https://tcgplayer-cdn.tcgplayer.com/product/672233_200w.jpg,1,24465,https://cpt.tcgcsv.com/HVn7,2026-01-26T15:47:40.017,1,R,192,Enchantment,"Affinity for Forests <em>(This spell costs 1 less to cast for each Forest you control.)</em>
+<br><em>Landfall</em> — Whenever a land you control enters, create a 3/4 green Treefolk creature token with reach.
+<br>1G, Exile this enchantment: Treefolk and Forests you control gain indestructible until end of turn.",2.72,3.23,10.0,2.92,,Foil,,,
+672234,Selfless Safewright,Selfless Safewright,https://tcgplayer-cdn.tcgplayer.com/product/672234_200w.jpg,1,24465,https://cpt.tcgcsv.com/JVn7,2026-03-24T22:04:58.65,1,R,193,Creature — Elf Warrior,"Flash
+<br>
+Convoke <em>(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for 1 or one mana of that creature's color.)</em>
+<br>
+When this creature enters, choose a creature type. Other permanents you control of that type gain hexproof and indestructible until end of turn.",0.65,1.0,4.96,0.91,,Normal,4,2,
+672234,Selfless Safewright,Selfless Safewright,https://tcgplayer-cdn.tcgplayer.com/product/672234_200w.jpg,1,24465,https://cpt.tcgcsv.com/JVn7,2026-03-24T22:04:58.65,1,R,193,Creature — Elf Warrior,"Flash
+<br>
+Convoke <em>(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for 1 or one mana of that creature's color.)</em>
+<br>
+When this creature enters, choose a creature type. Other permanents you control of that type gain hexproof and indestructible until end of turn.",0.6,0.98,4.41,0.75,,Foil,4,2,
+672235,Spry and Mighty,Spry and Mighty,https://tcgplayer-cdn.tcgplayer.com/product/672235_200w.jpg,1,24465,https://cpt.tcgcsv.com/KVn7,2026-01-23T05:11:10.443,1,R,195,Sorcery,"Choose two creatures you control. You draw X cards and the chosen creatures get +X/+X and gain trample until end of turn, where X is the difference between the chosen creatures' powers.",0.2,0.36,2.0,0.26,,Normal,,,"<em>No matter their size, strength, or demeanor, the brave stand side by side.</em>"
+672235,Spry and Mighty,Spry and Mighty,https://tcgplayer-cdn.tcgplayer.com/product/672235_200w.jpg,1,24465,https://cpt.tcgcsv.com/KVn7,2026-01-23T05:11:10.443,1,R,195,Sorcery,"Choose two creatures you control. You draw X cards and the chosen creatures get +X/+X and gain trample until end of turn, where X is the difference between the chosen creatures' powers.",0.5,0.99,4.99,0.98,,Foil,,,"<em>No matter their size, strength, or demeanor, the brave stand side by side.</em>"
+672237,"Abigale, Eloquent First-Year",Abigale Eloquent First Year,https://tcgplayer-cdn.tcgplayer.com/product/672237_200w.jpg,1,24465,https://cpt.tcgcsv.com/MVn7,2026-01-26T15:05:19.19,1,R,204,Legendary Creature — Bird Bard,"Flying, first strike, lifelink
+<br>
+When Abigale enters, up to one other target creature loses all abilities. Put a flying counter, a first strike counter, and a lifelink counter on that creature.",0.4,0.75,3.99,0.69,,Normal,1,1,<em>The right poem lifts more than spirits.</em>
+672237,"Abigale, Eloquent First-Year",Abigale Eloquent First Year,https://tcgplayer-cdn.tcgplayer.com/product/672237_200w.jpg,1,24465,https://cpt.tcgcsv.com/MVn7,2026-01-26T15:05:19.19,1,R,204,Legendary Creature — Bird Bard,"Flying, first strike, lifelink
+<br>
+When Abigale enters, up to one other target creature loses all abilities. Put a flying counter, a first strike counter, and a lifelink counter on that creature.",1.26,1.96,3.28,2.02,,Foil,1,1,<em>The right poem lifts more than spirits.</em>
+672238,Ashling's Command,Ashlings Command,https://tcgplayer-cdn.tcgplayer.com/product/672238_200w.jpg,1,24465,https://cpt.tcgcsv.com/NVn7,2026-07-31T18:14:04.54,1,R,205,Kindred Instant — Elemental,"Choose two —
+<br>• Create a token that's a copy of target Elemental you control.
+<br>• Target player draws two cards.
+<br>• Ashling's Command deals 2 damage to each creature target player controls.
+<br>• Target player creates two Treasure tokens.",0.4,0.52,4.0,0.48,,Normal,,,
+672238,Ashling's Command,Ashlings Command,https://tcgplayer-cdn.tcgplayer.com/product/672238_200w.jpg,1,24465,https://cpt.tcgcsv.com/NVn7,2026-07-31T18:14:04.54,1,R,205,Kindred Instant — Elemental,"Choose two —
+<br>• Create a token that's a copy of target Elemental you control.
+<br>• Target player draws two cards.
+<br>• Ashling's Command deals 2 damage to each creature target player controls.
+<br>• Target player creates two Treasure tokens.",0.4,0.93,5.0,0.81,,Foil,,,
+672239,Bre of Clan Stoutarm,Bre of Clan Stoutarm,https://tcgplayer-cdn.tcgplayer.com/product/672239_200w.jpg,1,24465,https://cpt.tcgcsv.com/PVn7,2026-07-16T12:53:13.983,1,R,207,Legendary Creature — Giant Warrior,"1W, T: Another target creature you control gains flying and lifelink until end of turn.
+<br>
+At the beginning of your end step, if you gained life this turn, exile cards from the top of your library until you exile a nonland card. You may cast that card without paying its mana cost if the spell's mana value is less than or equal to the amount of life you gained this turn. Otherwise, put it into your hand.",0.12,0.47,2.0,0.43,,Normal,4,4,
+672239,Bre of Clan Stoutarm,Bre of Clan Stoutarm,https://tcgplayer-cdn.tcgplayer.com/product/672239_200w.jpg,1,24465,https://cpt.tcgcsv.com/PVn7,2026-07-16T12:53:13.983,1,R,207,Legendary Creature — Giant Warrior,"1W, T: Another target creature you control gains flying and lifelink until end of turn.
+<br>
+At the beginning of your end step, if you gained life this turn, exile cards from the top of your library until you exile a nonland card. You may cast that card without paying its mana cost if the spell's mana value is less than or equal to the amount of life you gained this turn. Otherwise, put it into your hand.",0.4,0.95,4.69,0.91,,Foil,4,4,
+672240,Brigid's Command,Brigids Command,https://tcgplayer-cdn.tcgplayer.com/product/672240_200w.jpg,1,24465,https://cpt.tcgcsv.com/QVn7,2026-01-26T15:09:57.887,1,R,208,Kindred Sorcery — Kithkin,"Choose two —
+<br>• Create a token that's a copy of target Kithkin you control.
+<br>• Target player creates a 1/1 green and white Kithkin creature token.
+<br>• Target creature you control gets +3/+3 until end of turn.
+<br>• Target creature you control fights target creature an opponent controls.",0.1,0.56,1.79,0.19,,Foil,,,
+672240,Brigid's Command,Brigids Command,https://tcgplayer-cdn.tcgplayer.com/product/672240_200w.jpg,1,24465,https://cpt.tcgcsv.com/QVn7,2026-01-26T15:09:57.887,1,R,208,Kindred Sorcery — Kithkin,"Choose two —
+<br>• Create a token that's a copy of target Kithkin you control.
+<br>• Target player creates a 1/1 green and white Kithkin creature token.
+<br>• Target creature you control gets +3/+3 until end of turn.
+<br>• Target creature you control fights target creature an opponent controls.",0.12,0.38,1.98,0.29,,Normal,,,
+672241,Deepway Navigator,Deepway Navigator,https://tcgplayer-cdn.tcgplayer.com/product/672241_200w.jpg,1,24465,https://cpt.tcgcsv.com/RVn7,2026-01-26T15:18:18.843,1,R,214,Creature — Merfolk Wizard,"Flash
+<br>
+When this creature enters, untap each other Merfolk you control.
+<br>
+As long as you attacked with three or more Merfolk this turn, Merfolk you control get +1/+0.",0.49,0.6,2.07,0.59,,Foil,2,2,
+672241,Deepway Navigator,Deepway Navigator,https://tcgplayer-cdn.tcgplayer.com/product/672241_200w.jpg,1,24465,https://cpt.tcgcsv.com/RVn7,2026-01-26T15:18:18.843,1,R,214,Creature — Merfolk Wizard,"Flash
+<br>
+When this creature enters, untap each other Merfolk you control.
+<br>
+As long as you attacked with three or more Merfolk this turn, Merfolk you control get +1/+0.",0.15,0.57,1.89,0.54,,Normal,2,2,
+672242,"Doran, Besieged by Time",Doran Besieged by Time,https://tcgplayer-cdn.tcgplayer.com/product/672242_200w.jpg,1,24465,https://cpt.tcgcsv.com/SVn7,2026-01-26T15:18:58.37,1,R,215,Legendary Creature — Treefolk Druid,"Each creature spell you cast with toughness greater than its power costs 1 less to cast.
+<br>Whenever a creature you control attacks or blocks, it gets +X/+X until end of turn, where X is the difference between its power and toughness.",0.69,1.18,5.0,1.18,,Foil,0,5,"<em>""Each year that passes rots you with scars. Shelter your heart, for the world is cruel.""</em>"
+672242,"Doran, Besieged by Time",Doran Besieged by Time,https://tcgplayer-cdn.tcgplayer.com/product/672242_200w.jpg,1,24465,https://cpt.tcgcsv.com/SVn7,2026-01-26T15:18:58.37,1,R,215,Legendary Creature — Treefolk Druid,"Each creature spell you cast with toughness greater than its power costs 1 less to cast.
+<br>Whenever a creature you control attacks or blocks, it gets +X/+X until end of turn, where X is the difference between its power and toughness.",0.24,0.81,3.99,0.53,,Normal,0,5,"<em>""Each year that passes rots you with scars. Shelter your heart, for the world is cruel.""</em>"
+672243,Dream Harvest,Dream Harvest,https://tcgplayer-cdn.tcgplayer.com/product/672243_200w.jpg,1,24465,https://cpt.tcgcsv.com/TVn7,2026-01-23T05:11:10.443,1,R,216,Sorcery,"Each opponent exiles cards from the top of their library until they have exiled cards with total mana value 5 or greater this way. Until end of turn, you may cast cards exiled this way without paying their mana costs.",0.38,0.99,2.25,0.9,,Normal,,,<em>Faeries swarm to snoring boggarts like vultures to rotting meat.</em>
+672243,Dream Harvest,Dream Harvest,https://tcgplayer-cdn.tcgplayer.com/product/672243_200w.jpg,1,24465,https://cpt.tcgcsv.com/TVn7,2026-01-23T05:11:10.443,1,R,216,Sorcery,"Each opponent exiles cards from the top of their library until they have exiled cards with total mana value 5 or greater this way. Until end of turn, you may cast cards exiled this way without paying their mana costs.",0.89,1.31,4.99,1.31,,Foil,,,<em>Faeries swarm to snoring boggarts like vultures to rotting meat.</em>
+672245,Figure of Fable,Figure of Fable,https://tcgplayer-cdn.tcgplayer.com/product/672245_200w.jpg,1,24465,https://cpt.tcgcsv.com/WVn7,2026-01-26T15:20:20.767,1,R,224,Creature — Kithkin,"(G/W): This creature becomes a Kithkin Scout with base power and toughness 2/3.
+<br>1(G/W)(G/W): If this creature is a Scout, it becomes a Kithkin Soldier with base power and toughness 4/5.
+<br>3(G/W)(G/W)(G/W): If this creature is a Soldier, it becomes a Kithkin Avatar with base power and toughness 7/8 and protection from each of your opponents.",0.49,0.85,1.82,0.85,,Foil,1,1,
+672245,Figure of Fable,Figure of Fable,https://tcgplayer-cdn.tcgplayer.com/product/672245_200w.jpg,1,24465,https://cpt.tcgcsv.com/WVn7,2026-01-26T15:20:20.767,1,R,224,Creature — Kithkin,"(G/W): This creature becomes a Kithkin Scout with base power and toughness 2/3.
+<br>1(G/W)(G/W): If this creature is a Scout, it becomes a Kithkin Soldier with base power and toughness 4/5.
+<br>3(G/W)(G/W)(G/W): If this creature is a Soldier, it becomes a Kithkin Avatar with base power and toughness 7/8 and protection from each of your opponents.",0.33,0.68,3.38,0.68,,Normal,1,1,
+672246,Grub's Command,Grubs Command,https://tcgplayer-cdn.tcgplayer.com/product/672246_200w.jpg,1,24465,https://cpt.tcgcsv.com/XVn7,2026-01-26T15:27:57.833,1,R,228,Kindred Sorcery — Goblin,"Choose two —
+<br>
+• Create a token that's a copy of target Goblin you control.
+<br>
+• Creatures target player controls get +1/+1 and gain haste until end of turn.
+<br>
+• Destroy target artifact or creature.
+<br>
+• Target player mills five cards, then puts each Goblin card milled this way into their hand.",0.2,0.42,3.38,0.27,,Normal,,,
+672246,Grub's Command,Grubs Command,https://tcgplayer-cdn.tcgplayer.com/product/672246_200w.jpg,1,24465,https://cpt.tcgcsv.com/XVn7,2026-01-26T15:27:57.833,1,R,228,Kindred Sorcery — Goblin,"Choose two —
+<br>
+• Create a token that's a copy of target Goblin you control.
+<br>
+• Creatures target player controls get +1/+1 and gain haste until end of turn.
+<br>
+• Destroy target artifact or creature.
+<br>
+• Target player mills five cards, then puts each Goblin card milled this way into their hand.",0.38,0.8,3.0,0.54,,Foil,,,
+672247,High Perfect Morcant,High Perfect Morcant,https://tcgplayer-cdn.tcgplayer.com/product/672247_200w.jpg,1,24465,https://cpt.tcgcsv.com/ZVn7,2026-01-26T15:29:09.517,1,R,229,Legendary Creature — Elf Noble,"Whenever High Perfect Morcant or another Elf you control enters, each opponent blights 1. <em>(They each put a -1/-1 counter on a creature they control.)</em>
+<br>Tap three untapped Elves you control: Proliferate. Activate only as a sorcery. <em>(Choose any number of permanents and/or players, then give each another counter of each kind already there.)</em>",2.0,3.25,15.0,3.25,,Foil,4,4,
+672247,High Perfect Morcant,High Perfect Morcant,https://tcgplayer-cdn.tcgplayer.com/product/672247_200w.jpg,1,24465,https://cpt.tcgcsv.com/ZVn7,2026-01-26T15:29:09.517,1,R,229,Legendary Creature — Elf Noble,"Whenever High Perfect Morcant or another Elf you control enters, each opponent blights 1. <em>(They each put a -1/-1 counter on a creature they control.)</em>
+<br>Tap three untapped Elves you control: Proliferate. Activate only as a sorcery. <em>(Choose any number of permanents and/or players, then give each another counter of each kind already there.)</em>",0.5,1.65,6.99,1.44,,Normal,4,4,
+672248,"Kirol, Attentive First-Year",Kirol Attentive First Year,https://tcgplayer-cdn.tcgplayer.com/product/672248_200w.jpg,1,24465,https://cpt.tcgcsv.com/-Vn7,2026-01-23T05:11:10.443,1,R,231,Legendary Creature — Vampire Cleric,Tap two untapped creatures you control: Copy target triggered ability you control. You may choose new targets for the copy. Activate only once each turn.,0.76,1.41,2.73,1.63,,Foil,,,"<em>Kirol hated being a pawn in Morcant's game. If dawnglove was as potent as she suggested, it should be preserved, not used to tip the balance of power.</em>"
+672248,"Kirol, Attentive First-Year",Kirol Attentive First Year,https://tcgplayer-cdn.tcgplayer.com/product/672248_200w.jpg,1,24465,https://cpt.tcgcsv.com/-Vn7,2026-01-23T05:11:10.443,1,R,231,Legendary Creature — Vampire Cleric,Tap two untapped creatures you control: Copy target triggered ability you control. You may choose new targets for the copy. Activate only once each turn.,0.3,0.64,2.0,0.62,,Normal,,,"<em>Kirol hated being a pawn in Morcant's game. If dawnglove was as potent as she suggested, it should be preserved, not used to tip the balance of power.</em>"
+672249,"Lluwen, Imperfect Naturalist",Lluwen Imperfect Naturalist,https://tcgplayer-cdn.tcgplayer.com/product/672249_200w.jpg,1,24465,https://cpt.tcgcsv.com/_Vn7,2026-01-26T15:30:08.663,1,R,232,Legendary Creature — Elf Druid,"When Lluwen enters, mill four cards, then you may put a creature or land card from among the milled cards on top of your library.
+<br>2(B/G)(B/G)(B/G), T, Discard a land card: Create a 1/1 black and green Worm creature token for each land card in your graveyard.",0.2,0.4,2.0,0.29,,Normal,1,3,"<em>""I know I belong somewhere—just not here.""</em>"
+672249,"Lluwen, Imperfect Naturalist",Lluwen Imperfect Naturalist,https://tcgplayer-cdn.tcgplayer.com/product/672249_200w.jpg,1,24465,https://cpt.tcgcsv.com/_Vn7,2026-01-26T15:30:08.663,1,R,232,Legendary Creature — Elf Druid,"When Lluwen enters, mill four cards, then you may put a creature or land card from among the milled cards on top of your library.
+<br>2(B/G)(B/G)(B/G), T, Discard a land card: Create a 1/1 black and green Worm creature token for each land card in your graveyard.",0.45,0.93,2.81,0.93,,Foil,1,3,"<em>""I know I belong somewhere—just not here.""</em>"
+672250,"Maralen, Fae Ascendant",Maralen Fae Ascendant,https://tcgplayer-cdn.tcgplayer.com/product/672250_200w.jpg,1,24465,https://cpt.tcgcsv.com/0Wn7,2026-01-26T15:31:00.053,1,R,233,Legendary Creature — Elf Faerie Noble,"Flying
+<br>Whenever Maralen or another Elf or Faerie you control enters, exile the top two cards of target opponent's library.
+<br>Once each turn, you may cast a spell with mana value less than or equal to the number of Elves and Faeries you control from among cards exiled with Maralen this turn without paying its mana cost.",1.19,2.07,7.97,1.97,,Foil,4,5,
+672250,"Maralen, Fae Ascendant",Maralen Fae Ascendant,https://tcgplayer-cdn.tcgplayer.com/product/672250_200w.jpg,1,24465,https://cpt.tcgcsv.com/0Wn7,2026-01-26T15:31:00.053,1,R,233,Legendary Creature — Elf Faerie Noble,"Flying
+<br>Whenever Maralen or another Elf or Faerie you control enters, exile the top two cards of target opponent's library.
+<br>Once each turn, you may cast a spell with mana value less than or equal to the number of Elves and Faeries you control from among cards exiled with Maralen this turn without paying its mana cost.",0.4,0.84,4.95,0.78,,Normal,4,5,
+672251,Raiding Schemes,Raiding Schemes,https://tcgplayer-cdn.tcgplayer.com/product/672251_200w.jpg,1,24465,https://cpt.tcgcsv.com/2Wn7,2026-06-05T20:41:33.45,1,R,239,Enchantment,"Each noncreature spell you cast has conspire. <em>(As you cast a noncreature spell, you may tap two untapped creatures you control that share a color with it. When you do, copy it and you may choose new targets for the copy. A copy of a permanent spell becomes a token.)</em>",0.4,1.49,3.25,1.49,,Foil,,,"<em>""Keep enemies close . . . and elves closer:""
+<br>
+—A tale of Auntie Wort</em>"
+672251,Raiding Schemes,Raiding Schemes,https://tcgplayer-cdn.tcgplayer.com/product/672251_200w.jpg,1,24465,https://cpt.tcgcsv.com/2Wn7,2026-06-05T20:41:33.45,1,R,239,Enchantment,"Each noncreature spell you cast has conspire. <em>(As you cast a noncreature spell, you may tap two untapped creatures you control that share a color with it. When you do, copy it and you may choose new targets for the copy. A copy of a permanent spell becomes a token.)</em>",0.15,0.5,2.25,0.4,,Normal,,,"<em>""Keep enemies close . . . and elves closer:""
+<br>
+—A tale of Auntie Wort</em>"
+672252,"Sanar, Innovative First-Year",Sanar Innovative First Year,https://tcgplayer-cdn.tcgplayer.com/product/672252_200w.jpg,1,24465,https://cpt.tcgcsv.com/3Wn7,2026-01-23T05:11:10.443,1,R,241,Legendary Creature — Goblin Sorcerer,"<em>Vivid</em> — At the beginning of your first main phase, reveal cards from the top of your library until you reveal X nonland cards, where X is the number of colors among permanents you control. For each of those colors, you may exile a card of that color from among the revealed cards. Then shuffle. You may cast the exiled cards this turn.",0.49,0.99,2.02,1.17,,Foil,,,
+672252,"Sanar, Innovative First-Year",Sanar Innovative First Year,https://tcgplayer-cdn.tcgplayer.com/product/672252_200w.jpg,1,24465,https://cpt.tcgcsv.com/3Wn7,2026-01-23T05:11:10.443,1,R,241,Legendary Creature — Goblin Sorcerer,"<em>Vivid</em> — At the beginning of your first main phase, reveal cards from the top of your library until you reveal X nonland cards, where X is the number of colors among permanents you control. For each of those colors, you may exile a card of that color from among the revealed cards. Then shuffle. You may cast the exiled cards this turn.",0.22,1.0,2.26,1.01,,Normal,,,
+672253,Shadow Urchin,Shadow Urchin,https://tcgplayer-cdn.tcgplayer.com/product/672253_200w.jpg,1,24465,https://cpt.tcgcsv.com/5Wn7,2026-01-26T15:48:27.327,1,R,242,Creature — Ouphe,"Whenever this creature attacks, blight 1. <em>(Put a -1/-1 counter on a creature you control.)</em>
+<br>Whenever a creature you control with one or more counters on it dies, exile that many cards from the top of your library. Until your next end step, you may play those cards.",0.14,0.42,1.75,0.36,,Normal,3,4,
+672253,Shadow Urchin,Shadow Urchin,https://tcgplayer-cdn.tcgplayer.com/product/672253_200w.jpg,1,24465,https://cpt.tcgcsv.com/5Wn7,2026-01-26T15:48:27.327,1,R,242,Creature — Ouphe,"Whenever this creature attacks, blight 1. <em>(Put a -1/-1 counter on a creature you control.)</em>
+<br>Whenever a creature you control with one or more counters on it dies, exile that many cards from the top of your library. Until your next end step, you may play those cards.",0.3,0.55,2.0,0.54,,Foil,3,4,
+672254,Sygg's Command,Syggs Command,https://tcgplayer-cdn.tcgplayer.com/product/672254_200w.jpg,1,24465,https://cpt.tcgcsv.com/6Wn7,2026-01-26T15:51:21.423,1,R,244,Kindred Sorcery — Merfolk,"Choose two —
+<br>• Create a token that's a copy of target Merfolk you control.
+<br>• Creatures target player controls gain lifelink until end of turn.
+<br>• Target player draws a card.
+<br>• Tap target creature. Put a stun counter on it.",0.17,0.57,2.95,0.54,,Foil,,,
+672254,Sygg's Command,Syggs Command,https://tcgplayer-cdn.tcgplayer.com/product/672254_200w.jpg,1,24465,https://cpt.tcgcsv.com/6Wn7,2026-01-26T15:51:21.423,1,R,244,Kindred Sorcery — Merfolk,"Choose two —
+<br>• Create a token that's a copy of target Merfolk you control.
+<br>• Creatures target player controls gain lifelink until end of turn.
+<br>• Target player draws a card.
+<br>• Tap target creature. Put a stun counter on it.",0.2,0.54,2.99,0.43,,Normal,,,
+672255,"Tam, Mindful First-Year",Tam Mindful First Year,https://tcgplayer-cdn.tcgplayer.com/product/672255_200w.jpg,1,24465,https://cpt.tcgcsv.com/7Wn7,2026-01-26T15:51:38.663,1,R,245,Legendary Creature — Gorgon Wizard,"Each other creature you control has hexproof from each of its colors.
+<br>T: Target creature you control becomes all colors until end of turn.",0.75,1.04,3.8,0.75,,Foil,2,2,"<em>""What are the odds? And what would you like them to be?""</em>"
+672255,"Tam, Mindful First-Year",Tam Mindful First Year,https://tcgplayer-cdn.tcgplayer.com/product/672255_200w.jpg,1,24465,https://cpt.tcgcsv.com/7Wn7,2026-01-26T15:51:38.663,1,R,245,Legendary Creature — Gorgon Wizard,"Each other creature you control has hexproof from each of its colors.
+<br>T: Target creature you control becomes all colors until end of turn.",0.4,0.98,2.98,0.86,,Normal,2,2,"<em>""What are the odds? And what would you like them to be?""</em>"
+672256,Trystan's Command,Trystans Command,https://tcgplayer-cdn.tcgplayer.com/product/672256_200w.jpg,1,24465,https://cpt.tcgcsv.com/8Wn7,2026-06-09T18:02:34.673,1,R,247,Kindred Sorcery — Elf,"Choose two —
+<br>
+• Create a token that's a copy of target Elf you control.
+<br>
+• Return one or two target permanent cards from your graveyard to your hand.
+<br>
+• Destroy target creature or enchantment.
+<br>
+• Creatures target player controls get +3/+3 until end of turn. Untap them.",0.2,0.4,5.25,0.38,,Normal,,,
+672256,Trystan's Command,Trystans Command,https://tcgplayer-cdn.tcgplayer.com/product/672256_200w.jpg,1,24465,https://cpt.tcgcsv.com/8Wn7,2026-06-09T18:02:34.673,1,R,247,Kindred Sorcery — Elf,"Choose two —
+<br>
+• Create a token that's a copy of target Elf you control.
+<br>
+• Return one or two target permanent cards from your graveyard to your hand.
+<br>
+• Destroy target creature or enchantment.
+<br>
+• Creatures target player controls get +3/+3 until end of turn. Untap them.",0.38,0.92,2.09,0.92,,Foil,,,
+672257,Mirrormind Crown,Mirrormind Crown,https://tcgplayer-cdn.tcgplayer.com/product/672257_200w.jpg,1,24465,https://cpt.tcgcsv.com/9Wn7,2026-01-26T15:31:22.017,1,R,258,Artifact — Equipment,"As long as this Equipment is attached to a creature, the first time you would create one or more tokens each turn, you may instead create that many tokens that are copies of equipped creature.
+<br>Equip 2",0.97,1.23,3.94,1.09,,Foil,,,"<em>Forged in Velis Vel, swiped by a clever merrow, and sold to a curious kithkin.</em>"
+672257,Mirrormind Crown,Mirrormind Crown,https://tcgplayer-cdn.tcgplayer.com/product/672257_200w.jpg,1,24465,https://cpt.tcgcsv.com/9Wn7,2026-01-26T15:31:22.017,1,R,258,Artifact — Equipment,"As long as this Equipment is attached to a creature, the first time you would create one or more tokens each turn, you may instead create that many tokens that are copies of equipped creature.
+<br>Equip 2",0.4,0.97,4.99,0.68,,Normal,,,"<em>Forged in Velis Vel, swiped by a clever merrow, and sold to a curious kithkin.</em>"
+672258,Blood Crypt,Blood Crypt,https://tcgplayer-cdn.tcgplayer.com/product/672258_200w.jpg,1,24465,https://cpt.tcgcsv.com/bWn7,2026-06-05T17:57:18.893,1,R,262,Land — Swamp Mountain,"<em>(T: Add B or R.)</em>
+<br>
+As this land enters, you may pay 2 life. If you don't, it enters tapped.",8.42,9.98,19.55,9.53,,Foil,,,"<em>The boggart was playfully prodding a critter when the skies darkened, then he gobbled it down with glee.</em>"
+672258,Blood Crypt,Blood Crypt,https://tcgplayer-cdn.tcgplayer.com/product/672258_200w.jpg,1,24465,https://cpt.tcgcsv.com/bWn7,2026-06-05T17:57:18.893,1,R,262,Land — Swamp Mountain,"<em>(T: Add B or R.)</em>
+<br>
+As this land enters, you may pay 2 life. If you don't, it enters tapped.",8.0,9.92,20.83,9.05,,Normal,,,"<em>The boggart was playfully prodding a critter when the skies darkened, then he gobbled it down with glee.</em>"
+672259,Hallowed Fountain,Hallowed Fountain,https://tcgplayer-cdn.tcgplayer.com/product/672259_200w.jpg,1,24465,https://cpt.tcgcsv.com/cWn7,2026-06-05T20:15:04.583,1,R,265,Land — Plains Island,"<em>(T: Add W or U.)</em>
+<br>
+As this land enters, you may pay 2 life. If you don't, it enters tapped.",7.0,8.46,19.99,7.61,,Normal,,,"<em>The merrow was vending her wares when the skies darkened, then she sharply raised her prices.</em>"
+672259,Hallowed Fountain,Hallowed Fountain,https://tcgplayer-cdn.tcgplayer.com/product/672259_200w.jpg,1,24465,https://cpt.tcgcsv.com/cWn7,2026-06-05T20:15:04.583,1,R,265,Land — Plains Island,"<em>(T: Add W or U.)</em>
+<br>
+As this land enters, you may pay 2 life. If you don't, it enters tapped.",8.01,9.95,14.99,8.68,,Foil,,,"<em>The merrow was vending her wares when the skies darkened, then she sharply raised her prices.</em>"
+672260,Overgrown Tomb,Overgrown Tomb,https://tcgplayer-cdn.tcgplayer.com/product/672260_200w.jpg,1,24465,https://cpt.tcgcsv.com/dWn7,2026-01-26T15:46:12.97,1,R,266,Land — Swamp Forest,"<em>(T: Add B or G.)</em>
+<br>As this land enters, you may pay 2 life. If you don't, it enters tapped.",8.0,10.37,14.58,9.64,,Foil,,,"<em>The elf was disgusted by the bramble before him when the skies darkened, then he stepped closer to observe the wild beauty.</em>"
+672260,Overgrown Tomb,Overgrown Tomb,https://tcgplayer-cdn.tcgplayer.com/product/672260_200w.jpg,1,24465,https://cpt.tcgcsv.com/dWn7,2026-01-26T15:46:12.97,1,R,266,Land — Swamp Forest,"<em>(T: Add B or G.)</em>
+<br>As this land enters, you may pay 2 life. If you don't, it enters tapped.",7.55,9.18,18.98,8.37,,Normal,,,"<em>The elf was disgusted by the bramble before him when the skies darkened, then he stepped closer to observe the wild beauty.</em>"
+672261,Steam Vents,Steam Vents,https://tcgplayer-cdn.tcgplayer.com/product/672261_200w.jpg,1,24465,https://cpt.tcgcsv.com/fWn7,2026-08-21T19:56:24.733,1,R,267,Land — Island Mountain,"<em>(T: Add U or R.)</em>
+<br>As this land enters, you may pay 2 life. If you don't, it enters tapped.",12.58,14.13,40.0,12.84,,Foil,,,"<em>The flamekin was drawn toward warm laughter when the skies darkened, then she turned back to the lonely peak.</em>"
+672261,Steam Vents,Steam Vents,https://tcgplayer-cdn.tcgplayer.com/product/672261_200w.jpg,1,24465,https://cpt.tcgcsv.com/fWn7,2026-08-21T19:56:24.733,1,R,267,Land — Island Mountain,"<em>(T: Add U or R.)</em>
+<br>As this land enters, you may pay 2 life. If you don't, it enters tapped.",9.93,12.33,99.99,12.06,,Normal,,,"<em>The flamekin was drawn toward warm laughter when the skies darkened, then she turned back to the lonely peak.</em>"
+672262,Temple Garden,Temple Garden,https://tcgplayer-cdn.tcgplayer.com/product/672262_200w.jpg,1,24465,https://cpt.tcgcsv.com/gWn7,2026-08-20T13:21:19.543,1,R,268,Land — Forest Plains,"<em>(T: Add G or W.)</em>
+<br>
+As this land enters, you may pay 2 life. If you don't, it enters tapped.",7.5,9.47,28.5,8.97,,Foil,,,"<em>The kithkin was admiring the flowers when the skies darkened, then they ripped up the roots for the next season.</em>"
+672262,Temple Garden,Temple Garden,https://tcgplayer-cdn.tcgplayer.com/product/672262_200w.jpg,1,24465,https://cpt.tcgcsv.com/gWn7,2026-08-20T13:21:19.543,1,R,268,Land — Forest Plains,"<em>(T: Add G or W.)</em>
+<br>
+As this land enters, you may pay 2 life. If you don't, it enters tapped.",5.14,8.41,16.51,7.73,6.99,Normal,,,"<em>The kithkin was admiring the flowers when the skies darkened, then they ripped up the roots for the next season.</em>"
+672263,"Ajani, Outland Chaperone",Ajani Outland Chaperone,https://tcgplayer-cdn.tcgplayer.com/product/672263_200w.jpg,1,24465,https://cpt.tcgcsv.com/hWn7,2026-01-26T15:05:40.623,1,M,4,Legendary Planeswalker — Ajani,"[+1]: Create a 1/1 green and white Kithkin creature token.
+<br>[-2]: Ajani deals 4 damage to target tapped creature.
+<br>[-8]: Look at the top X cards of your library, where X is your life total. You may put any number of nonland permanent cards with mana value 3 or less from among them onto the battlefield. Then shuffle.",1.2,2.46,49.44,1.8,,Normal,,,
+672263,"Ajani, Outland Chaperone",Ajani Outland Chaperone,https://tcgplayer-cdn.tcgplayer.com/product/672263_200w.jpg,1,24465,https://cpt.tcgcsv.com/hWn7,2026-01-26T15:05:40.623,1,M,4,Legendary Planeswalker — Ajani,"[+1]: Create a 1/1 green and white Kithkin creature token.
+<br>[-2]: Ajani deals 4 damage to target tapped creature.
+<br>[-8]: Look at the top X cards of your library, where X is your life total. You may put any number of nonland permanent cards with mana value 3 or less from among them onto the battlefield. Then shuffle.",2.5,3.56,49.44,2.79,,Foil,,,
+672264,Curious Colossus,Curious Colossus,https://tcgplayer-cdn.tcgplayer.com/product/672264_200w.jpg,1,24465,https://cpt.tcgcsv.com/jWn7,2026-01-23T05:11:10.443,1,M,12,Creature — Giant Warrior,"When this creature enters, each creature target opponent controls loses all abilities, becomes a Coward in addition to its other types, and has base power and toughness 1/1.",3.85,5.14,94.31,5.17,,Foil,,,"<em>Kithkin respect giants, but not usually from such close range.</em>"
+672264,Curious Colossus,Curious Colossus,https://tcgplayer-cdn.tcgplayer.com/product/672264_200w.jpg,1,24465,https://cpt.tcgcsv.com/jWn7,2026-01-23T05:11:10.443,1,M,12,Creature — Giant Warrior,"When this creature enters, each creature target opponent controls loses all abilities, becomes a Coward in addition to its other types, and has base power and toughness 1/1.",1.18,2.89,49.44,2.72,,Normal,,,"<em>Kithkin respect giants, but not usually from such close range.</em>"
+672266,Morningtide's Light,Morningtides Light,https://tcgplayer-cdn.tcgplayer.com/product/672266_200w.jpg,1,24465,https://cpt.tcgcsv.com/lWn7,2026-01-26T15:44:29.263,1,M,27,Sorcery,"Exile any number of target creatures. At the beginning of the next end step, return those cards to the battlefield tapped under their owners' control.
+<br>Until your next turn, prevent all damage that would be dealt to you.
+<br>Exile Morningtide's Light.",2.2,4.62,49.59,4.09,,Foil,,,
+672266,Morningtide's Light,Morningtides Light,https://tcgplayer-cdn.tcgplayer.com/product/672266_200w.jpg,1,24465,https://cpt.tcgcsv.com/lWn7,2026-01-26T15:44:29.263,1,M,27,Sorcery,"Exile any number of target creatures. At the beginning of the next end step, return those cards to the battlefield tapped under their owners' control.
+<br>Until your next turn, prevent all damage that would be dealt to you.
+<br>Exile Morningtide's Light.",0.64,2.18,49.44,1.23,,Normal,,,
+672267,Glen Elendra's Answer,Glen Elendras Answer,https://tcgplayer-cdn.tcgplayer.com/product/672267_200w.jpg,1,24465,https://cpt.tcgcsv.com/mWn7,2026-06-05T20:00:42.253,1,M,52,Instant,"This spell can't be countered.
+<br>
+Counter all spells your opponents control and all abilities your opponents control. Create a 1/1 blue and black Faerie creature token with flying for each spell and ability countered this way.",0.97,2.2,49.44,1.62,,Normal,,,"<em>""This is</em> my <em>domain, and</em> I <em>am its Queen.""
+<br>
+-—Maralen, fae ascendant</em>"
+672267,Glen Elendra's Answer,Glen Elendras Answer,https://tcgplayer-cdn.tcgplayer.com/product/672267_200w.jpg,1,24465,https://cpt.tcgcsv.com/mWn7,2026-06-05T20:00:42.253,1,M,52,Instant,"This spell can't be countered.
+<br>
+Counter all spells your opponents control and all abilities your opponents control. Create a 1/1 blue and black Faerie creature token with flying for each spell and ability countered this way.",0.9,2.69,49.44,2.04,,Foil,,,"<em>""This is</em> my <em>domain, and</em> I <em>am its Queen.""
+<br>
+-—Maralen, fae ascendant</em>"
+672268,Harmonized Crescendo,Harmonized Crescendo,https://tcgplayer-cdn.tcgplayer.com/product/672268_200w.jpg,1,24465,https://cpt.tcgcsv.com/nWn7,2026-06-05T20:15:35.143,1,R,54,Instant,"Convoke <em>(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for 1 or one mana of that creature's color.)</em>
+<br>
+Choose a creature type. Draw a card for each permanent you control of that type.",1.05,1.84,49.44,1.84,,Foil,,,<em>A song can unite quicker than a sword can divide.</em>
+672268,Harmonized Crescendo,Harmonized Crescendo,https://tcgplayer-cdn.tcgplayer.com/product/672268_200w.jpg,1,24465,https://cpt.tcgcsv.com/nWn7,2026-06-05T20:15:35.143,1,R,54,Instant,"Convoke <em>(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for 1 or one mana of that creature's color.)</em>
+<br>
+Choose a creature type. Draw a card for each permanent you control of that type.",0.92,1.25,19.52,1.05,,Normal,,,<em>A song can unite quicker than a sword can divide.</em>
+672269,Loch Mare,Loch Mare,https://tcgplayer-cdn.tcgplayer.com/product/672269_200w.jpg,1,24465,https://cpt.tcgcsv.com/pWn7,2026-01-26T15:30:27.023,1,M,57,Creature — Horse Serpent,"This creature enters with three -1/-1 counters on it.
+<br>1U, Remove a counter from this creature: Draw a card.
+<br>2U, Remove two counters from this creature: Tap target creature. Put a stun counter on it. <em>(If a permanent with a stun counter would become untapped, remove one from it instead.)</em>",1.94,2.18,49.59,2.18,,Foil,4,5,
+672269,Loch Mare,Loch Mare,https://tcgplayer-cdn.tcgplayer.com/product/672269_200w.jpg,1,24465,https://cpt.tcgcsv.com/pWn7,2026-01-26T15:30:27.023,1,M,57,Creature — Horse Serpent,"This creature enters with three -1/-1 counters on it.
+<br>1U, Remove a counter from this creature: Draw a card.
+<br>2U, Remove two counters from this creature: Tap target creature. Put a stun counter on it. <em>(If a permanent with a stun counter would become untapped, remove one from it instead.)</em>",0.66,1.06,49.44,0.91,,Normal,4,5,
+672271,Bitterbloom Bearer,Bitterbloom Bearer,https://tcgplayer-cdn.tcgplayer.com/product/672271_200w.jpg,1,24465,https://cpt.tcgcsv.com/rWn7,2026-01-26T15:07:39.987,1,M,88,Creature — Faerie Rogue,"Flash
+<br>Flying
+<br>At the beginning of your upkeep, you lose 1 life and create a 1/1 blue and black Faerie creature token with flying.",13.53,15.53,94.31,14.36,,Normal,1,1,<em>Petals burst in evening hours with flitting things so fickle and sour.</em>
+672271,Bitterbloom Bearer,Bitterbloom Bearer,https://tcgplayer-cdn.tcgplayer.com/product/672271_200w.jpg,1,24465,https://cpt.tcgcsv.com/rWn7,2026-01-26T15:07:39.987,1,M,88,Creature — Faerie Rogue,"Flash
+<br>Flying
+<br>At the beginning of your upkeep, you lose 1 life and create a 1/1 blue and black Faerie creature token with flying.",16.75,26.0,545.92,17.17,,Foil,1,1,<em>Petals burst in evening hours with flitting things so fickle and sour.</em>
+672272,Moonshadow,Moonshadow,https://tcgplayer-cdn.tcgplayer.com/product/672272_200w.jpg,1,24465,https://cpt.tcgcsv.com/sWn7,2026-01-26T15:44:04.317,1,M,110,Creature — Elemental,"Menace
+<br>This creature enters with six -1/-1 counters on it.
+<br>Whenever one or more permanent cards are put into your graveyard from anywhere while this creature has a -1/-1 counter on it, remove a -1/-1 counter from this creature.",26.59,32.68,94.31,22.34,34.02,Normal,7,7,
+672272,Moonshadow,Moonshadow,https://tcgplayer-cdn.tcgplayer.com/product/672272_200w.jpg,1,24465,https://cpt.tcgcsv.com/sWn7,2026-01-26T15:44:04.317,1,M,110,Creature — Elemental,"Menace
+<br>This creature enters with six -1/-1 counters on it.
+<br>Whenever one or more permanent cards are put into your graveyard from anywhere while this creature has a -1/-1 counter on it, remove a -1/-1 counter from this creature.",26.46,34.82,439.14,22.78,,Foil,7,7,
+672273,Meek Attack,Meek Attack,https://tcgplayer-cdn.tcgplayer.com/product/672273_200w.jpg,1,24465,https://cpt.tcgcsv.com/tWn7,2026-01-23T05:11:10.443,1,M,151,Enchantment,"1R: You may put a creature card with total power and toughness 5 or less from your hand onto the battlefield. That creature gains haste. At the beginning of the next end step, sacrifice that creature.",2.68,2.95,49.44,2.87,,Foil,,,"<em>""Charge! Aim for the cuticles!""</em>"
+672273,Meek Attack,Meek Attack,https://tcgplayer-cdn.tcgplayer.com/product/672273_200w.jpg,1,24465,https://cpt.tcgcsv.com/tWn7,2026-01-23T05:11:10.443,1,M,151,Enchantment,"1R: You may put a creature card with total power and toughness 5 or less from your hand onto the battlefield. That creature gains haste. At the beginning of the next end step, sacrifice that creature.",0.35,0.86,19.52,0.67,,Normal,,,"<em>""Charge! Aim for the cuticles!""</em>"
+672274,Soul Immolation,Soul Immolation,https://tcgplayer-cdn.tcgplayer.com/product/672274_200w.jpg,1,24465,https://cpt.tcgcsv.com/vWn7,2026-01-26T15:49:25.167,1,M,156,Sorcery,"As an additional cost to cast this spell, blight X. X can't be greater than the greatest toughness among creatures you control. <em>(Put X -1/-1 counters on a creature you control.)</em>
+<br>Soul Immolation deals X damage to each opponent and each creature they control.",1.28,3.0,49.44,1.82,,Normal,,,
+672274,Soul Immolation,Soul Immolation,https://tcgplayer-cdn.tcgplayer.com/product/672274_200w.jpg,1,24465,https://cpt.tcgcsv.com/vWn7,2026-01-26T15:49:25.167,1,M,156,Sorcery,"As an additional cost to cast this spell, blight X. X can't be greater than the greatest toughness among creatures you control. <em>(Put X -1/-1 counters on a creature you control.)</em>
+<br>Soul Immolation deals X damage to each opponent and each creature they control.",2.97,4.28,49.44,3.91,,Foil,,,
+672275,Spinerock Tyrant,Spinerock Tyrant,https://tcgplayer-cdn.tcgplayer.com/product/672275_200w.jpg,1,24465,https://cpt.tcgcsv.com/wWn7,2026-01-26T15:49:42.91,1,M,159,Creature — Dragon,"Flying
+<br>Wither <em>(This deals damage to creatures in the form of -1/-1 counters.)</em>
+<br>Whenever you cast an instant or sorcery spell with a single target, you may copy it. If you do, those spells gain wither. You may choose new targets for the copy.",2.64,4.97,94.31,4.44,,Foil,6,6,
+672275,Spinerock Tyrant,Spinerock Tyrant,https://tcgplayer-cdn.tcgplayer.com/product/672275_200w.jpg,1,24465,https://cpt.tcgcsv.com/wWn7,2026-01-26T15:49:42.91,1,M,159,Creature — Dragon,"Flying
+<br>Wither <em>(This deals damage to creatures in the form of -1/-1 counters.)</em>
+<br>Whenever you cast an instant or sorcery spell with a single target, you may copy it. If you do, those spells gain wither. You may choose new targets for the copy.",1.65,2.57,49.44,2.37,,Normal,6,6,
+672276,Aurora Awakener,Aurora Awakener,https://tcgplayer-cdn.tcgplayer.com/product/672276_200w.jpg,1,24465,https://cpt.tcgcsv.com/xWn7,2026-01-26T15:07:18.317,1,M,165,Creature — Giant Druid,"Trample
+<br>
+<em>Vivid</em> — When this creature enters, reveal cards from the top of your library until you reveal X permanent cards, where X is the number of colors among permanents you control. Put any number of those permanent cards onto the battlefield, then put the rest of the revealed cards on the bottom of your library in a random order.",1.0,2.18,49.44,2.04,2.04,Normal,7,7,
+672276,Aurora Awakener,Aurora Awakener,https://tcgplayer-cdn.tcgplayer.com/product/672276_200w.jpg,1,24465,https://cpt.tcgcsv.com/xWn7,2026-01-26T15:07:18.317,1,M,165,Creature — Giant Druid,"Trample
+<br>
+<em>Vivid</em> — When this creature enters, reveal cards from the top of your library until you reveal X permanent cards, where X is the number of colors among permanents you control. Put any number of those permanent cards onto the battlefield, then put the rest of the revealed cards on the bottom of your library in a random order.",1.5,2.66,49.44,1.33,,Foil,7,7,
+672277,Bloom Tender,Bloom Tender,https://tcgplayer-cdn.tcgplayer.com/product/672277_200w.jpg,1,24465,https://cpt.tcgcsv.com/zWn7,2026-01-23T05:11:10.443,1,M,166,Creature — Elf Druid,"<em>Vivid</em> — T: For each color among permanents you control, add one mana of that color.",15.6,17.15,94.31,14.27,,Foil,,,"<em>Heart calmed by the beauty of the blossom, the dawnhand wondered who was actually protecting whom.</em>"
+672277,Bloom Tender,Bloom Tender,https://tcgplayer-cdn.tcgplayer.com/product/672277_200w.jpg,1,24465,https://cpt.tcgcsv.com/zWn7,2026-01-23T05:11:10.443,1,M,166,Creature — Elf Druid,"<em>Vivid</em> — T: For each color among permanents you control, add one mana of that color.",14.47,16.59,94.31,13.7,,Normal,,,"<em>Heart calmed by the beauty of the blossom, the dawnhand wondered who was actually protecting whom.</em>"
+672278,Bristlebane Battler,Bristlebane Battler,https://tcgplayer-cdn.tcgplayer.com/product/672278_200w.jpg,1,24465,https://cpt.tcgcsv.com/BWn7,2026-01-26T15:10:27.05,1,M,168,Creature — Kithkin Soldier,"Trample, ward 2
+<br>This creature enters with five -1/-1 counters on it.
+<br>Whenever another creature you control enters while this creature has a -1/-1 counter on it, remove a -1/-1 counter from this creature.",0.39,0.71,19.52,0.62,,Normal,6,6,
+672278,Bristlebane Battler,Bristlebane Battler,https://tcgplayer-cdn.tcgplayer.com/product/672278_200w.jpg,1,24465,https://cpt.tcgcsv.com/BWn7,2026-01-26T15:10:27.05,1,M,168,Creature — Kithkin Soldier,"Trample, ward 2
+<br>This creature enters with five -1/-1 counters on it.
+<br>Whenever another creature you control enters while this creature has a -1/-1 counter on it, remove a -1/-1 counter from this creature.",0.96,2.21,19.52,2.21,,Foil,6,6,
+672279,Celestial Reunion,Celestial Reunion,https://tcgplayer-cdn.tcgplayer.com/product/672279_200w.jpg,1,24465,https://cpt.tcgcsv.com/CWn7,2026-01-26T15:11:04.027,1,M,170,Sorcery,"As an additional cost to cast this spell, you may choose a creature type and behold two creatures of that type.
+<br>Search your library for a creature card with mana value X or less, reveal it, put it into your hand, then shuffle. If this spell's additional cost was paid and the revealed card is the chosen type, put that card onto the battlefield instead of putting it into your hand.",1.6,2.23,49.59,1.71,,Foil,,,
+672279,Celestial Reunion,Celestial Reunion,https://tcgplayer-cdn.tcgplayer.com/product/672279_200w.jpg,1,24465,https://cpt.tcgcsv.com/CWn7,2026-01-26T15:11:04.027,1,M,170,Sorcery,"As an additional cost to cast this spell, you may choose a creature type and behold two creatures of that type.
+<br>Search your library for a creature card with mana value X or less, reveal it, put it into your hand, then shuffle. If this spell's additional cost was paid and the revealed card is the chosen type, put that card onto the battlefield instead of putting it into your hand.",0.55,1.25,19.52,1.06,,Normal,,,
+672280,Catharsis,Catharsis,https://tcgplayer-cdn.tcgplayer.com/product/672280_200w.jpg,1,24465,https://cpt.tcgcsv.com/DWn7,2026-01-26T15:10:45.77,1,M,209,Creature — Elemental Incarnation,"When this creature enters, if WW was spent to cast it, create two 1/1 green and white Kithkin creature tokens.
+<br>When this creature enters, if RR was spent to cast it, creatures you control get +1/+1 and gain haste until end of turn.
+<br>Evoke (R/W)(R/W) <em>(You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.)</em>",0.4,0.66,19.52,0.56,,Normal,3,4,
+672280,Catharsis,Catharsis,https://tcgplayer-cdn.tcgplayer.com/product/672280_200w.jpg,1,24465,https://cpt.tcgcsv.com/DWn7,2026-01-26T15:10:45.77,1,M,209,Creature — Elemental Incarnation,"When this creature enters, if WW was spent to cast it, create two 1/1 green and white Kithkin creature tokens.
+<br>When this creature enters, if RR was spent to cast it, creatures you control get +1/+1 and gain haste until end of turn.
+<br>Evoke (R/W)(R/W) <em>(You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.)</em>",0.25,0.93,49.59,0.51,,Foil,3,4,
+672281,Deceit,Deceit,https://tcgplayer-cdn.tcgplayer.com/product/672281_200w.jpg,1,24465,https://cpt.tcgcsv.com/FWn7,2026-08-26T04:51:22.9,1,M,212,Creature — Elemental Incarnation,"When this creature enters, if UU was spent to cast it, return up to one other target nonland permanent to its owner's hand.
+<br>When this creature enters, if BB was spent to cast it, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.
+<br>Evoke (U/B)(U/B)",2.64,3.86,94.31,2.86,,Normal,5,5,
+672281,Deceit,Deceit,https://tcgplayer-cdn.tcgplayer.com/product/672281_200w.jpg,1,24465,https://cpt.tcgcsv.com/FWn7,2026-08-26T04:51:22.9,1,M,212,Creature — Elemental Incarnation,"When this creature enters, if UU was spent to cast it, return up to one other target nonland permanent to its owner's hand.
+<br>When this creature enters, if BB was spent to cast it, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.
+<br>Evoke (U/B)(U/B)",2.99,4.17,94.31,4.02,,Foil,5,5,
+672282,Emptiness,Emptiness,https://tcgplayer-cdn.tcgplayer.com/product/672282_200w.jpg,1,24465,https://cpt.tcgcsv.com/GWn7,2026-01-26T15:19:59.437,1,M,222,Creature — Elemental Incarnation,"When this creature enters, if WW was spent to cast it, return target creature card with mana value 3 or less from your graveyard to the battlefield.
+<br>When this creature enters, if BB was spent to cast it, put three -1/-1 counters on up to one target creature.
+<br>Evoke (W/B)(W/B)",0.4,1.23,49.44,0.9,,Normal,3,5,
+672282,Emptiness,Emptiness,https://tcgplayer-cdn.tcgplayer.com/product/672282_200w.jpg,1,24465,https://cpt.tcgcsv.com/GWn7,2026-01-26T15:19:59.437,1,M,222,Creature — Elemental Incarnation,"When this creature enters, if WW was spent to cast it, return target creature card with mana value 3 or less from your graveyard to the battlefield.
+<br>When this creature enters, if BB was spent to cast it, put three -1/-1 counters on up to one target creature.
+<br>Evoke (W/B)(W/B)",1.75,3.22,94.31,3.22,,Foil,3,5,
+672283,Vibrance,Vibrance,https://tcgplayer-cdn.tcgplayer.com/product/672283_200w.jpg,1,24465,https://cpt.tcgcsv.com/HWn7,2026-06-09T18:06:33.773,1,M,249,Creature — Elemental Incarnation,"When this creature enters, if RR was spent to cast it, this creature deals 3 damage to any target.
+<br>
+When this creature enters, if GG was spent to cast it, search your library for a land card, reveal it, put it into your hand, then shuffle. You gain 2 life.
+<br>
+Evoke (R/G)(R/G)",3.32,4.84,288.39,4.84,,Foil,4,4,
+672283,Vibrance,Vibrance,https://tcgplayer-cdn.tcgplayer.com/product/672283_200w.jpg,1,24465,https://cpt.tcgcsv.com/HWn7,2026-06-09T18:06:33.773,1,M,249,Creature — Elemental Incarnation,"When this creature enters, if RR was spent to cast it, this creature deals 3 damage to any target.
+<br>
+When this creature enters, if GG was spent to cast it, search your library for a land card, reveal it, put it into your hand, then shuffle. You gain 2 life.
+<br>
+Evoke (R/G)(R/G)",1.8,3.0,94.31,1.9,,Normal,4,4,
+672284,Wistfulness,Wistfulness,https://tcgplayer-cdn.tcgplayer.com/product/672284_200w.jpg,1,24465,https://cpt.tcgcsv.com/JWn7,2026-06-09T20:13:42.18,1,M,252,Creature — Elemental Incarnation,"When this creature enters, if GG was spent to cast it, exile target artifact or enchantment an opponent controls.
+<br>
+When this creature enters, if UU was spent to cast it, draw two cards, then discard a card.
+<br>
+Evoke (G/U)(G/U) <em>(You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.)</em>",2.77,5.45,94.31,4.03,,Normal,6,5,
+672284,Wistfulness,Wistfulness,https://tcgplayer-cdn.tcgplayer.com/product/672284_200w.jpg,1,24465,https://cpt.tcgcsv.com/JWn7,2026-06-09T20:13:42.18,1,M,252,Creature — Elemental Incarnation,"When this creature enters, if GG was spent to cast it, exile target artifact or enchantment an opponent controls.
+<br>
+When this creature enters, if UU was spent to cast it, draw two cards, then discard a card.
+<br>
+Evoke (G/U)(G/U) <em>(You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.)</em>",2.9,9.4,306.4,9.44,,Foil,6,5,
+672285,Chronicle of Victory,Chronicle of Victory,https://tcgplayer-cdn.tcgplayer.com/product/672285_200w.jpg,1,24465,https://cpt.tcgcsv.com/KWn7,2026-06-05T19:16:41.887,1,M,253,Legendary Artifact,"As Chronicle of Victory enters, choose a creature type.
+<br>
+Creatures you control of the chosen type get +2/+2 and have first strike and trample.
+<br>
+Whenever you cast a spell of the chosen type, draw a card.",22.86,26.08,437.6,24.06,,Foil,,,"<em>""For those we lost, that they may forever live."" 
+<br>
+—Tapestry inscription</em>"
+672285,Chronicle of Victory,Chronicle of Victory,https://tcgplayer-cdn.tcgplayer.com/product/672285_200w.jpg,1,24465,https://cpt.tcgcsv.com/KWn7,2026-06-05T19:16:41.887,1,M,253,Legendary Artifact,"As Chronicle of Victory enters, choose a creature type.
+<br>
+Creatures you control of the chosen type get +2/+2 and have first strike and trample.
+<br>
+Whenever you cast a spell of the chosen type, draw a card.",21.34,24.15,311.69,22.7,,Normal,,,"<em>""For those we lost, that they may forever live."" 
+<br>
+—Tapestry inscription</em>"
+673730,Ocelot Pride,Ocelot Pride,https://tcgplayer-cdn.tcgplayer.com/product/673730_200w.jpg,1,24465,https://cpt.tcgcsv.com/Dvp7,2026-01-23T13:05:40.43,1,M,38,Creature — Cat,"First strike, lifelink
+<br>
+Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>
+At the beginning of your end step, if you gained life this turn, create a 1/1 white Cat creature token. Then if you have the city's blessing, for each token you control that entered the battlefield this turn, create a token that's a copy of it.",46.48,52.82,587.51,42.63,,Normal,1,1,
+673730,Ocelot Pride,Ocelot Pride,https://tcgplayer-cdn.tcgplayer.com/product/673730_200w.jpg,1,24465,https://cpt.tcgcsv.com/Dvp7,2026-01-23T13:05:40.43,1,M,38,Creature — Cat,"First strike, lifelink
+<br>
+Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>
+At the beginning of your end step, if you gained life this turn, create a 1/1 white Cat creature token. Then if you have the city's blessing, for each token you control that entered the battlefield this turn, create a token that's a copy of it.",56.0,75.0,634.55,43.89,,Foil,1,1,
+673731,Sire of Seven Deaths,Sire of Seven Deaths,https://tcgplayer-cdn.tcgplayer.com/product/673731_200w.jpg,1,24465,https://cpt.tcgcsv.com/Fvp7,2026-01-23T13:05:28.123,1,M,1,Creature — Eldrazi,"First strike, vigilance 
+<br>Menace, trample 
+<br>Reach, lifelink 
+<br>Ward—Pay 7 life.",21.05,25.58,356.79,22.09,,Foil,7,7,"<em>Born of the infinite void between realities, the Eldrazi have one goal: to consume.</em>"
+673731,Sire of Seven Deaths,Sire of Seven Deaths,https://tcgplayer-cdn.tcgplayer.com/product/673731_200w.jpg,1,24465,https://cpt.tcgcsv.com/Fvp7,2026-01-23T13:05:28.123,1,M,1,Creature — Eldrazi,"First strike, vigilance 
+<br>Menace, trample 
+<br>Reach, lifelink 
+<br>Ward—Pay 7 life.",19.11,21.02,324.4,19.79,,Normal,7,7,"<em>Born of the infinite void between realities, the Eldrazi have one goal: to consume.</em>"
+673732,Lorwyn Eclipsed - Foil Promo Pack,Lorwyn Eclipsed Foil Promo Pack,https://tcgplayer-cdn.tcgplayer.com/product/673732_200w.jpg,1,24465,https://cpt.tcgcsv.com/Gvp7,2026-01-23T13:05:11.13,1,,,,Each Lorwyn Eclipsed Foil Promo Pack contain 3 cards.,11.99,12.0,20.95,12.31,,Normal,,,
+673733,Lorwyn Eclipsed - Promo Pack,Lorwyn Eclipsed Promo Pack,https://tcgplayer-cdn.tcgplayer.com/product/673733_200w.jpg,1,24465,https://cpt.tcgcsv.com/Hvp7,2026-01-23T13:04:55.107,1,,,,Each Lorwyn Eclipsed Promo Pack contain 3 cards.,12.0,15.7,19.99,8.8,,Normal,,,
+675403,Kozilek's Command,Kozileks Command,https://tcgplayer-cdn.tcgplayer.com/product/675403_200w.jpg,1,24465,https://cpt.tcgcsv.com/5bq7,2026-01-28T14:27:07.077,1,R,11,Kindred Instant — Eldrazi,"Choose two —
+<br>
+• Target player creates X 0/1 colorless Eldrazi Spawn creature tokens with ""Sacrifice this creature: Add C.""
+<br>
+• Target player scries X, then draws a card.
+<br>
+• Exile target creature with mana value X or less.
+<br>
+• Exile up to X target cards from graveyards.",10.85,17.69,22.0,10.85,,Foil,,,
+675403,Kozilek's Command,Kozileks Command,https://tcgplayer-cdn.tcgplayer.com/product/675403_200w.jpg,1,24465,https://cpt.tcgcsv.com/5bq7,2026-01-28T14:27:07.077,1,R,11,Kindred Instant — Eldrazi,"Choose two —
+<br>
+• Target player creates X 0/1 colorless Eldrazi Spawn creature tokens with ""Sacrifice this creature: Add C.""
+<br>
+• Target player scries X, then draws a card.
+<br>
+• Exile target creature with mana value X or less.
+<br>
+• Exile up to X target cards from graveyards.",7.7,9.41,17.24,8.26,,Normal,,,
+675643,Sword of Wealth and Power,Sword of Wealth and Power,https://tcgplayer-cdn.tcgplayer.com/product/675643_200w.jpg,1,24465,https://cpt.tcgcsv.com/Tgq7,2026-01-29T13:39:06.993,1,M,26,Artifact — Equipment,"Equipped creature gets +2/+2 and has protection from instants and from sorceries.
+<br>
+Whenever equipped creature deals combat damage to a player, create a Treasure token. When you next cast an instant or sorcery spell this turn, copy that spell. You may choose new targets for the copy.
+<br>
+Equip 2",19.95,21.39,293.56,21.0,,Normal,,,
+675643,Sword of Wealth and Power,Sword of Wealth and Power,https://tcgplayer-cdn.tcgplayer.com/product/675643_200w.jpg,1,24465,https://cpt.tcgcsv.com/Tgq7,2026-01-29T13:39:06.993,1,M,26,Artifact — Equipment,"Equipped creature gets +2/+2 and has protection from instants and from sorceries.
+<br>
+Whenever equipped creature deals combat damage to a player, create a Treasure token. When you next cast an instant or sorcery spell this turn, copy that spell. You may choose new targets for the copy.
+<br>
+Equip 2",23.03,32.44,478.36,24.24,,Foil,,,
+677580,Fanatic of Rhonas,Fanatic of Rhonas,https://tcgplayer-cdn.tcgplayer.com/product/677580_200w.jpg,1,24465,https://cpt.tcgcsv.com/D2r7,2026-02-06T18:26:35.307,1,R,152,Creature — Snake Druid,"T: Add G.
+<br>
+<em>Ferocious</em> — T: Add GGGG. Activate only if you control a creature with power 4 or greater.
+<br>
+Eternalize 2GG <em>(2GG, Exile this card from your graveyard: Create a token that's a copy of it, except it's a 4/4 black Zombie Snake Druid with no mana cost. Eternalize only as a sorcery.)</em>",19.57,20.27,22.0,20.23,,Foil,1,4,
+677580,Fanatic of Rhonas,Fanatic of Rhonas,https://tcgplayer-cdn.tcgplayer.com/product/677580_200w.jpg,1,24465,https://cpt.tcgcsv.com/D2r7,2026-02-06T18:26:35.307,1,R,152,Creature — Snake Druid,"T: Add G.
+<br>
+<em>Ferocious</em> — T: Add GGGG. Activate only if you control a creature with power 4 or greater.
+<br>
+Eternalize 2GG <em>(2GG, Exile this card from your graveyard: Create a token that's a copy of it, except it's a 4/4 black Zombie Snake Druid with no mana cost. Eternalize only as a sorcery.)</em>",19.03,21.85,143.73,21.85,,Normal,1,4,
+677581,Authority of the Consuls,Authority of the Consuls,https://tcgplayer-cdn.tcgplayer.com/product/677581_200w.jpg,1,24465,https://cpt.tcgcsv.com/F2r7,2026-02-06T18:27:19.8,1,R,137,Enchantment,"Creatures your opponents control enter tapped. 
+<br>Whenever a creature an opponent controls enters, you gain 1 life.",8.6,13.01,14.13,7.84,,Foil,,,"<em>Citizens are free to do as they wish, within the confines of the Consulate's laws.</em>"
+677581,Authority of the Consuls,Authority of the Consuls,https://tcgplayer-cdn.tcgplayer.com/product/677581_200w.jpg,1,24465,https://cpt.tcgcsv.com/F2r7,2026-02-06T18:27:19.8,1,R,137,Enchantment,"Creatures your opponents control enter tapped. 
+<br>Whenever a creature an opponent controls enters, you gain 1 life.",5.89,5.92,5.95,5.77,,Normal,,,"<em>Citizens are free to do as they wish, within the confines of the Consulate's laws.</em>"
+677582,Grand Abolisher,Grand Abolisher,https://tcgplayer-cdn.tcgplayer.com/product/677582_200w.jpg,1,24465,https://cpt.tcgcsv.com/G2r7,2026-02-06T18:28:20.71,1,M,2,Creature — Human Cleric,"During your turn, your opponents can't cast spells or activate abilities of artifacts, creatures, or enchantments.",15.45,20.0,94.31,17.98,,Normal,2,2,"<em>""You think because you've mapped the land, you own the land. You own an idea, nothing more.""</em>"
+677582,Grand Abolisher,Grand Abolisher,https://tcgplayer-cdn.tcgplayer.com/product/677582_200w.jpg,1,24465,https://cpt.tcgcsv.com/G2r7,2026-02-06T18:28:20.71,1,M,2,Creature — Human Cleric,"During your turn, your opponents can't cast spells or activate abilities of artifacts, creatures, or enchantments.",18.46,23.77,335.46,18.47,,Foil,2,2,"<em>""You think because you've mapped the land, you own the land. You own an idea, nothing more.""</em>"
+677583,Scrawling Crawler,Scrawling Crawler,https://tcgplayer-cdn.tcgplayer.com/product/677583_200w.jpg,1,24465,https://cpt.tcgcsv.com/H2r7,2026-05-07T22:22:25.387,1,R,132,Artifact Creature — Phyrexian Construct,"At the beginning of your upkeep, each player draws a card. <br>
+Whenever an opponent draws a card, that player loses 1 life.",5.01,6.01,12.0,5.36,,Normal,3,2,"<em>It spreads the machine gospel of New Phyrexia, its task incomplete until all surrender to perfection.</em>"
+677583,Scrawling Crawler,Scrawling Crawler,https://tcgplayer-cdn.tcgplayer.com/product/677583_200w.jpg,1,24465,https://cpt.tcgcsv.com/H2r7,2026-05-07T22:22:25.387,1,R,132,Artifact Creature — Phyrexian Construct,"At the beginning of your upkeep, each player draws a card. <br>
+Whenever an opponent draws a card, that player loses 1 life.",5.23,9.08,21.22,8.49,,Foil,3,2,"<em>It spreads the machine gospel of New Phyrexia, its task incomplete until all surrender to perfection.</em>"
+677584,Torpor Orb,Torpor Orb,https://tcgplayer-cdn.tcgplayer.com/product/677584_200w.jpg,1,24465,https://cpt.tcgcsv.com/J2r7,2026-02-06T18:29:52.143,1,M,27,Artifact,Creatures entering the battlefield don't cause abilities to trigger.,5.7,7.14,94.31,5.99,,Foil,,,"<em>""Devour the hope of a world and it will bow before you.""<br>—Fomori inscription</em>"
+677584,Torpor Orb,Torpor Orb,https://tcgplayer-cdn.tcgplayer.com/product/677584_200w.jpg,1,24465,https://cpt.tcgcsv.com/J2r7,2026-02-06T18:29:52.143,1,M,27,Artifact,Creatures entering the battlefield don't cause abilities to trigger.,4.79,6.2,94.31,5.35,,Normal,,,"<em>""Devour the hope of a world and it will bow before you.""<br>—Fomori inscription</em>"
+677585,Vaultborn Tyrant,Vaultborn Tyrant,https://tcgplayer-cdn.tcgplayer.com/product/677585_200w.jpg,1,24465,https://cpt.tcgcsv.com/K2r7,2026-05-08T22:06:39.34,1,M,20,Creature — Dinosaur,"Trample
+<br>
+Whenever Vaultborn Tyrant or another creature with power 4 or greater enters the battlefield under your control, you gain 3 life and draw a card.
+<br>
+When Vaultborn Tyrant dies, if it's not a token, create a token that's a copy of it, except it's an artifact in addition to its other types.",79.97,125.0,487.99,37.11,,Foil,6,6,
+677585,Vaultborn Tyrant,Vaultborn Tyrant,https://tcgplayer-cdn.tcgplayer.com/product/677585_200w.jpg,1,24465,https://cpt.tcgcsv.com/K2r7,2026-05-08T22:06:39.34,1,M,20,Creature — Dinosaur,"Trample
+<br>
+Whenever Vaultborn Tyrant or another creature with power 4 or greater enters the battlefield under your control, you gain 3 life and draw a card.
+<br>
+When Vaultborn Tyrant dies, if it's not a token, create a token that's a copy of it, except it's an artifact in addition to its other types.",68.84,141.77,422.44,40.83,,Normal,6,6,
+678039,"Loot, Exuberant Explorer",Loot Exuberant Explorer,https://tcgplayer-cdn.tcgplayer.com/product/678039_200w.jpg,1,24465,https://cpt.tcgcsv.com/Pdr7,2026-02-10T16:24:28.313,1,R,106,Legendary Creature — Beast Noble,"You may play an additional land on each of your turns. 
+<br>
+4GG, T: Look at the top six cards of your library. You may reveal a creature card with mana value less than or equal to the number of lands you control from among them and put it onto the battlefield. Put the rest on the bottom in a random order.",3.5,4.58,62.99,3.53,,Normal,1,4,
+678039,"Loot, Exuberant Explorer",Loot Exuberant Explorer,https://tcgplayer-cdn.tcgplayer.com/product/678039_200w.jpg,1,24465,https://cpt.tcgcsv.com/Pdr7,2026-02-10T16:24:28.313,1,R,106,Legendary Creature — Beast Noble,"You may play an additional land on each of your turns. 
+<br>
+4GG, T: Look at the top six cards of your library. You may reveal a creature card with mana value less than or equal to the number of lands you control from among them and put it onto the battlefield. Put the rest on the bottom in a random order.",2.67,5.01,28.0,2.67,,Foil,1,4,
+679561,Doubling Season,Doubling Season,https://tcgplayer-cdn.tcgplayer.com/product/679561_200w.jpg,1,24465,https://cpt.tcgcsv.com/fRr7,2026-02-18T18:24:46.883,1,M,216,Enchantment,"If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead. <br>
+If an effect would put one or more counters on a permanent you control, it puts twice that many of those counters on that permanent instead.",34.64,40.83,451.84,34.66,,Normal,,,
+679561,Doubling Season,Doubling Season,https://tcgplayer-cdn.tcgplayer.com/product/679561_200w.jpg,1,24465,https://cpt.tcgcsv.com/fRr7,2026-02-18T18:24:46.883,1,M,216,Enchantment,"If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead. <br>
+If an effect would put one or more counters on a permanent you control, it puts twice that many of those counters on that permanent instead.",37.87,45.0,506.42,33.73,,Foil,,,
+683153,Warren Soultrader,Warren Soultrader,https://tcgplayer-cdn.tcgplayer.com/product/683153_200w.jpg,1,24465,https://cpt.tcgcsv.com/5ht7,2026-03-11T12:46:41.613,1,R,110,Creature — Zombie Goblin Wizard,"Pay 1 life, Sacrifice another creature: Create a Treasure token. <em>(It's an artifact with ""T, Sacrifice this artifact: Add one mana of any color."")</em>",999.0,999.0,999.0,22.77,,Normal,3,3,"<em>""The living take their souls for granted. The dead know what they're worth.""</em>"
+685554,"Zul Ashur, Lich Lord",Zul Ashur Lich Lord,https://tcgplayer-cdn.tcgplayer.com/product/685554_200w.jpg,1,24465,https://cpt.tcgcsv.com/6fv7,2026-03-24T13:14:24.867,1,R,77,Legendary Creature — Zombie Warlock,"Ward—Pay 2 life. <em>(Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays 2 life.)</em>
+<br>
+T: You may cast target Zombie creature card from your graveyard this turn.",2.15,2.65,30.0,2.28,,Foil,2,2,
+685554,"Zul Ashur, Lich Lord",Zul Ashur Lich Lord,https://tcgplayer-cdn.tcgplayer.com/product/685554_200w.jpg,1,24465,https://cpt.tcgcsv.com/6fv7,2026-03-24T13:14:24.867,1,R,77,Legendary Creature — Zombie Warlock,"Ward—Pay 2 life. <em>(Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays 2 life.)</em>
+<br>
+T: You may cast target Zombie creature card from your graveyard this turn.",2.04,2.88,8.17,2.4,,Normal,2,2,
+686673,Mossborn Hydra,Mossborn Hydra,https://tcgplayer-cdn.tcgplayer.com/product/686673_200w.jpg,1,24465,https://cpt.tcgcsv.com/tHv7,2026-04-01T15:48:32.35,1,R,107,Creature — Elemental Hydra,"Trample <em>(This creature can deal excess combat damage to the player or planeswalker it's attacking.)</em><br>
+This creature enters with a +1/+1 counter on it.<br>
+<em>Landfall</em> — Whenever a land you control enters, double the number of +1/+1 counters on this creature.",13.06,15.94,22.2,13.06,,Normal,0,0,
+686673,Mossborn Hydra,Mossborn Hydra,https://tcgplayer-cdn.tcgplayer.com/product/686673_200w.jpg,1,24465,https://cpt.tcgcsv.com/tHv7,2026-04-01T15:48:32.35,1,R,107,Creature — Elemental Hydra,"Trample <em>(This creature can deal excess combat damage to the player or planeswalker it's attacking.)</em><br>
+This creature enters with a +1/+1 counter on it.<br>
+<em>Landfall</em> — Whenever a land you control enters, double the number of +1/+1 counters on this creature.",13.11,17.12,23.1,13.11,,Foil,0,0,
+694697,Leyline Axe,Leyline Axe,https://tcgplayer-cdn.tcgplayer.com/product/694697_200w.jpg,1,24465,https://cpt.tcgcsv.com/ZTz7,2026-05-18T18:27:41.203,1,R,129,Artifact — Equipment,"If this card is in your opening hand, you may begin the game with it on the battlefield. 
+<br>Equipped creature gets +1/+1 and has double strike and trample. 
+<br>Equip 3 <em>(3: Attach to target creature you control. Equip only as a sorcery.)</em>",5.58,78.65,151.72,4.65,,Foil,,,<em>It awaits a worthy wielder.</em>
+694697,Leyline Axe,Leyline Axe,https://tcgplayer-cdn.tcgplayer.com/product/694697_200w.jpg,1,24465,https://cpt.tcgcsv.com/ZTz7,2026-05-18T18:27:41.203,1,R,129,Artifact — Equipment,"If this card is in your opening hand, you may begin the game with it on the battlefield. 
+<br>Equipped creature gets +1/+1 and has double strike and trample. 
+<br>Equip 3 <em>(3: Attach to target creature you control. Equip only as a sorcery.)</em>",4.0,9.99,39.99,5.44,,Normal,,,<em>It awaits a worthy wielder.</em>

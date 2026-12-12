@@ -1,0 +1,93 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extP,extT,extOracleText,extFlavorText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName
+37045,Acidic Sliver,Acidic Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37045_200w.jpg,1,91,https://cpt.tcgcsv.com/WQj,2024-06-14T20:40:41.683,1,U,13,Creature — Sliver,2,2,"All Slivers have ""2, Sacrifice this permanent: This permanent deals 2 damage to target creature or player.""","<em>The first sliver burst against the cave wall, and others piled in behind to deepen the new tunnel.</em>",0.54,1.0,2.75,1.1,,Foil
+37046,Amoeboid Changeling,Amoeboid Changeling,https://tcgplayer-cdn.tcgplayer.com/product/37046_200w.jpg,1,91,https://cpt.tcgcsv.com/XQj,2024-06-14T20:41:14.693,1,C,3,Creature — Shapeshifter,1,1,"Changeling <em>(This card is every creature type at all times.)</em>
+<br>
+T: Target creature gains all creature types until end of turn. 
+<br>
+T: Target creature loses all creature types until end of turn.",,1.82,4.29,7.05,4.57,,Foil
+37047,Ancient Ziggurat,Ancient Ziggurat,https://tcgplayer-cdn.tcgplayer.com/product/37047_200w.jpg,1,91,https://cpt.tcgcsv.com/ZQj,2024-06-14T20:41:55.45,1,U,31,Land,,,T: Add one mana of any color to your mana pool. Spend this mana only to cast creature spells.,"<em>Built in honor of Alara's creatures, the ziggurat vanished long ago. When Progenitus awakened, the temple emerged again.</em>",1.68,3.21,7.93,3.22,,Foil
+37048,Aphetto Dredging,Aphetto Dredging,https://tcgplayer-cdn.tcgplayer.com/product/37048_200w.jpg,1,91,https://cpt.tcgcsv.com/-Qj,2024-06-14T20:43:48.473,1,C,28,Sorcery,,,Return up to three target creature cards of the creature type of your choice from your graveyard to your hand.,"<em>Phage became both executioner and savior, helping others to the same rebirth she had found.</em>",0.29,0.52,5.99,0.6,,Foil
+37049,Armor Sliver,Armor Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37049_200w.jpg,1,91,https://cpt.tcgcsv.com/_Qj,2024-06-14T20:44:31.183,1,U,16,Creature — Sliver,2,2,"All Sliver creatures have ""2: This creature gets +0/+1 until end of turn.""","<em>Hanna: ""We must learn how they protect each other.""
+<br>
+Mirri: ""After they're done trying to kill us, all right?""</em>",0.28,0.54,2.0,0.55,,Foil
+37050,Barbed Sliver,Barbed Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37050_200w.jpg,1,91,https://cpt.tcgcsv.com/0Rj,2024-06-14T20:45:10.213,1,U,18,Creature — Sliver,2,2,"All Sliver creatures have ""2: This creature gets +1/+0 until end of turn.""","<em>Spans of spines leapt from one sliver to the next, forming a deadly hedge around the</em> Weatherlight.",0.19,0.54,3.0,0.54,,Foil
+37051,Brood Sliver,Brood Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37051_200w.jpg,1,91,https://cpt.tcgcsv.com/2Rj,2024-06-14T20:46:31.603,1,R,22,Creature — Sliver,3,3,"Whenever a Sliver deals combat damage to a player, its controller may put a 1/1 colorless Sliver creature token onto the battlefield.","<em>Within weeks, more slivers nested in Otaria than ever existed on Rath.</em>",3.92,6.77,20.59,6.11,,Foil
+37052,Clot Sliver,Clot Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37052_200w.jpg,1,91,https://cpt.tcgcsv.com/3Rj,2024-06-14T20:47:11.737,1,C,5,Creature — Sliver,1,1,"All Slivers have ""2: Regenerate this permanent.""","<em>""One would think I would be accustomed to unexpected returns.""
+<br>
+—Hanna,</em> Weatherlight <em>navigator</em>",0.34,0.9,7.3,0.9,,Foil
+37053,Coat of Arms,Coat of Arms,https://tcgplayer-cdn.tcgplayer.com/product/37053_200w.jpg,1,91,https://cpt.tcgcsv.com/5Rj,2026-07-10T04:25:25.273,1,R,29,Artifact,,,Each creature gets +1/+1 for each other creature on the battlefield that shares at least one creature type with it.,"<em>""Hup, two, three, four,
+<br>
+Dunno how to count no more.""
+<br>
+—Mogg march</em>",13.03,17.5,57.2,24.58,,Foil
+37054,Crystalline Sliver,Crystalline Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37054_200w.jpg,1,91,https://cpt.tcgcsv.com/6Rj,2024-06-14T20:51:34.993,1,U,11,Creature — Sliver,2,2,All Slivers have shroud.,"<em>Bred as living shields, these slivers have proven unruly—they know they cannot be caught.</em>",2.62,5.82,78.0,5.88,5.47,Foil
+37055,Distant Melody,Distant Melody,https://tcgplayer-cdn.tcgplayer.com/product/37055_200w.jpg,1,91,https://cpt.tcgcsv.com/7Rj,2024-06-14T20:52:12.843,1,C,27,Sorcery,,,Choose a creature type. Draw a card for each permanent you control of that type.,"<em>Oona's song is like a twisted dinner chime. All the faeries return home, but it is Oona who feasts—on the stolen dreams and rumors they serve her.</em>",1.26,2.42,16.92,2.39,,Foil
+37056,Forest (41),Forest 41,https://tcgplayer-cdn.tcgplayer.com/product/37056_200w.jpg,1,91,https://cpt.tcgcsv.com/8Rj,2024-06-14T20:52:32.813,1,L,41,Basic Land — Forest,,,,,0.25,0.51,14.72,0.51,0.51,Foil
+37057,Frenzy Sliver,Frenzy Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37057_200w.jpg,1,91,https://cpt.tcgcsv.com/9Rj,2024-06-14T20:53:10.753,1,C,6,Creature — Sliver,1,1,"All Sliver creatures have frenzy 1. <em>(Whenever a Sliver attacks and isn't blocked, it gets +1/+0 until end of turn.)</em>","<em>The Arturan conjurers took the strange, alien fossil and patterned their own twisted creations in its image.</em>",0.46,1.01,5.0,1.07,,Foil
+37058,Fungus Sliver,Fungus Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37058_200w.jpg,1,91,https://cpt.tcgcsv.com/bRj,2024-06-16T14:12:33.8,1,R,21,Creature — Sliver,2,2,"All Sliver creatures have ""Whenever this creature is dealt damage, put a +1/+1 counter on it.""","<em>""When a sliver of this breed enters the hive, the others claw each other in frenzied fits, thereby ensuring their rapid growth.""
+<br>
+—Rukarumel, field journal</em>",0.79,1.0,6.99,0.83,,Foil
+37059,Fury Sliver,Fury Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37059_200w.jpg,1,91,https://cpt.tcgcsv.com/cRj,2024-06-16T14:13:18.857,1,U,25,Creature — Sliver,3,3,All Sliver creatures have double strike.,"<em>""A rift opened, and our arrows were abruptly stilled. To move was to push the world. But the sliver's claw still twitched, red wounds appeared in Thed's chest, and ribbons of blood hung in the air.""
+<br>
+—Adom Capashen, Benalish hero</em>",0.45,0.79,2.99,0.76,,Foil
+37060,Gemhide Sliver,Gemhide Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37060_200w.jpg,1,91,https://cpt.tcgcsv.com/dRj,2024-06-16T14:14:47.473,1,C,8,Creature — Sliver,1,1,"All Slivers have ""T: Add one mana of any color to your mana pool.""","<em>""The land is weary. Even Skyshroud is depleted. We must find another source of mana—one that is growing despite our withering world.""
+<br>
+—Freyalise</em>",0.4,0.86,4.0,0.86,,Foil
+37061,Heart Sliver,Heart Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37061_200w.jpg,1,91,https://cpt.tcgcsv.com/fRj,2024-06-16T14:16:04.773,1,C,7,Creature — Sliver,1,1,All Sliver creatures have haste.,"<em>Gerrard looked all around for the source of the mysterious pulse, and at that moment the slivers boiled forth from the crevasses.</em>",3.0,7.59,39.88,7.59,,Foil
+37062,Heartstone,Heartstone,https://tcgplayer-cdn.tcgplayer.com/product/37062_200w.jpg,1,91,https://cpt.tcgcsv.com/gRj,2024-06-16T14:16:43.39,1,U,26,Artifact,,,Activated abilities of creatures cost 1 less to activate. This effect can't reduce the amount of mana an ability costs to activate to less than one mana.,"<em>""Finding a true heartstone is even harder than finding a true heart.""
+<br>
+—Hanna,</em> Weatherlight <em>navigator</em>",3.0,4.48,28.69,5.66,,Foil
+37063,Hibernation Sliver,Hibernation Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37063_200w.jpg,1,91,https://cpt.tcgcsv.com/hRj,2025-12-05T21:23:33.467,1,U,12,Creature — Sliver,2,2,"All Slivers have ""Pay 2 life: Return this permanent to its owner's hand.""","<em>Mogglings have been known to play ball with hibernating slivers, completely unaware of their true nature.</em>",1.8,3.74,13.19,4.09,12.38,Foil
+37064,Homing Sliver,Homing Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37064_200w.jpg,1,91,https://cpt.tcgcsv.com/jRj,2024-06-16T14:23:34.727,1,C,19,Creature — Sliver,2,2,"Each Sliver card in each player's hand has slivercycling 3.
+<br>
+Slivercycling 3 <em>(3, Discard this card: Search your library for a Sliver card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,0.3,1.08,5.0,1.01,,Foil
+37065,Island (38),Island 38,https://tcgplayer-cdn.tcgplayer.com/product/37065_200w.jpg,1,91,https://cpt.tcgcsv.com/kRj,2025-12-05T21:24:55.96,1,L,38,Basic Land — Island,,,,,0.29,0.64,3.0,0.64,,Foil
+37066,Metallic Sliver,Metallic Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37066_200w.jpg,1,91,https://cpt.tcgcsv.com/lRj,2024-06-16T14:24:29.433,1,C,1,Artifact Creature — Sliver,1,1,,"<em>When the clever counterfeit was accepted by the hive, Volrath's influence upon the slivers grew even stronger.</em>",0.25,0.88,10.03,1.18,0.41,Foil
+37067,Might Sliver,Might Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37067_200w.jpg,1,91,https://cpt.tcgcsv.com/mRj,2024-06-16T14:25:17.427,1,U,23,Creature — Sliver,2,2,All Sliver creatures get +2/+2.,"<em>""The colossal thing rumbled over the ridge, tree husks crumbling before it. The ones we were already fighting howled as it came, their muscles suddenly surging, and we knew it was time to flee.""
+<br>
+—Llanach, Skyshroud ranger</em>",0.56,0.89,3.0,0.84,,Foil
+37068,Mountain (40),Mountain 40,https://tcgplayer-cdn.tcgplayer.com/product/37068_200w.jpg,1,91,https://cpt.tcgcsv.com/nRj,2025-12-05T21:55:37.067,1,L,40,Basic Land — Mountain,,,,,0.16,0.49,3.0,0.42,,Foil
+37069,Muscle Sliver,Muscle Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37069_200w.jpg,1,91,https://cpt.tcgcsv.com/pRj,2024-06-16T14:26:05.243,1,C,9,Creature — Sliver,1,1,All Sliver creatures get +1/+1.,<em>The air was filled with the cracks and snaps of flesh hardening as the new sliver joined the battle.</em>,0.24,1.19,6.0,1.13,1.1,Foil
+37070,Necrotic Sliver,Necrotic Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37070_200w.jpg,1,91,https://cpt.tcgcsv.com/qRj,2024-06-16T14:26:43.447,1,U,20,Creature — Sliver,2,2,"All Slivers have ""3, Sacrifice this permanent: Destroy target permanent.""","<em>Though Volrath is long dead, the slivers have become everything he wanted them to be: mindless instruments of destruction and despair.</em>",0.39,2.05,8.58,3.87,,Foil
+37071,Plains (37),Plains 37,https://tcgplayer-cdn.tcgplayer.com/product/37071_200w.jpg,1,91,https://cpt.tcgcsv.com/rRj,2025-12-05T22:14:16.463,1,L,37,Basic Land — Plains,,,,,0.25,0.66,3.0,0.66,0.55,Foil
+37072,Quick Sliver,Quick Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37072_200w.jpg,1,91,https://cpt.tcgcsv.com/sRj,2024-06-16T14:29:04.927,1,C,10,Creature — Sliver,1,1,"Flash
+<br>
+Any player may play Sliver cards as though they had flash.",<em>The directors of the Riptide Project wanted instant results on the sliver experiments. They got their wish.</em>,1.17,2.91,12.84,2.77,,Foil
+37073,Rootbound Crag,Rootbound Crag,https://tcgplayer-cdn.tcgplayer.com/product/37073_200w.jpg,1,91,https://cpt.tcgcsv.com/tRj,2024-06-16T14:29:49.84,1,R,32,Land,,,"Rootbound Crag enters the battlefield tapped unless you control a Mountain or a Forest.
+<br>
+T: Add R or G to your mana pool.",,0.9,1.8,4.99,1.94,,Foil
+37074,Rupture Spire,Rupture Spire,https://tcgplayer-cdn.tcgplayer.com/product/37074_200w.jpg,1,91,https://cpt.tcgcsv.com/vRj,2024-06-16T14:30:53.197,1,C,33,Land,,,"Rupture Spire enters the battlefield tapped.
+<br>
+When Rupture Spire enters the battlefield, sacrifice it unless you pay 1.
+<br>
+T: Add one mana of any color to your mana pool.",,0.05,0.4,7.3,0.2,,Foil
+37075,Sliver Overlord,Sliver Overlord,https://tcgplayer-cdn.tcgplayer.com/product/37075_200w.jpg,1,91,https://cpt.tcgcsv.com/wRj,2025-12-05T22:23:07.103,1,M,24,Legendary Creature — Sliver Mutant,7,7,"3: Search your library for a Sliver card, reveal that card, and put it into your hand. Then shuffle your library.
+<br>
+3: Gain control of target Sliver.",<em>The end of evolution.</em>,22.45,30.6,493.71,30.6,,Foil
+37076,Spectral Sliver,Spectral Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37076_200w.jpg,1,91,https://cpt.tcgcsv.com/xRj,2024-06-16T14:32:39.81,1,U,17,Creature — Sliver Spirit,2,2,"All Sliver creatures have ""2: This creature gets +1/+1 until end of turn.""","<em>""Sure, I've seen agents of the Cabal here and there. Well, not here, and certainly not in any of the sliver labs. Oh dear, I've said too much.""
+<br>
+—Apprentice researcher</em>",0.18,0.45,9.62,0.38,0.19,Foil
+37077,Spined Sliver,Spined Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37077_200w.jpg,1,91,https://cpt.tcgcsv.com/zRj,2024-06-16T14:33:45.57,1,U,14,Creature — Sliver,2,2,"Whenever a Sliver becomes blocked, that Sliver gets +1/+1 until end of turn for each creature blocking it.","<em>""Slivers are evil and slivers are sly;
+<br>
+And if you get eaten, then no one will cry.""
+<br>
+—Mogg children's rhyme</em>",0.48,0.78,4.0,0.78,,Foil
+37078,Swamp (39),Swamp 39,https://tcgplayer-cdn.tcgplayer.com/product/37078_200w.jpg,1,91,https://cpt.tcgcsv.com/BRj,2024-06-16T14:34:05.627,1,L,39,Basic Land — Swamp,,,,,0.24,0.61,3.0,0.58,,Foil
+37079,Terramorphic Expanse,Terramorphic Expanse,https://tcgplayer-cdn.tcgplayer.com/product/37079_200w.jpg,1,91,https://cpt.tcgcsv.com/CRj,2024-06-16T14:34:33.82,1,C,34,Land,,,"T, Sacrifice Terramorphic Expanse: Search your library for a basic land card and put it onto the battlefield tapped. Then shuffle your library.",,0.18,0.46,7.3,0.35,,Foil
+37080,Victual Sliver,Victual Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37080_200w.jpg,1,91,https://cpt.tcgcsv.com/DRj,2024-06-16T14:35:22.683,1,U,15,Creature — Sliver,2,2,"All Slivers have ""2, Sacrifice this permanent: You gain 4 life.""","<em>""We are kinfolk,"" explained Karn to the sliver queen. ""Just as you need your progeny to complete you, so do I need the pieces of the Legacy to make me whole.""</em>",0.23,0.75,2.18,0.84,,Foil
+37081,Virulent Sliver,Virulent Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37081_200w.jpg,1,91,https://cpt.tcgcsv.com/FRj,2024-06-16T14:36:09.447,1,C,2,Creature — Sliver,1,1,"All Sliver creatures have poisonous 1. <em>(Whenever a Sliver deals combat damage to a player, that player gets a poison counter. A player with ten or more poison counters loses the game.)</em>",,0.49,0.89,3.99,0.88,,Foil
+37082,Vivid Creek,Vivid Creek,https://tcgplayer-cdn.tcgplayer.com/product/37082_200w.jpg,1,91,https://cpt.tcgcsv.com/GRj,2024-06-16T14:36:38.703,1,U,35,Land,,,"Vivid Creek enters the battlefield tapped with two charge counters on it.
+<br>
+T: Add U to your mana pool. 
+<br>
+T, Remove a charge counter from Vivid Creek: Add one mana of any color to your mana pool.",,0.2,0.49,3.0,0.45,,Foil
+37083,Vivid Grove,Vivid Grove,https://tcgplayer-cdn.tcgplayer.com/product/37083_200w.jpg,1,91,https://cpt.tcgcsv.com/HRj,2024-06-16T14:37:08.133,1,U,36,Land,,,"Vivid Grove enters the battlefield tapped with two charge counters on it.
+<br>
+T: Add G to your mana pool. 
+<br>
+T, Remove a charge counter from Vivid Grove: Add one mana of any color to your mana pool.",,0.2,0.47,3.0,0.31,,Foil
+37084,Wild Pair,Wild Pair,https://tcgplayer-cdn.tcgplayer.com/product/37084_200w.jpg,1,91,https://cpt.tcgcsv.com/JRj,2024-06-16T14:37:22.807,1,R,30,Enchantment,,,"Whenever a creature enters the battlefield, if you cast it from your hand, you may search your library for a creature card with the same total power and toughness and put it onto the battlefield. If you do, shuffle your library.",,0.76,1.18,6.99,0.93,,Foil
+37085,Winged Sliver,Winged Sliver,https://tcgplayer-cdn.tcgplayer.com/product/37085_200w.jpg,1,91,https://cpt.tcgcsv.com/KRj,2024-06-14T20:50:24.363,1,C,4,Creature — Sliver,1,1,All Sliver creatures have flying.,"<em>""Everything around here has cut a deal with gravity.""
+<br>
+—Gerrard of the</em> Weatherlight",0.7,1.12,8.53,1.09,,Foil
+90957,Premium Deck Series: Slivers,Premium Deck Series Slivers,https://tcgplayer-cdn.tcgplayer.com/product/90957_200w.jpg,1,91,https://cpt.tcgcsv.com/9pL,2024-06-16T14:28:23.92,1,,,,,,,,300.25,395.0,599.99,296.2,,Normal

@@ -1,0 +1,704 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extP,extT,extOracleText,extFlavorText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName
+10818,Dragon Mage,Dragon Mage,https://tcgplayer-cdn.tcgplayer.com/product/10818_200w.jpg,1,101,https://cpt.tcgcsv.com/nl6,2023-10-18T15:39:22.99,1,R,87,Creature — Dragon Wizard,5,5,"Flying
+<br>
+Whenever Dragon Mage deals combat damage to a player, each player discards his or her hand and draws seven cards.","<em>""You'll bend to my will—with or without your precious sanity.""</em>",0.66,1.44,4.5,1.7,,Normal
+10818,Dragon Mage,Dragon Mage,https://tcgplayer-cdn.tcgplayer.com/product/10818_200w.jpg,1,101,https://cpt.tcgcsv.com/nl6,2023-10-18T15:39:22.99,1,R,87,Creature — Dragon Wizard,5,5,"Flying
+<br>
+Whenever Dragon Mage deals combat damage to a player, each player discards his or her hand and draws seven cards.","<em>""You'll bend to my will—with or without your precious sanity.""</em>",52.89,94.95,182.13,94.98,,Foil
+10819,Forgotten Ancient,Forgotten Ancient,https://tcgplayer-cdn.tcgplayer.com/product/10819_200w.jpg,1,101,https://cpt.tcgcsv.com/pl6,2023-10-18T16:08:07.203,1,R,120,Creature — Elemental,0,3,"Whenever a player plays a spell, you may put a +1/+1 counter on Forgotten Ancient.
+<br>
+At the beginning of your upkeep, you may move any number of +1/+1 counters from Forgotten Ancient onto other creatures.",<em>Its blood is life. Its body is growth.</em>,1.49,2.56,19.98,2.59,2.45,Normal
+10819,Forgotten Ancient,Forgotten Ancient,https://tcgplayer-cdn.tcgplayer.com/product/10819_200w.jpg,1,101,https://cpt.tcgcsv.com/pl6,2023-10-18T16:08:07.203,1,R,120,Creature — Elemental,0,3,"Whenever a player plays a spell, you may put a +1/+1 counter on Forgotten Ancient.
+<br>
+At the beginning of your upkeep, you may move any number of +1/+1 counters from Forgotten Ancient onto other creatures.",<em>Its blood is life. Its body is growth.</em>,40.98,49.0,68.99,46.68,,Foil
+10820,Dragonspeaker Shaman,Dragonspeaker Shaman,https://tcgplayer-cdn.tcgplayer.com/product/10820_200w.jpg,1,101,https://cpt.tcgcsv.com/ql6,2025-11-13T21:39:25.75,1,U,89,Creature — Barbarian,2,2,Dragon spells you play cost 2 less to play.,"<em>""We speak the dragons' language of flame and rage. They speak our language of fury and honor. Together we shall weave a tale of destruction without equal.""</em>",0.9,2.85,18.99,2.96,,Normal
+10820,Dragonspeaker Shaman,Dragonspeaker Shaman,https://tcgplayer-cdn.tcgplayer.com/product/10820_200w.jpg,1,101,https://cpt.tcgcsv.com/ql6,2025-11-13T21:39:25.75,1,U,89,Creature — Barbarian,2,2,Dragon spells you play cost 2 less to play.,"<em>""We speak the dragons' language of flame and rage. They speak our language of fury and honor. Together we shall weave a tale of destruction without equal.""</em>",17.0,21.63,94.43,21.85,94.43,Foil
+10821,Dragonstorm,Dragonstorm,https://tcgplayer-cdn.tcgplayer.com/product/10821_200w.jpg,1,101,https://cpt.tcgcsv.com/rl6,2023-10-18T15:46:20.957,1,R,90,Sorcery,,,"Search your library for a Dragon card and put it into play. Then shuffle your library.<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn.)</em>",,2.75,3.73,26.96,3.75,,Normal
+10821,Dragonstorm,Dragonstorm,https://tcgplayer-cdn.tcgplayer.com/product/10821_200w.jpg,1,101,https://cpt.tcgcsv.com/rl6,2023-10-18T15:46:20.957,1,R,90,Sorcery,,,"Search your library for a Dragon card and put it into play. Then shuffle your library.<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn.)</em>",,35.99,50.0,250.0,63.99,,Foil
+10822,Bladewing the Risen,Bladewing the Risen,https://tcgplayer-cdn.tcgplayer.com/product/10822_200w.jpg,1,101,https://cpt.tcgcsv.com/sl6,2023-10-18T15:00:10.06,1,R,136,Creature — Dragon Legend,4,4,"Flying
+<br>
+When Bladewing the Risen comes into play, you may return target Dragon card from your graveyard to play.
+<br>
+BR: All Dragons get +1/+1 until end of turn.",,1.39,2.44,10.49,2.6,,Normal
+10822,Bladewing the Risen,Bladewing the Risen,https://tcgplayer-cdn.tcgplayer.com/product/10822_200w.jpg,1,101,https://cpt.tcgcsv.com/sl6,2023-10-18T15:00:10.06,1,R,136,Creature — Dragon Legend,4,4,"Flying
+<br>
+When Bladewing the Risen comes into play, you may return target Dragon card from your graveyard to play.
+<br>
+BR: All Dragons get +1/+1 until end of turn.",,95.0,123.7,296.3,165.0,119.99,Foil
+10823,Dragon Breath,Dragon Breath,https://tcgplayer-cdn.tcgplayer.com/product/10823_200w.jpg,1,101,https://cpt.tcgcsv.com/tl6,2024-08-20T16:08:22.397,1,C,86,Enchant Creature,,,"Enchanted creature has haste.
+<br>
+R: Enchanted creature gets +1/+0 until end of turn.
+<br>
+When a creature with a converted mana cost of 6 or more comes into play, you may return Dragon Breath from your graveyard to play enchanting that creature.",,0.1,0.3,7.17,0.34,0.3,Normal
+10823,Dragon Breath,Dragon Breath,https://tcgplayer-cdn.tcgplayer.com/product/10823_200w.jpg,1,101,https://cpt.tcgcsv.com/tl6,2024-08-20T16:08:22.397,1,C,86,Enchant Creature,,,"Enchanted creature has haste.
+<br>
+R: Enchanted creature gets +1/+0 until end of turn.
+<br>
+When a creature with a converted mana cost of 6 or more comes into play, you may return Dragon Breath from your graveyard to play enchanting that creature.",,2.21,3.06,15.51,2.92,,Foil
+10824,Form of the Dragon,Form of the Dragon,https://tcgplayer-cdn.tcgplayer.com/product/10824_200w.jpg,1,101,https://cpt.tcgcsv.com/vl6,2023-10-18T16:09:08.32,1,R,93,Enchantment,,,"At the beginning of your upkeep, Form of the Dragon deals 5 damage to target creature or player.
+<br>
+At the end of each turn, your life total becomes 5.
+<br>
+Creatures without flying can't attack you.",,0.25,0.63,9.99,0.51,0.51,Normal
+10824,Form of the Dragon,Form of the Dragon,https://tcgplayer-cdn.tcgplayer.com/product/10824_200w.jpg,1,101,https://cpt.tcgcsv.com/vl6,2023-10-18T16:09:08.32,1,R,93,Enchantment,,,"At the beginning of your upkeep, Form of the Dragon deals 5 damage to target creature or player.
+<br>
+At the end of each turn, your life total becomes 5.
+<br>
+Creatures without flying can't attack you.",,7.58,14.14,27.49,9.75,,Foil
+10825,"Karona, False God",Karona False God,https://tcgplayer-cdn.tcgplayer.com/product/10825_200w.jpg,1,101,https://cpt.tcgcsv.com/wl6,2024-04-28T04:57:38.653,1,R,138,Creature — Legend,5,5,"Haste
+<br>
+At the beginning of each player's upkeep, that player untaps Karona, False God and gains control of it.
+<br>
+Whenever Karona, False God attacks, creatures of the type of your choice get +3/+3 until end of turn.",,1.0,2.62,99.99,2.95,,Normal
+10825,"Karona, False God",Karona False God,https://tcgplayer-cdn.tcgplayer.com/product/10825_200w.jpg,1,101,https://cpt.tcgcsv.com/wl6,2024-04-28T04:57:38.653,1,R,138,Creature — Legend,5,5,"Haste
+<br>
+At the beginning of each player's upkeep, that player untaps Karona, False God and gains control of it.
+<br>
+Whenever Karona, False God attacks, creatures of the type of your choice get +3/+3 until end of turn.",,53.35,79.99,172.64,89.99,69.99,Foil
+10826,Noble Templar,Noble Templar,https://tcgplayer-cdn.tcgplayer.com/product/10826_200w.jpg,1,101,https://cpt.tcgcsv.com/xl6,2023-10-18T16:57:24.233,1,C,19,Creature — Cleric Soldier,3,6,"Attacking doesn't cause Noble Templar to tap.
+<br>
+Plainscycle 2 <em>(2, Discard this card from your hand: Search your library for a plains card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,0.01,0.25,4.99,0.13,,Normal
+10826,Noble Templar,Noble Templar,https://tcgplayer-cdn.tcgplayer.com/product/10826_200w.jpg,1,101,https://cpt.tcgcsv.com/xl6,2023-10-18T16:57:24.233,1,C,19,Creature — Cleric Soldier,3,6,"Attacking doesn't cause Noble Templar to tap.
+<br>
+Plainscycle 2 <em>(2, Discard this card from your hand: Search your library for a plains card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,0.23,2.95,13.8,6.85,6.69,Foil
+10827,Silver Knight,Silver Knight,https://tcgplayer-cdn.tcgplayer.com/product/10827_200w.jpg,1,101,https://cpt.tcgcsv.com/zl6,2025-03-10T22:16:33.45,1,U,23,Creature — Knight,2,2,"First strike, protection from red",<em>Otaria's last defense against the wave of chaos threatening to engulf it.</em>,0.19,0.4,2.99,0.35,,Normal
+10827,Silver Knight,Silver Knight,https://tcgplayer-cdn.tcgplayer.com/product/10827_200w.jpg,1,101,https://cpt.tcgcsv.com/zl6,2025-03-10T22:16:33.45,1,U,23,Creature — Knight,2,2,"First strike, protection from red",<em>Otaria's last defense against the wave of chaos threatening to engulf it.</em>,7.91,9.0,11.42,9.33,,Foil
+10828,Zombie Cutthroat,Zombie Cutthroat,https://tcgplayer-cdn.tcgplayer.com/product/10828_200w.jpg,1,101,https://cpt.tcgcsv.com/Bl6,2023-10-18T17:59:29.44,1,C,81,Creature — Zombie,3,4,Morph—Pay 5 life. <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>,"<em>The single-mindedness of a zombie, the cunning of an assassin.</em>",0.01,0.24,1.61,0.06,,Normal
+10828,Zombie Cutthroat,Zombie Cutthroat,https://tcgplayer-cdn.tcgplayer.com/product/10828_200w.jpg,1,101,https://cpt.tcgcsv.com/Bl6,2023-10-18T17:59:29.44,1,C,81,Creature — Zombie,3,4,Morph—Pay 5 life. <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>,"<em>The single-mindedness of a zombie, the cunning of an assassin.</em>",0.29,1.21,7.81,0.47,0.29,Foil
+10829,Decree of Silence,Decree of Silence,https://tcgplayer-cdn.tcgplayer.com/product/10829_200w.jpg,1,101,https://cpt.tcgcsv.com/Cl6,2025-11-01T02:01:28.923,1,R,32,Enchantment,,,"Whenever an opponent plays a spell, counter that spell and put a depletion counter on Decree of Silence. If there are three or more depletion counters on Decree of Silence, sacrifice it.
+<br>
+Cycling 4UU
+<br>
+When you cycle Decree of Silence, you may counter target spell.",,16.54,21.17,59.85,20.69,,Normal
+10829,Decree of Silence,Decree of Silence,https://tcgplayer-cdn.tcgplayer.com/product/10829_200w.jpg,1,101,https://cpt.tcgcsv.com/Cl6,2025-11-01T02:01:28.923,1,R,32,Enchantment,,,"Whenever an opponent plays a spell, counter that spell and put a depletion counter on Decree of Silence. If there are three or more depletion counters on Decree of Silence, sacrifice it.
+<br>
+Cycling 4UU
+<br>
+When you cycle Decree of Silence, you may counter target spell.",,112.99,150.0,274.17,128.7,,Foil
+10830,Ageless Sentinels,Ageless Sentinels,https://tcgplayer-cdn.tcgplayer.com/product/10830_200w.jpg,1,101,https://cpt.tcgcsv.com/Dl6,2023-10-18T14:48:45.74,1,R,1,Creature — Wall,4,4,"<em>(Walls can't attack.)</em>
+<br>
+Flying
+<br>
+When Ageless Sentinels blocks, it becomes creature type Giant Bird. <em>(It's no longer a Wall. This effect doesn’t end at end of turn.)</em>",,0.1,0.4,9.99,0.32,,Normal
+10830,Ageless Sentinels,Ageless Sentinels,https://tcgplayer-cdn.tcgplayer.com/product/10830_200w.jpg,1,101,https://cpt.tcgcsv.com/Dl6,2023-10-18T14:48:45.74,1,R,1,Creature — Wall,4,4,"<em>(Walls can't attack.)</em>
+<br>
+Flying
+<br>
+When Ageless Sentinels blocks, it becomes creature type Giant Bird. <em>(It's no longer a Wall. This effect doesn’t end at end of turn.)</em>",,0.81,2.05,5.49,2.0,,Foil
+10831,Astral Steel,Astral Steel,https://tcgplayer-cdn.tcgplayer.com/product/10831_200w.jpg,1,101,https://cpt.tcgcsv.com/Fl6,2023-10-18T14:56:18.897,1,C,2,Instant,,,"Target creature gets +1/+2 until end of turn.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,0.01,0.25,1.79,0.1,,Normal
+10831,Astral Steel,Astral Steel,https://tcgplayer-cdn.tcgplayer.com/product/10831_200w.jpg,1,101,https://cpt.tcgcsv.com/Fl6,2023-10-18T14:56:18.897,1,C,2,Instant,,,"Target creature gets +1/+2 until end of turn.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,0.34,1.0,2.86,1.68,,Foil
+10832,Aven Farseer,Aven Farseer,https://tcgplayer-cdn.tcgplayer.com/product/10832_200w.jpg,1,101,https://cpt.tcgcsv.com/Gl6,2024-10-29T15:47:23.173,1,C,3,Creature — Bird Soldier,1,1,"Flying
+<br>
+When a creature is turned face up, put a +1/+1 counter on Aven Farseer.",<em>His enemies' trickery and deceit only fuel his righteous anger.</em>,0.01,0.25,2.0,0.1,,Normal
+10832,Aven Farseer,Aven Farseer,https://tcgplayer-cdn.tcgplayer.com/product/10832_200w.jpg,1,101,https://cpt.tcgcsv.com/Gl6,2024-10-29T15:47:23.173,1,C,3,Creature — Bird Soldier,1,1,"Flying
+<br>
+When a creature is turned face up, put a +1/+1 counter on Aven Farseer.",<em>His enemies' trickery and deceit only fuel his righteous anger.</em>,0.25,0.54,9.9,0.59,1.31,Foil
+10833,Aven Liberator,Aven Liberator,https://tcgplayer-cdn.tcgplayer.com/product/10833_200w.jpg,1,101,https://cpt.tcgcsv.com/Hl6,2023-10-18T14:58:54.163,1,C,4,Creature — Bird Soldier,2,3,"Flying
+<br>
+Morph 3W <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Aven Liberator is turned face up, target creature you control gains protection from the color of your choice until end of turn.",,0.01,0.25,2.2,0.05,,Normal
+10833,Aven Liberator,Aven Liberator,https://tcgplayer-cdn.tcgplayer.com/product/10833_200w.jpg,1,101,https://cpt.tcgcsv.com/Hl6,2023-10-18T14:58:54.163,1,C,4,Creature — Bird Soldier,2,3,"Flying
+<br>
+Morph 3W <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Aven Liberator is turned face up, target creature you control gains protection from the color of your choice until end of turn.",,0.18,0.46,4.0,0.38,,Foil
+10834,Daru Spiritualist,Daru Spiritualist,https://tcgplayer-cdn.tcgplayer.com/product/10834_200w.jpg,1,101,https://cpt.tcgcsv.com/Jl6,2024-08-20T16:08:22.477,1,C,5,Creature — Cleric,1,1,"Whenever a Cleric you control becomes the target of a spell or ability, it gets +0/+2 until end of turn.",<em>He lifts the spirits of his people so they may descend in wrath upon their foes.</em>,0.01,0.25,1.79,0.15,,Normal
+10834,Daru Spiritualist,Daru Spiritualist,https://tcgplayer-cdn.tcgplayer.com/product/10834_200w.jpg,1,101,https://cpt.tcgcsv.com/Jl6,2024-08-20T16:08:22.477,1,C,5,Creature — Cleric,1,1,"Whenever a Cleric you control becomes the target of a spell or ability, it gets +0/+2 until end of turn.",<em>He lifts the spirits of his people so they may descend in wrath upon their foes.</em>,2.06,4.41,27.82,2.06,3.2,Foil
+10835,Daru Warchief,Daru Warchief,https://tcgplayer-cdn.tcgplayer.com/product/10835_200w.jpg,1,101,https://cpt.tcgcsv.com/Kl6,2025-11-14T02:56:14.7,1,U,6,Creature — Soldier,1,1,"Soldier spells you play cost 1 less to play.
+<br>
+Soldiers you control get +1/+2.",<em>His victories speak for him.</em>,0.79,1.65,27.64,1.5,1.64,Normal
+10835,Daru Warchief,Daru Warchief,https://tcgplayer-cdn.tcgplayer.com/product/10835_200w.jpg,1,101,https://cpt.tcgcsv.com/Kl6,2025-11-14T02:56:14.7,1,U,6,Creature — Soldier,1,1,"Soldier spells you play cost 1 less to play.
+<br>
+Soldiers you control get +1/+2.",<em>His victories speak for him.</em>,8.0,24.65,99.99,24.65,32.36,Foil
+10836,Dawn Elemental,Dawn Elemental,https://tcgplayer-cdn.tcgplayer.com/product/10836_200w.jpg,1,101,https://cpt.tcgcsv.com/Ll6,2025-12-08T15:26:02.343,1,R,7,Creature — Elemental,3,3,"Flying
+<br>
+Prevent all damage that would be dealt to Dawn Elemental.","<em>It was midnight on the Daru Plains, yet it seemed the sun was rising.</em>",0.24,0.63,8.62,0.52,1.19,Normal
+10836,Dawn Elemental,Dawn Elemental,https://tcgplayer-cdn.tcgplayer.com/product/10836_200w.jpg,1,101,https://cpt.tcgcsv.com/Ll6,2025-12-08T15:26:02.343,1,R,7,Creature — Elemental,3,3,"Flying
+<br>
+Prevent all damage that would be dealt to Dawn Elemental.","<em>It was midnight on the Daru Plains, yet it seemed the sun was rising.</em>",6.12,16.54,109.84,13.97,20.0,Foil
+10837,Decree of Justice,Decree of Justice,https://tcgplayer-cdn.tcgplayer.com/product/10837_200w.jpg,1,101,https://cpt.tcgcsv.com/Ml6,2026-08-21T21:41:26.383,1,R,8,Sorcery,,,"Put X 4/4 white Angel creature tokens with flying into play.
+<br>
+Cycling 2W
+<br>
+When you cycle Decree of Justice, you may pay X. If you do, put X 1/1 white Soldier creature tokens into play.",,13.0,18.15,93.27,18.59,25.8,Normal
+10837,Decree of Justice,Decree of Justice,https://tcgplayer-cdn.tcgplayer.com/product/10837_200w.jpg,1,101,https://cpt.tcgcsv.com/Ml6,2026-08-21T21:41:26.383,1,R,8,Sorcery,,,"Put X 4/4 white Angel creature tokens with flying into play.
+<br>
+Cycling 2W
+<br>
+When you cycle Decree of Justice, you may pay X. If you do, put X 1/1 white Soldier creature tokens into play.",,139.99,180.0,366.34,191.04,,Foil
+10838,Dimensional Breach,Dimensional Breach,https://tcgplayer-cdn.tcgplayer.com/product/10838_200w.jpg,1,101,https://cpt.tcgcsv.com/Nl6,2026-08-20T13:03:05.853,1,R,9,Sorcery,,,"Remove all permanents from the game. As long as any of those cards remain removed from the game, at the beginning of each player's upkeep, that player returns one of the removed cards he or she owns to play.",,0.25,0.63,8.99,0.6,,Normal
+10838,Dimensional Breach,Dimensional Breach,https://tcgplayer-cdn.tcgplayer.com/product/10838_200w.jpg,1,101,https://cpt.tcgcsv.com/Nl6,2026-08-20T13:03:05.853,1,R,9,Sorcery,,,"Remove all permanents from the game. As long as any of those cards remain removed from the game, at the beginning of each player's upkeep, that player returns one of the removed cards he or she owns to play.",,4.69,11.67,19.45,11.0,,Foil
+10839,Dragon Scales,Dragon Scales,https://tcgplayer-cdn.tcgplayer.com/product/10839_200w.jpg,1,101,https://cpt.tcgcsv.com/Pl6,2023-10-18T15:40:45.323,1,C,10,Enchant Creature,,,"Enchanted creature gets +1/+2 and attacking doesn't cause it to tap.
+<br>
+When a creature with converted mana cost 6 or more comes into play, you may return Dragon Scales from your graveyard to play enchanting that creature.",,0.04,0.25,5.0,0.15,0.13,Normal
+10839,Dragon Scales,Dragon Scales,https://tcgplayer-cdn.tcgplayer.com/product/10839_200w.jpg,1,101,https://cpt.tcgcsv.com/Pl6,2023-10-18T15:40:45.323,1,C,10,Enchant Creature,,,"Enchanted creature gets +1/+2 and attacking doesn't cause it to tap.
+<br>
+When a creature with converted mana cost 6 or more comes into play, you may return Dragon Scales from your graveyard to play enchanting that creature.",,0.79,1.24,4.95,1.28,,Foil
+10840,Dragonstalker,Dragonstalker,https://tcgplayer-cdn.tcgplayer.com/product/10840_200w.jpg,1,101,https://cpt.tcgcsv.com/Ql6,2023-10-18T15:45:04.45,1,U,11,Creature — Bird Soldier,3,3,"Flying, protection from Dragons","<em>""When the skies are filled with flames, the brave shall step forward to quench them.""<br>—Order prophecy</em>",0.05,0.25,3.14,0.13,,Normal
+10840,Dragonstalker,Dragonstalker,https://tcgplayer-cdn.tcgplayer.com/product/10840_200w.jpg,1,101,https://cpt.tcgcsv.com/Ql6,2023-10-18T15:45:04.45,1,U,11,Creature — Bird Soldier,3,3,"Flying, protection from Dragons","<em>""When the skies are filled with flames, the brave shall step forward to quench them.""<br>—Order prophecy</em>",0.44,0.7,2.03,1.5,,Foil
+10841,Eternal Dragon,Eternal Dragon,https://tcgplayer-cdn.tcgplayer.com/product/10841_200w.jpg,1,101,https://cpt.tcgcsv.com/Rl6,2026-09-12T04:02:39.153,1,R,12,Creature — Dragon Spirit,5,5,"Flying
+<br>
+3WW: Return Eternal Dragon from your graveyard to your hand. Play this ability only during your upkeep.
+<br>
+Plainscycling 2 <em>(2, Discard this card from your hand: Search your library for a plains card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,6.43,8.5,40.75,10.01,,Normal
+10841,Eternal Dragon,Eternal Dragon,https://tcgplayer-cdn.tcgplayer.com/product/10841_200w.jpg,1,101,https://cpt.tcgcsv.com/Rl6,2026-09-12T04:02:39.153,1,R,12,Creature — Dragon Spirit,5,5,"Flying
+<br>
+3WW: Return Eternal Dragon from your graveyard to your hand. Play this ability only during your upkeep.
+<br>
+Plainscycling 2 <em>(2, Discard this card from your hand: Search your library for a plains card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,139.99,195.0,1111.0,176.27,149.99,Foil
+10842,Exiled Doomsayer,Exiled Doomsayer,https://tcgplayer-cdn.tcgplayer.com/product/10842_200w.jpg,1,101,https://cpt.tcgcsv.com/Sl6,2023-10-18T15:54:56.933,1,R,13,Creature — Cleric,1,2,All morph costs cost 2 more. <em>(This doesn't affect the cost to play creatures face down.)</em>,<em>He's desperate to hold back the future because he has seen it.</em>,0.1,0.4,9.99,0.22,0.17,Normal
+10842,Exiled Doomsayer,Exiled Doomsayer,https://tcgplayer-cdn.tcgplayer.com/product/10842_200w.jpg,1,101,https://cpt.tcgcsv.com/Sl6,2023-10-18T15:54:56.933,1,R,13,Creature — Cleric,1,2,All morph costs cost 2 more. <em>(This doesn't affect the cost to play creatures face down.)</em>,<em>He's desperate to hold back the future because he has seen it.</em>,0.49,1.07,19.99,0.49,0.61,Foil
+10843,Force Bubble,Force Bubble,https://tcgplayer-cdn.tcgplayer.com/product/10843_200w.jpg,1,101,https://cpt.tcgcsv.com/Tl6,2023-10-18T16:05:40.553,1,R,14,Enchantment,,,"If damage would be dealt to you, put that many depletion counters on Force Bubble instead.
+<br>
+When there are four or more depletion counters on Force Bubble, sacrifice it.
+<br>
+At end of turn, remove all depletion counters from Force Bubble.",,0.21,0.5,36.49,0.43,0.39,Normal
+10843,Force Bubble,Force Bubble,https://tcgplayer-cdn.tcgplayer.com/product/10843_200w.jpg,1,101,https://cpt.tcgcsv.com/Tl6,2023-10-18T16:05:40.553,1,R,14,Enchantment,,,"If damage would be dealt to you, put that many depletion counters on Force Bubble instead.
+<br>
+When there are four or more depletion counters on Force Bubble, sacrifice it.
+<br>
+At end of turn, remove all depletion counters from Force Bubble.",,4.8,5.99,29.36,5.53,7.47,Foil
+10844,Frontline Strategist,Frontline Strategist,https://tcgplayer-cdn.tcgplayer.com/product/10844_200w.jpg,1,101,https://cpt.tcgcsv.com/Vl6,2023-10-18T16:10:32.013,1,C,15,Creature — Soldier,1,1,"Morph W <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Frontline Strategist is turned face up, prevent all combat damage non-Soldiers would deal this turn.",,0.01,0.25,2.09,0.06,,Normal
+10844,Frontline Strategist,Frontline Strategist,https://tcgplayer-cdn.tcgplayer.com/product/10844_200w.jpg,1,101,https://cpt.tcgcsv.com/Vl6,2023-10-18T16:10:32.013,1,C,15,Creature — Soldier,1,1,"Morph W <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Frontline Strategist is turned face up, prevent all combat damage non-Soldiers would deal this turn.",,0.34,0.58,2.29,0.48,,Foil
+10845,Gilded Light,Gilded Light,https://tcgplayer-cdn.tcgplayer.com/product/10845_200w.jpg,1,101,https://cpt.tcgcsv.com/Wl6,2023-10-18T16:14:53.423,1,U,16,Instant,,,"You can’t be the target of spells or abilities this turn.
+<br>
+Cycling 2 <em>(2, Discard this card from your hand: Draw a card.)</em>","<em>""Whoever survives the first blow lives to land the second.""</em>",0.08,0.33,7.17,0.32,0.3,Normal
+10845,Gilded Light,Gilded Light,https://tcgplayer-cdn.tcgplayer.com/product/10845_200w.jpg,1,101,https://cpt.tcgcsv.com/Wl6,2023-10-18T16:14:53.423,1,U,16,Instant,,,"You can’t be the target of spells or abilities this turn.
+<br>
+Cycling 2 <em>(2, Discard this card from your hand: Draw a card.)</em>","<em>""Whoever survives the first blow lives to land the second.""</em>",1.79,2.64,4.72,2.93,,Foil
+10846,Guilty Conscience,Guilty Conscience,https://tcgplayer-cdn.tcgplayer.com/product/10846_200w.jpg,1,101,https://cpt.tcgcsv.com/Xl6,2026-08-13T19:48:01.507,1,C,17,Enchant Creature,,,"Whenever enchanted creature deals damage, Guilty Conscience deals that much damage to enchanted creature.","<em>Those who most feel guilt don't need to, while those who most need to feel guilt never do.<br>—Order proverb</em>",0.16,1.2,10.95,1.16,0.61,Normal
+10846,Guilty Conscience,Guilty Conscience,https://tcgplayer-cdn.tcgplayer.com/product/10846_200w.jpg,1,101,https://cpt.tcgcsv.com/Xl6,2026-08-13T19:48:01.507,1,C,17,Enchant Creature,,,"Whenever enchanted creature deals damage, Guilty Conscience deals that much damage to enchanted creature.","<em>Those who most feel guilt don't need to, while those who most need to feel guilt never do.<br>—Order proverb</em>",9.53,15.88,54.69,19.48,20.9,Foil
+10847,Karona's Zealot,Karonas Zealot,https://tcgplayer-cdn.tcgplayer.com/product/10847_200w.jpg,1,101,https://cpt.tcgcsv.com/Zl6,2026-05-23T04:00:50.23,1,U,18,Creature — Cleric,2,5,"Morph 3WW <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Karona’s Zealot is turned face up, all damage that would be dealt to it this turn is dealt to target creature instead.",,0.02,0.25,7.17,0.15,0.1,Normal
+10847,Karona's Zealot,Karonas Zealot,https://tcgplayer-cdn.tcgplayer.com/product/10847_200w.jpg,1,101,https://cpt.tcgcsv.com/Zl6,2026-05-23T04:00:50.23,1,U,18,Creature — Cleric,2,5,"Morph 3WW <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Karona’s Zealot is turned face up, all damage that would be dealt to it this turn is dealt to target creature instead.",,0.4,0.82,7.17,0.92,0.4,Foil
+10848,Rain of Blades,Rain of Blades,https://tcgplayer-cdn.tcgplayer.com/product/10848_200w.jpg,1,101,https://cpt.tcgcsv.com/-l6,2026-05-23T04:05:44.517,1,U,20,Instant,,,Rain of Blades deals 1 damage to each attacking creature.,"<em>Some say they are the weapons of heroes fallen in battle, eager for one last chance at glory.</em>",0.01,0.26,2.99,0.16,,Normal
+10848,Rain of Blades,Rain of Blades,https://tcgplayer-cdn.tcgplayer.com/product/10848_200w.jpg,1,101,https://cpt.tcgcsv.com/-l6,2026-05-23T04:05:44.517,1,U,20,Instant,,,Rain of Blades deals 1 damage to each attacking creature.,"<em>Some say they are the weapons of heroes fallen in battle, eager for one last chance at glory.</em>",0.53,0.91,7.17,1.26,0.79,Foil
+10849,Recuperate,Recuperate,https://tcgplayer-cdn.tcgplayer.com/product/10849_200w.jpg,1,101,https://cpt.tcgcsv.com/_l6,2023-10-18T17:49:33.577,1,C,21,Instant,,,Choose one — You gain 6 life; or prevent the next 6 damage that would be dealt to target creature this turn.,"<em>""Rise once more, so you may continue to destroy our enemies.""<br>—Karona, false god</em>",0.01,0.24,1.8,0.07,,Normal
+10849,Recuperate,Recuperate,https://tcgplayer-cdn.tcgplayer.com/product/10849_200w.jpg,1,101,https://cpt.tcgcsv.com/_l6,2023-10-18T17:49:33.577,1,C,21,Instant,,,Choose one — You gain 6 life; or prevent the next 6 damage that would be dealt to target creature this turn.,"<em>""Rise once more, so you may continue to destroy our enemies.""<br>—Karona, false god</em>",0.22,0.49,2.2,0.46,,Foil
+10850,Reward the Faithful,Reward the Faithful,https://tcgplayer-cdn.tcgplayer.com/product/10850_200w.jpg,1,101,https://cpt.tcgcsv.com/0m6,2023-10-18T17:51:00.08,1,U,22,Instant,,,Any number of target players each gain life equal to the highest converted mana cost among permanents you control.,"<em>""When you have drunk your fill, pass the cup to others who thirst.""</em>",0.05,0.27,8.71,0.26,,Normal
+10850,Reward the Faithful,Reward the Faithful,https://tcgplayer-cdn.tcgplayer.com/product/10850_200w.jpg,1,101,https://cpt.tcgcsv.com/0m6,2023-10-18T17:51:00.08,1,U,22,Instant,,,Any number of target players each gain life equal to the highest converted mana cost among permanents you control.,"<em>""When you have drunk your fill, pass the cup to others who thirst.""</em>",1.46,3.49,22.9,5.29,,Foil
+10851,Trap Digger,Trap Digger,https://tcgplayer-cdn.tcgplayer.com/product/10851_200w.jpg,1,101,https://cpt.tcgcsv.com/2m6,2023-10-18T17:35:14.703,1,R,24,Creature — Soldier,1,3,"2W, T: Put a trap counter on target land you control.
+<br>
+Sacrifice a land with a trap counter on it: Trap Digger deals 3 damage to target attacking creature without flying.",,0.06,0.41,9.62,0.17,0.22,Normal
+10851,Trap Digger,Trap Digger,https://tcgplayer-cdn.tcgplayer.com/product/10851_200w.jpg,1,101,https://cpt.tcgcsv.com/2m6,2023-10-18T17:35:14.703,1,R,24,Creature — Soldier,1,3,"2W, T: Put a trap counter on target land you control.
+<br>
+Sacrifice a land with a trap counter on it: Trap Digger deals 3 damage to target attacking creature without flying.",,0.86,2.09,4.2,2.0,,Foil
+10852,Wing Shards,Wing Shards,https://tcgplayer-cdn.tcgplayer.com/product/10852_200w.jpg,1,101,https://cpt.tcgcsv.com/3m6,2023-10-18T17:45:22.273,1,U,25,Instant,,,"Target player sacrifices an attacking creature.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn.)</em>",,0.07,0.33,7.3,0.21,0.2,Normal
+10852,Wing Shards,Wing Shards,https://tcgplayer-cdn.tcgplayer.com/product/10852_200w.jpg,1,101,https://cpt.tcgcsv.com/3m6,2023-10-18T17:45:22.273,1,U,25,Instant,,,"Target player sacrifices an attacking creature.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn.)</em>",,3.37,4.81,19.99,4.81,,Foil
+10853,Wipe Clean,Wipe Clean,https://tcgplayer-cdn.tcgplayer.com/product/10853_200w.jpg,1,101,https://cpt.tcgcsv.com/5m6,2023-10-18T17:46:26.023,1,C,26,Instant,,,"Remove target enchantment from the game.
+<br>
+Cycling 3 <em>(3, Discard this card from your hand: Draw a card.)</em>","<em>""The light of the Ancestor will scour the taint of darkness from the land.""</em>",0.03,0.25,10.59,0.1,,Normal
+10853,Wipe Clean,Wipe Clean,https://tcgplayer-cdn.tcgplayer.com/product/10853_200w.jpg,1,101,https://cpt.tcgcsv.com/5m6,2023-10-18T17:46:26.023,1,C,26,Instant,,,"Remove target enchantment from the game.
+<br>
+Cycling 3 <em>(3, Discard this card from your hand: Draw a card.)</em>","<em>""The light of the Ancestor will scour the taint of darkness from the land.""</em>",0.4,0.65,10.16,0.43,,Foil
+10854,Zealous Inquisitor,Zealous Inquisitor,https://tcgplayer-cdn.tcgplayer.com/product/10854_200w.jpg,1,101,https://cpt.tcgcsv.com/6m6,2024-08-20T16:08:22.587,1,C,27,Creature — Cleric,2,2,"1W: The next time 1 damage would be dealt to Zealous Inquisitor this turn, that damage is dealt to target creature instead.","<em>""I only return what rightly belongs to another.""</em>",0.01,0.25,4.99,0.1,0.01,Normal
+10854,Zealous Inquisitor,Zealous Inquisitor,https://tcgplayer-cdn.tcgplayer.com/product/10854_200w.jpg,1,101,https://cpt.tcgcsv.com/6m6,2024-08-20T16:08:22.587,1,C,27,Creature — Cleric,2,2,"1W: The next time 1 damage would be dealt to Zealous Inquisitor this turn, that damage is dealt to target creature instead.","<em>""I only return what rightly belongs to another.""</em>",0.25,0.52,7.86,0.42,,Foil
+10855,Aphetto Runecaster,Aphetto Runecaster,https://tcgplayer-cdn.tcgplayer.com/product/10855_200w.jpg,1,101,https://cpt.tcgcsv.com/7m6,2026-09-12T03:59:23.147,1,U,28,Creature — Wizard,2,3,"Whenever a creature is turned face up, you may draw a card.","<em>""The ignorant fear change; the wise use it as a weapon.""</em>",0.09,0.41,9.95,0.37,0.2,Normal
+10855,Aphetto Runecaster,Aphetto Runecaster,https://tcgplayer-cdn.tcgplayer.com/product/10855_200w.jpg,1,101,https://cpt.tcgcsv.com/7m6,2026-09-12T03:59:23.147,1,U,28,Creature — Wizard,2,3,"Whenever a creature is turned face up, you may draw a card.","<em>""The ignorant fear change; the wise use it as a weapon.""</em>",1.97,5.36,15.69,5.96,2.9,Foil
+10856,Brain Freeze,Brain Freeze,https://tcgplayer-cdn.tcgplayer.com/product/10856_200w.jpg,1,101,https://cpt.tcgcsv.com/8m6,2026-04-20T19:06:06.803,1,U,29,Instant,,,"Target player puts the top three cards of his or her library into his or her graveyard.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,3.8,6.29,47.59,5.29,5.43,Normal
+10856,Brain Freeze,Brain Freeze,https://tcgplayer-cdn.tcgplayer.com/product/10856_200w.jpg,1,101,https://cpt.tcgcsv.com/8m6,2026-04-20T19:06:06.803,1,U,29,Instant,,,"Target player puts the top three cards of his or her library into his or her graveyard.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,209.95,289.99,457.49,300.19,,Foil
+10857,Coast Watcher,Coast Watcher,https://tcgplayer-cdn.tcgplayer.com/product/10857_200w.jpg,1,101,https://cpt.tcgcsv.com/9m6,2023-10-18T15:20:00.417,1,C,30,Creature — Bird Soldier,1,1,"Flying, protection from green","<em>The aven came to fear the forest's clawing branches, but the watchers quickly renewed their courage.</em>",0.02,0.24,2.0,0.12,,Normal
+10857,Coast Watcher,Coast Watcher,https://tcgplayer-cdn.tcgplayer.com/product/10857_200w.jpg,1,101,https://cpt.tcgcsv.com/9m6,2023-10-18T15:20:00.417,1,C,30,Creature — Bird Soldier,1,1,"Flying, protection from green","<em>The aven came to fear the forest's clawing branches, but the watchers quickly renewed their courage.</em>",0.27,0.48,4.45,0.44,,Foil
+10858,Day of the Dragons,Day of the Dragons,https://tcgplayer-cdn.tcgplayer.com/product/10858_200w.jpg,1,101,https://cpt.tcgcsv.com/bm6,2023-10-18T15:25:21.297,1,R,31,Enchantment,,,"When Day of the Dragons comes into play, remove all creatures you control from the game. Then put that many 5/5 red Dragon creature tokens with flying into play.
+<br>
+When Day of the Dragons leaves play, sacrifice all Dragons you control. Then return the removed cards to play under your control.",,0.2,0.54,2.12,0.47,,Normal
+10858,Day of the Dragons,Day of the Dragons,https://tcgplayer-cdn.tcgplayer.com/product/10858_200w.jpg,1,101,https://cpt.tcgcsv.com/bm6,2023-10-18T15:25:21.297,1,R,31,Enchantment,,,"When Day of the Dragons comes into play, remove all creatures you control from the game. Then put that many 5/5 red Dragon creature tokens with flying into play.
+<br>
+When Day of the Dragons leaves play, sacrifice all Dragons you control. Then return the removed cards to play under your control.",,9.06,17.52,79.64,15.18,,Foil
+10859,Dispersal Shield,Dispersal Shield,https://tcgplayer-cdn.tcgplayer.com/product/10859_200w.jpg,1,101,https://cpt.tcgcsv.com/cm6,2024-08-20T16:08:22.773,1,C,33,Instant,,,Counter target spell if its converted mana cost is less than or equal to the highest converted mana cost among permanents you control.,"<em>""Maybe next time.""</em>",0.04,0.25,4.0,0.15,,Normal
+10859,Dispersal Shield,Dispersal Shield,https://tcgplayer-cdn.tcgplayer.com/product/10859_200w.jpg,1,101,https://cpt.tcgcsv.com/cm6,2024-08-20T16:08:22.773,1,C,33,Instant,,,Counter target spell if its converted mana cost is less than or equal to the highest converted mana cost among permanents you control.,"<em>""Maybe next time.""</em>",2.5,5.05,29.28,8.49,11.96,Foil
+10860,Dragon Wings,Dragon Wings,https://tcgplayer-cdn.tcgplayer.com/product/10860_200w.jpg,1,101,https://cpt.tcgcsv.com/dm6,2026-03-14T02:44:58.227,1,C,34,Enchant Creature,,,"Enchanted creature has flying.
+<br>
+Cycling 1U <em>(1U, Discard this card from your hand: Draw a card.)</em>
+<br>
+When a creature with converted mana cost 6 or more comes into play, you may return Dragon Wings from your graveyard to play enchanting that creature.",,0.09,0.3,4.69,0.19,0.11,Normal
+10860,Dragon Wings,Dragon Wings,https://tcgplayer-cdn.tcgplayer.com/product/10860_200w.jpg,1,101,https://cpt.tcgcsv.com/dm6,2026-03-14T02:44:58.227,1,C,34,Enchant Creature,,,"Enchanted creature has flying.
+<br>
+Cycling 1U <em>(1U, Discard this card from your hand: Draw a card.)</em>
+<br>
+When a creature with converted mana cost 6 or more comes into play, you may return Dragon Wings from your graveyard to play enchanting that creature.",,2.5,5.01,8.0,5.4,,Foil
+10861,Faces of the Past,Faces of the Past,https://tcgplayer-cdn.tcgplayer.com/product/10861_200w.jpg,1,101,https://cpt.tcgcsv.com/fm6,2026-09-12T04:03:59.23,1,R,35,Enchantment,,,"Whenever a creature is put into a graveyard from play, tap or untap all creatures that share a creature type with it.",<em>The ties that bind can also strangle.</em>,2.5,5.14,27.22,5.12,5.43,Normal
+10861,Faces of the Past,Faces of the Past,https://tcgplayer-cdn.tcgplayer.com/product/10861_200w.jpg,1,101,https://cpt.tcgcsv.com/fm6,2026-09-12T04:03:59.23,1,R,35,Enchantment,,,"Whenever a creature is put into a graveyard from play, tap or untap all creatures that share a creature type with it.",<em>The ties that bind can also strangle.</em>,30.0,38.62,99.99,30.53,,Foil
+10862,Frozen Solid,Frozen Solid,https://tcgplayer-cdn.tcgplayer.com/product/10862_200w.jpg,1,101,https://cpt.tcgcsv.com/gm6,2024-08-20T16:08:22.87,1,C,36,Enchant Creature,,,"Enchanted creature doesn’t untap during its controllers untap step.
+<br>
+When damage is dealt to enchanted creature, destroy it.",,0.01,0.25,3.99,0.1,,Normal
+10862,Frozen Solid,Frozen Solid,https://tcgplayer-cdn.tcgplayer.com/product/10862_200w.jpg,1,101,https://cpt.tcgcsv.com/gm6,2024-08-20T16:08:22.87,1,C,36,Enchant Creature,,,"Enchanted creature doesn’t untap during its controllers untap step.
+<br>
+When damage is dealt to enchanted creature, destroy it.",,0.23,0.5,7.17,0.47,0.23,Foil
+10863,Hindering Touch,Hindering Touch,https://tcgplayer-cdn.tcgplayer.com/product/10863_200w.jpg,1,101,https://cpt.tcgcsv.com/hm6,2023-10-18T16:32:37.313,1,C,37,Instant,,,"Counter target spell unless its controller pays 2.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,0.02,0.25,3.0,0.12,,Normal
+10863,Hindering Touch,Hindering Touch,https://tcgplayer-cdn.tcgplayer.com/product/10863_200w.jpg,1,101,https://cpt.tcgcsv.com/hm6,2023-10-18T16:32:37.313,1,C,37,Instant,,,"Counter target spell unless its controller pays 2.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,0.3,0.51,5.0,0.49,,Foil
+10864,Long-Term Plans,Long Term Plans,https://tcgplayer-cdn.tcgplayer.com/product/10864_200w.jpg,1,101,https://cpt.tcgcsv.com/jm6,2026-07-22T01:18:06.807,1,U,38,Instant,,,"Search your library for a card, shuffle your library, then put that card third from the top.","<em>""Wait, it'll come to me in a minute.""</em>",2.0,4.44,48.99,4.6,3.8,Normal
+10864,Long-Term Plans,Long Term Plans,https://tcgplayer-cdn.tcgplayer.com/product/10864_200w.jpg,1,101,https://cpt.tcgcsv.com/jm6,2026-07-22T01:18:06.807,1,U,38,Instant,,,"Search your library for a card, shuffle your library, then put that card third from the top.","<em>""Wait, it'll come to me in a minute.""</em>",31.96,51.23,210.3,52.46,33.99,Foil
+10865,Mercurial Kite,Mercurial Kite,https://tcgplayer-cdn.tcgplayer.com/product/10865_200w.jpg,1,101,https://cpt.tcgcsv.com/km6,2026-05-23T04:03:29.05,1,C,39,Creature — Bird,2,2,"Flying
+<br>
+Whenever Mercurial Kite deals damage to a creature, tap that creature. It doesn’t untap during its controller’s next untap step.",,0.01,0.25,1.63,0.09,,Normal
+10865,Mercurial Kite,Mercurial Kite,https://tcgplayer-cdn.tcgplayer.com/product/10865_200w.jpg,1,101,https://cpt.tcgcsv.com/km6,2026-05-23T04:03:29.05,1,C,39,Creature — Bird,2,2,"Flying
+<br>
+Whenever Mercurial Kite deals damage to a creature, tap that creature. It doesn’t untap during its controller’s next untap step.",,0.15,0.47,7.17,0.48,0.63,Foil
+10866,Metamorphose,Metamorphose,https://tcgplayer-cdn.tcgplayer.com/product/10866_200w.jpg,1,101,https://cpt.tcgcsv.com/lm6,2023-10-18T16:47:36.437,1,U,40,Instant,,,"Put target permanent an opponent controls on top of its owner’s library. That opponent may put an artifact, creature, enchantment, or land card from his or her hand into play.","<em>If it's not one thing, it's another.</em>",0.79,1.77,18.99,1.78,1.2,Normal
+10866,Metamorphose,Metamorphose,https://tcgplayer-cdn.tcgplayer.com/product/10866_200w.jpg,1,101,https://cpt.tcgcsv.com/lm6,2023-10-18T16:47:36.437,1,U,40,Instant,,,"Put target permanent an opponent controls on top of its owner’s library. That opponent may put an artifact, creature, enchantment, or land card from his or her hand into play.","<em>If it's not one thing, it's another.</em>",13.18,22.49,35.99,17.34,,Foil
+10867,Mind's Desire,Minds Desire,https://tcgplayer-cdn.tcgplayer.com/product/10867_200w.jpg,1,101,https://cpt.tcgcsv.com/mm6,2023-10-18T16:48:37.3,1,R,41,Sorcery,,,"Shuffle your library. Then remove the top card of your library from the game. Until end of turn, you may play it as though it were in your hand without paying its mana cost. <em>(If it has X in its mana cost, X is 0.)</em>
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn.)</em>",,0.83,2.39,54.0,3.37,3.37,Normal
+10867,Mind's Desire,Minds Desire,https://tcgplayer-cdn.tcgplayer.com/product/10867_200w.jpg,1,101,https://cpt.tcgcsv.com/mm6,2023-10-18T16:48:37.3,1,R,41,Sorcery,,,"Shuffle your library. Then remove the top card of your library from the game. Until end of turn, you may play it as though it were in your hand without paying its mana cost. <em>(If it has X in its mana cost, X is 0.)</em>
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn.)</em>",,92.27,166.25,299.65,92.27,120.15,Foil
+10868,Mischievous Quanar,Mischievous Quanar,https://tcgplayer-cdn.tcgplayer.com/product/10868_200w.jpg,1,101,https://cpt.tcgcsv.com/nm6,2023-10-18T16:50:24.203,1,R,42,Creature — Beast,3,3,"3UU: Turn Mischievous Quanar face down.
+<br>
+Morph 1UU <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Mischievous Quanar is turned face up, copy target instant or sorcery spell. You may choose new targets for that copy.",,0.5,0.99,22.0,0.99,,Normal
+10868,Mischievous Quanar,Mischievous Quanar,https://tcgplayer-cdn.tcgplayer.com/product/10868_200w.jpg,1,101,https://cpt.tcgcsv.com/nm6,2023-10-18T16:50:24.203,1,R,42,Creature — Beast,3,3,"3UU: Turn Mischievous Quanar face down.
+<br>
+Morph 1UU <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Mischievous Quanar is turned face up, copy target instant or sorcery spell. You may choose new targets for that copy.",,6.99,11.4,51.15,11.84,12.95,Foil
+10869,Mistform Warchief,Mistform Warchief,https://tcgplayer-cdn.tcgplayer.com/product/10869_200w.jpg,1,101,https://cpt.tcgcsv.com/pm6,2026-01-02T20:55:34.127,1,U,43,Creature — Illusion,1,3,"Creature spells you play that share a creature type with Mistform Warchief cost 1 less to play.
+<br>
+T: Mistform Warchief's type becomes the creature type of your choice until end of turn.",,0.05,0.26,9.99,0.22,,Normal
+10869,Mistform Warchief,Mistform Warchief,https://tcgplayer-cdn.tcgplayer.com/product/10869_200w.jpg,1,101,https://cpt.tcgcsv.com/pm6,2026-01-02T20:55:34.127,1,U,43,Creature — Illusion,1,3,"Creature spells you play that share a creature type with Mistform Warchief cost 1 less to play.
+<br>
+T: Mistform Warchief's type becomes the creature type of your choice until end of turn.",,1.5,2.49,9.95,2.57,,Foil
+10870,Parallel Thoughts,Parallel Thoughts,https://tcgplayer-cdn.tcgplayer.com/product/10870_200w.jpg,1,101,https://cpt.tcgcsv.com/qm6,2025-12-09T15:03:00.813,1,R,44,Enchantment,,,"When Parallel Thoughts comes into play, search your library for seven cards, remove them from the game in a face-down pile, and shuffle that pile. Then shuffle your library.
+<br>
+If you would draw a card, you may instead put the top card of the pile you removed into your hand.",,0.8,1.5,9.99,1.5,1.99,Normal
+10870,Parallel Thoughts,Parallel Thoughts,https://tcgplayer-cdn.tcgplayer.com/product/10870_200w.jpg,1,101,https://cpt.tcgcsv.com/qm6,2025-12-09T15:03:00.813,1,R,44,Enchantment,,,"When Parallel Thoughts comes into play, search your library for seven cards, remove them from the game in a face-down pile, and shuffle that pile. Then shuffle your library.
+<br>
+If you would draw a card, you may instead put the top card of the pile you removed into your hand.",,11.99,18.37,597.0,16.65,,Foil
+10871,Pemmin's Aura,Pemmins Aura,https://tcgplayer-cdn.tcgplayer.com/product/10871_200w.jpg,1,101,https://cpt.tcgcsv.com/rm6,2025-12-03T20:53:42.887,1,U,45,Enchant Creature,,,"U: Untap enchanted creature.
+<br>
+U: Enchanted creature gains flying until end of turn.
+<br>
+U: Enchanted creature can’t be the target of spells or abilities this turn.
+<br>
+1: Enchanted creature gets +1/-1 or -1/+1 until end of turn.",,4.99,8.24,225.14,7.2,10.39,Normal
+10871,Pemmin's Aura,Pemmins Aura,https://tcgplayer-cdn.tcgplayer.com/product/10871_200w.jpg,1,101,https://cpt.tcgcsv.com/rm6,2025-12-03T20:53:42.887,1,U,45,Enchant Creature,,,"U: Untap enchanted creature.
+<br>
+U: Enchanted creature gains flying until end of turn.
+<br>
+U: Enchanted creature can’t be the target of spells or abilities this turn.
+<br>
+1: Enchanted creature gets +1/-1 or -1/+1 until end of turn.",,62.85,78.39,149.99,77.1,,Foil
+10872,Raven Guild Initiate,Raven Guild Initiate,https://tcgplayer-cdn.tcgplayer.com/product/10872_200w.jpg,1,101,https://cpt.tcgcsv.com/sm6,2023-10-18T17:08:03.32,1,C,46,Creature — Wizard,1,4,Morph—Return a Bird you control to its owner’s hand. <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>,<em>The Raven Guild soars on winds of unease.</em>,0.01,0.25,7.17,0.17,0.06,Normal
+10872,Raven Guild Initiate,Raven Guild Initiate,https://tcgplayer-cdn.tcgplayer.com/product/10872_200w.jpg,1,101,https://cpt.tcgcsv.com/sm6,2023-10-18T17:08:03.32,1,C,46,Creature — Wizard,1,4,Morph—Return a Bird you control to its owner’s hand. <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>,<em>The Raven Guild soars on winds of unease.</em>,0.22,0.88,11.66,0.88,0.5,Foil
+10873,Raven Guild Master,Raven Guild Master,https://tcgplayer-cdn.tcgplayer.com/product/10873_200w.jpg,1,101,https://cpt.tcgcsv.com/tm6,2026-06-02T00:24:44.69,1,R,47,Creature — Wizard Mutant,1,1,"Whenever Raven Guildmaster deals combat damage to a player, that player removes the top ten cards of his or her library from the game.
+<br>
+Morph 2UU <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>",,0.64,1.02,3.03,0.93,,Normal
+10873,Raven Guild Master,Raven Guild Master,https://tcgplayer-cdn.tcgplayer.com/product/10873_200w.jpg,1,101,https://cpt.tcgcsv.com/tm6,2026-06-02T00:24:44.69,1,R,47,Creature — Wizard Mutant,1,1,"Whenever Raven Guildmaster deals combat damage to a player, that player removes the top ten cards of his or her library from the game.
+<br>
+Morph 2UU <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>",,11.0,12.99,84.02,12.9,,Foil
+10874,Riptide Survivor,Riptide Survivor,https://tcgplayer-cdn.tcgplayer.com/product/10874_200w.jpg,1,101,https://cpt.tcgcsv.com/vm6,2026-05-23T04:07:01.307,1,U,48,Creature — Wizard,2,1,"Morph 1UU <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+Whenever Riptide Survivor is turned face up, discard two cards from your hand, then draw three cards.",,0.05,0.29,1.99,0.27,,Normal
+10874,Riptide Survivor,Riptide Survivor,https://tcgplayer-cdn.tcgplayer.com/product/10874_200w.jpg,1,101,https://cpt.tcgcsv.com/vm6,2026-05-23T04:07:01.307,1,U,48,Creature — Wizard,2,1,"Morph 1UU <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+Whenever Riptide Survivor is turned face up, discard two cards from your hand, then draw three cards.",,0.77,2.99,18.74,2.28,2.92,Foil
+10875,Rush of Knowledge,Rush of Knowledge,https://tcgplayer-cdn.tcgplayer.com/product/10875_200w.jpg,1,101,https://cpt.tcgcsv.com/wm6,2023-10-18T17:55:28.87,1,C,49,Sorcery,,,Draw cards equal to the highest converted mana cost among permanents you control.,"<em>""Limitless power is glorious until you gain limitless understanding.""<br>—Ixidor, reality sculptor</em>",0.09,0.3,3.08,0.28,,Normal
+10875,Rush of Knowledge,Rush of Knowledge,https://tcgplayer-cdn.tcgplayer.com/product/10875_200w.jpg,1,101,https://cpt.tcgcsv.com/wm6,2023-10-18T17:55:28.87,1,C,49,Sorcery,,,Draw cards equal to the highest converted mana cost among permanents you control.,"<em>""Limitless power is glorious until you gain limitless understanding.""<br>—Ixidor, reality sculptor</em>",3.0,4.81,19.99,9.51,,Foil
+10876,Scornful Egotist,Scornful Egotist,https://tcgplayer-cdn.tcgplayer.com/product/10876_200w.jpg,1,101,https://cpt.tcgcsv.com/xm6,2024-08-20T16:08:22.977,1,C,50,Creature — Wizard,1,1,Morph U <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>,"<em>""Once I was human. Now I am far more.""</em>",0.01,0.25,9.99,0.15,,Normal
+10876,Scornful Egotist,Scornful Egotist,https://tcgplayer-cdn.tcgplayer.com/product/10876_200w.jpg,1,101,https://cpt.tcgcsv.com/xm6,2024-08-20T16:08:22.977,1,C,50,Creature — Wizard,1,1,Morph U <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>,"<em>""Once I was human. Now I am far more.""</em>",0.59,1.3,7.17,1.3,,Foil
+10877,Shoreline Ranger,Shoreline Ranger,https://tcgplayer-cdn.tcgplayer.com/product/10877_200w.jpg,1,101,https://cpt.tcgcsv.com/zm6,2024-08-20T16:08:23.027,1,C,51,Creature — Bird Soldier,3,4,"Flying
+<br>
+Islandcycling 2 <em>(2, Discard this card from your hand: Search your library for an island card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,0.01,0.24,2.99,0.1,,Normal
+10877,Shoreline Ranger,Shoreline Ranger,https://tcgplayer-cdn.tcgplayer.com/product/10877_200w.jpg,1,101,https://cpt.tcgcsv.com/zm6,2024-08-20T16:08:23.027,1,C,51,Creature — Bird Soldier,3,4,"Flying
+<br>
+Islandcycling 2 <em>(2, Discard this card from your hand: Search your library for an island card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,0.2,1.25,96.95,1.21,0.78,Foil
+10878,Stifle,Stifle,https://tcgplayer-cdn.tcgplayer.com/product/10878_200w.jpg,1,101,https://cpt.tcgcsv.com/Bm6,2024-05-31T19:17:14.167,1,R,52,Instant,,,Counter target activated or triggered ability. <em>(Mana abilities can't be countered.)</em>,"<em>""If I wanted your opinion, I'd have told you what it was.""<br>—Pemmin, Riptide survivor</em>",25.28,37.99,249.78,36.45,26.0,Normal
+10878,Stifle,Stifle,https://tcgplayer-cdn.tcgplayer.com/product/10878_200w.jpg,1,101,https://cpt.tcgcsv.com/Bm6,2024-05-31T19:17:14.167,1,R,52,Instant,,,Counter target activated or triggered ability. <em>(Mana abilities can't be countered.)</em>,"<em>""If I wanted your opinion, I'd have told you what it was.""<br>—Pemmin, Riptide survivor</em>",744.98,812.5,4130.79,399.99,744.98,Foil
+10879,Temporal Fissure,Temporal Fissure,https://tcgplayer-cdn.tcgplayer.com/product/10879_200w.jpg,1,101,https://cpt.tcgcsv.com/Cm6,2024-03-24T09:55:16.29,1,C,53,Sorcery,,,"Return target permanent to its owner's hand.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,0.05,0.3,7.17,0.27,0.1,Normal
+10879,Temporal Fissure,Temporal Fissure,https://tcgplayer-cdn.tcgplayer.com/product/10879_200w.jpg,1,101,https://cpt.tcgcsv.com/Cm6,2024-03-24T09:55:16.29,1,C,53,Sorcery,,,"Return target permanent to its owner's hand.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,4.0,6.13,19.08,6.13,7.21,Foil
+10880,Thundercloud Elemental,Thundercloud Elemental,https://tcgplayer-cdn.tcgplayer.com/product/10880_200w.jpg,1,101,https://cpt.tcgcsv.com/Dm6,2026-03-23T23:55:24.533,1,U,54,Creature — Elemental,3,4,"Flying
+<br>
+3U: Tap all creatures with power 2 or less.
+<br>
+3U: All other creatures lose flying until end of turn.",<em>Some days it's better to stay inside.</em>,0.05,0.25,7.17,0.12,0.05,Normal
+10880,Thundercloud Elemental,Thundercloud Elemental,https://tcgplayer-cdn.tcgplayer.com/product/10880_200w.jpg,1,101,https://cpt.tcgcsv.com/Dm6,2026-03-23T23:55:24.533,1,U,54,Creature — Elemental,3,4,"Flying
+<br>
+3U: Tap all creatures with power 2 or less.
+<br>
+3U: All other creatures lose flying until end of turn.",<em>Some days it's better to stay inside.</em>,0.31,0.5,7.17,0.55,0.31,Foil
+10881,Bladewing's Thrall,Bladewings Thrall,https://tcgplayer-cdn.tcgplayer.com/product/10881_200w.jpg,1,101,https://cpt.tcgcsv.com/Fm6,2023-10-18T15:00:43.467,1,U,55,Creature — Zombie,3,3,"Bladewing's Thrall has flying as long as you control a Dragon.
+<br>
+When a Dragon comes into play, you may return Bladewing's Thrall from your graveyard to play.",,0.13,0.28,9.99,0.16,,Normal
+10881,Bladewing's Thrall,Bladewings Thrall,https://tcgplayer-cdn.tcgplayer.com/product/10881_200w.jpg,1,101,https://cpt.tcgcsv.com/Fm6,2023-10-18T15:00:43.467,1,U,55,Creature — Zombie,3,3,"Bladewing's Thrall has flying as long as you control a Dragon.
+<br>
+When a Dragon comes into play, you may return Bladewing's Thrall from your graveyard to play.",,2.0,3.0,10.0,2.91,,Foil
+10882,Cabal Conditioning,Cabal Conditioning,https://tcgplayer-cdn.tcgplayer.com/product/10882_200w.jpg,1,101,https://cpt.tcgcsv.com/Gm6,2023-10-18T15:08:55.38,1,R,56,Sorcery,,,Any number of target players each discards cards from his or her hand equal to the highest converted mana cost among permanents you control.,"<em>""Hear only the Cabal's voice.<br>See only the Cabal's way.<br>Speak only the Cabal's word.""<br>—Cabal mantra</em>",0.24,2.5,14.93,2.81,1.96,Normal
+10882,Cabal Conditioning,Cabal Conditioning,https://tcgplayer-cdn.tcgplayer.com/product/10882_200w.jpg,1,101,https://cpt.tcgcsv.com/Gm6,2023-10-18T15:08:55.38,1,R,56,Sorcery,,,Any number of target players each discards cards from his or her hand equal to the highest converted mana cost among permanents you control.,"<em>""Hear only the Cabal's voice.<br>See only the Cabal's way.<br>Speak only the Cabal's word.""<br>—Cabal mantra</em>",11.93,29.99,48.38,10.76,,Foil
+10883,Cabal Interrogator,Cabal Interrogator,https://tcgplayer-cdn.tcgplayer.com/product/10883_200w.jpg,1,101,https://cpt.tcgcsv.com/Hm6,2026-03-28T02:41:03.963,1,U,57,Creature — Zombie Wizard,1,1,"XB, T: Target player reveals X cards from his or her hand and you choose one of them. That player discards that card. Play this ability only when you could play a sorcery.",,0.14,0.35,9.99,0.22,0.33,Normal
+10883,Cabal Interrogator,Cabal Interrogator,https://tcgplayer-cdn.tcgplayer.com/product/10883_200w.jpg,1,101,https://cpt.tcgcsv.com/Hm6,2026-03-28T02:41:03.963,1,U,57,Creature — Zombie Wizard,1,1,"XB, T: Target player reveals X cards from his or her hand and you choose one of them. That player discards that card. Play this ability only when you could play a sorcery.",,3.8,10.95,41.17,7.06,,Foil
+10884,Call to the Grave,Call to the Grave,https://tcgplayer-cdn.tcgplayer.com/product/10884_200w.jpg,1,101,https://cpt.tcgcsv.com/Jm6,2023-10-18T15:10:59.007,1,R,58,Enchantment,,,"At the beginning of each player’s upkeep, that player sacrifices a non-Zombie creature.
+<br>
+At end of turn, if no creatures are in play, sacrifice Call to the Grave.",,0.6,1.12,4.99,1.11,,Normal
+10884,Call to the Grave,Call to the Grave,https://tcgplayer-cdn.tcgplayer.com/product/10884_200w.jpg,1,101,https://cpt.tcgcsv.com/Jm6,2023-10-18T15:10:59.007,1,R,58,Enchantment,,,"At the beginning of each player’s upkeep, that player sacrifices a non-Zombie creature.
+<br>
+At end of turn, if no creatures are in play, sacrifice Call to the Grave.",,9.63,16.79,47.0,15.05,,Foil
+10885,Carrion Feeder,Carrion Feeder,https://tcgplayer-cdn.tcgplayer.com/product/10885_200w.jpg,1,101,https://cpt.tcgcsv.com/Km6,2026-05-06T18:24:48.283,1,C,59,Creature — Zombie,1,1,"Carrion Feeder can't block.
+<br>
+Sacrifice a creature: Put a +1/+1 counter on Carrion Feeder.","<em>Stinking of rot, it leaps between gravestones in search of its next meal.</em>",2.23,4.04,96.95,4.8,4.12,Normal
+10885,Carrion Feeder,Carrion Feeder,https://tcgplayer-cdn.tcgplayer.com/product/10885_200w.jpg,1,101,https://cpt.tcgcsv.com/Km6,2026-05-06T18:24:48.283,1,C,59,Creature — Zombie,1,1,"Carrion Feeder can't block.
+<br>
+Sacrifice a creature: Put a +1/+1 counter on Carrion Feeder.","<em>Stinking of rot, it leaps between gravestones in search of its next meal.</em>",49.97,54.49,106.47,49.97,51.98,Foil
+10886,Chill Haunting,Chill Haunting,https://tcgplayer-cdn.tcgplayer.com/product/10886_200w.jpg,1,101,https://cpt.tcgcsv.com/Lm6,2023-10-18T15:16:20.453,1,U,60,Instant,,,"As an additional cost to play Chill Haunting, remove X creature cards in your graveyard from the game.
+<br>
+Target creature gets -X/-X until end of turn.",,0.04,0.25,2.3,0.09,,Normal
+10886,Chill Haunting,Chill Haunting,https://tcgplayer-cdn.tcgplayer.com/product/10886_200w.jpg,1,101,https://cpt.tcgcsv.com/Lm6,2023-10-18T15:16:20.453,1,U,60,Instant,,,"As an additional cost to play Chill Haunting, remove X creature cards in your graveyard from the game.
+<br>
+Target creature gets -X/-X until end of turn.",,0.25,0.62,7.17,0.52,0.67,Foil
+10887,Clutch of Undeath,Clutch of Undeath,https://tcgplayer-cdn.tcgplayer.com/product/10887_200w.jpg,1,101,https://cpt.tcgcsv.com/Mm6,2023-10-18T15:18:33.973,1,C,61,Enchant Creature,,,"Enchanted creature gets +3/+3 as long as it's a Zombie. Otherwise, it gets -3/-3.",<em>The hand of death recognizes its own.</em>,0.01,0.24,1.79,0.1,,Normal
+10887,Clutch of Undeath,Clutch of Undeath,https://tcgplayer-cdn.tcgplayer.com/product/10887_200w.jpg,1,101,https://cpt.tcgcsv.com/Mm6,2023-10-18T15:18:33.973,1,C,61,Enchant Creature,,,"Enchanted creature gets +3/+3 as long as it's a Zombie. Otherwise, it gets -3/-3.",<em>The hand of death recognizes its own.</em>,0.28,0.69,7.17,1.34,1.79,Foil
+10888,Consumptive Goo,Consumptive Goo,https://tcgplayer-cdn.tcgplayer.com/product/10888_200w.jpg,1,101,https://cpt.tcgcsv.com/Nm6,2023-10-18T15:20:42.583,1,R,62,Creature — Ooze,1,1,2BB: Target creature gets -1/-1 until end of turn. Put a +1/+1 counter on Consumptive Goo.,,0.25,0.61,9.99,0.57,,Normal
+10888,Consumptive Goo,Consumptive Goo,https://tcgplayer-cdn.tcgplayer.com/product/10888_200w.jpg,1,101,https://cpt.tcgcsv.com/Nm6,2023-10-18T15:20:42.583,1,R,62,Creature — Ooze,1,1,2BB: Target creature gets -1/-1 until end of turn. Put a +1/+1 counter on Consumptive Goo.,,2.53,4.39,11.32,6.25,,Foil
+10889,Death's-Head Buzzard,Deaths Head Buzzard,https://tcgplayer-cdn.tcgplayer.com/product/10889_200w.jpg,1,101,https://cpt.tcgcsv.com/Pm6,2023-10-18T15:26:27.987,1,C,63,Creature — Bird,2,1,"Flying
+<br>
+When Death’s-Head Buzzard is put into a graveyard from play, all creatures get -1/-1 until end of turn.","<em>Infested with vermin, ever hungering, dropping from night's sky.</em>",0.01,0.25,2.2,0.1,,Normal
+10889,Death's-Head Buzzard,Deaths Head Buzzard,https://tcgplayer-cdn.tcgplayer.com/product/10889_200w.jpg,1,101,https://cpt.tcgcsv.com/Pm6,2023-10-18T15:26:27.987,1,C,63,Creature — Bird,2,1,"Flying
+<br>
+When Death’s-Head Buzzard is put into a graveyard from play, all creatures get -1/-1 until end of turn.","<em>Infested with vermin, ever hungering, dropping from night's sky.</em>",0.25,0.49,4.95,0.66,,Foil
+10890,Decree of Pain,Decree of Pain,https://tcgplayer-cdn.tcgplayer.com/product/10890_200w.jpg,1,101,https://cpt.tcgcsv.com/Qm6,2023-10-18T15:29:33.443,1,R,64,Sorcery,,,"Destroy all creatures. They can't be regenerated. Draw a card for each creature destroyed this way.
+<br>
+Cycling 3BB
+<br>
+When you cycle Decree of Pain, all creatures get -2/-2 until end of turn.",,1.88,3.0,45.59,3.71,,Normal
+10890,Decree of Pain,Decree of Pain,https://tcgplayer-cdn.tcgplayer.com/product/10890_200w.jpg,1,101,https://cpt.tcgcsv.com/Qm6,2023-10-18T15:29:33.443,1,R,64,Sorcery,,,"Destroy all creatures. They can't be regenerated. Draw a card for each creature destroyed this way.
+<br>
+Cycling 3BB
+<br>
+When you cycle Decree of Pain, all creatures get -2/-2 until end of turn.",,34.99,43.5,109.99,33.33,,Foil
+10891,Dragon Shadow,Dragon Shadow,https://tcgplayer-cdn.tcgplayer.com/product/10891_200w.jpg,1,101,https://cpt.tcgcsv.com/Rm6,2023-10-18T15:41:52.3,1,C,65,Enchant Creature,,,"Enchanted creature gets +1/+0 and has fear.
+<br>
+When a creature with converted mana cost 6 or more comes into play, you may return Dragon Shadow from your graveyard to play enchanting that creature.",,0.05,0.3,20.0,0.3,,Normal
+10891,Dragon Shadow,Dragon Shadow,https://tcgplayer-cdn.tcgplayer.com/product/10891_200w.jpg,1,101,https://cpt.tcgcsv.com/Rm6,2023-10-18T15:41:52.3,1,C,65,Enchant Creature,,,"Enchanted creature gets +1/+0 and has fear.
+<br>
+When a creature with converted mana cost 6 or more comes into play, you may return Dragon Shadow from your graveyard to play enchanting that creature.",,2.78,4.49,35.97,3.43,7.41,Foil
+10892,Fatal Mutation,Fatal Mutation,https://tcgplayer-cdn.tcgplayer.com/product/10892_200w.jpg,1,101,https://cpt.tcgcsv.com/Sm6,2023-10-18T16:00:16.653,1,U,66,Enchant Creature,,,"When enchanted creature is turned face up, destroy it. It can’t be regenerated.","<em>""You wear that shell as a mask. Now it's your coffin.""<br>—Cabal cleric</em>",0.01,0.25,7.17,0.04,0.09,Normal
+10892,Fatal Mutation,Fatal Mutation,https://tcgplayer-cdn.tcgplayer.com/product/10892_200w.jpg,1,101,https://cpt.tcgcsv.com/Sm6,2023-10-18T16:00:16.653,1,U,66,Enchant Creature,,,"When enchanted creature is turned face up, destroy it. It can’t be regenerated.","<em>""You wear that shell as a mask. Now it's your coffin.""<br>—Cabal cleric</em>",0.25,0.49,4.99,0.35,,Foil
+10893,Final Punishment,Final Punishment,https://tcgplayer-cdn.tcgplayer.com/product/10893_200w.jpg,1,101,https://cpt.tcgcsv.com/Tm6,2023-10-18T16:04:15.97,1,R,67,Sorcery,,,Target player loses life equal to the damage already dealt to him or her this turn.,"<em>The pain of a lifetime—every scrape, illness, and bruise—condensed into a single moment.</em>",0.09,0.45,25.0,0.35,0.27,Normal
+10893,Final Punishment,Final Punishment,https://tcgplayer-cdn.tcgplayer.com/product/10893_200w.jpg,1,101,https://cpt.tcgcsv.com/Tm6,2023-10-18T16:04:15.97,1,R,67,Sorcery,,,Target player loses life equal to the damage already dealt to him or her this turn.,"<em>The pain of a lifetime—every scrape, illness, and bruise—condensed into a single moment.</em>",1.72,3.13,9.47,3.24,,Foil
+10894,Lethal Vapors,Lethal Vapors,https://tcgplayer-cdn.tcgplayer.com/product/10894_200w.jpg,1,101,https://cpt.tcgcsv.com/Vm6,2026-01-27T20:54:12.227,1,R,68,Enchantment,,,"Whenever a creature comes into play, destroy it.
+<br>
+0: Destroy Lethal Vapors. You skip your next turn. Any player may play this ability.","<em>The vapors infiltrate every crevice, poison every lung, and snuff out every life.</em>",6.5,9.5,54.03,9.92,,Normal
+10894,Lethal Vapors,Lethal Vapors,https://tcgplayer-cdn.tcgplayer.com/product/10894_200w.jpg,1,101,https://cpt.tcgcsv.com/Vm6,2026-01-27T20:54:12.227,1,R,68,Enchantment,,,"Whenever a creature comes into play, destroy it.
+<br>
+0: Destroy Lethal Vapors. You skip your next turn. Any player may play this ability.","<em>The vapors infiltrate every crevice, poison every lung, and snuff out every life.</em>",35.97,75.01,99.99,39.11,,Foil
+10895,Lingering Death,Lingering Death,https://tcgplayer-cdn.tcgplayer.com/product/10895_200w.jpg,1,101,https://cpt.tcgcsv.com/Wm6,2026-05-23T04:02:33.237,1,C,69,Enchant Creature,,,The controller of enchanted creature sacrifices it at the end of his or her turn.,"<em>""Looks bad. I don't know if he'll make it through the night.""<br>—Cabal cleric</em>",0.03,0.25,7.17,0.17,0.09,Normal
+10895,Lingering Death,Lingering Death,https://tcgplayer-cdn.tcgplayer.com/product/10895_200w.jpg,1,101,https://cpt.tcgcsv.com/Wm6,2026-05-23T04:02:33.237,1,C,69,Enchant Creature,,,The controller of enchanted creature sacrifices it at the end of his or her turn.,"<em>""Looks bad. I don't know if he'll make it through the night.""<br>—Cabal cleric</em>",0.27,0.72,7.17,1.79,3.9,Foil
+10896,Nefashu,Nefashu,https://tcgplayer-cdn.tcgplayer.com/product/10896_200w.jpg,1,101,https://cpt.tcgcsv.com/Xm6,2023-10-18T16:56:20.217,1,R,70,Creature — Zombie Mutant,5,3,"When Nefashu attacks, up to five target creatures each get -1/-1 until end of turn.","<em>Where the nefashu pass, blood rolls like a silk carpet.</em>",0.21,0.5,4.99,0.49,,Normal
+10896,Nefashu,Nefashu,https://tcgplayer-cdn.tcgplayer.com/product/10896_200w.jpg,1,101,https://cpt.tcgcsv.com/Xm6,2023-10-18T16:56:20.217,1,R,70,Creature — Zombie Mutant,5,3,"When Nefashu attacks, up to five target creatures each get -1/-1 until end of turn.","<em>Where the nefashu pass, blood rolls like a silk carpet.</em>",6.04,19.99,168.96,34.99,,Foil
+10897,Putrid Raptor,Putrid Raptor,https://tcgplayer-cdn.tcgplayer.com/product/10897_200w.jpg,1,101,https://cpt.tcgcsv.com/Zm6,2023-10-18T17:05:04.233,1,U,71,Creature — Zombie Beast,4,4,Morph—Discard a Zombie card from your hand. <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>,<em>It eagerly gobbles up bits of its own rotting flesh as they fall to the swampy ground.</em>,0.05,0.25,2.09,0.2,,Normal
+10897,Putrid Raptor,Putrid Raptor,https://tcgplayer-cdn.tcgplayer.com/product/10897_200w.jpg,1,101,https://cpt.tcgcsv.com/Zm6,2023-10-18T17:05:04.233,1,U,71,Creature — Zombie Beast,4,4,Morph—Discard a Zombie card from your hand. <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>,<em>It eagerly gobbles up bits of its own rotting flesh as they fall to the swampy ground.</em>,0.5,1.11,2.8,1.07,,Foil
+10898,Reaping the Graves,Reaping the Graves,https://tcgplayer-cdn.tcgplayer.com/product/10898_200w.jpg,1,101,https://cpt.tcgcsv.com/-m6,2026-07-22T01:15:29.357,1,C,72,Instant,,,"Return target creature card from your graveyard to your hand.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,0.25,0.75,20.0,0.73,0.25,Normal
+10898,Reaping the Graves,Reaping the Graves,https://tcgplayer-cdn.tcgplayer.com/product/10898_200w.jpg,1,101,https://cpt.tcgcsv.com/-m6,2026-07-22T01:15:29.357,1,C,72,Instant,,,"Return target creature card from your graveyard to your hand.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,12.74,17.18,96.95,15.52,17.5,Foil
+10899,Skulltap,Skulltap,https://tcgplayer-cdn.tcgplayer.com/product/10899_200w.jpg,1,101,https://cpt.tcgcsv.com/_m6,2023-10-18T17:17:55.903,1,C,73,Sorcery,,,"As an additional cost to play Skulltap, sacrifice a creature.
+<br>
+Draw two cards.","<em>""Finally, a use for that head of yours.""<br>—Braids, dementia summoner</em>",0.05,0.24,2.48,0.14,,Normal
+10899,Skulltap,Skulltap,https://tcgplayer-cdn.tcgplayer.com/product/10899_200w.jpg,1,101,https://cpt.tcgcsv.com/_m6,2023-10-18T17:17:55.903,1,C,73,Sorcery,,,"As an additional cost to play Skulltap, sacrifice a creature.
+<br>
+Draw two cards.","<em>""Finally, a use for that head of yours.""<br>—Braids, dementia summoner</em>",0.58,1.0,4.95,1.1,,Foil
+10900,Soul Collector,Soul Collector,https://tcgplayer-cdn.tcgplayer.com/product/10900_200w.jpg,1,101,https://cpt.tcgcsv.com/0n6,2024-05-08T04:01:23.987,1,R,74,Creature — Vampire,3,4,"Flying
+<br>
+Whenever a creature dealt damage by Soul Collector this turn is put into a graveyard, return that card to play under your control.
+<br>
+Morph BBB <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>",,0.31,0.67,79.99,0.64,,Normal
+10900,Soul Collector,Soul Collector,https://tcgplayer-cdn.tcgplayer.com/product/10900_200w.jpg,1,101,https://cpt.tcgcsv.com/0n6,2024-05-08T04:01:23.987,1,R,74,Creature — Vampire,3,4,"Flying
+<br>
+Whenever a creature dealt damage by Soul Collector this turn is put into a graveyard, return that card to play under your control.
+<br>
+Morph BBB <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>",,8.5,12.99,39.44,18.07,,Foil
+10901,Tendrils of Agony,Tendrils of Agony,https://tcgplayer-cdn.tcgplayer.com/product/10901_200w.jpg,1,101,https://cpt.tcgcsv.com/2n6,2023-10-18T17:31:44.637,1,U,75,Sorcery,,,"Target player loses 2 life and you gain 2 life.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,0.45,1.24,7.17,1.24,0.49,Normal
+10901,Tendrils of Agony,Tendrils of Agony,https://tcgplayer-cdn.tcgplayer.com/product/10901_200w.jpg,1,101,https://cpt.tcgcsv.com/2n6,2023-10-18T17:31:44.637,1,U,75,Sorcery,,,"Target player loses 2 life and you gain 2 life.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,37.99,78.27,89.96,43.8,,Foil
+10902,Twisted Abomination,Twisted Abomination,https://tcgplayer-cdn.tcgplayer.com/product/10902_200w.jpg,1,101,https://cpt.tcgcsv.com/3n6,2026-12-02T17:55:54.263,1,C,76,Creature — Zombie Mutant,5,3,"B: Regenerate Twisted Abomination.
+<br>
+Swampcycling 2 <em>(2, Discard this card from your hand: Search your library for a swamp card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,0.04,0.25,10.59,0.14,,Normal
+10902,Twisted Abomination,Twisted Abomination,https://tcgplayer-cdn.tcgplayer.com/product/10902_200w.jpg,1,101,https://cpt.tcgcsv.com/3n6,2026-12-02T17:55:54.263,1,C,76,Creature — Zombie Mutant,5,3,"B: Regenerate Twisted Abomination.
+<br>
+Swampcycling 2 <em>(2, Discard this card from your hand: Search your library for a swamp card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,3.59,6.0,29.48,6.08,,Foil
+10903,Unburden,Unburden,https://tcgplayer-cdn.tcgplayer.com/product/10903_200w.jpg,1,101,https://cpt.tcgcsv.com/5n6,2023-10-18T17:38:58.793,1,C,77,Sorcery,,,"Target player discards two cards.
+<br>
+Cycling 2 <em>(2, Discard this card from your hand: Draw a card.)</em>",<em>Cabal initiates enters training full of hopes and fears. They graduate with neither.</em>,0.02,0.25,2.36,0.16,,Normal
+10903,Unburden,Unburden,https://tcgplayer-cdn.tcgplayer.com/product/10903_200w.jpg,1,101,https://cpt.tcgcsv.com/5n6,2023-10-18T17:38:58.793,1,C,77,Sorcery,,,"Target player discards two cards.
+<br>
+Cycling 2 <em>(2, Discard this card from your hand: Draw a card.)</em>",<em>Cabal initiates enters training full of hopes and fears. They graduate with neither.</em>,0.49,0.85,4.95,0.59,,Foil
+10904,Undead Warchief,Undead Warchief,https://tcgplayer-cdn.tcgplayer.com/product/10904_200w.jpg,1,101,https://cpt.tcgcsv.com/6n6,2026-01-24T00:52:12.3,1,U,78,Creature — Zombie,1,1,"Zombie spells you play cost 1 less to play.
+<br>
+Zombies you control get +2/+1.","<em>It has the strength of seven men. In fact, it used to be seven men.</em>",6.35,12.46,109.09,14.91,8.01,Normal
+10904,Undead Warchief,Undead Warchief,https://tcgplayer-cdn.tcgplayer.com/product/10904_200w.jpg,1,101,https://cpt.tcgcsv.com/6n6,2026-01-24T00:52:12.3,1,U,78,Creature — Zombie,1,1,"Zombie spells you play cost 1 less to play.
+<br>
+Zombies you control get +2/+1.","<em>It has the strength of seven men. In fact, it used to be seven men.</em>",25.0,32.1,137.95,33.49,26.74,Foil
+10905,Unspeakable Symbol,Unspeakable Symbol,https://tcgplayer-cdn.tcgplayer.com/product/10905_200w.jpg,1,101,https://cpt.tcgcsv.com/7n6,2026-06-01T19:17:18.243,1,U,79,Enchantment,,,Pay 3 life: Put a +1/+1 counter on target creature.,"<em>The symbols are spread throughout Aphetto, marking sites when minions of the Raven Guild and the Cabal can see refuge.</em>",0.99,2.95,17.99,3.25,1.38,Normal
+10905,Unspeakable Symbol,Unspeakable Symbol,https://tcgplayer-cdn.tcgplayer.com/product/10905_200w.jpg,1,101,https://cpt.tcgcsv.com/7n6,2026-06-01T19:17:18.243,1,U,79,Enchantment,,,Pay 3 life: Put a +1/+1 counter on target creature.,"<em>The symbols are spread throughout Aphetto, marking sites when minions of the Raven Guild and the Cabal can see refuge.</em>",21.26,34.0,140.28,33.66,22.81,Foil
+10906,Vengeful Dead,Vengeful Dead,https://tcgplayer-cdn.tcgplayer.com/product/10906_200w.jpg,1,101,https://cpt.tcgcsv.com/8n6,2024-11-28T06:32:46.25,1,C,80,Creature — Zombie,3,2,"Whenever Vengeful Dead or another Zombie is put into a graveyard from play, each opponent loses 1 life.",<em>Those who don't learn from their deaths are destined to repeat them.</em>,0.2,0.81,9.99,0.97,0.39,Normal
+10906,Vengeful Dead,Vengeful Dead,https://tcgplayer-cdn.tcgplayer.com/product/10906_200w.jpg,1,101,https://cpt.tcgcsv.com/8n6,2024-11-28T06:32:46.25,1,C,80,Creature — Zombie,3,2,"Whenever Vengeful Dead or another Zombie is put into a graveyard from play, each opponent loses 1 life.",<em>Those who don't learn from their deaths are destined to repeat them.</em>,6.0,11.0,59.87,11.56,17.99,Foil
+10907,Bonethorn Valesk,Bonethorn Valesk,https://tcgplayer-cdn.tcgplayer.com/product/10907_200w.jpg,1,101,https://cpt.tcgcsv.com/9n6,2023-10-18T15:02:34.243,1,C,82,Creature — Beast,4,2,"Whenever a creature is turned face up, Bonethorn Valesk deals 1 damage to target creature or player.",<em>Barbarians weave its spurs into ceremonial charms to proclaim their hardiness in battle.</em>,0.01,0.24,1.8,0.1,,Normal
+10907,Bonethorn Valesk,Bonethorn Valesk,https://tcgplayer-cdn.tcgplayer.com/product/10907_200w.jpg,1,101,https://cpt.tcgcsv.com/9n6,2023-10-18T15:02:34.243,1,C,82,Creature — Beast,4,2,"Whenever a creature is turned face up, Bonethorn Valesk deals 1 damage to target creature or player.",<em>Barbarians weave its spurs into ceremonial charms to proclaim their hardiness in battle.</em>,0.19,0.48,9.62,0.37,0.19,Foil
+10908,Carbonize,Carbonize,https://tcgplayer-cdn.tcgplayer.com/product/10908_200w.jpg,1,101,https://cpt.tcgcsv.com/bn6,2023-10-18T15:11:42.763,1,U,83,Instant,,,"Carbonize deals 3 damage to target creature or player. That creature can't be regenerated this turn. If the creature would be put into a graveyard this turn, remove it from the game instead.",,0.02,0.25,20.0,0.1,0.07,Normal
+10908,Carbonize,Carbonize,https://tcgplayer-cdn.tcgplayer.com/product/10908_200w.jpg,1,101,https://cpt.tcgcsv.com/bn6,2023-10-18T15:11:42.763,1,U,83,Instant,,,"Carbonize deals 3 damage to target creature or player. That creature can't be regenerated this turn. If the creature would be put into a graveyard this turn, remove it from the game instead.",,0.25,0.67,9.99,0.62,0.42,Foil
+10909,Chartooth Cougar,Chartooth Cougar,https://tcgplayer-cdn.tcgplayer.com/product/10909_200w.jpg,1,101,https://cpt.tcgcsv.com/cn6,2024-08-20T16:08:23.137,1,C,84,Creature — Cat Beast,4,4,"R: Chartooth Cougar gets +1/+0 until end of turn.
+<br>
+Mountaincycling 2 <em>(2, Discard this card from your hand: Search your library for a mountain card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,0.01,0.25,7.17,0.19,0.03,Normal
+10909,Chartooth Cougar,Chartooth Cougar,https://tcgplayer-cdn.tcgplayer.com/product/10909_200w.jpg,1,101,https://cpt.tcgcsv.com/cn6,2024-08-20T16:08:23.137,1,C,84,Creature — Cat Beast,4,4,"R: Chartooth Cougar gets +1/+0 until end of turn.
+<br>
+Mountaincycling 2 <em>(2, Discard this card from your hand: Search your library for a mountain card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,0.44,2.08,5.39,3.99,,Foil
+10910,Decree of Annihilation,Decree of Annihilation,https://tcgplayer-cdn.tcgplayer.com/product/10910_200w.jpg,1,101,https://cpt.tcgcsv.com/dn6,2026-06-11T22:19:42.96,1,R,85,Sorcery,,,"Remove all artifacts, creatures, lands, graveyards, and hands from the game.
+<br>
+Cycling 5RR
+<br>
+When you cycle Decree of Annihilation, destroy all lands.",,1.59,2.84,36.49,2.3,,Normal
+10910,Decree of Annihilation,Decree of Annihilation,https://tcgplayer-cdn.tcgplayer.com/product/10910_200w.jpg,1,101,https://cpt.tcgcsv.com/dn6,2026-06-11T22:19:42.96,1,R,85,Sorcery,,,"Remove all artifacts, creatures, lands, graveyards, and hands from the game.
+<br>
+Cycling 5RR
+<br>
+When you cycle Decree of Annihilation, destroy all lands.",,11.13,16.99,37.94,26.65,,Foil
+10911,Dragon Tyrant,Dragon Tyrant,https://tcgplayer-cdn.tcgplayer.com/product/10911_200w.jpg,1,101,https://cpt.tcgcsv.com/fn6,2023-10-18T15:43:04.063,1,R,88,Creature — Dragon,6,6,"Flying, trample
+<br>
+Double strike <em>(This creature deals both first-strike and regular combat damage.)</em>
+<br>
+At the beginning of your upkeep, sacrifice Dragon Tyrant unless you pay RRRR.
+<br>
+R: Dragon Tyrant gets +1/+0 until end of turn.",,0.99,1.56,11.52,1.71,,Normal
+10911,Dragon Tyrant,Dragon Tyrant,https://tcgplayer-cdn.tcgplayer.com/product/10911_200w.jpg,1,101,https://cpt.tcgcsv.com/fn6,2023-10-18T15:43:04.063,1,R,88,Creature — Dragon,6,6,"Flying, trample
+<br>
+Double strike <em>(This creature deals both first-strike and regular combat damage.)</em>
+<br>
+At the beginning of your upkeep, sacrifice Dragon Tyrant unless you pay RRRR.
+<br>
+R: Dragon Tyrant gets +1/+0 until end of turn.",,38.49,49.15,75.75,37.29,,Foil
+10912,Enrage,Enrage,https://tcgplayer-cdn.tcgplayer.com/product/10912_200w.jpg,1,101,https://cpt.tcgcsv.com/gn6,2023-10-18T15:51:53.58,1,U,91,Instant,,,Target creature gets +X/+0 until end of turn.,"<em>""You wouldn't like me when I'm angry.""</em>",0.05,0.3,9.89,0.3,0.08,Normal
+10912,Enrage,Enrage,https://tcgplayer-cdn.tcgplayer.com/product/10912_200w.jpg,1,101,https://cpt.tcgcsv.com/gn6,2023-10-18T15:51:53.58,1,U,91,Instant,,,Target creature gets +X/+0 until end of turn.,"<em>""You wouldn't like me when I'm angry.""</em>",0.47,0.97,7.17,0.96,0.49,Foil
+10913,Extra Arms,Extra Arms,https://tcgplayer-cdn.tcgplayer.com/product/10913_200w.jpg,1,101,https://cpt.tcgcsv.com/hn6,2026-02-12T21:23:07.183,1,U,92,Enchant Creature,,,"Whenever enchanted creature attacks, it deals two damage to target creature or player.","<em>""Perhaps extra heads would have served them better.""<br>—Foothill guide</em>",0.05,0.33,9.99,0.33,0.35,Normal
+10913,Extra Arms,Extra Arms,https://tcgplayer-cdn.tcgplayer.com/product/10913_200w.jpg,1,101,https://cpt.tcgcsv.com/hn6,2026-02-12T21:23:07.183,1,U,92,Enchant Creature,,,"Whenever enchanted creature attacks, it deals two damage to target creature or player.","<em>""Perhaps extra heads would have served them better.""<br>—Foothill guide</em>",0.46,0.51,4.25,0.49,,Foil
+10914,Goblin Brigand,Goblin Brigand,https://tcgplayer-cdn.tcgplayer.com/product/10914_200w.jpg,1,101,https://cpt.tcgcsv.com/jn6,2023-10-18T16:16:54.267,1,C,94,Creature — Goblin,2,2,Goblin Brigand attacks each turn if able.,"<em>After the Skirk Ridge collapsed, the goblins erected a system of ropes and pulleys to hold up what was left.</em>",0.01,0.24,7.3,0.13,0.03,Normal
+10914,Goblin Brigand,Goblin Brigand,https://tcgplayer-cdn.tcgplayer.com/product/10914_200w.jpg,1,101,https://cpt.tcgcsv.com/jn6,2023-10-18T16:16:54.267,1,C,94,Creature — Goblin,2,2,Goblin Brigand attacks each turn if able.,"<em>After the Skirk Ridge collapsed, the goblins erected a system of ropes and pulleys to hold up what was left.</em>",0.2,0.47,4.95,0.45,,Foil
+10915,Goblin Psychopath,Goblin Psychopath,https://tcgplayer-cdn.tcgplayer.com/product/10915_200w.jpg,1,101,https://cpt.tcgcsv.com/kn6,2023-10-18T16:19:29.653,1,U,95,Creature — Goblin Mutant,5,5,"Whenever Goblin Psychopath attacks or blocks, flip a coin. If you lose the flip, the next time it would deal combat damage this turn, it deals that damage to you instead.",<em>The destruction he causes is nothing next to the chaos in his mind.</em>,0.05,0.25,9.99,0.16,,Normal
+10915,Goblin Psychopath,Goblin Psychopath,https://tcgplayer-cdn.tcgplayer.com/product/10915_200w.jpg,1,101,https://cpt.tcgcsv.com/kn6,2023-10-18T16:19:29.653,1,U,95,Creature — Goblin Mutant,5,5,"Whenever Goblin Psychopath attacks or blocks, flip a coin. If you lose the flip, the next time it would deal combat damage this turn, it deals that damage to you instead.",<em>The destruction he causes is nothing next to the chaos in his mind.</em>,0.3,0.54,4.1,2.24,,Foil
+10916,Goblin Warchief,Goblin Warchief,https://tcgplayer-cdn.tcgplayer.com/product/10916_200w.jpg,1,101,https://cpt.tcgcsv.com/ln6,2026-02-24T23:53:29.803,1,U,97,Creature — Goblin,2,2,"Goblin spells you play cost 1 less to play.
+<br>
+Goblins you control have haste.","<em>They poured from the Skirk Ridge like lava, burning and devouring everything in their path.</em>",2.59,6.9,96.96,9.84,9.23,Normal
+10916,Goblin Warchief,Goblin Warchief,https://tcgplayer-cdn.tcgplayer.com/product/10916_200w.jpg,1,101,https://cpt.tcgcsv.com/ln6,2026-02-24T23:53:29.803,1,U,97,Creature — Goblin,2,2,"Goblin spells you play cost 1 less to play.
+<br>
+Goblins you control have haste.","<em>They poured from the Skirk Ridge like lava, burning and devouring everything in their path.</em>",77.36,90.88,154.7,95.85,,Foil
+10917,Goblin War Strike,Goblin War Strike,https://tcgplayer-cdn.tcgplayer.com/product/10917_200w.jpg,1,101,https://cpt.tcgcsv.com/mn6,2026-05-30T00:24:13.63,1,C,96,Sorcery,,,Goblin War Strike deals damage equal to the number of Goblins you control to target player.,"<em>""Fire, aim, ready!""</em>",0.48,1.4,12.82,1.36,1.49,Normal
+10917,Goblin War Strike,Goblin War Strike,https://tcgplayer-cdn.tcgplayer.com/product/10917_200w.jpg,1,101,https://cpt.tcgcsv.com/mn6,2026-05-30T00:24:13.63,1,C,96,Sorcery,,,Goblin War Strike deals damage equal to the number of Goblins you control to target player.,"<em>""Fire, aim, ready!""</em>",12.0,15.47,33.48,16.11,,Foil
+10918,Grip of Chaos,Grip of Chaos,https://tcgplayer-cdn.tcgplayer.com/product/10918_200w.jpg,1,101,https://cpt.tcgcsv.com/nn6,2023-10-18T16:28:17.957,1,R,98,Enchantment,,,"Whenever a spell or ability is put onto the stack, reselect its target at random if it has a single target. <em>(Select from among all legal targets.)</em>","<em>When the world is consumed by chaos, the skilled and the foolish are on equal footing.</em>",3.68,5.12,2222.24,5.29,,Normal
+10918,Grip of Chaos,Grip of Chaos,https://tcgplayer-cdn.tcgplayer.com/product/10918_200w.jpg,1,101,https://cpt.tcgcsv.com/nn6,2023-10-18T16:28:17.957,1,R,98,Enchantment,,,"Whenever a spell or ability is put onto the stack, reselect its target at random if it has a single target. <em>(Select from among all legal targets.)</em>","<em>When the world is consumed by chaos, the skilled and the foolish are on equal footing.</em>",32.48,43.0,59.99,19.98,,Foil
+10919,Misguided Rage,Misguided Rage,https://tcgplayer-cdn.tcgplayer.com/product/10919_200w.jpg,1,101,https://cpt.tcgcsv.com/pn6,2026-05-23T04:04:37.41,1,C,99,Sorcery,,,Target player sacrifices a permanent.,"<em>Only when the anger passed did Varv realize he had burned down his home, destroyed his weapons, and killed his friend Furt.</em>",0.01,0.25,75.0,0.15,,Normal
+10919,Misguided Rage,Misguided Rage,https://tcgplayer-cdn.tcgplayer.com/product/10919_200w.jpg,1,101,https://cpt.tcgcsv.com/pn6,2026-05-23T04:04:37.41,1,C,99,Sorcery,,,Target player sacrifices a permanent.,"<em>Only when the anger passed did Varv realize he had burned down his home, destroyed his weapons, and killed his friend Furt.</em>",0.44,0.67,4.95,0.66,,Foil
+10920,Pyrostatic Pillar,Pyrostatic Pillar,https://tcgplayer-cdn.tcgplayer.com/product/10920_200w.jpg,1,101,https://cpt.tcgcsv.com/qn6,2026-05-28T06:53:33.077,1,U,100,Enchantment,,,"Whenever a player plays a spell with converted mana cost 3 or less, Pyrostatic Pillar deals 2 damage to that player.",,0.68,2.26,12.88,2.39,2.49,Normal
+10920,Pyrostatic Pillar,Pyrostatic Pillar,https://tcgplayer-cdn.tcgplayer.com/product/10920_200w.jpg,1,101,https://cpt.tcgcsv.com/qn6,2026-05-28T06:53:33.077,1,U,100,Enchantment,,,"Whenever a player plays a spell with converted mana cost 3 or less, Pyrostatic Pillar deals 2 damage to that player.",,27.99,48.97,113.51,65.03,113.48,Foil
+10921,Rock Jockey,Rock Jockey,https://tcgplayer-cdn.tcgplayer.com/product/10921_200w.jpg,1,101,https://cpt.tcgcsv.com/rn6,2023-10-18T17:53:25.727,1,C,101,Creature — Goblin,3,3,"You can’t play Rock Jockey if you played a land this turn.
+<br>
+You can’t play a land if you played Rock Jockey this turn.","<em>Goblins don't know much about physics, but they know lots about falling and rocks.</em>",0.01,0.2,2.11,0.08,,Normal
+10921,Rock Jockey,Rock Jockey,https://tcgplayer-cdn.tcgplayer.com/product/10921_200w.jpg,1,101,https://cpt.tcgcsv.com/rn6,2023-10-18T17:53:25.727,1,C,101,Creature — Goblin,3,3,"You can’t play Rock Jockey if you played a land this turn.
+<br>
+You can’t play a land if you played Rock Jockey this turn.","<em>Goblins don't know much about physics, but they know lots about falling and rocks.</em>",0.15,0.58,4.95,0.58,,Foil
+10922,Scattershot,Scattershot,https://tcgplayer-cdn.tcgplayer.com/product/10922_200w.jpg,1,101,https://cpt.tcgcsv.com/sn6,2023-10-18T17:56:08.98,1,C,102,Instant,,,"Scattershot deals 1 damage to target creature.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,0.1,0.33,7.17,0.34,0.33,Normal
+10922,Scattershot,Scattershot,https://tcgplayer-cdn.tcgplayer.com/product/10922_200w.jpg,1,101,https://cpt.tcgcsv.com/sn6,2023-10-18T17:56:08.98,1,C,102,Instant,,,"Scattershot deals 1 damage to target creature.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn. You may choose new targets for the copies.)</em>",,8.99,11.51,96.95,9.48,9.22,Foil
+10923,Siege-Gang Commander,Siege Gang Commander,https://tcgplayer-cdn.tcgplayer.com/product/10923_200w.jpg,1,101,https://cpt.tcgcsv.com/tn6,2023-10-18T17:12:36.157,1,R,103,Creature — Goblin,2,2,"When Siege-Gang Commander comes into play, put three 1/1 red Goblin creature tokens into play.
+<br>
+1R, Sacrifice a Goblin: Siege-Gang Commander deals 2 damage to target creature or player.",,3.52,7.99,28.9,8.42,,Normal
+10923,Siege-Gang Commander,Siege Gang Commander,https://tcgplayer-cdn.tcgplayer.com/product/10923_200w.jpg,1,101,https://cpt.tcgcsv.com/tn6,2023-10-18T17:12:36.157,1,R,103,Creature — Goblin,2,2,"When Siege-Gang Commander comes into play, put three 1/1 red Goblin creature tokens into play.
+<br>
+1R, Sacrifice a Goblin: Siege-Gang Commander deals 2 damage to target creature or player.",,194.61,215.49,259.99,249.99,,Foil
+10924,Skirk Volcanist,Skirk Volcanist,https://tcgplayer-cdn.tcgplayer.com/product/10924_200w.jpg,1,101,https://cpt.tcgcsv.com/vn6,2023-10-18T17:15:53.21,1,U,104,Creature — Goblin,3,1,"Morph—Sacrifice two mountains. <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Skirk Volcanist is turned face up, it deals 3 damage divided as you choose among any number of target creatures.",,0.01,0.25,7.3,0.15,,Normal
+10924,Skirk Volcanist,Skirk Volcanist,https://tcgplayer-cdn.tcgplayer.com/product/10924_200w.jpg,1,101,https://cpt.tcgcsv.com/vn6,2023-10-18T17:15:53.21,1,U,104,Creature — Goblin,3,1,"Morph—Sacrifice two mountains. <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Skirk Volcanist is turned face up, it deals 3 damage divided as you choose among any number of target creatures.",,0.35,0.89,7.17,1.43,0.35,Foil
+10925,Spark Spray,Spark Spray,https://tcgplayer-cdn.tcgplayer.com/product/10925_200w.jpg,1,101,https://cpt.tcgcsv.com/wn6,2024-08-20T16:08:23.2,1,C,105,Instant,,,"Spark Spray deals 1 damage to target creature or player.
+<br>
+Cycling R <em>(R, Discard this card from your hand: Draw a card.)</em>",<em>It's the only kind of shower goblins will tolerate.</em>,0.02,0.25,7.17,0.18,0.07,Normal
+10925,Spark Spray,Spark Spray,https://tcgplayer-cdn.tcgplayer.com/product/10925_200w.jpg,1,101,https://cpt.tcgcsv.com/wn6,2024-08-20T16:08:23.2,1,C,105,Instant,,,"Spark Spray deals 1 damage to target creature or player.
+<br>
+Cycling R <em>(R, Discard this card from your hand: Draw a card.)</em>",<em>It's the only kind of shower goblins will tolerate.</em>,1.54,1.79,3.05,1.79,1.75,Foil
+10926,Sulfuric Vortex,Sulfuric Vortex,https://tcgplayer-cdn.tcgplayer.com/product/10926_200w.jpg,1,101,https://cpt.tcgcsv.com/xn6,2024-01-06T06:45:23.017,1,R,106,Enchantment,,,"At the beginning of each player's upkeep, Sulfuric Vortex deals 2 damage to that player.
+<br>
+If a player would gain life, that player gains no life instead.",,2.96,4.16,69.99,4.74,7.98,Normal
+10926,Sulfuric Vortex,Sulfuric Vortex,https://tcgplayer-cdn.tcgplayer.com/product/10926_200w.jpg,1,101,https://cpt.tcgcsv.com/xn6,2024-01-06T06:45:23.017,1,R,106,Enchantment,,,"At the beginning of each player's upkeep, Sulfuric Vortex deals 2 damage to that player.
+<br>
+If a player would gain life, that player gains no life instead.",,43.6,86.99,89.99,87.99,,Foil
+10927,Torrent of Fire,Torrent of Fire,https://tcgplayer-cdn.tcgplayer.com/product/10927_200w.jpg,1,101,https://cpt.tcgcsv.com/zn6,2023-10-18T17:34:33.917,1,C,107,Sorcery,,,Torrent of Fire deals damage equal to the highest converted mana cost among permanents you control to target creature or player.,<em>Dragon fire melts any instrument designed to measure it.</em>,0.01,0.25,10.59,0.15,,Normal
+10927,Torrent of Fire,Torrent of Fire,https://tcgplayer-cdn.tcgplayer.com/product/10927_200w.jpg,1,101,https://cpt.tcgcsv.com/zn6,2023-10-18T17:34:33.917,1,C,107,Sorcery,,,Torrent of Fire deals damage equal to the highest converted mana cost among permanents you control to target creature or player.,<em>Dragon fire melts any instrument designed to measure it.</em>,0.46,0.91,7.17,0.91,0.47,Foil
+10928,Uncontrolled Infestation,Uncontrolled Infestation,https://tcgplayer-cdn.tcgplayer.com/product/10928_200w.jpg,1,101,https://cpt.tcgcsv.com/Bn6,2023-10-18T17:40:03.757,1,C,108,Enchant Land,,,"Uncontrolled Infestation can enchant only a nonbasic land.
+<br>
+When enchanted land becomes tapped, destroy it.","<em>The grounds of the Riptide Project are now populated only by slivers, broken beakers, and the lonely screeching of gulls.</em>",0.01,0.29,7.17,0.09,0.06,Normal
+10928,Uncontrolled Infestation,Uncontrolled Infestation,https://tcgplayer-cdn.tcgplayer.com/product/10928_200w.jpg,1,101,https://cpt.tcgcsv.com/Bn6,2023-10-18T17:40:03.757,1,C,108,Enchant Land,,,"Uncontrolled Infestation can enchant only a nonbasic land.
+<br>
+When enchanted land becomes tapped, destroy it.","<em>The grounds of the Riptide Project are now populated only by slivers, broken beakers, and the lonely screeching of gulls.</em>",0.4,0.51,3.0,0.49,,Foil
+10929,Accelerated Mutation,Accelerated Mutation,https://tcgplayer-cdn.tcgplayer.com/product/10929_200w.jpg,1,101,https://cpt.tcgcsv.com/Cn6,2023-10-18T14:43:43.683,1,C,109,Instant,,,"Target creature gets +X/+X until end of turn, where X is the highest converted mana cost among permanents you control.",<em>Its food just got a lot smaller and its stomach a lot bigger.</em>,0.01,0.25,7.17,0.13,0.04,Normal
+10929,Accelerated Mutation,Accelerated Mutation,https://tcgplayer-cdn.tcgplayer.com/product/10929_200w.jpg,1,101,https://cpt.tcgcsv.com/Cn6,2023-10-18T14:43:43.683,1,C,109,Instant,,,"Target creature gets +X/+X until end of turn, where X is the highest converted mana cost among permanents you control.",<em>Its food just got a lot smaller and its stomach a lot bigger.</em>,0.15,0.5,5.0,0.44,0.56,Foil
+10930,Alpha Status,Alpha Status,https://tcgplayer-cdn.tcgplayer.com/product/10930_200w.jpg,1,101,https://cpt.tcgcsv.com/Dn6,2026-01-22T16:57:13.973,1,U,110,Enchant Creature,,,Enchanted creature gets +2/+2 for each other creature in play that shares a creature type with it.,<em>The best leaders are made by their followers.</em>,2.12,4.48,18.25,5.92,,Normal
+10930,Alpha Status,Alpha Status,https://tcgplayer-cdn.tcgplayer.com/product/10930_200w.jpg,1,101,https://cpt.tcgcsv.com/Dn6,2026-01-22T16:57:13.973,1,U,110,Enchant Creature,,,Enchanted creature gets +2/+2 for each other creature in play that shares a creature type with it.,<em>The best leaders are made by their followers.</em>,18.0,31.4,99.75,28.34,25.99,Foil
+10931,Ambush Commander,Ambush Commander,https://tcgplayer-cdn.tcgplayer.com/product/10931_200w.jpg,1,101,https://cpt.tcgcsv.com/Fn6,2023-10-18T14:51:10.45,1,R,111,Creature — Elf,2,2,"Forests you control are 1/1 green Elf creatures that are still lands.
+<br>
+1G, Sacrifice an Elf: Target creature gets +3/+3 until end of turn.",,0.62,1.64,37.89,1.64,1.3,Normal
+10931,Ambush Commander,Ambush Commander,https://tcgplayer-cdn.tcgplayer.com/product/10931_200w.jpg,1,101,https://cpt.tcgcsv.com/Fn6,2023-10-18T14:51:10.45,1,R,111,Creature — Elf,2,2,"Forests you control are 1/1 green Elf creatures that are still lands.
+<br>
+1G, Sacrifice an Elf: Target creature gets +3/+3 until end of turn.",,5.49,8.75,55.99,6.8,,Foil
+10932,Ancient Ooze,Ancient Ooze,https://tcgplayer-cdn.tcgplayer.com/product/10932_200w.jpg,1,101,https://cpt.tcgcsv.com/Gn6,2023-10-18T14:51:52.313,1,R,112,Creature — Ooze,*,*,Ancient Ooze's power and toughness are each equal to the total converted mana cost of other creatures you control.,<em>The ooze has always been. The ooze will always be.</em>,0.74,1.56,9.99,1.48,,Normal
+10932,Ancient Ooze,Ancient Ooze,https://tcgplayer-cdn.tcgplayer.com/product/10932_200w.jpg,1,101,https://cpt.tcgcsv.com/Gn6,2023-10-18T14:51:52.313,1,R,112,Creature — Ooze,*,*,Ancient Ooze's power and toughness are each equal to the total converted mana cost of other creatures you control.,<em>The ooze has always been. The ooze will always be.</em>,10.0,14.84,21.86,11.09,,Foil
+10933,Break Asunder,Break Asunder,https://tcgplayer-cdn.tcgplayer.com/product/10933_200w.jpg,1,101,https://cpt.tcgcsv.com/Hn6,2024-08-20T16:08:23.34,1,C,113,Sorcery,,,"Destroy target artifact or enchantment.
+<br>
+Cycling 2 <em>(2, Discard this card from your hand: Draw a card.)</em>","<em>""No good will come of this.""</em>",0.01,0.25,1.79,0.08,,Normal
+10933,Break Asunder,Break Asunder,https://tcgplayer-cdn.tcgplayer.com/product/10933_200w.jpg,1,101,https://cpt.tcgcsv.com/Hn6,2024-08-20T16:08:23.34,1,C,113,Sorcery,,,"Destroy target artifact or enchantment.
+<br>
+Cycling 2 <em>(2, Discard this card from your hand: Draw a card.)</em>","<em>""No good will come of this.""</em>",0.35,1.7,12.88,2.9,,Foil
+10934,Claws of Wirewood,Claws of Wirewood,https://tcgplayer-cdn.tcgplayer.com/product/10934_200w.jpg,1,101,https://cpt.tcgcsv.com/Jn6,2023-10-18T15:16:56.727,1,U,114,Sorcery,,,"Claws of Wirewood deals 3 damage to each creature with flying and each player. 
+<br>
+Cycling 2 <em>(2, Discard this card from your hand: Draw a card.)</em>",<em>They say the forest has eyes. They never mention its claws.</em>,0.05,0.3,9.99,0.13,,Normal
+10934,Claws of Wirewood,Claws of Wirewood,https://tcgplayer-cdn.tcgplayer.com/product/10934_200w.jpg,1,101,https://cpt.tcgcsv.com/Jn6,2023-10-18T15:16:56.727,1,U,114,Sorcery,,,"Claws of Wirewood deals 3 damage to each creature with flying and each player. 
+<br>
+Cycling 2 <em>(2, Discard this card from your hand: Draw a card.)</em>",<em>They say the forest has eyes. They never mention its claws.</em>,0.35,0.49,3.0,0.39,,Foil
+10935,Decree of Savagery,Decree of Savagery,https://tcgplayer-cdn.tcgplayer.com/product/10935_200w.jpg,1,101,https://cpt.tcgcsv.com/Kn6,2024-08-20T16:08:23.457,1,R,115,Instant,,,"Put four +1/+1 counters on each creature you control.
+<br>
+Cycling 4GG
+<br>
+When you cycle Decree of Savagery, put four +1/+1 counters on target creature.",,0.18,0.48,12.49,0.37,,Normal
+10935,Decree of Savagery,Decree of Savagery,https://tcgplayer-cdn.tcgplayer.com/product/10935_200w.jpg,1,101,https://cpt.tcgcsv.com/Kn6,2024-08-20T16:08:23.457,1,R,115,Instant,,,"Put four +1/+1 counters on each creature you control.
+<br>
+Cycling 4GG
+<br>
+When you cycle Decree of Savagery, put four +1/+1 counters on target creature.",,3.58,4.99,11.26,4.96,4.92,Foil
+10936,Divergent Growth,Divergent Growth,https://tcgplayer-cdn.tcgplayer.com/product/10936_200w.jpg,1,101,https://cpt.tcgcsv.com/Ln6,2023-10-18T15:34:51.53,1,C,116,Instant,,,"Until end of turn, lands you control gain ""T: Add one mana of any color to your mana pool.""",<em>Nature has forgotten its own rules.</em>,0.01,0.24,1.66,0.14,,Normal
+10936,Divergent Growth,Divergent Growth,https://tcgplayer-cdn.tcgplayer.com/product/10936_200w.jpg,1,101,https://cpt.tcgcsv.com/Ln6,2023-10-18T15:34:51.53,1,C,116,Instant,,,"Until end of turn, lands you control gain ""T: Add one mana of any color to your mana pool.""",<em>Nature has forgotten its own rules.</em>,0.27,0.6,4.95,0.27,,Foil
+10937,Dragon Fangs,Dragon Fangs,https://tcgplayer-cdn.tcgplayer.com/product/10937_200w.jpg,1,101,https://cpt.tcgcsv.com/Mn6,2026-08-11T18:30:48.94,1,C,117,Enchant Creature,,,"Enchanted creature gets +1/+1 and has trample.
+<br>
+When a creature with converted mana cost 6 or more comes into play, you may return Dragon Fangs from your graveyard to play enchanting that creature.",,0.08,0.25,7.17,0.26,0.15,Normal
+10937,Dragon Fangs,Dragon Fangs,https://tcgplayer-cdn.tcgplayer.com/product/10937_200w.jpg,1,101,https://cpt.tcgcsv.com/Mn6,2026-08-11T18:30:48.94,1,C,117,Enchant Creature,,,"Enchanted creature gets +1/+1 and has trample.
+<br>
+When a creature with converted mana cost 6 or more comes into play, you may return Dragon Fangs from your graveyard to play enchanting that creature.",,1.46,3.0,17.0,3.19,1.47,Foil
+10938,Elvish Aberration,Elvish Aberration,https://tcgplayer-cdn.tcgplayer.com/product/10938_200w.jpg,1,101,https://cpt.tcgcsv.com/Nn6,2023-10-18T15:50:42.57,1,U,118,Creature — Elf Mutant,4,5,"T: Add GGG to your mana pool.
+<br>
+Forestcycling 2 <em>(2, Discard this card from your hand: Search your library for a forest card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,0.04,0.28,9.99,0.23,,Normal
+10938,Elvish Aberration,Elvish Aberration,https://tcgplayer-cdn.tcgplayer.com/product/10938_200w.jpg,1,101,https://cpt.tcgcsv.com/Nn6,2023-10-18T15:50:42.57,1,U,118,Creature — Elf Mutant,4,5,"T: Add GGG to your mana pool.
+<br>
+Forestcycling 2 <em>(2, Discard this card from your hand: Search your library for a forest card, reveal it, and put it into your hand. Then shuffle your library.)</em>",,0.59,1.71,4.99,0.57,,Foil
+10939,Fierce Empath,Fierce Empath,https://tcgplayer-cdn.tcgplayer.com/product/10939_200w.jpg,1,101,https://cpt.tcgcsv.com/Pn6,2026-03-24T13:02:57.99,1,C,119,Creature — Elf,1,1,"When Fierce Empath comes into play, you may search your library for a creature card with converted mana cost 6 or more, reveal it, and put it into your hand. Then shuffle your library.",,0.05,0.31,9.98,0.25,,Normal
+10939,Fierce Empath,Fierce Empath,https://tcgplayer-cdn.tcgplayer.com/product/10939_200w.jpg,1,101,https://cpt.tcgcsv.com/Pn6,2026-03-24T13:02:57.99,1,C,119,Creature — Elf,1,1,"When Fierce Empath comes into play, you may search your library for a creature card with converted mana cost 6 or more, reveal it, and put it into your hand. Then shuffle your library.",,10.5,12.53,22.92,13.59,22.21,Foil
+10940,Hunting Pack,Hunting Pack,https://tcgplayer-cdn.tcgplayer.com/product/10940_200w.jpg,1,101,https://cpt.tcgcsv.com/Qn6,2023-10-18T16:33:29.133,1,U,121,Instant,,,"Put a 4/4 green Beast token into play.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn.)</em>",,0.05,0.33,15.0,0.3,,Normal
+10940,Hunting Pack,Hunting Pack,https://tcgplayer-cdn.tcgplayer.com/product/10940_200w.jpg,1,101,https://cpt.tcgcsv.com/Qn6,2023-10-18T16:33:29.133,1,U,121,Instant,,,"Put a 4/4 green Beast token into play.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn.)</em>",,5.51,15.53,96.95,7.89,67.11,Foil
+10941,Krosan Drover,Krosan Drover,https://tcgplayer-cdn.tcgplayer.com/product/10941_200w.jpg,1,101,https://cpt.tcgcsv.com/Rn6,2023-10-18T16:40:20.54,1,C,122,Creature — Elf,2,2,Creature spells you play with converted mana cost 6 or more cost 2 less to play.,"<em>""Sit.""</em>",0.07,0.29,99.0,0.21,,Normal
+10941,Krosan Drover,Krosan Drover,https://tcgplayer-cdn.tcgplayer.com/product/10941_200w.jpg,1,101,https://cpt.tcgcsv.com/Rn6,2023-10-18T16:40:20.54,1,C,122,Creature — Elf,2,2,Creature spells you play with converted mana cost 6 or more cost 2 less to play.,"<em>""Sit.""</em>",2.98,4.18,19.99,4.22,,Foil
+10942,Krosan Warchief,Krosan Warchief,https://tcgplayer-cdn.tcgplayer.com/product/10942_200w.jpg,1,101,https://cpt.tcgcsv.com/Sn6,2025-10-15T04:43:31.083,1,U,123,Creature — Beast,2,2,"Beast spells you play cost 1 less to play.
+<br>
+1G : Regenerate target Beast.",<em>It turns prey into predator.</em>,0.18,0.4,9.99,0.32,,Normal
+10942,Krosan Warchief,Krosan Warchief,https://tcgplayer-cdn.tcgplayer.com/product/10942_200w.jpg,1,101,https://cpt.tcgcsv.com/Sn6,2025-10-15T04:43:31.083,1,U,123,Creature — Beast,2,2,"Beast spells you play cost 1 less to play.
+<br>
+1G : Regenerate target Beast.",<em>It turns prey into predator.</em>,3.0,4.39,39.99,3.46,,Foil
+10943,Kurgadon,Kurgadon,https://tcgplayer-cdn.tcgplayer.com/product/10943_200w.jpg,1,101,https://cpt.tcgcsv.com/Tn6,2023-10-18T16:43:01.07,1,U,124,Creature — Beast,3,3,"Whenever you play a creature spell with converted mana cost 6 or more, put three +1/+1 counters on Kurgadon.","<em>When it walks through Krosa, trees step aside, leaves take wing, and the ground shudders.</em>",0.05,0.25,7.17,0.15,0.1,Normal
+10943,Kurgadon,Kurgadon,https://tcgplayer-cdn.tcgplayer.com/product/10943_200w.jpg,1,101,https://cpt.tcgcsv.com/Tn6,2023-10-18T16:43:01.07,1,U,124,Creature — Beast,3,3,"Whenever you play a creature spell with converted mana cost 6 or more, put three +1/+1 counters on Kurgadon.","<em>When it walks through Krosa, trees step aside, leaves take wing, and the ground shudders.</em>",0.25,0.46,1.88,0.36,,Foil
+10944,One with Nature,One with Nature,https://tcgplayer-cdn.tcgplayer.com/product/10944_200w.jpg,1,101,https://cpt.tcgcsv.com/Vn6,2025-03-02T14:17:17.533,1,U,125,Enchant Creature,,,"When enchanted creature deals combat damage to a player, you may search your library for a basic land card and put that card into play tapped. Then shuffle your library.",,0.5,2.8,24.84,3.12,3.81,Normal
+10944,One with Nature,One with Nature,https://tcgplayer-cdn.tcgplayer.com/product/10944_200w.jpg,1,101,https://cpt.tcgcsv.com/Vn6,2025-03-02T14:17:17.533,1,U,125,Enchant Creature,,,"When enchanted creature deals combat damage to a player, you may search your library for a basic land card and put that card into play tapped. Then shuffle your library.",,12.0,16.89,23.5,16.89,,Foil
+10945,Primitive Etchings,Primitive Etchings,https://tcgplayer-cdn.tcgplayer.com/product/10945_200w.jpg,1,101,https://cpt.tcgcsv.com/Wn6,2023-10-18T17:02:16.05,1,R,126,Enchantment,,,"Reveal the first card you draw each turn. Whenever you reveal a creature card this way, draw a card.",<em>Ancient carvings in the trees of Krosa glow with power once again.</em>,0.23,0.5,2.18,0.43,0.35,Normal
+10945,Primitive Etchings,Primitive Etchings,https://tcgplayer-cdn.tcgplayer.com/product/10945_200w.jpg,1,101,https://cpt.tcgcsv.com/Wn6,2023-10-18T17:02:16.05,1,R,126,Enchantment,,,"Reveal the first card you draw each turn. Whenever you reveal a creature card this way, draw a card.",<em>Ancient carvings in the trees of Krosa glow with power once again.</em>,2.42,5.5,19.13,6.95,,Foil
+10946,Root Elemental,Root Elemental,https://tcgplayer-cdn.tcgplayer.com/product/10946_200w.jpg,1,101,https://cpt.tcgcsv.com/Xn6,2023-10-18T17:54:43.913,1,R,127,Creature — Elemental,6,5,"Morph 5GG <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Root Elemental is turned face up, you may put a creature card from you hand into play.",,0.1,0.42,7.3,0.29,,Normal
+10946,Root Elemental,Root Elemental,https://tcgplayer-cdn.tcgplayer.com/product/10946_200w.jpg,1,101,https://cpt.tcgcsv.com/Xn6,2023-10-18T17:54:43.913,1,R,127,Creature — Elemental,6,5,"Morph 5GG <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Root Elemental is turned face up, you may put a creature card from you hand into play.",,2.68,6.48,28.27,7.0,,Foil
+10947,Sprouting Vines,Sprouting Vines,https://tcgplayer-cdn.tcgplayer.com/product/10947_200w.jpg,1,101,https://cpt.tcgcsv.com/Zn6,2023-10-18T17:24:12.14,1,C,128,Instant,,,"Search your library for a basic land card, reveal that card, and put it into your hand. Then shuffle your library.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn.)</em>",,0.05,0.3,2.0,0.3,,Normal
+10947,Sprouting Vines,Sprouting Vines,https://tcgplayer-cdn.tcgplayer.com/product/10947_200w.jpg,1,101,https://cpt.tcgcsv.com/Zn6,2023-10-18T17:24:12.14,1,C,128,Instant,,,"Search your library for a basic land card, reveal that card, and put it into your hand. Then shuffle your library.
+<br>
+Storm <em>(When you play this spell, copy it for each spell played before it this turn.)</em>",,2.14,4.99,8.99,4.69,,Foil
+10948,Titanic Bulvox,Titanic Bulvox,https://tcgplayer-cdn.tcgplayer.com/product/10948_200w.jpg,1,101,https://cpt.tcgcsv.com/-n6,2024-06-17T10:04:26.357,1,C,129,Creature — Beast,7,4,"Trample
+<br>
+Morph 4GGG <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>","<em>With natural laws abandoned, excess thrives.</em>",0.01,0.25,1.8,0.08,,Normal
+10948,Titanic Bulvox,Titanic Bulvox,https://tcgplayer-cdn.tcgplayer.com/product/10948_200w.jpg,1,101,https://cpt.tcgcsv.com/-n6,2024-06-17T10:04:26.357,1,C,129,Creature — Beast,7,4,"Trample
+<br>
+Morph 4GGG <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>","<em>With natural laws abandoned, excess thrives.</em>",0.3,0.52,2.24,0.55,,Foil
+10949,Treetop Scout,Treetop Scout,https://tcgplayer-cdn.tcgplayer.com/product/10949_200w.jpg,1,101,https://cpt.tcgcsv.com/_n6,2023-10-18T17:36:50.503,1,C,130,Creature — Elf,1,1,Treetop Scout can't be blocked except by creatures with flying.,"<em>At home among the swaying, supple branches of the treetops, some scouts live their entire lives never touching ground.</em>",0.01,0.3,4.99,0.33,0.05,Normal
+10949,Treetop Scout,Treetop Scout,https://tcgplayer-cdn.tcgplayer.com/product/10949_200w.jpg,1,101,https://cpt.tcgcsv.com/_n6,2023-10-18T17:36:50.503,1,C,130,Creature — Elf,1,1,Treetop Scout can't be blocked except by creatures with flying.,"<em>At home among the swaying, supple branches of the treetops, some scouts live their entire lives never touching ground.</em>",0.92,2.98,20.73,3.65,8.53,Foil
+10950,Upwelling,Upwelling,https://tcgplayer-cdn.tcgplayer.com/product/10950_200w.jpg,1,101,https://cpt.tcgcsv.com/0p6,2026-09-12T04:10:19.71,1,R,131,Enchantment,,,Mana pools don't empty at the end of phases or turns. <em>(This effect stops mana burn.)</em>,"<em>Once again, Kamahl felt the full force of the Mirari's pull, but he had learned much since the last time.</em>",0.41,1.13,86.99,1.01,0.82,Normal
+10950,Upwelling,Upwelling,https://tcgplayer-cdn.tcgplayer.com/product/10950_200w.jpg,1,101,https://cpt.tcgcsv.com/0p6,2026-09-12T04:10:19.71,1,R,131,Enchantment,,,Mana pools don't empty at the end of phases or turns. <em>(This effect stops mana burn.)</em>,"<em>Once again, Kamahl felt the full force of the Mirari's pull, but he had learned much since the last time.</em>",5.0,9.25,63.14,10.42,,Foil
+10951,Wirewood Guardian,Wirewood Guardian,https://tcgplayer-cdn.tcgplayer.com/product/10951_200w.jpg,1,101,https://cpt.tcgcsv.com/2p6,2025-11-22T03:55:08.47,1,C,132,Creature — Elf Mutant,6,6,"Forestcycling 2 <em>(2, Discard this card from your hand: Search your library for a forest card, reveal it, and put it into your hand. Then shuffle your library.)</em>",<em>Tall as a tree and probably related.</em>,0.01,0.25,4.99,0.05,,Normal
+10951,Wirewood Guardian,Wirewood Guardian,https://tcgplayer-cdn.tcgplayer.com/product/10951_200w.jpg,1,101,https://cpt.tcgcsv.com/2p6,2025-11-22T03:55:08.47,1,C,132,Creature — Elf Mutant,6,6,"Forestcycling 2 <em>(2, Discard this card from your hand: Search your library for a forest card, reveal it, and put it into your hand. Then shuffle your library.)</em>",<em>Tall as a tree and probably related.</em>,0.98,4.99,23.69,4.99,3.49,Foil
+10952,Wirewood Symbiote,Wirewood Symbiote,https://tcgplayer-cdn.tcgplayer.com/product/10952_200w.jpg,1,101,https://cpt.tcgcsv.com/3p6,2026-05-06T18:25:50.89,1,U,133,Creature — Insect,1,1,Return an Elf you control to its owner’s hand: Untap target creature. Play this ability only once each turn.,<em>It drinks fatigue.</em>,0.65,1.22,14.98,1.21,0.87,Normal
+10952,Wirewood Symbiote,Wirewood Symbiote,https://tcgplayer-cdn.tcgplayer.com/product/10952_200w.jpg,1,101,https://cpt.tcgcsv.com/3p6,2026-05-06T18:25:50.89,1,U,133,Creature — Insect,1,1,Return an Elf you control to its owner’s hand: Untap target creature. Play this ability only once each turn.,<em>It drinks fatigue.</em>,43.0,48.99,53.5,48.22,,Foil
+10953,Woodcloaker,Woodcloaker,https://tcgplayer-cdn.tcgplayer.com/product/10953_200w.jpg,1,101,https://cpt.tcgcsv.com/5p6,2024-08-20T16:08:23.677,1,C,134,Creature — Elf,3,3,"Morph 2GG <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Woodcloaker is turned face up, target creature gains trample until end of turn.",,0.01,0.25,7.3,0.09,,Normal
+10953,Woodcloaker,Woodcloaker,https://tcgplayer-cdn.tcgplayer.com/product/10953_200w.jpg,1,101,https://cpt.tcgcsv.com/5p6,2024-08-20T16:08:23.677,1,C,134,Creature — Elf,3,3,"Morph 2GG <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Woodcloaker is turned face up, target creature gains trample until end of turn.",,0.24,0.83,9.95,1.38,,Foil
+10954,Xantid Swarm,Xantid Swarm,https://tcgplayer-cdn.tcgplayer.com/product/10954_200w.jpg,1,101,https://cpt.tcgcsv.com/6p6,2023-10-18T17:58:15.697,1,R,135,Creature — Insect,0,1,"Flying
+<br>
+Whenever Xantid Swarm attacks, defending player can’t play spells this turn.","<em>When they land on you, all you can think about is tearing them off.</em>",4.99,9.97,96.95,9.99,,Normal
+10954,Xantid Swarm,Xantid Swarm,https://tcgplayer-cdn.tcgplayer.com/product/10954_200w.jpg,1,101,https://cpt.tcgcsv.com/6p6,2023-10-18T17:58:15.697,1,R,135,Creature — Insect,0,1,"Flying
+<br>
+Whenever Xantid Swarm attacks, defending player can’t play spells this turn.","<em>When they land on you, all you can think about is tearing them off.</em>",62.75,86.49,119.99,62.32,,Foil
+10955,Edgewalker,Edgewalker,https://tcgplayer-cdn.tcgplayer.com/product/10955_200w.jpg,1,101,https://cpt.tcgcsv.com/7p6,2026-03-02T18:38:15.85,1,U,137,Creature — Cleric,2,2,"Cleric spells you play cost WB less to play. This effect reduces only the amount of colored mana you pay. <em>(For example, if you play a Cleric with mana cost 1W, it costs 1 to play.)</em>",,0.31,0.9,14.98,0.72,0.74,Normal
+10955,Edgewalker,Edgewalker,https://tcgplayer-cdn.tcgplayer.com/product/10955_200w.jpg,1,101,https://cpt.tcgcsv.com/7p6,2026-03-02T18:38:15.85,1,U,137,Creature — Cleric,2,2,"Cleric spells you play cost WB less to play. This effect reduces only the amount of colored mana you pay. <em>(For example, if you play a Cleric with mana cost 1W, it costs 1 to play.)</em>",,18.15,32.4,141.78,22.95,,Foil
+10956,Sliver Overlord,Sliver Overlord,https://tcgplayer-cdn.tcgplayer.com/product/10956_200w.jpg,1,101,https://cpt.tcgcsv.com/8p6,2024-04-22T20:46:52.37,1,R,139,Creature — Sliver Mutant Legend,7,7,"3: Search your library for a Sliver card, reveal that card, and put it into your hand. Then shuffle your library.
+<br>
+3: Gain control of target Sliver. <em>(This effect doesn't end at end of turn.)</em>",<em>The end of evolution.</em>,19.5,34.26,135.37,32.93,,Normal
+10956,Sliver Overlord,Sliver Overlord,https://tcgplayer-cdn.tcgplayer.com/product/10956_200w.jpg,1,101,https://cpt.tcgcsv.com/8p6,2024-04-22T20:46:52.37,1,R,139,Creature — Sliver Mutant Legend,7,7,"3: Search your library for a Sliver card, reveal that card, and put it into your hand. Then shuffle your library.
+<br>
+3: Gain control of target Sliver. <em>(This effect doesn't end at end of turn.)</em>",<em>The end of evolution.</em>,206.08,250.0,300.0,249.99,,Foil
+10957,Ark of Blight,Ark of Blight,https://tcgplayer-cdn.tcgplayer.com/product/10957_200w.jpg,1,101,https://cpt.tcgcsv.com/9p6,2023-10-18T14:55:35.01,1,U,140,Artifact,,,"3, T, Sacrifice Ark of Blight: Destroy target land.","<em>When opened, it erases entire landscapes from minds and maps.</em>",0.1,0.26,34.99,0.17,,Normal
+10957,Ark of Blight,Ark of Blight,https://tcgplayer-cdn.tcgplayer.com/product/10957_200w.jpg,1,101,https://cpt.tcgcsv.com/9p6,2023-10-18T14:55:35.01,1,U,140,Artifact,,,"3, T, Sacrifice Ark of Blight: Destroy target land.","<em>When opened, it erases entire landscapes from minds and maps.</em>",0.65,4.53,96.95,10.16,13.05,Foil
+10958,Proteus Machine,Proteus Machine,https://tcgplayer-cdn.tcgplayer.com/product/10958_200w.jpg,1,101,https://cpt.tcgcsv.com/bp6,2026-05-06T18:25:17.42,1,U,141,Artifact Creature,2,2,"Morph 0 <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Proteus Machine is turned face up, its type becomes the creature type of your choice. <em>(This effect doesn't end at end of turn.)</em>",,0.15,0.33,2.05,0.23,,Normal
+10958,Proteus Machine,Proteus Machine,https://tcgplayer-cdn.tcgplayer.com/product/10958_200w.jpg,1,101,https://cpt.tcgcsv.com/bp6,2026-05-06T18:25:17.42,1,U,141,Artifact Creature,2,2,"Morph 0 <em>(You may play this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.)</em>
+<br>
+When Proteus Machine is turned face up, its type becomes the creature type of your choice. <em>(This effect doesn't end at end of turn.)</em>",,1.78,3.5,9.98,3.92,,Foil
+10959,Stabilizer,Stabilizer,https://tcgplayer-cdn.tcgplayer.com/product/10959_200w.jpg,1,101,https://cpt.tcgcsv.com/cp6,2026-05-05T17:34:05.14,1,R,142,Artifact,,,Players can't cycle cards.,"<em>""Hold that thought.""<br>—Pemmin, Riptide survivor</em>",0.15,0.46,67.89,0.38,0.25,Normal
+10959,Stabilizer,Stabilizer,https://tcgplayer-cdn.tcgplayer.com/product/10959_200w.jpg,1,101,https://cpt.tcgcsv.com/cp6,2026-05-05T17:34:05.14,1,R,142,Artifact,,,Players can't cycle cards.,"<em>""Hold that thought.""<br>—Pemmin, Riptide survivor</em>",3.0,6.05,31.11,3.99,4.0,Foil
+10960,Temple of the False God,Temple of the False God,https://tcgplayer-cdn.tcgplayer.com/product/10960_200w.jpg,1,101,https://cpt.tcgcsv.com/dp6,2023-10-18T17:29:02.297,1,U,143,Land,,,T: Add 2 to your mana pool. Play this ability only if you control five or more lands.,<em>Those who bring nothing to the temple take nothing away.</em>,0.09,0.59,44.0,0.63,,Normal
+10960,Temple of the False God,Temple of the False God,https://tcgplayer-cdn.tcgplayer.com/product/10960_200w.jpg,1,101,https://cpt.tcgcsv.com/dp6,2023-10-18T17:29:02.297,1,U,143,Land,,,T: Add 2 to your mana pool. Play this ability only if you control five or more lands.,<em>Those who bring nothing to the temple take nothing away.</em>,19.15,26.07,60.32,31.42,,Foil
+27305,Scourge - Booster Box,Scourge Booster Box,https://tcgplayer-cdn.tcgplayer.com/product/27305_200w.jpg,1,101,https://cpt.tcgcsv.com/7Xd,2013-05-09T12:13:41.653,1,,,,,,,,1109.99,1193.99,1299.99,914.12,,Normal
+27367,Scourge - Booster Pack,Scourge Booster Pack,https://tcgplayer-cdn.tcgplayer.com/product/27367_200w.jpg,1,101,https://cpt.tcgcsv.com/mZd,2013-05-09T12:13:41.653,1,,,,,,,,30.0,35.49,59.99,30.04,,Normal
+78329,Scourge - Fat Pack,Scourge Fat Pack,https://tcgplayer-cdn.tcgplayer.com/product/78329_200w.jpg,1,101,https://cpt.tcgcsv.com/ClF,2014-01-07T15:38:05.523,0,,,,,,,,,,,,,
+174318,Scourge Theme Deck - Goblin Mob,Scourge Theme Deck Goblin Mob,https://tcgplayer-cdn.tcgplayer.com/product/174318_200w.jpg,1,101,https://cpt.tcgcsv.com/nLp2,2019-11-20T16:41:16.393,1,,,,,,"Welcome to the wonderful world of Goblins. This deck is definitely not about the long game-it's about playing creatures quickly and attacking with them. With over twenty creatures that cost three mana or less, you should be able to get out a horde of the little monsters before your opponent has much of a defense set up.",,181.99,188.5,195.0,,,Normal
+174319,Scourge Theme Deck - Max Attax,Scourge Theme Deck Max Attax,https://tcgplayer-cdn.tcgplayer.com/product/174319_200w.jpg,1,101,https://cpt.tcgcsv.com/pLp2,2019-11-20T16:44:21.66,1,,,,,,"There are some who will tell you that size doesn't matter, but don't let those scrawny little weaklings tell you what to think. The basic goal of the ""Max Attax"" deck is to pound your opponents into the ground with your big ol' creatures before said opponents get the chance to give you any back talk.",,,,,,,
+174320,Scourge Theme Deck - Pulverize,Scourge Theme Deck Pulverize,https://tcgplayer-cdn.tcgplayer.com/product/174320_200w.jpg,1,101,https://cpt.tcgcsv.com/qLp2,2019-11-20T16:44:44.957,1,,,,,,"Imagine you're matched up once again with your nemesis, Fred. When Fred beats you, which seems to be just over half the time, he always gloats for hours afterward. This time, you're hoping to wipe the grin off his face. But it's not looking good. Fred has three 6/6 Beasts in play, and he's been applying the beats to your face for a couple of turns now. He didn't leave any creatures back to block, but he doesn't care. He has 20 life, and you're toast after one more attack. What could you possibly do in one turn? All you have in play are eight mountains and a Goblin Machinist.",,31.84,33.49,41.0,30.82,,Normal
+174321,Scourge Theme Deck - Storm Surge,Scourge Theme Deck Storm Surge,https://tcgplayer-cdn.tcgplayer.com/product/174321_200w.jpg,1,101,https://cpt.tcgcsv.com/rLp2,2019-11-20T16:45:08.77,1,,,,,,"To win with the ""Storm Surge"" deck, you need to get as much power as you can out of your ten storm cards. With all the cheap creatures and instants in the deck, you can play spells rapidly and then follow them up with a massive storm spell. But for that strategy to work, you must be patient and plan wisely. Always look ahead to see if you can set up a good situation. Don't play your one-mana instants at the first opportunity. Save them instead. Then when you leave yourself open to a big attack, surprise your opponent by playing one or two cheap spells followed by Wing Shards!",,31.69,41.0,49.0,32.5,,Normal

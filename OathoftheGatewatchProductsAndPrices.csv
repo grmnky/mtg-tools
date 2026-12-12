@@ -1,0 +1,983 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extSubType,extP,extT,extFlavorText
+110418,Oath of the Gatewatch - Booster Box,Oath of the Gatewatch Booster Box,https://tcgplayer-cdn.tcgplayer.com/product/110418_200w.jpg,1,1693,https://cpt.tcgcsv.com/nbV,2015-12-30T13:43:26.7,1,Each factory-sealed booster box contains 36 booster packs.,188.89,203.95,450.0,192.57,,Normal,,,,,,
+110419,Oath of the Gatewatch - Booster Box Case (6 Boxes),Oath of the Gatewatch Booster Box Case 6 Boxes,https://tcgplayer-cdn.tcgplayer.com/product/110419_200w.jpg,1,1693,https://cpt.tcgcsv.com/pbV,2016-01-04T20:00:40.4,1,,1049.99,1100.0,1299.9,1023.99,,Normal,,,,,,
+110420,Oath of the Gatewatch - Booster Pack,Oath of the Gatewatch Booster Pack,https://tcgplayer-cdn.tcgplayer.com/product/110420_200w.jpg,1,1693,https://cpt.tcgcsv.com/qbV,2024-04-05T13:52:53.953,1,Each booster pack contains 15 cards.,6.29,8.75,14.99,8.74,,Normal,,,,,,
+110421,Oath of the Gatewatch - Fat Pack,Oath of the Gatewatch Fat Pack,https://tcgplayer-cdn.tcgplayer.com/product/110421_200w.jpg,1,1693,https://cpt.tcgcsv.com/rbV,2015-12-30T13:43:33.88,1,,59.79,65.0,80.0,56.58,,Normal,,,,,,
+110545,"Kozilek, the Great Distortion",Kozilek the Great Distortion,https://tcgplayer-cdn.tcgplayer.com/product/110545_200w.jpg,1,1693,https://cpt.tcgcsv.com/WdV,2025-12-02T16:39:03.193,1,"When you cast Kozilek, the Great Distortion, if you have fewer than seven cards in hand, draw cards equal to the difference.
+<br>Menace
+<br>Discard a card with converted mana cost X: Counter target spell with converted mana cost X.",8.62,17.15,90.35,16.91,8.62,Foil,M,4,Legendary Creature — Eldrazi,12,12,<em>A void as cryptic as reality itself.</em>
+110545,"Kozilek, the Great Distortion",Kozilek the Great Distortion,https://tcgplayer-cdn.tcgplayer.com/product/110545_200w.jpg,1,1693,https://cpt.tcgcsv.com/WdV,2025-12-02T16:39:03.193,1,"When you cast Kozilek, the Great Distortion, if you have fewer than seven cards in hand, draw cards equal to the difference.
+<br>Menace
+<br>Discard a card with converted mana cost X: Counter target spell with converted mana cost X.",4.19,6.0,33.33,5.44,,Normal,M,4,Legendary Creature — Eldrazi,12,12,<em>A void as cryptic as reality itself.</em>
+110546,Wastes (183) - Full Art,Wastes 183 Full Art,https://tcgplayer-cdn.tcgplayer.com/product/110546_200w.jpg,1,1693,https://cpt.tcgcsv.com/XdV,2026-08-11T04:44:00.287,1,,0.2,0.86,59.85,0.9,1.49,Normal,C,183,Basic Land,,,
+110546,Wastes (183) - Full Art,Wastes 183 Full Art,https://tcgplayer-cdn.tcgplayer.com/product/110546_200w.jpg,1,1693,https://cpt.tcgcsv.com/XdV,2026-08-11T04:44:00.287,1,,2.11,5.68,24.41,5.14,5.23,Foil,C,183,Basic Land,,,
+110547,Wastes (184) - Full Art,Wastes 184 Full Art,https://tcgplayer-cdn.tcgplayer.com/product/110547_200w.jpg,1,1693,https://cpt.tcgcsv.com/ZdV,2026-02-16T14:00:37.963,1,,7.2,13.32,46.55,7.64,16.38,Foil,C,184,Basic Land,,,
+110547,Wastes (184) - Full Art,Wastes 184 Full Art,https://tcgplayer-cdn.tcgplayer.com/product/110547_200w.jpg,1,1693,https://cpt.tcgcsv.com/ZdV,2026-02-16T14:00:37.963,1,,0.23,0.82,20.0,0.73,0.75,Normal,C,184,Basic Land,,,
+110640,Goblin Dark-Dwellers,Goblin Dark Dwellers,https://tcgplayer-cdn.tcgplayer.com/product/110640_200w.jpg,1,1693,https://cpt.tcgcsv.com/QgV,2025-05-15T19:29:41.047,1,"Menace<br>When Goblin Dark-Dwellers enters the battlefield, you may cast target instant or sorcery card with converted mana cost 3 or less from your graveyard without paying its mana cost. If that card would be put into your graveyard this turn, exile it instead.",0.21,0.49,7.79,0.3,,Foil,R,110,Creature — Goblin,4,4,
+110640,Goblin Dark-Dwellers,Goblin Dark Dwellers,https://tcgplayer-cdn.tcgplayer.com/product/110640_200w.jpg,1,1693,https://cpt.tcgcsv.com/QgV,2025-05-15T19:29:41.047,1,"Menace<br>When Goblin Dark-Dwellers enters the battlefield, you may cast target instant or sorcery card with converted mana cost 3 or less from your graveyard without paying its mana cost. If that card would be put into your graveyard this turn, exile it instead.",0.08,0.36,50.0,0.21,0.15,Normal,R,110,Creature — Goblin,4,4,
+110688,Comparative Analysis,Comparative Analysis,https://tcgplayer-cdn.tcgplayer.com/product/110688_200w.jpg,1,1693,https://cpt.tcgcsv.com/NhV,2026-04-15T20:09:31.713,1,"Surge 2U <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>
+Target player draws two cards.",0.01,0.2,5.0,0.06,,Normal,C,51,Instant,,,"<em>“Our time grows short. If we wish to vanquish the Eldrazi, we must unlock the hedrons’ secrets.”
+<br>
+—Jace Beleren</em>"
+110688,Comparative Analysis,Comparative Analysis,https://tcgplayer-cdn.tcgplayer.com/product/110688_200w.jpg,1,1693,https://cpt.tcgcsv.com/NhV,2026-04-15T20:09:31.713,1,"Surge 2U <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>
+Target player draws two cards.",0.16,0.41,7.26,0.37,,Foil,C,51,Instant,,,"<em>“Our time grows short. If we wish to vanquish the Eldrazi, we must unlock the hedrons’ secrets.”
+<br>
+—Jace Beleren</em>"
+110689,Crumbling Vestige,Crumbling Vestige,https://tcgplayer-cdn.tcgplayer.com/product/110689_200w.jpg,1,1693,https://cpt.tcgcsv.com/PhV,2026-09-19T16:04:34.627,1,"Crumbling Vestige enters the battlefield tapped.
+<br>
+When Crumbling Vestige enters the battlefield, add one mana of any color to your mana pool.
+<br>
+T: Add C to your mana pool. <em>(C represents colorless mana.)</em>",0.01,0.25,7.3,0.17,0.01,Normal,C,170,Land,,,
+110689,Crumbling Vestige,Crumbling Vestige,https://tcgplayer-cdn.tcgplayer.com/product/110689_200w.jpg,1,1693,https://cpt.tcgcsv.com/PhV,2026-09-19T16:04:34.627,1,"Crumbling Vestige enters the battlefield tapped.
+<br>
+When Crumbling Vestige enters the battlefield, add one mana of any color to your mana pool.
+<br>
+T: Add C to your mana pool. <em>(C represents colorless mana.)</em>",0.48,1.63,18.75,1.5,1.71,Foil,C,170,Land,,,
+110690,Endbringer,Endbringer,https://tcgplayer-cdn.tcgplayer.com/product/110690_200w.jpg,1,1693,https://cpt.tcgcsv.com/QhV,2024-07-16T17:56:49.997,1,"Untap Endbringer during each other player's untap step.
+<br>
+T: Endbringer deals 1 damage to target creature or player.
+<br>
+C, T: Target creature can't attack or block this turn.
+<br>
+CC, T: Draw a card.",0.58,1.86,9.54,1.77,,Foil,R,3,Creature — Eldrazi,5,5,
+110690,Endbringer,Endbringer,https://tcgplayer-cdn.tcgplayer.com/product/110690_200w.jpg,1,1693,https://cpt.tcgcsv.com/QhV,2024-07-16T17:56:49.997,1,"Untap Endbringer during each other player's untap step.
+<br>
+T: Endbringer deals 1 damage to target creature or player.
+<br>
+C, T: Target creature can't attack or block this turn.
+<br>
+CC, T: Draw a card.",0.2,0.45,48.0,0.29,,Normal,R,3,Creature — Eldrazi,5,5,
+110691,Gladehart Cavalry,Gladehart Cavalry,https://tcgplayer-cdn.tcgplayer.com/product/110691_200w.jpg,1,1693,https://cpt.tcgcsv.com/RhV,2024-07-13T17:09:10.8,1,"When Gladehart Cavalry enters the battlefield, support 6. <em>(Put a +1/+1 counter on each of up to six other target creatures.)</em>
+<br>
+Whenever a creature you control with a +1/+1 counter on it dies, you gain 2 life.",0.1,0.48,9.62,0.35,0.4,Foil,R,132,Creature — Elf Knight,6,6,
+110691,Gladehart Cavalry,Gladehart Cavalry,https://tcgplayer-cdn.tcgplayer.com/product/110691_200w.jpg,1,1693,https://cpt.tcgcsv.com/RhV,2024-07-13T17:09:10.8,1,"When Gladehart Cavalry enters the battlefield, support 6. <em>(Put a +1/+1 counter on each of up to six other target creatures.)</em>
+<br>
+Whenever a creature you control with a +1/+1 counter on it dies, you gain 2 life.",0.07,0.31,50.0,0.25,0.07,Normal,R,132,Creature — Elf Knight,6,6,
+110692,"Jori En, Ruin Diver",Jori En Ruin Diver,https://tcgplayer-cdn.tcgplayer.com/product/110692_200w.jpg,1,1693,https://cpt.tcgcsv.com/ShV,2026-03-12T12:23:05.687,1,"Whenever you cast your second spell each turn, draw a card.",0.25,0.58,11.49,0.48,0.48,Normal,R,155,Legendary Creature — Merfolk Wizard,2,3,<em>“Some relic hunters have given up exploring and gone to fight the Eldrazi. But I know our work is more important than ever. The secrets we uncover could lead to the world’s salvation.”</em>
+110692,"Jori En, Ruin Diver",Jori En Ruin Diver,https://tcgplayer-cdn.tcgplayer.com/product/110692_200w.jpg,1,1693,https://cpt.tcgcsv.com/ShV,2026-03-12T12:23:05.687,1,"Whenever you cast your second spell each turn, draw a card.",1.0,1.99,7.99,1.88,,Foil,R,155,Legendary Creature — Merfolk Wizard,2,3,<em>“Some relic hunters have given up exploring and gone to fight the Eldrazi. But I know our work is more important than ever. The secrets we uncover could lead to the world’s salvation.”</em>
+110693,Crush of Tentacles,Crush of Tentacles,https://tcgplayer-cdn.tcgplayer.com/product/110693_200w.jpg,1,1693,https://cpt.tcgcsv.com/ThV,2023-07-19T19:18:28.933,1,"Surge 3UU <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Return all nonland permanents to their owners' hands. If Crush of Tentacles's surge cost was paid, put an 8/8 blue Octopus creature token onto the battlefield.",0.35,1.01,10.24,0.9,,Normal,M,53,Sorcery,,,
+110693,Crush of Tentacles,Crush of Tentacles,https://tcgplayer-cdn.tcgplayer.com/product/110693_200w.jpg,1,1693,https://cpt.tcgcsv.com/ThV,2023-07-19T19:18:28.933,1,"Surge 3UU <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Return all nonland permanents to their owners' hands. If Crush of Tentacles's surge cost was paid, put an 8/8 blue Octopus creature token onto the battlefield.",1.49,3.2,49.44,3.12,,Foil,M,53,Sorcery,,,
+110694,Mirrorpool,Mirrorpool,https://tcgplayer-cdn.tcgplayer.com/product/110694_200w.jpg,1,1693,https://cpt.tcgcsv.com/VhV,2026-02-17T06:30:28.44,1,"Mirrorpool enters the battlefield tapped.
+<br>
+T: Add C to your mana pool.
+<br>
+2C, T, Sacrifice Mirrorpool: Copy target instant or sorcery spell you control. You may choose new targets for the copy.
+<br>
+4C, T, Sacrifice Mirrorpool: Put a token onto the battlefield that's a copy of target creature you control.",11.7,15.39,94.31,15.2,,Foil,M,174,Land,,,
+110694,Mirrorpool,Mirrorpool,https://tcgplayer-cdn.tcgplayer.com/product/110694_200w.jpg,1,1693,https://cpt.tcgcsv.com/VhV,2026-02-17T06:30:28.44,1,"Mirrorpool enters the battlefield tapped.
+<br>
+T: Add C to your mana pool.
+<br>
+2C, T, Sacrifice Mirrorpool: Copy target instant or sorcery spell you control. You may choose new targets for the copy.
+<br>
+4C, T, Sacrifice Mirrorpool: Put a token onto the battlefield that's a copy of target creature you control.",1.31,2.04,18.02,1.9,,Normal,M,174,Land,,,
+110695,Munda's Vanguard,Mundas Vanguard,https://tcgplayer-cdn.tcgplayer.com/product/110695_200w.jpg,1,1693,https://cpt.tcgcsv.com/WhV,2026-06-10T23:54:48.76,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: Put a +1/+1 counter on each creature you control.",0.2,0.48,50.0,0.3,,Foil,R,29,Creature — Kor Knight Ally,3,3,<em>“Do not let yourselves fall now. Zendikar is depending on us—on you!”</em>
+110695,Munda's Vanguard,Mundas Vanguard,https://tcgplayer-cdn.tcgplayer.com/product/110695_200w.jpg,1,1693,https://cpt.tcgcsv.com/WhV,2026-06-10T23:54:48.76,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: Put a +1/+1 counter on each creature you control.",0.08,0.36,50.0,0.34,0.25,Normal,R,29,Creature — Kor Knight Ally,3,3,<em>“Do not let yourselves fall now. Zendikar is depending on us—on you!”</em>
+110696,Reckless Bushwhacker,Reckless Bushwhacker,https://tcgplayer-cdn.tcgplayer.com/product/110696_200w.jpg,1,1693,https://cpt.tcgcsv.com/XhV,2024-07-13T17:38:28.243,1,"Surge 1R <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Haste
+<br>When Reckless Bushwhacker enters the battlefield, if its surge cost was paid, other creatures you control get +1/+0 and gain haste until end of turn.",0.03,0.3,20.0,0.24,0.22,Normal,U,116,Creature — Goblin Warrior Ally,2,1,
+110696,Reckless Bushwhacker,Reckless Bushwhacker,https://tcgplayer-cdn.tcgplayer.com/product/110696_200w.jpg,1,1693,https://cpt.tcgcsv.com/XhV,2024-07-13T17:38:28.243,1,"Surge 1R <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Haste
+<br>When Reckless Bushwhacker enters the battlefield, if its surge cost was paid, other creatures you control get +1/+0 and gain haste until end of turn.",0.8,1.67,39.97,0.97,,Foil,U,116,Creature — Goblin Warrior Ally,2,1,
+110697,Scion Summoner,Scion Summoner,https://tcgplayer-cdn.tcgplayer.com/product/110697_200w.jpg,1,1693,https://cpt.tcgcsv.com/ZhV,2024-07-13T17:43:24.173,1,"Devoid <em>(This card has no color.)</em>
+<br>
+When Scion Summoner enters the battlefield, put a 1/1 colorless Eldrazi Scion creature token onto the battlefield. It has ""Sacrifice this creature: Add C to your mana pool."" <em>(C represents colorless mana.)</em>",0.01,0.24,3.0,0.11,,Normal,C,123,Creature — Eldrazi Drone,2,2,
+110697,Scion Summoner,Scion Summoner,https://tcgplayer-cdn.tcgplayer.com/product/110697_200w.jpg,1,1693,https://cpt.tcgcsv.com/ZhV,2024-07-13T17:43:24.173,1,"Devoid <em>(This card has no color.)</em>
+<br>
+When Scion Summoner enters the battlefield, put a 1/1 colorless Eldrazi Scion creature token onto the battlefield. It has ""Sacrifice this creature: Add C to your mana pool."" <em>(C represents colorless mana.)</em>",0.13,0.61,10.59,0.55,,Foil,C,123,Creature — Eldrazi Drone,2,2,
+110698,Shoulder to Shoulder,Shoulder to Shoulder,https://tcgplayer-cdn.tcgplayer.com/product/110698_200w.jpg,1,1693,https://cpt.tcgcsv.com/-hV,2023-07-20T13:14:04.247,1,"Support 2. <em>(Put a +1/+1 counter on each of up to two target creatures.)</em>
+<br>Draw a card.",0.07,0.34,14.24,,,Foil,C,34,Sorcery,,,"<em>“Sea Gate may have fallen, but we still stand. We still fight.” <br>—Gideon Jura</em>"
+110698,Shoulder to Shoulder,Shoulder to Shoulder,https://tcgplayer-cdn.tcgplayer.com/product/110698_200w.jpg,1,1693,https://cpt.tcgcsv.com/-hV,2023-07-20T13:14:04.247,1,"Support 2. <em>(Put a +1/+1 counter on each of up to two target creatures.)</em>
+<br>Draw a card.",0.01,0.2,10.3,0.15,0.01,Normal,C,34,Sorcery,,,"<em>“Sea Gate may have fallen, but we still stand. We still fight.” <br>—Gideon Jura</em>"
+110699,Spatial Contortion,Spatial Contortion,https://tcgplayer-cdn.tcgplayer.com/product/110699_200w.jpg,1,1693,https://cpt.tcgcsv.com/_hV,2026-01-12T14:56:57.7,1,"<em>(C represents colorless mana.)</em>
+<br>
+Target creature gets +3/-3 until end of turn.",0.31,0.98,7.99,0.98,,Foil,U,8,Instant,,,"<em>""For those without the Planeswalker spark, the merest touch of the Blind Eternities can kill.""
+<br>
+—Ugin</em>"
+110699,Spatial Contortion,Spatial Contortion,https://tcgplayer-cdn.tcgplayer.com/product/110699_200w.jpg,1,1693,https://cpt.tcgcsv.com/_hV,2026-01-12T14:56:57.7,1,"<em>(C represents colorless mana.)</em>
+<br>
+Target creature gets +3/-3 until end of turn.",0.06,0.25,20.0,0.12,,Normal,U,8,Instant,,,"<em>""For those without the Planeswalker spark, the merest touch of the Blind Eternities can kill.""
+<br>
+—Ugin</em>"
+110700,Tyrant of Valakut,Tyrant of Valakut,https://tcgplayer-cdn.tcgplayer.com/product/110700_200w.jpg,1,1693,https://cpt.tcgcsv.com/0jV,2026-11-12T20:11:23.897,1,"Surge 3RR <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>
+Flying
+<br>
+When Tyrant of Valakut enters the battlefield, if its surge cost was paid, it deals 3 damage to target creature or player.",0.01,0.3,50.0,0.13,,Normal,R,119,Creature — Dragon,5,4,
+110700,Tyrant of Valakut,Tyrant of Valakut,https://tcgplayer-cdn.tcgplayer.com/product/110700_200w.jpg,1,1693,https://cpt.tcgcsv.com/0jV,2026-11-12T20:11:23.897,1,"Surge 3RR <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>
+Flying
+<br>
+When Tyrant of Valakut enters the battlefield, if its surge cost was paid, it deals 3 damage to target creature or player.",0.15,0.5,7.3,0.45,0.24,Foil,R,119,Creature — Dragon,5,4,
+110701,Unknown Shores,Unknown Shores,https://tcgplayer-cdn.tcgplayer.com/product/110701_200w.jpg,1,1693,https://cpt.tcgcsv.com/2jV,2025-10-22T01:51:11.447,1,"T: Add C to your mana pool. <em>(C represents colorless mana.)</em>
+<br>
+1, T: Add one mana of any color to your mana pool.",0.01,0.25,10.3,0.24,,Normal,C,181,Land,,,"<em>Kozilek's presence warped the land, stripping away layer after layer.</em>"
+110701,Unknown Shores,Unknown Shores,https://tcgplayer-cdn.tcgplayer.com/product/110701_200w.jpg,1,1693,https://cpt.tcgcsv.com/2jV,2025-10-22T01:51:11.447,1,"T: Add C to your mana pool. <em>(C represents colorless mana.)</em>
+<br>
+1, T: Add one mana of any color to your mana pool.",0.11,0.49,1.94,0.52,,Foil,C,181,Land,,,"<em>Kozilek's presence warped the land, stripping away layer after layer.</em>"
+110702,Walker of the Wastes,Walker of the Wastes,https://tcgplayer-cdn.tcgplayer.com/product/110702_200w.jpg,1,1693,https://cpt.tcgcsv.com/3jV,2024-07-13T18:08:28.2,1,"<em>(C represents colorless mana.)</em>
+<br>
+Trample
+<br>
+Walker of the Wastes gets +1/+1 for each land you control named Wastes.",0.47,0.77,7.9,0.75,0.59,Foil,U,10,Creature — Eldrazi,4,4,"<em>In the absence of life, something yet grows.</em>"
+110702,Walker of the Wastes,Walker of the Wastes,https://tcgplayer-cdn.tcgplayer.com/product/110702_200w.jpg,1,1693,https://cpt.tcgcsv.com/3jV,2024-07-13T18:08:28.2,1,"<em>(C represents colorless mana.)</em>
+<br>
+Trample
+<br>
+Walker of the Wastes gets +1/+1 for each land you control named Wastes.",0.01,0.29,20.0,0.27,0.01,Normal,U,10,Creature — Eldrazi,4,4,"<em>In the absence of life, something yet grows.</em>"
+110703,Wastes,Wastes,https://tcgplayer-cdn.tcgplayer.com/product/110703_200w.jpg,1,1693,https://cpt.tcgcsv.com/5jV,2025-12-02T15:24:18.743,1,,0.95,2.07,7.3,2.43,0.96,Normal,C,183,Basic Land,,,
+110704,Wastes (184),Wastes 184,https://tcgplayer-cdn.tcgplayer.com/product/110704_200w.jpg,1,1693,https://cpt.tcgcsv.com/6jV,2026-07-16T20:47:12.667,1,,0.59,1.25,99.0,1.36,0.75,Normal,C,184,Basic Land,,,
+110705,Oath of the Gatewatch Intro Pack - Green,Oath of the Gatewatch Intro Pack Green,https://tcgplayer-cdn.tcgplayer.com/product/110705_200w.jpg,1,1693,https://cpt.tcgcsv.com/7jV,2022-11-10T15:04:38.543,1,,17.99,19.96,25.99,18.97,,Normal,,,,,,
+110706,Oath of the Gatewatch Intro Pack - Red,Oath of the Gatewatch Intro Pack Red,https://tcgplayer-cdn.tcgplayer.com/product/110706_200w.jpg,1,1693,https://cpt.tcgcsv.com/8jV,2022-11-10T15:03:46.947,1,,19.96,29.49,100.79,,,Normal,,,,,,
+110707,Oath of the Gatewatch Intro Pack - White,Oath of the Gatewatch Intro Pack White,https://tcgplayer-cdn.tcgplayer.com/product/110707_200w.jpg,1,1693,https://cpt.tcgcsv.com/9jV,2022-11-10T15:05:41.507,1,,17.99,19.85,31.96,,,Normal,,,,,,
+110708,Oath of the Gatewatch Intro Pack - Black,Oath of the Gatewatch Intro Pack Black,https://tcgplayer-cdn.tcgplayer.com/product/110708_200w.jpg,1,1693,https://cpt.tcgcsv.com/bjV,2022-11-10T15:02:30.937,1,,25.5,25.5,25.5,27.99,,Normal,,,,,,
+110709,Oath of the Gatewatch Intro Pack - Blue,Oath of the Gatewatch Intro Pack Blue,https://tcgplayer-cdn.tcgplayer.com/product/110709_200w.jpg,1,1693,https://cpt.tcgcsv.com/cjV,2022-11-10T15:01:29.77,1,,35.0,35.0,35.0,27.99,,Normal,,,,,,
+110710,Oath of the Gatewatch Intro Pack - Set of 5,Oath of the Gatewatch Intro Pack Set of 5,https://tcgplayer-cdn.tcgplayer.com/product/110710_200w.jpg,1,1693,https://cpt.tcgcsv.com/djV,2015-12-28T20:20:39.53,1,,139.99,139.99,139.99,,,Normal,,,,,,
+110742,Dread Defiler,Dread Defiler,https://tcgplayer-cdn.tcgplayer.com/product/110742_200w.jpg,1,1693,https://cpt.tcgcsv.com/SjV,2026-02-16T22:56:25.167,1,"Devoid <em>(This card has no color.)</em>
+<br>
+3C, Exile a creature card from your graveyard: Target opponent loses life equal to the exiled card's power. <em>(C represents colorless mana.)</em>",0.2,0.5,2.99,0.26,,Foil,R,68,Creature — Eldrazi,6,8,<em>It left behind an echoing emptiness more horrible than the grave.</em>
+110742,Dread Defiler,Dread Defiler,https://tcgplayer-cdn.tcgplayer.com/product/110742_200w.jpg,1,1693,https://cpt.tcgcsv.com/SjV,2026-02-16T22:56:25.167,1,"Devoid <em>(This card has no color.)</em>
+<br>
+3C, Exile a creature card from your graveyard: Target opponent loses life equal to the exiled card's power. <em>(C represents colorless mana.)</em>",0.04,0.35,50.0,0.25,,Normal,R,68,Creature — Eldrazi,6,8,<em>It left behind an echoing emptiness more horrible than the grave.</em>
+110743,Deepfathom Skulker,Deepfathom Skulker,https://tcgplayer-cdn.tcgplayer.com/product/110743_200w.jpg,1,1693,https://cpt.tcgcsv.com/TjV,2024-07-13T16:38:51.873,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Whenever a creature you control deals combat damage to a player, you may draw a card.
+<br>
+3C: Target creature can't be blocked this turn. <em>(C represents colorless mana.)</em>",0.25,0.82,7.36,0.76,,Foil,R,43,Creature — Eldrazi,4,4,
+110743,Deepfathom Skulker,Deepfathom Skulker,https://tcgplayer-cdn.tcgplayer.com/product/110743_200w.jpg,1,1693,https://cpt.tcgcsv.com/TjV,2024-07-13T16:38:51.873,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Whenever a creature you control deals combat damage to a player, you may draw a card.
+<br>
+3C: Target creature can't be blocked this turn. <em>(C represents colorless mana.)</em>",0.09,0.35,50.0,0.3,0.22,Normal,R,43,Creature — Eldrazi,4,4,
+110744,Ruins of Oran-Rief,Ruins of Oran Rief,https://tcgplayer-cdn.tcgplayer.com/product/110744_200w.jpg,1,1693,https://cpt.tcgcsv.com/VjV,2026-01-12T14:56:19.313,1,"Ruins of Oran-Rief enters the battlefield tapped.
+<br>T: Add C to your mana pool.
+<br><em>(C represents colorless mana.)</em>
+<br>T: Put a +1/+1 counter on target colorless creature that entered the battlefield this turn.",0.26,0.54,39.99,0.4,,Foil,R,176,Land,,,
+110744,Ruins of Oran-Rief,Ruins of Oran Rief,https://tcgplayer-cdn.tcgplayer.com/product/110744_200w.jpg,1,1693,https://cpt.tcgcsv.com/VjV,2026-01-12T14:56:19.313,1,"Ruins of Oran-Rief enters the battlefield tapped.
+<br>T: Add C to your mana pool.
+<br><em>(C represents colorless mana.)</em>
+<br>T: Put a +1/+1 counter on target colorless creature that entered the battlefield this turn.",0.09,0.38,50.0,0.28,0.22,Normal,R,176,Land,,,
+110745,Stone Haven Outfitter,Stone Haven Outfitter,https://tcgplayer-cdn.tcgplayer.com/product/110745_200w.jpg,1,1693,https://cpt.tcgcsv.com/WjV,2025-10-21T22:08:39.717,1,"Equipped creatures you control get +1/+1.
+<br>Whenever an equipped creature you control dies, draw a card.",0.13,0.43,20.0,0.34,0.25,Normal,R,37,Creature — Kor Artificer Ally,2,2,<em>The makers and menders are the first called to battle and the last to leave.</em>
+110745,Stone Haven Outfitter,Stone Haven Outfitter,https://tcgplayer-cdn.tcgplayer.com/product/110745_200w.jpg,1,1693,https://cpt.tcgcsv.com/WjV,2025-10-21T22:08:39.717,1,"Equipped creatures you control get +1/+1.
+<br>Whenever an equipped creature you control dies, draw a card.",0.39,0.88,7.0,0.83,,Foil,R,37,Creature — Kor Artificer Ally,2,2,<em>The makers and menders are the first called to battle and the last to leave.</em>
+110796,"Ayli, Eternal Pilgrim",Ayli Eternal Pilgrim,https://tcgplayer-cdn.tcgplayer.com/product/110796_200w.jpg,1,1693,https://cpt.tcgcsv.com/XkV,2026-05-06T18:40:40.68,1,"Deathtouch
+<br>1, Sacrifice another creature: You gain life equal to the sacrificed creature's toughness.
+<br>1WB, Sacrifice another creature: Exile target nonland permanent. Activate this ability only if you have at least 10 life more than your starting life total.",1.98,2.96,19.95,2.35,,Foil,R,151,Legendary Creature — Kor Cleric,2,3,
+110796,"Ayli, Eternal Pilgrim",Ayli Eternal Pilgrim,https://tcgplayer-cdn.tcgplayer.com/product/110796_200w.jpg,1,1693,https://cpt.tcgcsv.com/XkV,2026-05-06T18:40:40.68,1,"Deathtouch
+<br>1, Sacrifice another creature: You gain life equal to the sacrificed creature's toughness.
+<br>1WB, Sacrifice another creature: Exile target nonland permanent. Activate this ability only if you have at least 10 life more than your starting life total.",0.05,0.59,30.99,0.57,0.75,Normal,R,151,Legendary Creature — Kor Cleric,2,3,
+110797,"Nissa, Voice of Zendikar",Nissa Voice of Zendikar,https://tcgplayer-cdn.tcgplayer.com/product/110797_200w.jpg,1,1693,https://cpt.tcgcsv.com/ZkV,2024-07-13T17:30:57.357,1,"[+1]: Put a 0/1 green Plant creature token onto the battlefield.
+<br>
+[-2]: Put a +1/+1 counter on each creature you control.
+<br>
+[-7]: You gain X life and draw X cards, where X is the number of lands you control.",0.89,1.52,32.74,1.45,,Normal,M,138,Planeswalker — Nissa,,,
+110797,"Nissa, Voice of Zendikar",Nissa Voice of Zendikar,https://tcgplayer-cdn.tcgplayer.com/product/110797_200w.jpg,1,1693,https://cpt.tcgcsv.com/ZkV,2024-07-13T17:30:57.357,1,"[+1]: Put a 0/1 green Plant creature token onto the battlefield.
+<br>
+[-2]: Put a +1/+1 counter on each creature you control.
+<br>
+[-7]: You gain X life and draw X cards, where X is the number of lands you control.",2.75,5.11,74.99,5.33,6.58,Foil,M,138,Planeswalker — Nissa,,,
+110798,Eldrazi Mimic,Eldrazi Mimic,https://tcgplayer-cdn.tcgplayer.com/product/110798_200w.jpg,1,1693,https://cpt.tcgcsv.com/-kV,2025-11-28T21:34:34.853,1,"Whenever another colorless creature enters the battlefield under your control, you may change Eldrazi Mimic's base power and toughness to that creature's power and toughness until end of turn.",0.15,0.99,9.99,0.92,0.73,Normal,R,2,Creature — Eldrazi,2,1,
+110798,Eldrazi Mimic,Eldrazi Mimic,https://tcgplayer-cdn.tcgplayer.com/product/110798_200w.jpg,1,1693,https://cpt.tcgcsv.com/-kV,2025-11-28T21:34:34.853,1,"Whenever another colorless creature enters the battlefield under your control, you may change Eldrazi Mimic's base power and toughness to that creature's power and toughness until end of turn.",1.9,2.99,49.99,2.7,,Foil,R,2,Creature — Eldrazi,2,1,
+110799,Immolating Glare,Immolating Glare,https://tcgplayer-cdn.tcgplayer.com/product/110799_200w.jpg,1,1693,https://cpt.tcgcsv.com/_kV,2023-07-19T20:38:24.617,1,Destroy target attacking creature.,0.01,0.25,3.0,0.07,,Normal,U,20,Instant,,,"<em>“The sun can warm your skin or blister it, nurture your crops or wither them, light your path or blind you. She is a fickle friend, but a far worse enemy.” <br>—Nazra of the Stone Havens</em>"
+110799,Immolating Glare,Immolating Glare,https://tcgplayer-cdn.tcgplayer.com/product/110799_200w.jpg,1,1693,https://cpt.tcgcsv.com/_kV,2023-07-19T20:38:24.617,1,Destroy target attacking creature.,0.17,0.4,14.42,0.2,,Foil,U,20,Instant,,,"<em>“The sun can warm your skin or blister it, nurture your crops or wither them, light your path or blind you. She is a fickle friend, but a far worse enemy.” <br>—Nazra of the Stone Havens</em>"
+110800,Remorseless Punishment,Remorseless Punishment,https://tcgplayer-cdn.tcgplayer.com/product/110800_200w.jpg,1,1693,https://cpt.tcgcsv.com/0lV,2023-07-20T13:10:07.937,1,Target opponent loses 5 life unless that player discards two cards or sacrifices a creature or planeswalker. Repeat this process once.,0.04,0.33,9.62,0.14,0.1,Normal,R,89,Sorcery,,,"<em>“I have suffered a thousand lifetimes of agony on this wretched world. I’ve far less time to share with you, but I assure you, no less pain.”<br> —Ob Nixilis</em>"
+110800,Remorseless Punishment,Remorseless Punishment,https://tcgplayer-cdn.tcgplayer.com/product/110800_200w.jpg,1,1693,https://cpt.tcgcsv.com/0lV,2023-07-20T13:10:07.937,1,Target opponent loses 5 life unless that player discards two cards or sacrifices a creature or planeswalker. Repeat this process once.,0.2,0.5,7.17,0.4,0.35,Foil,R,89,Sorcery,,,"<em>“I have suffered a thousand lifetimes of agony on this wretched world. I’ve far less time to share with you, but I assure you, no less pain.”<br> —Ob Nixilis</em>"
+110801,Call the Gatewatch,Call the Gatewatch,https://tcgplayer-cdn.tcgplayer.com/product/110801_200w.jpg,1,1693,https://cpt.tcgcsv.com/2lV,2023-08-16T18:05:05.23,1,"Search your library for a planeswalker card, reveal it, and put it into your hand. Then shuffle your library.",0.18,0.49,30.99,0.33,,Normal,R,16,Sorcery,,,<em>“I’ve heard it said that a Planeswalker is someone who can always run from danger. But Gideon’s right: we’re also the ones who can choose to stay.”<br>—Jace Beleren</em>
+110801,Call the Gatewatch,Call the Gatewatch,https://tcgplayer-cdn.tcgplayer.com/product/110801_200w.jpg,1,1693,https://cpt.tcgcsv.com/2lV,2023-08-16T18:05:05.23,1,"Search your library for a planeswalker card, reveal it, and put it into your hand. Then shuffle your library.",0.4,0.94,11.05,0.94,,Foil,R,16,Sorcery,,,<em>“I’ve heard it said that a Planeswalker is someone who can always run from danger. But Gideon’s right: we’re also the ones who can choose to stay.”<br>—Jace Beleren</em>
+110802,Sea Gate Wreckage,Sea Gate Wreckage,https://tcgplayer-cdn.tcgplayer.com/product/110802_200w.jpg,1,1693,https://cpt.tcgcsv.com/3lV,2024-07-13T17:44:00.83,1,"T: Add C to your mana pool. <em>(C represents colorless mana.)</em>
+<br>
+2C, T: Draw a card. Activate this ability only if you have no cards in hand.",0.5,0.91,16.92,0.68,,Foil,R,177,Land,,,"<em>Once a center for knowledge, Sea Gate now serves as a reminder of what was lost.</em>"
+110802,Sea Gate Wreckage,Sea Gate Wreckage,https://tcgplayer-cdn.tcgplayer.com/product/110802_200w.jpg,1,1693,https://cpt.tcgcsv.com/3lV,2024-07-13T17:44:00.83,1,"T: Add C to your mana pool. <em>(C represents colorless mana.)</em>
+<br>
+2C, T: Draw a card. Activate this ability only if you have no cards in hand.",0.18,0.45,20.0,0.31,,Normal,R,177,Land,,,"<em>Once a center for knowledge, Sea Gate now serves as a reminder of what was lost.</em>"
+110803,"Linvala, the Preserver",Linvala the Preserver,https://tcgplayer-cdn.tcgplayer.com/product/110803_200w.jpg,1,1693,https://cpt.tcgcsv.com/5lV,2023-07-19T20:53:36.163,1,"Flying
+<br>When Linvala, the Preserver enters the battlefield, if an opponent has more life than you, gain 5 life.
+<br>When Linvala enters the battlefield, if an opponent controls more creatures than you, put a 3/3 white Angel creature token with flying onto the battlefield.",3.78,5.01,49.44,5.01,,Foil,M,25,Legendary Creature — Angel,5,5,
+110803,"Linvala, the Preserver",Linvala the Preserver,https://tcgplayer-cdn.tcgplayer.com/product/110803_200w.jpg,1,1693,https://cpt.tcgcsv.com/5lV,2023-07-19T20:53:36.163,1,"Flying
+<br>When Linvala, the Preserver enters the battlefield, if an opponent has more life than you, gain 5 life.
+<br>When Linvala enters the battlefield, if an opponent controls more creatures than you, put a 3/3 white Angel creature token with flying onto the battlefield.",0.2,0.71,20.0,0.6,0.63,Normal,M,25,Legendary Creature — Angel,5,5,
+110804,Flayer Drone,Flayer Drone,https://tcgplayer-cdn.tcgplayer.com/product/110804_200w.jpg,1,1693,https://cpt.tcgcsv.com/6lV,2026-02-16T22:56:58.847,1,"Devoid <em>(This card has no color.)</em>
+<br>
+First strike
+<br>
+Whenever another colorless creature enters the battlefield under your control, target opponent loses 1 life.",0.03,0.25,3.0,0.21,0.04,Normal,U,148,Creature — Eldrazi Drone,3,1,
+110804,Flayer Drone,Flayer Drone,https://tcgplayer-cdn.tcgplayer.com/product/110804_200w.jpg,1,1693,https://cpt.tcgcsv.com/6lV,2026-02-16T22:56:58.847,1,"Devoid <em>(This card has no color.)</em>
+<br>
+First strike
+<br>
+Whenever another colorless creature enters the battlefield under your control, target opponent loses 1 life.",0.24,0.57,3.0,0.54,,Foil,U,148,Creature — Eldrazi Drone,3,1,
+110805,Joraga Auxiliary,Joraga Auxiliary,https://tcgplayer-cdn.tcgplayer.com/product/110805_200w.jpg,1,1693,https://cpt.tcgcsv.com/7lV,2023-07-19T20:43:45.3,1,4GW: Support 2. <em>(Put a +1/+1 counter on each of up to two other target creatures.)</em>,0.09,0.45,4.99,0.33,,Foil,U,154,Creature — Elf Soldier Ally,2,3,"<em>“Before the battle, I heard them take an oath near the ruins of Sea Gate. I hope they inspire others to keep watch.”</em>"
+110805,Joraga Auxiliary,Joraga Auxiliary,https://tcgplayer-cdn.tcgplayer.com/product/110805_200w.jpg,1,1693,https://cpt.tcgcsv.com/7lV,2023-07-19T20:43:45.3,1,4GW: Support 2. <em>(Put a +1/+1 counter on each of up to two other target creatures.)</em>,0.01,0.25,3.0,0.07,,Normal,U,154,Creature — Elf Soldier Ally,2,3,"<em>“Before the battle, I heard them take an oath near the ruins of Sea Gate. I hope they inspire others to keep watch.”</em>"
+110806,Mindmelter,Mindmelter,https://tcgplayer-cdn.tcgplayer.com/product/110806_200w.jpg,1,1693,https://cpt.tcgcsv.com/8lV,2023-07-20T12:49:09.963,1,"Devoid <em>(This card has no color.)</em>
+<br>Mindmelter can't be blocked.
+<br>3C: Target opponent exiles a card from his or her hand. Activate this ability only any time you could cast a sorcery. <em>(C represents colorless mana.)</em>",0.19,0.51,4.0,0.52,,Foil,U,149,Creature — Eldrazi Drone,2,2,
+110806,Mindmelter,Mindmelter,https://tcgplayer-cdn.tcgplayer.com/product/110806_200w.jpg,1,1693,https://cpt.tcgcsv.com/8lV,2023-07-20T12:49:09.963,1,"Devoid <em>(This card has no color.)</em>
+<br>Mindmelter can't be blocked.
+<br>3C: Target opponent exiles a card from his or her hand. Activate this ability only any time you could cast a sorcery. <em>(C represents colorless mana.)</em>",0.01,0.25,7.17,0.09,0.02,Normal,U,149,Creature — Eldrazi Drone,2,2,
+110807,Reflector Mage,Reflector Mage,https://tcgplayer-cdn.tcgplayer.com/product/110807_200w.jpg,1,1693,https://cpt.tcgcsv.com/9lV,2026-01-12T14:55:44.793,1,"When Reflector Mage enters the battlefield, return target creature an opponent controls to its owner's hand. That creature's owner can't cast spells with the same name as that creature until your next turn.",0.2,0.4,15.0,0.36,,Normal,U,157,Creature — Human Wizard,2,3,
+110807,Reflector Mage,Reflector Mage,https://tcgplayer-cdn.tcgplayer.com/product/110807_200w.jpg,1,1693,https://cpt.tcgcsv.com/9lV,2026-01-12T14:55:44.793,1,"When Reflector Mage enters the battlefield, return target creature an opponent controls to its owner's hand. That creature's owner can't cast spells with the same name as that creature until your next turn.",2.53,3.08,13.6,2.8,,Foil,U,157,Creature — Human Wizard,2,3,
+110808,Relentless Hunter,Relentless Hunter,https://tcgplayer-cdn.tcgplayer.com/product/110808_200w.jpg,1,1693,https://cpt.tcgcsv.com/blV,2023-07-20T13:09:20.487,1,1RG: Relentless Hunter gets +1/+1 and gains trample until end of turn.,0.07,0.4,1.99,0.24,,Foil,U,158,Creature — Human Warrior,3,3,<em>“I swore to take one head for each member of my family they killed. My task is nowhere near its end.”</em>
+110808,Relentless Hunter,Relentless Hunter,https://tcgplayer-cdn.tcgplayer.com/product/110808_200w.jpg,1,1693,https://cpt.tcgcsv.com/blV,2023-07-20T13:09:20.487,1,1RG: Relentless Hunter gets +1/+1 and gains trample until end of turn.,0.01,0.21,3.0,0.03,,Normal,U,158,Creature — Human Warrior,3,3,<em>“I swore to take one head for each member of my family they killed. My task is nowhere near its end.”</em>
+110809,Eldrazi Obligator,Eldrazi Obligator,https://tcgplayer-cdn.tcgplayer.com/product/110809_200w.jpg,1,1693,https://cpt.tcgcsv.com/clV,2023-07-19T19:44:50.487,1,"Devoid <em>(This card has no color.)</em>
+<br>When you cast Eldrazi Obligator, you may pay 1C. If you do, gain control of target creature until end of turn, untap that creature, and it gains haste until end of turn. <em>(C represents colorless mana.)</em>
+<br>Haste",0.76,1.37,9.99,1.07,,Foil,R,96,Creature — Eldrazi,3,1,
+110809,Eldrazi Obligator,Eldrazi Obligator,https://tcgplayer-cdn.tcgplayer.com/product/110809_200w.jpg,1,1693,https://cpt.tcgcsv.com/clV,2023-07-19T19:44:50.487,1,"Devoid <em>(This card has no color.)</em>
+<br>When you cast Eldrazi Obligator, you may pay 1C. If you do, gain control of target creature until end of turn, untap that creature, and it gains haste until end of turn. <em>(C represents colorless mana.)</em>
+<br>Haste",0.1,0.39,50.0,0.31,,Normal,R,96,Creature — Eldrazi,3,1,
+110810,General Tazri,General Tazri,https://tcgplayer-cdn.tcgplayer.com/product/110810_200w.jpg,1,1693,https://cpt.tcgcsv.com/dlV,2025-10-16T21:18:59.987,1,"When General Tazri enters the battlefield, you may search your library for an Ally creature card, reveal it, put it into your hand, then shuffle your library.
+<br>
+WUBRG: Ally creatures you control get +X/+X until end of turn, where X is the number of colors among those creatures.",6.66,10.45,59.99,12.5,7.99,Foil,M,19,Legendary Creature — Human Ally,3,4,
+110810,General Tazri,General Tazri,https://tcgplayer-cdn.tcgplayer.com/product/110810_200w.jpg,1,1693,https://cpt.tcgcsv.com/dlV,2025-10-16T21:18:59.987,1,"When General Tazri enters the battlefield, you may search your library for an Ally creature card, reveal it, put it into your hand, then shuffle your library.
+<br>
+WUBRG: Ally creatures you control get +X/+X until end of turn, where X is the number of colors among those creatures.",0.18,0.84,12.99,0.61,0.4,Normal,M,19,Legendary Creature — Human Ally,3,4,
+110811,Needle Spires,Needle Spires,https://tcgplayer-cdn.tcgplayer.com/product/110811_200w.jpg,1,1693,https://cpt.tcgcsv.com/flV,2026-01-12T14:55:07.52,1,"Needle Spires enters the battlefield tapped.
+<br>T: Add R or W to your mana pool.
+<br>2RW: Needle Spires becomes a 2/1 red and white Elemental creature with double strike until end of turn. It's still a land.",0.09,0.4,20.0,0.3,0.25,Normal,R,175,Land,,,
+110811,Needle Spires,Needle Spires,https://tcgplayer-cdn.tcgplayer.com/product/110811_200w.jpg,1,1693,https://cpt.tcgcsv.com/flV,2026-01-12T14:55:07.52,1,"Needle Spires enters the battlefield tapped.
+<br>T: Add R or W to your mana pool.
+<br>2RW: Needle Spires becomes a 2/1 red and white Elemental creature with double strike until end of turn. It's still a land.",0.23,0.75,7.99,0.31,0.48,Foil,R,175,Land,,,
+110812,Oath of Jace,Oath of Jace,https://tcgplayer-cdn.tcgplayer.com/product/110812_200w.jpg,1,1693,https://cpt.tcgcsv.com/glV,2023-07-20T13:03:59.637,1,"When Oath of Jace enters the battlefield, draw three cards, then discard two cards.
+<br>At the beginning of your upkeep, scry X, where X is the number of planeswalkers you control.",0.14,0.4,20.0,0.2,,Normal,R,60,Legendary Enchantment,,,"<em>“For the sake of the Multiverse, I will keep watch.”</em>"
+110812,Oath of Jace,Oath of Jace,https://tcgplayer-cdn.tcgplayer.com/product/110812_200w.jpg,1,1693,https://cpt.tcgcsv.com/glV,2023-07-20T13:03:59.637,1,"When Oath of Jace enters the battlefield, draw three cards, then discard two cards.
+<br>At the beginning of your upkeep, scry X, where X is the number of planeswalkers you control.",0.5,1.07,15.0,0.84,,Foil,R,60,Legendary Enchantment,,,"<em>“For the sake of the Multiverse, I will keep watch.”</em>"
+110813,Prophet of Distortion,Prophet of Distortion,https://tcgplayer-cdn.tcgplayer.com/product/110813_200w.jpg,1,1693,https://cpt.tcgcsv.com/hlV,2023-07-20T13:06:22.287,1,"Devoid <em>(This card has no color.)</em>
+<br>3C:  Draw a card. <em>(C represents colorless mana.)</em>",0.01,0.25,20.0,0.12,,Normal,U,46,Creature — Eldrazi Drone,1,2,<em>It doesn’t twist words. It twists worlds.</em>
+110813,Prophet of Distortion,Prophet of Distortion,https://tcgplayer-cdn.tcgplayer.com/product/110813_200w.jpg,1,1693,https://cpt.tcgcsv.com/hlV,2023-07-20T13:06:22.287,1,"Devoid <em>(This card has no color.)</em>
+<br>3C:  Draw a card. <em>(C represents colorless mana.)</em>",0.71,2.05,4.89,1.72,,Foil,U,46,Creature — Eldrazi Drone,1,2,<em>It doesn’t twist words. It twists worlds.</em>
+110814,Vile Redeemer,Vile Redeemer,https://tcgplayer-cdn.tcgplayer.com/product/110814_200w.jpg,1,1693,https://cpt.tcgcsv.com/jlV,2025-10-22T00:28:01.43,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Flash
+<br>
+When you cast Vile Redeemer, you may pay C. If you do, put a 1/1 colorless Eldrazi Scion creature token onto the battlefield for each nontoken creature that died under your control this turn. Those tokens have ""Sacrifice this creature: Add C to your mana pool.""",0.05,0.35,20.0,0.24,,Normal,R,125,Creature — Eldrazi,3,3,
+110814,Vile Redeemer,Vile Redeemer,https://tcgplayer-cdn.tcgplayer.com/product/110814_200w.jpg,1,1693,https://cpt.tcgcsv.com/jlV,2025-10-22T00:28:01.43,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Flash
+<br>
+When you cast Vile Redeemer, you may pay C. If you do, put a 1/1 colorless Eldrazi Scion creature token onto the battlefield for each nontoken creature that died under your control this turn. Those tokens have ""Sacrifice this creature: Add C to your mana pool.""",0.25,0.65,6.99,0.49,,Foil,R,125,Creature — Eldrazi,3,3,
+110815,Hissing Quagmire,Hissing Quagmire,https://tcgplayer-cdn.tcgplayer.com/product/110815_200w.jpg,1,1693,https://cpt.tcgcsv.com/klV,2026-03-19T18:29:30.727,1,"Hissing Quagmire enters the battlefield tapped.
+<br>T: Add B or G to your mana pool.
+<br>1BG: Hissing Quagmire becomes a 2/2 black and green Elemental creature with deathtouch until end of turn. It's still a land.",0.25,0.73,9.98,0.55,0.59,Normal,R,171,Land,,,
+110815,Hissing Quagmire,Hissing Quagmire,https://tcgplayer-cdn.tcgplayer.com/product/110815_200w.jpg,1,1693,https://cpt.tcgcsv.com/klV,2026-03-19T18:29:30.727,1,"Hissing Quagmire enters the battlefield tapped.
+<br>T: Add B or G to your mana pool.
+<br>1BG: Hissing Quagmire becomes a 2/2 black and green Elemental creature with deathtouch until end of turn. It's still a land.",0.85,1.3,39.99,1.21,,Foil,R,171,Land,,,
+110817,Deceiver of Form,Deceiver of Form,https://tcgplayer-cdn.tcgplayer.com/product/110817_200w.jpg,1,1693,https://cpt.tcgcsv.com/mlV,2023-07-19T19:23:37.837,1,"<em>(C represents colorless mana.)</em>
+<br>At the beginning of combat on your turn, reveal the top card of your library. If a creature card is revealed this way, you may have creatures you control other than Deceiver of Form become copies of that card until end of turn. You may put that card on the bottom of your library.",0.25,0.5,5.0,0.42,,Normal,R,1,Creature — Eldrazi,8,8,
+110817,Deceiver of Form,Deceiver of Form,https://tcgplayer-cdn.tcgplayer.com/product/110817_200w.jpg,1,1693,https://cpt.tcgcsv.com/mlV,2023-07-19T19:23:37.837,1,"<em>(C represents colorless mana.)</em>
+<br>At the beginning of combat on your turn, reveal the top card of your library. If a creature card is revealed this way, you may have creatures you control other than Deceiver of Form become copies of that card until end of turn. You may put that card on the bottom of your library.",0.84,2.51,99.99,2.51,,Foil,R,1,Creature — Eldrazi,8,8,
+110818,Oath of Nissa,Oath of Nissa,https://tcgplayer-cdn.tcgplayer.com/product/110818_200w.jpg,1,1693,https://cpt.tcgcsv.com/nlV,2026-06-10T22:55:33.143,1,"When Oath of Nissa enters the battlefield, look at the top three cards of your library. You may reveal a creature, land, or planeswalker from among them and put them into your hand. Put the rest on the bottom of your library in any order.
+<br>You may spend mana as though it were mana of any color to cast planeswalker spells.",1.5,4.19,39.98,2.93,3.84,Foil,R,140,Legendary Enchantment,,,"<em>“For the life of every plane, I will keep watch.”</em>"
+110818,Oath of Nissa,Oath of Nissa,https://tcgplayer-cdn.tcgplayer.com/product/110818_200w.jpg,1,1693,https://cpt.tcgcsv.com/nlV,2026-06-10T22:55:33.143,1,"When Oath of Nissa enters the battlefield, look at the top three cards of your library. You may reveal a creature, land, or planeswalker from among them and put them into your hand. Put the rest on the bottom of your library in any order.
+<br>You may spend mana as though it were mana of any color to cast planeswalker spells.",0.3,1.71,30.76,1.74,3.04,Normal,R,140,Legendary Enchantment,,,"<em>“For the life of every plane, I will keep watch.”</em>"
+110819,Sphinx of the Final Word,Sphinx of the Final Word,https://tcgplayer-cdn.tcgplayer.com/product/110819_200w.jpg,1,1693,https://cpt.tcgcsv.com/plV,2026-04-15T20:11:23.787,1,"Sphinx of the Final Word can't be countered.
+<Br>Flying, hexproof
+<br>Instant and sorcery spells you control can't be countered by spells or abilities.",0.25,0.97,10.59,0.62,,Normal,M,63,Creature — Sphinx,5,5,"<em>He answers questions as readily as he asks them, but his answer is always “no.”</em>"
+110819,Sphinx of the Final Word,Sphinx of the Final Word,https://tcgplayer-cdn.tcgplayer.com/product/110819_200w.jpg,1,1693,https://cpt.tcgcsv.com/plV,2026-04-15T20:11:23.787,1,"Sphinx of the Final Word can't be countered.
+<Br>Flying, hexproof
+<br>Instant and sorcery spells you control can't be countered by spells or abilities.",20.0,35.98,97.61,25.27,38.46,Foil,M,63,Creature — Sphinx,5,5,"<em>He answers questions as readily as he asks them, but his answer is always “no.”</em>"
+110820,Wandering Fumarole,Wandering Fumarole,https://tcgplayer-cdn.tcgplayer.com/product/110820_200w.jpg,1,1693,https://cpt.tcgcsv.com/qlV,2026-03-25T19:32:25.863,1,"Wandering Fumarole enters the battlefield tapped.
+<br>T: Add U or R to your mana pool.
+<br>2UR: Until end of turn, Wandering Fumarole becomes a 1/4 blue and red Elemental creature with ""0: Switch this creature's power and toughness until end of turn."" It's still a land.",0.1,0.4,50.0,0.35,0.24,Normal,R,182,Land,,,
+110820,Wandering Fumarole,Wandering Fumarole,https://tcgplayer-cdn.tcgplayer.com/product/110820_200w.jpg,1,1693,https://cpt.tcgcsv.com/qlV,2026-03-25T19:32:25.863,1,"Wandering Fumarole enters the battlefield tapped.
+<br>T: Add U or R to your mana pool.
+<br>2UR: Until end of turn, Wandering Fumarole becomes a 1/4 blue and red Elemental creature with ""0: Switch this creature's power and toughness until end of turn."" It's still a land.",0.37,0.6,14.99,0.41,0.4,Foil,R,182,Land,,,
+110821,Flaying Tendrils,Flaying Tendrils,https://tcgplayer-cdn.tcgplayer.com/product/110821_200w.jpg,1,1693,https://cpt.tcgcsv.com/rlV,2024-07-13T17:04:53.72,1,"Devoid <em>(This card has no color.)</em>
+<br>
+All creatures get -2/-2 until end of turn. If a creature would die this turn, exile it instead.",0.01,0.25,3.0,0.05,,Normal,U,70,Sorcery,,,"<em>Only one Eldrazi stood against them, yet the defenders were outnumbered.</em>"
+110821,Flaying Tendrils,Flaying Tendrils,https://tcgplayer-cdn.tcgplayer.com/product/110821_200w.jpg,1,1693,https://cpt.tcgcsv.com/rlV,2024-07-13T17:04:53.72,1,"Devoid <em>(This card has no color.)</em>
+<br>
+All creatures get -2/-2 until end of turn. If a creature would die this turn, exile it instead.",0.14,0.4,2.99,0.2,,Foil,U,70,Sorcery,,,"<em>Only one Eldrazi stood against them, yet the defenders were outnumbered.</em>"
+110822,Embodiment of Fury,Embodiment of Fury,https://tcgplayer-cdn.tcgplayer.com/product/110822_200w.jpg,1,1693,https://cpt.tcgcsv.com/slV,2024-07-13T16:52:57.623,1,"Trample
+<br>
+Land creatures you control have trample.
+<br>
+<em>Landfall</em> — Whenever a land enters the battlefield under your control, you may have target land you control become a 3/3 Elemental creature with haste until end of turn. It's still a land.",0.05,0.25,999.0,0.13,,Normal,U,107,Creature — Elemental,4,3,
+110822,Embodiment of Fury,Embodiment of Fury,https://tcgplayer-cdn.tcgplayer.com/product/110822_200w.jpg,1,1693,https://cpt.tcgcsv.com/slV,2024-07-13T16:52:57.623,1,"Trample
+<br>
+Land creatures you control have trample.
+<br>
+<em>Landfall</em> — Whenever a land enters the battlefield under your control, you may have target land you control become a 3/3 Elemental creature with haste until end of turn. It's still a land.",0.58,1.0,3.9,1.22,,Foil,U,107,Creature — Elemental,4,3,
+110823,Stoneforge Masterwork,Stoneforge Masterwork,https://tcgplayer-cdn.tcgplayer.com/product/110823_200w.jpg,1,1693,https://cpt.tcgcsv.com/tlV,2026-04-01T18:12:33.817,1,"Equipped creature get +1/+1 for each other creature you control that shares a creature type with it.
+<br>
+Equip 2",3.61,5.97,19.99,5.97,6.74,Foil,R,166,Artifact — Equipment,,,"<em>The nomadic kor carry only necessities on their long treks. The coming of the Eldrazi redefined ""necessities.""</em>"
+110823,Stoneforge Masterwork,Stoneforge Masterwork,https://tcgplayer-cdn.tcgplayer.com/product/110823_200w.jpg,1,1693,https://cpt.tcgcsv.com/tlV,2026-04-01T18:12:33.817,1,"Equipped creature get +1/+1 for each other creature you control that shares a creature type with it.
+<br>
+Equip 2",1.49,3.14,20.0,3.12,4.48,Normal,R,166,Artifact — Equipment,,,"<em>The nomadic kor carry only necessities on their long treks. The coming of the Eldrazi redefined ""necessities.""</em>"
+110824,Cinder Barrens,Cinder Barrens,https://tcgplayer-cdn.tcgplayer.com/product/110824_200w.jpg,1,1693,https://cpt.tcgcsv.com/vlV,2023-07-19T19:12:24.143,1,"Cinder Barrens enters the battlefield tapped.
+<br>T: Add B or R to your mana pool.",0.25,0.5,1.97,0.46,,Foil,U,168,Land,,,<em>A mudflow swallowed the lowlands years ago. All that remains are a bottomless mire and an endless rain of ash.</em>
+110824,Cinder Barrens,Cinder Barrens,https://tcgplayer-cdn.tcgplayer.com/product/110824_200w.jpg,1,1693,https://cpt.tcgcsv.com/vlV,2023-07-19T19:12:24.143,1,"Cinder Barrens enters the battlefield tapped.
+<br>T: Add B or R to your mana pool.",0.01,0.25,4.0,0.08,,Normal,U,168,Land,,,<em>A mudflow swallowed the lowlands years ago. All that remains are a bottomless mire and an endless rain of ash.</em>
+110825,Meandering River,Meandering River,https://tcgplayer-cdn.tcgplayer.com/product/110825_200w.jpg,1,1693,https://cpt.tcgcsv.com/wlV,2025-05-15T19:29:41.25,1,"Meandering River enters the battlefield tapped.
+<br>T: Add W or U to your mana pool.",0.02,0.25,3.0,0.14,,Normal,U,173,Land,,,<em>The river split into many channels as it flowed to the Halimar Sea. Few travelers could follow the same one twice.</em>
+110825,Meandering River,Meandering River,https://tcgplayer-cdn.tcgplayer.com/product/110825_200w.jpg,1,1693,https://cpt.tcgcsv.com/wlV,2025-05-15T19:29:41.25,1,"Meandering River enters the battlefield tapped.
+<br>T: Add W or U to your mana pool.",0.2,0.4,4.95,0.36,,Foil,U,173,Land,,,<em>The river split into many channels as it flowed to the Halimar Sea. Few travelers could follow the same one twice.</em>
+110826,Submerged Boneyard,Submerged Boneyard,https://tcgplayer-cdn.tcgplayer.com/product/110826_200w.jpg,1,1693,https://cpt.tcgcsv.com/xlV,2023-07-21T13:06:23.783,1,"Submerged Boneyard enters the battlefield tapped.
+<br>T: Add U or B to your mana pool.",0.04,0.25,7.17,0.1,0.05,Normal,U,178,Land,,,"<em>“Long after the land has given up the last of its secrets, there will still be mysteries in the depths of the sea.” <br> —Kiora</em>"
+110826,Submerged Boneyard,Submerged Boneyard,https://tcgplayer-cdn.tcgplayer.com/product/110826_200w.jpg,1,1693,https://cpt.tcgcsv.com/xlV,2023-07-21T13:06:23.783,1,"Submerged Boneyard enters the battlefield tapped.
+<br>T: Add U or B to your mana pool.",0.38,0.5,1.9,0.49,,Foil,U,178,Land,,,"<em>“Long after the land has given up the last of its secrets, there will still be mysteries in the depths of the sea.” <br> —Kiora</em>"
+110827,Timber Gorge,Timber Gorge,https://tcgplayer-cdn.tcgplayer.com/product/110827_200w.jpg,1,1693,https://cpt.tcgcsv.com/zlV,2024-07-13T18:00:25.267,1,"Timber Gorge enters the battlefield tapped.
+<br>
+T: Add R or G to your mana pool.",0.01,0.25,3.0,0.07,,Normal,U,179,Land,,,"<em>Tazeem's embrace is harsh, but for those that call it home, nothing else will do.</em>"
+110827,Timber Gorge,Timber Gorge,https://tcgplayer-cdn.tcgplayer.com/product/110827_200w.jpg,1,1693,https://cpt.tcgcsv.com/zlV,2024-07-13T18:00:25.267,1,"Timber Gorge enters the battlefield tapped.
+<br>
+T: Add R or G to your mana pool.",0.12,0.5,3.0,0.36,,Foil,U,179,Land,,,"<em>Tazeem's embrace is harsh, but for those that call it home, nothing else will do.</em>"
+110828,Tranquil Expanse,Tranquil Expanse,https://tcgplayer-cdn.tcgplayer.com/product/110828_200w.jpg,1,1693,https://cpt.tcgcsv.com/BlV,2024-07-13T18:00:57.327,1,"Tranquil Expanse enters the battlefield tapped.
+<br>
+T: Add G or W to your mana pool.",0.01,0.25,3.0,0.08,0.04,Normal,U,180,Land,,,"<em>Despite the chaos of the Roil and the devastation of the Eldrazi, Zendikar is a world of breathtaking beauty.</em>"
+110828,Tranquil Expanse,Tranquil Expanse,https://tcgplayer-cdn.tcgplayer.com/product/110828_200w.jpg,1,1693,https://cpt.tcgcsv.com/BlV,2024-07-13T18:00:57.327,1,"Tranquil Expanse enters the battlefield tapped.
+<br>
+T: Add G or W to your mana pool.",0.14,0.56,1.98,0.69,,Foil,U,180,Land,,,"<em>Despite the chaos of the Roil and the devastation of the Eldrazi, Zendikar is a world of breathtaking beauty.</em>"
+110829,Kozilek's Return,Kozileks Return,https://tcgplayer-cdn.tcgplayer.com/product/110829_200w.jpg,1,1693,https://cpt.tcgcsv.com/ClV,2023-07-19T20:50:37.357,1,"Devoid <em>(This card has no color.)</em>
+<br>Kozilek's Return deals 2 damage to each creature.
+<br>Whenever you cast an Eldrazi creature spell with converted mana cost 7 or greater, you may exile Kozilek's Return from your graveyard. If you do, Kozilek's Return deals 5 damage to each creature.",0.24,0.66,19.99,0.47,0.4,Normal,M,98,Instant,,,
+110829,Kozilek's Return,Kozileks Return,https://tcgplayer-cdn.tcgplayer.com/product/110829_200w.jpg,1,1693,https://cpt.tcgcsv.com/ClV,2023-07-19T20:50:37.357,1,"Devoid <em>(This card has no color.)</em>
+<br>Kozilek's Return deals 2 damage to each creature.
+<br>Whenever you cast an Eldrazi creature spell with converted mana cost 7 or greater, you may exile Kozilek's Return from your graveyard. If you do, Kozilek's Return deals 5 damage to each creature.",4.18,6.74,94.31,6.23,,Foil,M,98,Instant,,,
+110830,Oath of Gideon,Oath of Gideon,https://tcgplayer-cdn.tcgplayer.com/product/110830_200w.jpg,1,1693,https://cpt.tcgcsv.com/DlV,2023-07-20T13:03:27.37,1,"When Oath of Gideon enters the battlefield, put two 1/1 white Kor Ally creature tokens onto the battlefield.
+<br>Each planeswalker you control enters the battlefield with an additional loyalty counter on it.",0.2,0.49,5.0,0.31,,Normal,R,30,Legendary Enchantment,,,"<em>“For justice and peace, I will keep watch.”</em>"
+110830,Oath of Gideon,Oath of Gideon,https://tcgplayer-cdn.tcgplayer.com/product/110830_200w.jpg,1,1693,https://cpt.tcgcsv.com/DlV,2023-07-20T13:03:27.37,1,"When Oath of Gideon enters the battlefield, put two 1/1 white Kor Ally creature tokens onto the battlefield.
+<br>Each planeswalker you control enters the battlefield with an additional loyalty counter on it.",0.75,1.04,4.99,0.88,,Foil,R,30,Legendary Enchantment,,,"<em>“For justice and peace, I will keep watch.”</em>"
+110831,Sifter of Skulls,Sifter of Skulls,https://tcgplayer-cdn.tcgplayer.com/product/110831_200w.jpg,1,1693,https://cpt.tcgcsv.com/FlV,2026-05-02T04:24:08.33,1,"Devoid <em>(This card has no color.)</em>
+<br>Whenever another nontoken creature you control dies, put a 1/1 colorless Eldrazi Scion creature token onto the battlefield. It has ""Sacrifice this creature: Add C to your mana pool."" <em>(C represents colorless mana.)</em>",1.75,2.71,10.81,2.2,,Foil,R,77,Creature — Eldrazi,4,3,
+110831,Sifter of Skulls,Sifter of Skulls,https://tcgplayer-cdn.tcgplayer.com/product/110831_200w.jpg,1,1693,https://cpt.tcgcsv.com/FlV,2026-05-02T04:24:08.33,1,"Devoid <em>(This card has no color.)</em>
+<br>Whenever another nontoken creature you control dies, put a 1/1 colorless Eldrazi Scion creature token onto the battlefield. It has ""Sacrifice this creature: Add C to your mana pool."" <em>(C represents colorless mana.)</em>",0.3,0.77,20.0,0.6,,Normal,R,77,Creature — Eldrazi,4,3,
+110832,Eldrazi Displacer,Eldrazi Displacer,https://tcgplayer-cdn.tcgplayer.com/product/110832_200w.jpg,1,1693,https://cpt.tcgcsv.com/GlV,2026-04-07T15:43:03.087,1,"Devoid <em>(This card has no color.)</em>
+<br>
+2C: Exile another target creature, then return it to the battlefield tapped under its owner's control. <em>(C represents colorless mana.)</em>",0.46,1.33,20.0,1.33,0.75,Normal,R,13,Creature — Eldrazi,3,3,
+110832,Eldrazi Displacer,Eldrazi Displacer,https://tcgplayer-cdn.tcgplayer.com/product/110832_200w.jpg,1,1693,https://cpt.tcgcsv.com/GlV,2026-04-07T15:43:03.087,1,"Devoid <em>(This card has no color.)</em>
+<br>
+2C: Exile another target creature, then return it to the battlefield tapped under its owner's control. <em>(C represents colorless mana.)</em>",3.6,5.08,19.99,4.22,,Foil,R,13,Creature — Eldrazi,3,3,
+110836,"Kalitas, Traitor of Ghet",Kalitas Traitor of Ghet,https://tcgplayer-cdn.tcgplayer.com/product/110836_200w.jpg,1,1693,https://cpt.tcgcsv.com/LlV,2026-07-09T21:53:19.03,1,"Lifelink
+<br>If a nontoken creature an opponent controls would die, instead exile that card and put a 2/2 black Zombie creature token onto the battlefield.
+<br>2B, Sacrifice another Vampire or Zombie: Put two +1/+1 counters on Kalitas, Traitor of Ghet.",1.8,3.83,44.99,3.33,3.0,Normal,M,86,Legendary Creature — Vampire Warrior,3,4,
+110836,"Kalitas, Traitor of Ghet",Kalitas Traitor of Ghet,https://tcgplayer-cdn.tcgplayer.com/product/110836_200w.jpg,1,1693,https://cpt.tcgcsv.com/LlV,2026-07-09T21:53:19.03,1,"Lifelink
+<br>If a nontoken creature an opponent controls would die, instead exile that card and put a 2/2 black Zombie creature token onto the battlefield.
+<br>2B, Sacrifice another Vampire or Zombie: Put two +1/+1 counters on Kalitas, Traitor of Ghet.",9.26,12.45,93.68,12.45,11.99,Foil,M,86,Legendary Creature — Vampire Warrior,3,4,
+110837,World Breaker,World Breaker,https://tcgplayer-cdn.tcgplayer.com/product/110837_200w.jpg,1,1693,https://cpt.tcgcsv.com/MlV,2024-07-13T18:18:04.963,1,"Devoid <em>(This card has no color.)</em>
+<br>
+When you cast World Breaker, exile target artifact, enchantment, or land.
+<br>
+Reach
+<br>
+2C, Sacrifice a land: Return World Breaker from your graveyard to your hand. <em>(C represents colorless mana.)</em>",3.49,5.14,247.47,5.19,,Foil,M,126,Creature — Eldrazi,5,7,
+110837,World Breaker,World Breaker,https://tcgplayer-cdn.tcgplayer.com/product/110837_200w.jpg,1,1693,https://cpt.tcgcsv.com/MlV,2024-07-13T18:18:04.963,1,"Devoid <em>(This card has no color.)</em>
+<br>
+When you cast World Breaker, exile target artifact, enchantment, or land.
+<br>
+Reach
+<br>
+2C, Sacrifice a land: Return World Breaker from your graveyard to your hand. <em>(C represents colorless mana.)</em>",0.25,0.7,18.99,0.57,0.4,Normal,M,126,Creature — Eldrazi,5,7,
+110857,Baloth Null,Baloth Null,https://tcgplayer-cdn.tcgplayer.com/product/110857_200w.jpg,1,1693,https://cpt.tcgcsv.com/9mV,2023-07-19T18:59:19.023,1,"When Baloth Null enters the battlefield, return up to two target creature cards from your graveyard to your hand.",0.01,0.25,3.15,0.07,,Normal,U,152,Creature — Zombie Beast,4,5,"<em>“Humans use pigs to hunt for mushrooms, don’t they? It’s like that.” <br>—Harak, Malakir bloodwitch</em>"
+110857,Baloth Null,Baloth Null,https://tcgplayer-cdn.tcgplayer.com/product/110857_200w.jpg,1,1693,https://cpt.tcgcsv.com/9mV,2023-07-19T18:59:19.023,1,"When Baloth Null enters the battlefield, return up to two target creature cards from your graveyard to your hand.",0.1,0.4,5.99,0.25,,Foil,U,152,Creature — Zombie Beast,4,5,"<em>“Humans use pigs to hunt for mushrooms, don’t they? It’s like that.” <br>—Harak, Malakir bloodwitch</em>"
+110858,Bone Saw,Bone Saw,https://tcgplayer-cdn.tcgplayer.com/product/110858_200w.jpg,1,1693,https://cpt.tcgcsv.com/bmV,2025-05-15T19:29:41.313,1,"Equipped creature gets +1/+0.
+<br>Equip 1 <em>(1: Attach to target creature you control. Equip only as a sorcery.)</em>",0.1,0.39,2.35,0.27,,Foil,C,161,Artifact — Equipment,,,"<em>Once a simple tool, it—like everything else on Zendikar—has been turned into a weapon against the Eldrazi.</em>"
+110858,Bone Saw,Bone Saw,https://tcgplayer-cdn.tcgplayer.com/product/110858_200w.jpg,1,1693,https://cpt.tcgcsv.com/bmV,2025-05-15T19:29:41.313,1,"Equipped creature gets +1/+0.
+<br>Equip 1 <em>(1: Attach to target creature you control. Equip only as a sorcery.)</em>",0.01,0.22,20.0,0.06,,Normal,C,161,Artifact — Equipment,,,"<em>Once a simple tool, it—like everything else on Zendikar—has been turned into a weapon against the Eldrazi.</em>"
+110859,Boulder Salvo,Boulder Salvo,https://tcgplayer-cdn.tcgplayer.com/product/110859_200w.jpg,1,1693,https://cpt.tcgcsv.com/cmV,2024-07-13T16:23:19.6,1,"Surge 1R <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>
+Boulder Salvo deals 4 damage to target creature.",0.05,0.36,1.99,,,Foil,C,102,Sorcery,,,"<em>“If someone claims the sky is falling, I listen.”
+<br>
+—Yon Basrel, Oran-Rief survivalist</em>"
+110859,Boulder Salvo,Boulder Salvo,https://tcgplayer-cdn.tcgplayer.com/product/110859_200w.jpg,1,1693,https://cpt.tcgcsv.com/cmV,2024-07-13T16:23:19.6,1,"Surge 1R <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>
+Boulder Salvo deals 4 damage to target creature.",0.01,0.2,99.99,0.12,,Normal,C,102,Sorcery,,,"<em>“If someone claims the sky is falling, I listen.”
+<br>
+—Yon Basrel, Oran-Rief survivalist</em>"
+110860,Cliffhaven Vampire,Cliffhaven Vampire,https://tcgplayer-cdn.tcgplayer.com/product/110860_200w.jpg,1,1693,https://cpt.tcgcsv.com/dmV,2026-05-05T00:06:39.863,1,"Flying
+<br>Whenever you gain life, each opponent loses 1 life.",2.25,4.51,15.0,4.19,,Foil,U,153,Creature — Vampire Warrior Ally,2,4,"<em>“My people are no longer slaves to the Eldrazi, beholden to the past. We will determine our own future.”</em>"
+110860,Cliffhaven Vampire,Cliffhaven Vampire,https://tcgplayer-cdn.tcgplayer.com/product/110860_200w.jpg,1,1693,https://cpt.tcgcsv.com/dmV,2026-05-05T00:06:39.863,1,"Flying
+<br>Whenever you gain life, each opponent loses 1 life.",0.25,0.67,99.0,0.46,,Normal,U,153,Creature — Vampire Warrior Ally,2,4,"<em>“My people are no longer slaves to the Eldrazi, beholden to the past. We will determine our own future.”</em>"
+110861,Corrupted Crossroads,Corrupted Crossroads,https://tcgplayer-cdn.tcgplayer.com/product/110861_200w.jpg,1,1693,https://cpt.tcgcsv.com/fmV,2026-01-05T16:57:46.72,1,"T: Add C to your mana pool. <em>(C represents colorless mana.)</em>
+<br>
+T, Pay 1 life: Add one mana of any color to your mana pool. Spend this mana only to cast a spell with devoid.",0.05,0.35,50.0,0.14,,Normal,R,169,Land,,,"<em>“Look, and see the future.”<br>—Ayli, high priest of the Eternal Pilgrims</em>"
+110861,Corrupted Crossroads,Corrupted Crossroads,https://tcgplayer-cdn.tcgplayer.com/product/110861_200w.jpg,1,1693,https://cpt.tcgcsv.com/fmV,2026-01-05T16:57:46.72,1,"T: Add C to your mana pool. <em>(C represents colorless mana.)</em>
+<br>
+T, Pay 1 life: Add one mana of any color to your mana pool. Spend this mana only to cast a spell with devoid.",0.44,0.66,9.99,0.53,,Foil,R,169,Land,,,"<em>“Look, and see the future.”<br>—Ayli, high priest of the Eternal Pilgrims</em>"
+110862,Pyromancer's Assault,Pyromancers Assault,https://tcgplayer-cdn.tcgplayer.com/product/110862_200w.jpg,1,1693,https://cpt.tcgcsv.com/gmV,2023-07-20T13:07:15.407,1,"Whenever you cast your second spell each turn, Pyromancer's Assault deals 2 damage to target creature or player.",0.08,0.4,4.5,0.29,,Foil,U,115,Enchantment,,,<em>Never ask a pyromancer if that’s the best she’s got.</em>
+110862,Pyromancer's Assault,Pyromancers Assault,https://tcgplayer-cdn.tcgplayer.com/product/110862_200w.jpg,1,1693,https://cpt.tcgcsv.com/gmV,2023-07-20T13:07:15.407,1,"Whenever you cast your second spell each turn, Pyromancer's Assault deals 2 damage to target creature or player.",0.01,0.25,3.15,0.11,,Normal,U,115,Enchantment,,,<em>Never ask a pyromancer if that’s the best she’s got.</em>
+110863,Stormchaser Mage,Stormchaser Mage,https://tcgplayer-cdn.tcgplayer.com/product/110863_200w.jpg,1,1693,https://cpt.tcgcsv.com/hmV,2023-07-21T13:05:24.137,1,"Flying, haste
+<br>Prowess <em>(Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)</em>",0.05,0.27,20.0,0.2,,Normal,U,159,Creature — Human Wizard,1,3,<em>Roilmages’ tactics are as chaotic as the energies they channel.</em>
+110863,Stormchaser Mage,Stormchaser Mage,https://tcgplayer-cdn.tcgplayer.com/product/110863_200w.jpg,1,1693,https://cpt.tcgcsv.com/hmV,2023-07-21T13:05:24.137,1,"Flying, haste
+<br>Prowess <em>(Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)</em>",0.68,0.88,6.99,0.79,,Foil,U,159,Creature — Human Wizard,1,3,<em>Roilmages’ tactics are as chaotic as the energies they channel.</em>
+110864,Void Grafter,Void Grafter,https://tcgplayer-cdn.tcgplayer.com/product/110864_200w.jpg,1,1693,https://cpt.tcgcsv.com/jmV,2026-08-11T04:26:37.837,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+When Void Grafter enters the battlefield, another target creature you control gains hexproof until end of turn.",0.07,0.3,20.0,0.2,0.08,Normal,U,150,Creature — Eldrazi Drone,2,4,
+110864,Void Grafter,Void Grafter,https://tcgplayer-cdn.tcgplayer.com/product/110864_200w.jpg,1,1693,https://cpt.tcgcsv.com/jmV,2026-08-11T04:26:37.837,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Flash <em>(You may cast this spell any time you could cast an instant.)</em>
+<br>
+When Void Grafter enters the battlefield, another target creature you control gains hexproof until end of turn.",0.79,1.09,99.99,1.0,,Foil,U,150,Creature — Eldrazi Drone,2,4,
+110865,Weapons Trainer,Weapons Trainer,https://tcgplayer-cdn.tcgplayer.com/product/110865_200w.jpg,1,1693,https://cpt.tcgcsv.com/kmV,2024-07-13T18:16:49.88,1,Other creatures you control get +1/+0 as long as you control an Equipment.,0.15,0.46,7.5,0.25,,Foil,U,160,Creature — Human Soldier Ally,3,2,"<em>""When I'm done training you, anything will be a deadly weapon.""</em>"
+110865,Weapons Trainer,Weapons Trainer,https://tcgplayer-cdn.tcgplayer.com/product/110865_200w.jpg,1,1693,https://cpt.tcgcsv.com/kmV,2024-07-13T18:16:49.88,1,Other creatures you control get +1/+0 as long as you control an Equipment.,0.01,0.25,7.17,0.1,0.01,Normal,U,160,Creature — Human Soldier Ally,3,2,"<em>""When I'm done training you, anything will be a deadly weapon.""</em>"
+110866,Bonds of Mortality,Bonds of Mortality,https://tcgplayer-cdn.tcgplayer.com/product/110866_200w.jpg,1,1693,https://cpt.tcgcsv.com/lmV,2026-08-27T17:47:51.157,1,"When Bonds of Mortality enters the battlefield, draw a card.
+<br>G: Creatures your opponents control lose hexproof and indestructible until end of turn.",0.85,1.4,20.0,1.43,,Foil,U,128,Enchantment,,,"<em>Jace discovered the leyline pattern needed to anchor Ulamog and Kozilek to reality, but it was Nissa who could trace it on her world.</em>"
+110866,Bonds of Mortality,Bonds of Mortality,https://tcgplayer-cdn.tcgplayer.com/product/110866_200w.jpg,1,1693,https://cpt.tcgcsv.com/lmV,2026-08-27T17:47:51.157,1,"When Bonds of Mortality enters the battlefield, draw a card.
+<br>G: Creatures your opponents control lose hexproof and indestructible until end of turn.",0.01,0.35,50.0,0.32,0.29,Normal,U,128,Enchantment,,,"<em>Jace discovered the leyline pattern needed to anchor Ulamog and Kozilek to reality, but it was Nissa who could trace it on her world.</em>"
+110867,"Chandra, Flamecaller",Chandra Flamecaller,https://tcgplayer-cdn.tcgplayer.com/product/110867_200w.jpg,1,1693,https://cpt.tcgcsv.com/mmV,2026-02-18T15:22:52.203,1,"[+1]: Put two 3/1 red Elemental creature tokens with haste onto the battlefield. Exile them at the beginning of the next end step.
+<br>[0]: Discard all cards in your hand, then draw that many cards plus one.
+<br>[-X]: Chandra, Flamecaller deals X damage to each creature.",0.25,0.6,999.0,0.42,,Normal,M,104,Planeswalker — Chandra,,,
+110867,"Chandra, Flamecaller",Chandra Flamecaller,https://tcgplayer-cdn.tcgplayer.com/product/110867_200w.jpg,1,1693,https://cpt.tcgcsv.com/mmV,2026-02-18T15:22:52.203,1,"[+1]: Put two 3/1 red Elemental creature tokens with haste onto the battlefield. Exile them at the beginning of the next end step.
+<br>[0]: Discard all cards in your hand, then draw that many cards plus one.
+<br>[-X]: Chandra, Flamecaller deals X damage to each creature.",2.15,3.5,39.95,3.2,,Foil,M,104,Planeswalker — Chandra,,,
+110868,Embodiment of Insight,Embodiment of Insight,https://tcgplayer-cdn.tcgplayer.com/product/110868_200w.jpg,1,1693,https://cpt.tcgcsv.com/nmV,2023-07-19T20:16:57.84,1,"Vigilance
+<br>Land creatures you control have vigilance.
+<br><em>Landfall</em> — Whenever a land enters the battlefield under your control, you may have target land you control become a 3/3 Elemental creature with haste until end of turn. It's still a land.",0.07,0.26,20.0,0.2,,Normal,U,131,Creature — Elemental,4,4,
+110868,Embodiment of Insight,Embodiment of Insight,https://tcgplayer-cdn.tcgplayer.com/product/110868_200w.jpg,1,1693,https://cpt.tcgcsv.com/nmV,2023-07-19T20:16:57.84,1,"Vigilance
+<br>Land creatures you control have vigilance.
+<br><em>Landfall</em> — Whenever a land enters the battlefield under your control, you may have target land you control become a 3/3 Elemental creature with haste until end of turn. It's still a land.",0.79,1.48,2.96,1.45,,Foil,U,131,Creature — Elemental,4,4,
+110869,Fall of the Titans,Fall of the Titans,https://tcgplayer-cdn.tcgplayer.com/product/110869_200w.jpg,1,1693,https://cpt.tcgcsv.com/pmV,2023-07-19T20:21:32.42,1,"Surge XR <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Fall of the Titans deals X damage to each of up to two target creatures and/or players.",0.16,0.4,50.0,0.26,,Normal,R,109,Instant,,,"<em>As Gideon kept the brood lineages at bay, Chandra incinerated the bound Eldrazi titans.</em>"
+110869,Fall of the Titans,Fall of the Titans,https://tcgplayer-cdn.tcgplayer.com/product/110869_200w.jpg,1,1693,https://cpt.tcgcsv.com/pmV,2023-07-19T20:21:32.42,1,"Surge XR <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Fall of the Titans deals X damage to each of up to two target creatures and/or players.",0.39,0.56,20.0,0.51,,Foil,R,109,Instant,,,"<em>As Gideon kept the brood lineages at bay, Chandra incinerated the bound Eldrazi titans.</em>"
+110870,Hedron Alignment,Hedron Alignment,https://tcgplayer-cdn.tcgplayer.com/product/110870_200w.jpg,1,1693,https://cpt.tcgcsv.com/qmV,2025-05-15T19:29:41.437,1,"Hexproof
+<br>At the beginning of your upkeep, you may reveal your hand. If you do, you win the game if you own a card named Hedron Alignment in exile, in your hand, in your graveyard, and on the battlefield.
+<br>1U: Scry 1.",0.17,0.83,4.5,1.21,,Foil,R,57,Enchantment,,,
+110870,Hedron Alignment,Hedron Alignment,https://tcgplayer-cdn.tcgplayer.com/product/110870_200w.jpg,1,1693,https://cpt.tcgcsv.com/qmV,2025-05-15T19:29:41.437,1,"Hexproof
+<br>At the beginning of your upkeep, you may reveal your hand. If you do, you win the game if you own a card named Hedron Alignment in exile, in your hand, in your graveyard, and on the battlefield.
+<br>1U: Scry 1.",0.06,0.35,50.0,0.16,,Normal,R,57,Enchantment,,,
+110871,Oath of Chandra,Oath of Chandra,https://tcgplayer-cdn.tcgplayer.com/product/110871_200w.jpg,1,1693,https://cpt.tcgcsv.com/rmV,2024-07-13T17:32:17.563,1,"When Oath of Chandra enters the battlefield, it deals 3 damage to target creature an opponent controls.
+<br>
+At the beginning of each end step, if a planeswalker entered the battlefield under your control this turn, Oath of Chandra deals 2 damage to each opponent.",0.08,0.39,50.0,0.3,,Normal,R,113,Legendary Enchantment,,,"<em>“If it means that people can live in freedom, yeah, I’ll keep watch.""</em>"
+110871,Oath of Chandra,Oath of Chandra,https://tcgplayer-cdn.tcgplayer.com/product/110871_200w.jpg,1,1693,https://cpt.tcgcsv.com/rmV,2024-07-13T17:32:17.563,1,"When Oath of Chandra enters the battlefield, it deals 3 damage to target creature an opponent controls.
+<br>
+At the beginning of each end step, if a planeswalker entered the battlefield under your control this turn, Oath of Chandra deals 2 damage to each opponent.",0.46,0.7,5.99,0.51,,Foil,R,113,Legendary Enchantment,,,"<em>“If it means that people can live in freedom, yeah, I’ll keep watch.""</em>"
+110872,Overwhelming Denial,Overwhelming Denial,https://tcgplayer-cdn.tcgplayer.com/product/110872_200w.jpg,1,1693,https://cpt.tcgcsv.com/smV,2023-07-20T13:05:36.743,1,"Surge UU <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Overwhelming Denial can't be countered by spells or abilities.
+<br>Counter target spell.",0.08,0.35,50.0,0.27,,Normal,R,61,Instant,,,
+110872,Overwhelming Denial,Overwhelming Denial,https://tcgplayer-cdn.tcgplayer.com/product/110872_200w.jpg,1,1693,https://cpt.tcgcsv.com/smV,2023-07-20T13:05:36.743,1,"Surge UU <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Overwhelming Denial can't be countered by spells or abilities.
+<br>Counter target spell.",0.31,0.58,3.0,0.35,,Foil,R,61,Instant,,,
+110873,Reality Smasher,Reality Smasher,https://tcgplayer-cdn.tcgplayer.com/product/110873_200w.jpg,1,1693,https://cpt.tcgcsv.com/tmV,2024-08-29T04:22:30.843,1,"<em>(C represents colorless mana.)</em>
+<br>Trample, haste
+<br>Whenever Reality Smasher becomes the target of a spell an opponent controls, counter that spell unless its controller discards a card.",1.42,4.89,30.0,4.78,10.27,Foil,R,7,Creature — Eldrazi,5,5,<em>As easy to stop as it is to comprehend</em>
+110873,Reality Smasher,Reality Smasher,https://tcgplayer-cdn.tcgplayer.com/product/110873_200w.jpg,1,1693,https://cpt.tcgcsv.com/tmV,2024-08-29T04:22:30.843,1,"<em>(C represents colorless mana.)</em>
+<br>Trample, haste
+<br>Whenever Reality Smasher becomes the target of a spell an opponent controls, counter that spell unless its controller discards a card.",0.38,0.87,20.0,0.81,0.66,Normal,R,7,Creature — Eldrazi,5,5,<em>As easy to stop as it is to comprehend</em>
+110899,Drana's Chosen,Dranas Chosen,https://tcgplayer-cdn.tcgplayer.com/product/110899_200w.jpg,1,1693,https://cpt.tcgcsv.com/_mV,2025-05-15T19:29:41.5,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: Put a 2/2 black Zombie creature token onto the battlefield.",0.1,0.52,7.17,0.26,0.26,Foil,R,84,Creature — Vampire Shaman Ally,2,2,<em>“Drana commands me. I command my nulls. And so her bidding is done.”</em>
+110899,Drana's Chosen,Dranas Chosen,https://tcgplayer-cdn.tcgplayer.com/product/110899_200w.jpg,1,1693,https://cpt.tcgcsv.com/_mV,2025-05-15T19:29:41.5,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: Put a 2/2 black Zombie creature token onto the battlefield.",0.04,0.35,20.0,0.32,0.04,Normal,R,84,Creature — Vampire Shaman Ally,2,2,<em>“Drana commands me. I command my nulls. And so her bidding is done.”</em>
+110900,Jwar Isle Avenger,Jwar Isle Avenger,https://tcgplayer-cdn.tcgplayer.com/product/110900_200w.jpg,1,1693,https://cpt.tcgcsv.com/0nV,2025-05-15T19:29:41.553,1,"Surge 2U <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Flying",0.01,0.2,20.0,0.03,,Normal,C,58,Creature — Sphinx,3,3,"<em>Though solitary by nature, the sphinxes did not hesitate to join in the fight against the Eldrazi.</em>"
+110900,Jwar Isle Avenger,Jwar Isle Avenger,https://tcgplayer-cdn.tcgplayer.com/product/110900_200w.jpg,1,1693,https://cpt.tcgcsv.com/0nV,2025-05-15T19:29:41.553,1,"Surge 2U <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Flying",0.1,0.36,4.99,0.34,,Foil,C,58,Creature — Sphinx,3,3,"<em>Though solitary by nature, the sphinxes did not hesitate to join in the fight against the Eldrazi.</em>"
+110901,"Mina and Denn, Wildborn",Mina and Denn Wildborn,https://tcgplayer-cdn.tcgplayer.com/product/110901_200w.jpg,1,1693,https://cpt.tcgcsv.com/2nV,2026-05-20T05:02:17.087,1,"You may play an additional land on each of your turns.
+<br>RG, Return a land you control to its owner's hand: Target creature gains trample until end of turn.",0.72,1.52,17.75,1.43,,Normal,R,156,Legendary Creature — Elf Ally,4,4,<em>Greenweaver Mina and her twin brother Denn lead the last of the Mul Daya into an uncertain future.</em>
+110901,"Mina and Denn, Wildborn",Mina and Denn Wildborn,https://tcgplayer-cdn.tcgplayer.com/product/110901_200w.jpg,1,1693,https://cpt.tcgcsv.com/2nV,2026-05-20T05:02:17.087,1,"You may play an additional land on each of your turns.
+<br>RG, Return a land you control to its owner's hand: Target creature gains trample until end of turn.",2.21,3.35,79.99,3.2,,Foil,R,156,Legendary Creature — Elf Ally,4,4,<em>Greenweaver Mina and her twin brother Denn lead the last of the Mul Daya into an uncertain future.</em>
+110902,Relief Captain,Relief Captain,https://tcgplayer-cdn.tcgplayer.com/product/110902_200w.jpg,1,1693,https://cpt.tcgcsv.com/3nV,2024-07-13T17:39:09.48,1,"When Relief Captain enters the battlefield, support 3. <em>(Put a +1/+1 counter on each of up to three other target creatures.)</em>",0.15,0.53,1.84,0.6,,Foil,U,32,Creature — Kor Knight Ally,3,2,<em>Sometimes gestures of support are small. Sometimes not.</em>
+110902,Relief Captain,Relief Captain,https://tcgplayer-cdn.tcgplayer.com/product/110902_200w.jpg,1,1693,https://cpt.tcgcsv.com/3nV,2024-07-13T17:39:09.48,1,"When Relief Captain enters the battlefield, support 3. <em>(Put a +1/+1 counter on each of up to three other target creatures.)</em>",0.01,0.24,3.0,0.07,,Normal,U,32,Creature — Kor Knight Ally,3,2,<em>Sometimes gestures of support are small. Sometimes not.</em>
+110903,Seer's Lantern,Seers Lantern,https://tcgplayer-cdn.tcgplayer.com/product/110903_200w.jpg,1,1693,https://cpt.tcgcsv.com/5nV,2025-05-15T19:29:41.623,1,"T: Add C to your mana pool. <em>(C represents colorless mana.)</em>
+<br>
+2, T: Scry 1. <em>(Look at the top card of your library. You may put that card on the bottom of your library.)</em>",0.01,0.2,20.0,0.07,,Normal,C,165,Artifact,,,<em>A light to bring hope in dark times.</em>
+110903,Seer's Lantern,Seers Lantern,https://tcgplayer-cdn.tcgplayer.com/product/110903_200w.jpg,1,1693,https://cpt.tcgcsv.com/5nV,2025-05-15T19:29:41.623,1,"T: Add C to your mana pool. <em>(C represents colorless mana.)</em>
+<br>
+2, T: Scry 1. <em>(Look at the top card of your library. You may put that card on the bottom of your library.)</em>",0.13,0.4,1.65,0.21,0.38,Foil,C,165,Artifact,,,<em>A light to bring hope in dark times.</em>
+110904,Sylvan Advocate,Sylvan Advocate,https://tcgplayer-cdn.tcgplayer.com/product/110904_200w.jpg,1,1693,https://cpt.tcgcsv.com/6nV,2025-05-15T19:29:41.737,1,"Vigilance
+<br>As long as you control six or more lands, Sylvan Advocate and land creatures you control get +2/+2.",0.65,1.35,19.95,0.76,,Foil,R,144,Creature — Elf Druid Ally,2,3,"<em>“The land gives of itself. Its abundance provides, even in times of chaos.”</em>"
+110904,Sylvan Advocate,Sylvan Advocate,https://tcgplayer-cdn.tcgplayer.com/product/110904_200w.jpg,1,1693,https://cpt.tcgcsv.com/6nV,2025-05-15T19:29:41.737,1,"Vigilance
+<br>As long as you control six or more lands, Sylvan Advocate and land creatures you control get +2/+2.",0.1,0.39,20.0,0.32,,Normal,R,144,Creature — Elf Druid Ally,2,3,"<em>“The land gives of itself. Its abundance provides, even in times of chaos.”</em>"
+110905,Thought-Knot Seer,Thought Knot Seer,https://tcgplayer-cdn.tcgplayer.com/product/110905_200w.jpg,1,1693,https://cpt.tcgcsv.com/7nV,2026-05-05T02:05:34.993,1,"<em>(C represents colorless mana.)</em>
+<br>
+When Thought-Knot Seer enters the battlefield, target opponent reveals his or her hand. You choose a nonland card from it and exile that card.
+<br>
+When Thought-Knot Seer leaves the battlefield, target opponent draws a card.",7.25,10.47,96.95,9.73,9.78,Foil,R,9,Creature — Eldrazi,4,4,
+110905,Thought-Knot Seer,Thought Knot Seer,https://tcgplayer-cdn.tcgplayer.com/product/110905_200w.jpg,1,1693,https://cpt.tcgcsv.com/7nV,2026-05-05T02:05:34.993,1,"<em>(C represents colorless mana.)</em>
+<br>
+When Thought-Knot Seer enters the battlefield, target opponent reveals his or her hand. You choose a nonland card from it and exile that card.
+<br>
+When Thought-Knot Seer leaves the battlefield, target opponent draws a card.",1.29,3.36,24.48,3.26,1.83,Normal,R,9,Creature — Eldrazi,4,4,
+110906,Goblin Freerunner,Goblin Freerunner,https://tcgplayer-cdn.tcgplayer.com/product/110906_200w.jpg,1,1693,https://cpt.tcgcsv.com/8nV,2026-02-18T15:22:59.57,1,"Surge 1R <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Menace <em>(This creature can't be blocked except by two or more creatures.)</em>",0.01,0.2,999.0,0.05,,Normal,C,111,Creature — Goblin Warrior Ally,3,2,"<em>There are old goblins and ambitious goblins, but very few old, ambitious goblins.</em>"
+110906,Goblin Freerunner,Goblin Freerunner,https://tcgplayer-cdn.tcgplayer.com/product/110906_200w.jpg,1,1693,https://cpt.tcgcsv.com/8nV,2026-02-18T15:22:59.57,1,"Surge 1R <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Menace <em>(This creature can't be blocked except by two or more creatures.)</em>",0.1,0.37,7.3,0.31,,Foil,C,111,Creature — Goblin Warrior Ally,3,2,"<em>There are old goblins and ambitious goblins, but very few old, ambitious goblins.</em>"
+110987,Bearer of Silence,Bearer of Silence,https://tcgplayer-cdn.tcgplayer.com/product/110987_200w.jpg,1,1693,https://cpt.tcgcsv.com/MpV,2024-07-13T16:20:30.397,1,"Devoid <em>(This card has no color.)</em>
+<br>When you cast Bearer of Silence, you may pay 1C. If you do, target opponent sacrifices a creature. <em>(C represents colorless mana.)</em>
+<br>
+Flying
+<br>
+Bearer of Silence can't block.",0.22,0.6,4.5,0.55,,Foil,R,67,Creature — Eldrazi,2,1,
+110987,Bearer of Silence,Bearer of Silence,https://tcgplayer-cdn.tcgplayer.com/product/110987_200w.jpg,1,1693,https://cpt.tcgcsv.com/MpV,2024-07-13T16:20:30.397,1,"Devoid <em>(This card has no color.)</em>
+<br>When you cast Bearer of Silence, you may pay 1C. If you do, target opponent sacrifices a creature. <em>(C represents colorless mana.)</em>
+<br>
+Flying
+<br>
+Bearer of Silence can't block.",0.02,0.35,20.0,0.27,0.02,Normal,R,67,Creature — Eldrazi,2,1,
+110988,Dimensional Infiltrator,Dimensional Infiltrator,https://tcgplayer-cdn.tcgplayer.com/product/110988_200w.jpg,1,1693,https://cpt.tcgcsv.com/NpV,2025-05-15T19:29:41.85,1,"Devoid <em>(This card has no color.)</em>
+<br>Flash
+<br>Flying
+<br>1C: Target opponent exiles the top card of his or her library. If it's a land card, you may return Dimensional Infiltrator to its owner's hand. <em>(C represents colorless mana.)</em>",0.25,0.82,9.99,0.83,,Foil,R,44,Creature — Eldrazi,2,1,
+110988,Dimensional Infiltrator,Dimensional Infiltrator,https://tcgplayer-cdn.tcgplayer.com/product/110988_200w.jpg,1,1693,https://cpt.tcgcsv.com/NpV,2025-05-15T19:29:41.85,1,"Devoid <em>(This card has no color.)</em>
+<br>Flash
+<br>Flying
+<br>1C: Target opponent exiles the top card of his or her library. If it's a land card, you may return Dimensional Infiltrator to its owner's hand. <em>(C represents colorless mana.)</em>",0.1,0.39,20.0,0.27,0.21,Normal,R,44,Creature — Eldrazi,2,1,
+110989,Expedite,Expedite,https://tcgplayer-cdn.tcgplayer.com/product/110989_200w.jpg,1,1693,https://cpt.tcgcsv.com/PpV,2026-09-19T18:10:42.293,1,"Target creature gains haste until end of turn.
+<br>Draw a card.",0.13,0.33,999.0,0.32,,Normal,C,108,Instant,,,"<em>“I run, and thunder follows.”</em>"
+110989,Expedite,Expedite,https://tcgplayer-cdn.tcgplayer.com/product/110989_200w.jpg,1,1693,https://cpt.tcgcsv.com/PpV,2026-09-19T18:10:42.293,1,"Target creature gains haste until end of turn.
+<br>Draw a card.",4.41,7.58,39.41,7.6,,Foil,C,108,Instant,,,"<em>“I run, and thunder follows.”</em>"
+110990,Gift of Tusks,Gift of Tusks,https://tcgplayer-cdn.tcgplayer.com/product/110990_200w.jpg,1,1693,https://cpt.tcgcsv.com/QpV,2023-07-19T20:28:03.307,1,"Until end of turn, target creature loses all abilities and becomes a green Elephant with base power and toughness 3/3.",0.15,0.45,3.0,0.26,,Foil,U,55,Instant,,,<em>It’s an experience you’ll never forget.</em>
+110990,Gift of Tusks,Gift of Tusks,https://tcgplayer-cdn.tcgplayer.com/product/110990_200w.jpg,1,1693,https://cpt.tcgcsv.com/QpV,2023-07-19T20:28:03.307,1,"Until end of turn, target creature loses all abilities and becomes a green Elephant with base power and toughness 3/3.",0.01,0.25,9.0,0.11,,Normal,U,55,Instant,,,<em>It’s an experience you’ll never forget.</em>
+110991,Hedron Crawler,Hedron Crawler,https://tcgplayer-cdn.tcgplayer.com/product/110991_200w.jpg,1,1693,https://cpt.tcgcsv.com/RpV,2026-09-09T14:44:22.37,1,T: Add C to your mana pool. <em>(C represents colorless mana.)</em>,1.52,2.36,20.0,2.27,,Foil,C,164,Artifact Creature — Construct,0,1,"<em>“It’s endearing, in a mystical, pointy sort of way.”
+<br>
+—General Tazri, allied commander</em>"
+110991,Hedron Crawler,Hedron Crawler,https://tcgplayer-cdn.tcgplayer.com/product/110991_200w.jpg,1,1693,https://cpt.tcgcsv.com/RpV,2026-09-09T14:44:22.37,1,T: Add C to your mana pool. <em>(C represents colorless mana.)</em>,0.05,0.25,20.0,0.16,,Normal,C,164,Artifact Creature — Construct,0,1,"<em>“It’s endearing, in a mystical, pointy sort of way.”
+<br>
+—General Tazri, allied commander</em>"
+110992,Inverter of Truth,Inverter of Truth,https://tcgplayer-cdn.tcgplayer.com/product/110992_200w.jpg,1,1693,https://cpt.tcgcsv.com/SpV,2026-09-14T20:15:26.073,1,"Devoid <em>(This card has no color.)</em>
+<br>Flying
+<br>When Inverter of Truth enters the battlefield, exile all cards from your library face down, then shuffle all cards from your graveyard into your library.",2.27,3.01,49.44,2.6,,Foil,M,72,Creature — Eldrazi,6,6,"<em>In its shadow, everything changed.</em>"
+110992,Inverter of Truth,Inverter of Truth,https://tcgplayer-cdn.tcgplayer.com/product/110992_200w.jpg,1,1693,https://cpt.tcgcsv.com/SpV,2026-09-14T20:15:26.073,1,"Devoid <em>(This card has no color.)</em>
+<br>Flying
+<br>When Inverter of Truth enters the battlefield, exile all cards from your library face down, then shuffle all cards from your graveyard into your library.",0.45,1.0,20.0,0.93,0.56,Normal,M,72,Creature — Eldrazi,6,6,"<em>In its shadow, everything changed.</em>"
+110993,Matter Reshaper,Matter Reshaper,https://tcgplayer-cdn.tcgplayer.com/product/110993_200w.jpg,1,1693,https://cpt.tcgcsv.com/TpV,2025-05-15T19:29:42.04,1,"<em>(C represents colorless mana.)</em>
+<br>When Matter Reshaper dies, reveal the top card of your library. You may put that card onto the battlefield if it's a permanent card with converted mana cost 3 or less. Otherwise, put that card into your hand.",0.24,0.5,20.0,0.4,,Normal,R,6,Creature — Eldrazi,3,2,
+110993,Matter Reshaper,Matter Reshaper,https://tcgplayer-cdn.tcgplayer.com/product/110993_200w.jpg,1,1693,https://cpt.tcgcsv.com/TpV,2025-05-15T19:29:42.04,1,"<em>(C represents colorless mana.)</em>
+<br>When Matter Reshaper dies, reveal the top card of your library. You may put that card onto the battlefield if it's a permanent card with converted mana cost 3 or less. Otherwise, put that card into your hand.",0.8,1.24,18.58,1.13,,Foil,R,6,Creature — Eldrazi,3,2,
+110994,Reaver Drone,Reaver Drone,https://tcgplayer-cdn.tcgplayer.com/product/110994_200w.jpg,1,1693,https://cpt.tcgcsv.com/VpV,2023-07-20T13:08:15.463,1,"Devoid <em>(This card has no color.)</em>
+<br>At the beginning of your upkeep, you lose 1 life unless you control another colorless creature.",0.05,0.38,1.74,0.2,,Foil,U,76,Creature — Eldrazi Drone,2,1,<em>Kozilek’s brood infiltrates and deceives. The spawn of Ulamog mindlessly consume.</em>
+110994,Reaver Drone,Reaver Drone,https://tcgplayer-cdn.tcgplayer.com/product/110994_200w.jpg,1,1693,https://cpt.tcgcsv.com/VpV,2023-07-20T13:08:15.463,1,"Devoid <em>(This card has no color.)</em>
+<br>At the beginning of your upkeep, you lose 1 life unless you control another colorless creature.",0.01,0.25,7.17,0.03,0.05,Normal,U,76,Creature — Eldrazi Drone,2,1,<em>Kozilek’s brood infiltrates and deceives. The spawn of Ulamog mindlessly consume.</em>
+110995,Warping Wail,Warping Wail,https://tcgplayer-cdn.tcgplayer.com/product/110995_200w.jpg,1,1693,https://cpt.tcgcsv.com/WpV,2026-01-12T14:57:23.997,1,"<em>(C represents colorless mana.)</em>
+<br>
+Choose one —
+<br>
+• Exile target creature with power or toughness 1 or less.
+<br>
+• Counter target sorcery spell.
+<br>
+• Put a 1/1 colorless Eldrazi Scion creature token onto the battlefield. It has ""Sacrifice this creature: Add C to your mana pool.""",0.24,0.53,48.0,0.49,,Normal,U,12,Instant,,,
+110995,Warping Wail,Warping Wail,https://tcgplayer-cdn.tcgplayer.com/product/110995_200w.jpg,1,1693,https://cpt.tcgcsv.com/WpV,2026-01-12T14:57:23.997,1,"<em>(C represents colorless mana.)</em>
+<br>
+Choose one —
+<br>
+• Exile target creature with power or toughness 1 or less.
+<br>
+• Counter target sorcery spell.
+<br>
+• Put a 1/1 colorless Eldrazi Scion creature token onto the battlefield. It has ""Sacrifice this creature: Add C to your mana pool.""",3.0,4.95,36.61,4.81,,Foil,U,12,Instant,,,
+110996,Zendikar Resurgent,Zendikar Resurgent,https://tcgplayer-cdn.tcgplayer.com/product/110996_200w.jpg,1,1693,https://cpt.tcgcsv.com/XpV,2026-03-27T00:30:31.01,1,"Whenever you tap a land for mana, add one mana to your mana pool of any type that land produced. <em>(The types of mana are white, blue, black, red, green, and colorless.)</em>
+<br>
+Whenever you cast a creature spell, draw a card.",3.48,5.2,22.98,5.11,,Foil,R,147,Enchantment,,,
+110996,Zendikar Resurgent,Zendikar Resurgent,https://tcgplayer-cdn.tcgplayer.com/product/110996_200w.jpg,1,1693,https://cpt.tcgcsv.com/XpV,2026-03-27T00:30:31.01,1,"Whenever you tap a land for mana, add one mana to your mana pool of any type that land produced. <em>(The types of mana are white, blue, black, red, green, and colorless.)</em>
+<br>
+Whenever you cast a creature spell, draw a card.",0.69,2.6,18.99,2.46,3.57,Normal,R,147,Enchantment,,,
+111010,Abstruse Interference,Abstruse Interference,https://tcgplayer-cdn.tcgplayer.com/product/111010_200w.jpg,1,1693,https://cpt.tcgcsv.com/dqV,2026-02-18T15:22:47.593,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Counter target spell unless its controller pays 1. You may put a 1/1 colorless Eldrazi Scion creature token onto the battlefield. It has ""Sacrifice this creature: Add C to your mana pool."" <em>(C represents colorless mana.)</em>",0.25,0.53,7.3,0.54,0.75,Foil,C,40,Instant,,,
+111010,Abstruse Interference,Abstruse Interference,https://tcgplayer-cdn.tcgplayer.com/product/111010_200w.jpg,1,1693,https://cpt.tcgcsv.com/dqV,2026-02-18T15:22:47.593,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Counter target spell unless its controller pays 1. You may put a 1/1 colorless Eldrazi Scion creature token onto the battlefield. It has ""Sacrifice this creature: Add C to your mana pool."" <em>(C represents colorless mana.)</em>",0.01,0.2,5.0,0.1,,Normal,C,40,Instant,,,
+111011,Affa Protector,Affa Protector,https://tcgplayer-cdn.tcgplayer.com/product/111011_200w.jpg,1,1693,https://cpt.tcgcsv.com/fqV,2023-07-19T18:55:48.557,1,Vigilance,0.01,0.2,999.0,0.05,,Normal,C,14,Creature — Human Soldier Ally,1,4,"<em>“Through all the terrors we face, I hold on to the memory of the world before the Eldrazi came. I’d like to see that world again.”</em>"
+111011,Affa Protector,Affa Protector,https://tcgplayer-cdn.tcgplayer.com/product/111011_200w.jpg,1,1693,https://cpt.tcgcsv.com/fqV,2023-07-19T18:55:48.557,1,Vigilance,0.01,0.35,1.89,0.01,,Foil,C,14,Creature — Human Soldier Ally,1,4,"<em>“Through all the terrors we face, I hold on to the memory of the world before the Eldrazi came. I’d like to see that world again.”</em>"
+111012,Akoum Flameseeker,Akoum Flameseeker,https://tcgplayer-cdn.tcgplayer.com/product/111012_200w.jpg,1,1693,https://cpt.tcgcsv.com/gqV,2024-02-03T19:51:37.817,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: Discard a card. If you do, draw a card.",0.01,0.2,999.0,0.04,,Normal,C,101,Creature — Human Shaman Ally,3,2,"<em>In the face of extinction, the most perilous endeavors can be cause for hope.</em>"
+111012,Akoum Flameseeker,Akoum Flameseeker,https://tcgplayer-cdn.tcgplayer.com/product/111012_200w.jpg,1,1693,https://cpt.tcgcsv.com/gqV,2024-02-03T19:51:37.817,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: Discard a card. If you do, draw a card.",0.05,0.3,5.99,0.05,,Foil,C,101,Creature — Human Shaman Ally,3,2,"<em>In the face of extinction, the most perilous endeavors can be cause for hope.</em>"
+111013,Allied Reinforcements,Allied Reinforcements,https://tcgplayer-cdn.tcgplayer.com/product/111013_200w.jpg,1,1693,https://cpt.tcgcsv.com/hqV,2025-05-15T19:29:42.187,1,Put two 2/2 white Knight Ally creature tokens onto the battlefield.,0.01,0.25,3.0,0.09,,Normal,U,15,Sorcery,,,"<em>“Our formation was scattered after Sea Gate fell. If you’re fighting the Eldrazi, consider us your newest recruits.”</em>"
+111013,Allied Reinforcements,Allied Reinforcements,https://tcgplayer-cdn.tcgplayer.com/product/111013_200w.jpg,1,1693,https://cpt.tcgcsv.com/hqV,2025-05-15T19:29:42.187,1,Put two 2/2 white Knight Ally creature tokens onto the battlefield.,0.15,0.48,1.74,0.44,,Foil,U,15,Sorcery,,,"<em>“Our formation was scattered after Sea Gate fell. If you’re fighting the Eldrazi, consider us your newest recruits.”</em>"
+111014,Ancient Crab,Ancient Crab,https://tcgplayer-cdn.tcgplayer.com/product/111014_200w.jpg,1,1693,https://cpt.tcgcsv.com/jqV,2023-07-19T18:57:35.597,1,,0.1,0.35,1.72,0.2,,Foil,C,50,Creature — Crab,1,5,"<em>After the fall of Sea Gate and the draining of the Halimar basin, the crab set off to find a new home.</em>"
+111014,Ancient Crab,Ancient Crab,https://tcgplayer-cdn.tcgplayer.com/product/111014_200w.jpg,1,1693,https://cpt.tcgcsv.com/jqV,2023-07-19T18:57:35.597,1,,0.01,0.2,3.0,0.13,,Normal,C,50,Creature — Crab,1,5,"<em>After the fall of Sea Gate and the draining of the Halimar basin, the crab set off to find a new home.</em>"
+111015,Baloth Pup,Baloth Pup,https://tcgplayer-cdn.tcgplayer.com/product/111015_200w.jpg,1,1693,https://cpt.tcgcsv.com/kqV,2023-07-19T18:59:48.48,1,Baloth Pup has trample as long as it has a +1/+1 counter on it.,0.14,0.38,1.63,0.18,,Foil,U,127,Creature — Beast,3,1,"<em>A young baloth channels its energy into playful destructiveness. Over time, it becomes less playful but no less destructive.</em>"
+111015,Baloth Pup,Baloth Pup,https://tcgplayer-cdn.tcgplayer.com/product/111015_200w.jpg,1,1693,https://cpt.tcgcsv.com/kqV,2023-07-19T18:59:48.48,1,Baloth Pup has trample as long as it has a +1/+1 counter on it.,0.01,0.25,3.0,0.11,,Normal,U,127,Creature — Beast,3,1,"<em>A young baloth channels its energy into playful destructiveness. Over time, it becomes less playful but no less destructive.</em>"
+111016,Birthing Hulk,Birthing Hulk,https://tcgplayer-cdn.tcgplayer.com/product/111016_200w.jpg,1,1693,https://cpt.tcgcsv.com/lqV,2023-07-19T19:00:57.97,1,"Devoid <em>(This card has no color.)</em>
+<br>When Birthing Hulk enters the battlefield, put two 1/1 colorless Eldrazi Scion creature tokens onto the battlefield. They have ""Sacrifice this creature: Add C to your mana pool."" <em>(C represents colorless mana.)</em>
+<br>1C: Regenerate Birthing Hulk.",0.05,0.25,1.99,0.1,,Normal,U,121,Creature — Eldrazi Drone,5,4,
+111016,Birthing Hulk,Birthing Hulk,https://tcgplayer-cdn.tcgplayer.com/product/111016_200w.jpg,1,1693,https://cpt.tcgcsv.com/lqV,2023-07-19T19:00:57.97,1,"Devoid <em>(This card has no color.)</em>
+<br>When Birthing Hulk enters the battlefield, put two 1/1 colorless Eldrazi Scion creature tokens onto the battlefield. They have ""Sacrifice this creature: Add C to your mana pool."" <em>(C represents colorless mana.)</em>
+<br>1C: Regenerate Birthing Hulk.",0.25,0.67,4.95,0.43,,Foil,U,121,Creature — Eldrazi Drone,5,4,
+111017,Blinding Drone,Blinding Drone,https://tcgplayer-cdn.tcgplayer.com/product/111017_200w.jpg,1,1693,https://cpt.tcgcsv.com/mqV,2023-07-19T19:01:50.51,1,"Devoid <em>(This card has no color.)</em>
+<br>C, T: Tap target creature. <em>(C represents colorless mana.)</em>",0.1,0.37,1.75,0.16,,Foil,C,41,Creature — Eldrazi Drone,1,3,"<em>“Zendikar’s true gods have risen. Whether in reverence or agony, all the world will kneel.” <br>—Ayli, high priest of the Eternal Pilgrims</em>"
+111017,Blinding Drone,Blinding Drone,https://tcgplayer-cdn.tcgplayer.com/product/111017_200w.jpg,1,1693,https://cpt.tcgcsv.com/mqV,2023-07-19T19:01:50.51,1,"Devoid <em>(This card has no color.)</em>
+<br>C, T: Tap target creature. <em>(C represents colorless mana.)</em>",0.01,0.22,7.17,0.1,0.01,Normal,C,41,Creature — Eldrazi Drone,1,3,"<em>“Zendikar’s true gods have risen. Whether in reverence or agony, all the world will kneel.” <br>—Ayli, high priest of the Eternal Pilgrims</em>"
+111018,Brute Strength,Brute Strength,https://tcgplayer-cdn.tcgplayer.com/product/111018_200w.jpg,1,1693,https://cpt.tcgcsv.com/nqV,2023-07-19T19:05:48.193,1,Target creature gets +3/+1 and gains trample until end of turn.,0.01,0.2,7.17,0.03,0.05,Normal,C,103,Instant,,,<em>It’s not the size of the rock. It’s how badly you want to lift it.</em>
+111018,Brute Strength,Brute Strength,https://tcgplayer-cdn.tcgplayer.com/product/111018_200w.jpg,1,1693,https://cpt.tcgcsv.com/nqV,2023-07-19T19:05:48.193,1,Target creature gets +3/+1 and gains trample until end of turn.,0.19,0.45,10.59,0.32,,Foil,C,103,Instant,,,<em>It’s not the size of the rock. It’s how badly you want to lift it.</em>
+111019,Canopy Gorger,Canopy Gorger,https://tcgplayer-cdn.tcgplayer.com/product/111019_200w.jpg,1,1693,https://cpt.tcgcsv.com/pqV,2026-02-09T20:49:05.89,1,,0.01,0.2,1.99,0.04,,Normal,C,129,Creature — Wurm,6,5,"<em>The settlement’s defenders were glad to have such a massive, ferocious creature join the fight—but less glad to see it flatten their homes along the way.</em>"
+111019,Canopy Gorger,Canopy Gorger,https://tcgplayer-cdn.tcgplayer.com/product/111019_200w.jpg,1,1693,https://cpt.tcgcsv.com/pqV,2026-02-09T20:49:05.89,1,,0.05,0.3,5.99,0.24,,Foil,C,129,Creature — Wurm,6,5,"<em>The settlement’s defenders were glad to have such a massive, ferocious creature join the fight—but less glad to see it flatten their homes along the way.</em>"
+111020,Captain's Claws,Captains Claws,https://tcgplayer-cdn.tcgplayer.com/product/111020_200w.jpg,1,1693,https://cpt.tcgcsv.com/qqV,2024-07-13T16:24:49.907,1,"Equipped creature gets +1/+0.
+<br>
+Whenever equipped creature attacks, put a 1/1 white Kor Ally creature token onto the battlefield tapped and attacking. 
+<br>
+Equip 1",0.2,0.49,20.0,0.4,,Normal,R,162,Artifact — Equipment,,,<em>Forged for victory in a time of despair.</em>
+111020,Captain's Claws,Captains Claws,https://tcgplayer-cdn.tcgplayer.com/product/111020_200w.jpg,1,1693,https://cpt.tcgcsv.com/qqV,2024-07-13T16:24:49.907,1,"Equipped creature gets +1/+0.
+<br>
+Whenever equipped creature attacks, put a 1/1 white Kor Ally creature token onto the battlefield tapped and attacking. 
+<br>
+Equip 1",0.5,1.18,4.5,1.18,,Foil,R,162,Artifact — Equipment,,,<em>Forged for victory in a time of despair.</em>
+111021,Chitinous Cloak,Chitinous Cloak,https://tcgplayer-cdn.tcgplayer.com/product/111021_200w.jpg,1,1693,https://cpt.tcgcsv.com/rqV,2023-07-19T19:11:51.09,1,"Equipped creature gets +2/+2 and has menace. <em>(It can't be blocked except by two or more creatures.)</em>
+<br>Equip 3",0.01,0.25,20.0,0.14,,Normal,U,163,Artifact — Equipment,,,"<em>“If we’re going to survive, we have to use every tool at our disposal. Especially the disgusting ones.” <br>—Ryza, Oran-Rief scout</em>"
+111021,Chitinous Cloak,Chitinous Cloak,https://tcgplayer-cdn.tcgplayer.com/product/111021_200w.jpg,1,1693,https://cpt.tcgcsv.com/rqV,2023-07-19T19:11:51.09,1,"Equipped creature gets +2/+2 and has menace. <em>(It can't be blocked except by two or more creatures.)</em>
+<br>Equip 3",0.24,0.43,5.99,0.3,,Foil,U,163,Artifact — Equipment,,,"<em>“If we’re going to survive, we have to use every tool at our disposal. Especially the disgusting ones.” <br>—Ryza, Oran-Rief scout</em>"
+111022,Cinder Hellion,Cinder Hellion,https://tcgplayer-cdn.tcgplayer.com/product/111022_200w.jpg,1,1693,https://cpt.tcgcsv.com/sqV,2025-05-15T19:29:42.343,1,"Trample
+<br>When Cinder Hellion enters the battlefield, it deals 2 damage to target opponent.",0.07,0.3,4.99,0.1,,Foil,C,105,Creature — Hellion,4,4,<em>Chandra used jets of flame to lure hellions into the path of oncoming Eldrazi.</em>
+111022,Cinder Hellion,Cinder Hellion,https://tcgplayer-cdn.tcgplayer.com/product/111022_200w.jpg,1,1693,https://cpt.tcgcsv.com/sqV,2025-05-15T19:29:42.343,1,"Trample
+<br>When Cinder Hellion enters the battlefield, it deals 2 damage to target opponent.",0.01,0.2,999.0,0.05,,Normal,C,105,Creature — Hellion,4,4,<em>Chandra used jets of flame to lure hellions into the path of oncoming Eldrazi.</em>
+111023,Consuming Sinkhole,Consuming Sinkhole,https://tcgplayer-cdn.tcgplayer.com/product/111023_200w.jpg,1,1693,https://cpt.tcgcsv.com/tqV,2024-07-13T16:28:24.493,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Choose one —
+<br>
+• Exile target land creature.
+<br>
+• Consuming Sinkhole deals 4 damage to target player.",0.01,0.2,999.0,0.07,,Normal,C,94,Instant,,,"<em>“What will not yield will be consumed.”
+<br>
+—Ayli, high priest of the Eternal Pilgrims</em>"
+111023,Consuming Sinkhole,Consuming Sinkhole,https://tcgplayer-cdn.tcgplayer.com/product/111023_200w.jpg,1,1693,https://cpt.tcgcsv.com/tqV,2024-07-13T16:28:24.493,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Choose one —
+<br>
+• Exile target land creature.
+<br>
+• Consuming Sinkhole deals 4 damage to target player.",0.08,0.3,5.99,0.26,,Foil,C,94,Instant,,,"<em>“What will not yield will be consumed.”
+<br>
+—Ayli, high priest of the Eternal Pilgrims</em>"
+111024,Containment Membrane,Containment Membrane,https://tcgplayer-cdn.tcgplayer.com/product/111024_200w.jpg,1,1693,https://cpt.tcgcsv.com/vqV,2023-07-19T19:15:32.12,1,"Surge U <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Enchant creature
+<br>Enchanted creature doesn't untap during its controller's untap step.",0.01,0.2,5.0,0.05,,Normal,C,52,Enchantment — Aura,,,
+111024,Containment Membrane,Containment Membrane,https://tcgplayer-cdn.tcgplayer.com/product/111024_200w.jpg,1,1693,https://cpt.tcgcsv.com/vqV,2023-07-19T19:15:32.12,1,"Surge U <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Enchant creature
+<br>Enchanted creature doesn't untap during its controller's untap step.",0.05,0.35,13.49,,,Foil,C,52,Enchantment — Aura,,,
+111025,Corpse Churn,Corpse Churn,https://tcgplayer-cdn.tcgplayer.com/product/111025_200w.jpg,1,1693,https://cpt.tcgcsv.com/wqV,2023-07-19T19:16:10.383,1,"Put the top three cards of your library into your graveyard, then you may return a creature card from your graveyard to your hand.",0.01,0.2,999.0,0.07,,Normal,C,83,Instant,,,"<em>“The distraction of your life has ended. Now your service begins.” <br>—Kalitas, thrall of Ulamog</em>"
+111025,Corpse Churn,Corpse Churn,https://tcgplayer-cdn.tcgplayer.com/product/111025_200w.jpg,1,1693,https://cpt.tcgcsv.com/wqV,2023-07-19T19:16:10.383,1,"Put the top three cards of your library into your graveyard, then you may return a creature card from your graveyard to your hand.",0.15,0.4,1.99,0.4,,Foil,C,83,Instant,,,"<em>“The distraction of your life has ended. Now your service begins.” <br>—Kalitas, thrall of Ulamog</em>"
+111026,Cultivator Drone,Cultivator Drone,https://tcgplayer-cdn.tcgplayer.com/product/111026_200w.jpg,1,1693,https://cpt.tcgcsv.com/xqV,2023-07-19T19:18:41.317,1,"Devoid <em>(This card has no color.)</em>
+<br>T: Add C to your mana pool. Spend this mana only to cast a colorless spell, activate an ability of a colorless permanent, or pay a cost that contains C. <em>(C represents colorless mana.)</em>",0.01,0.2,3.0,0.06,,Normal,C,42,Creature — Eldrazi Drone,2,3,
+111026,Cultivator Drone,Cultivator Drone,https://tcgplayer-cdn.tcgplayer.com/product/111026_200w.jpg,1,1693,https://cpt.tcgcsv.com/xqV,2023-07-19T19:18:41.317,1,"Devoid <em>(This card has no color.)</em>
+<br>T: Add C to your mana pool. Spend this mana only to cast a colorless spell, activate an ability of a colorless permanent, or pay a cost that contains C. <em>(C represents colorless mana.)</em>",0.29,0.47,2.99,0.41,,Foil,C,42,Creature — Eldrazi Drone,2,3,
+111027,Cyclone Sire,Cyclone Sire,https://tcgplayer-cdn.tcgplayer.com/product/111027_200w.jpg,1,1693,https://cpt.tcgcsv.com/zqV,2023-07-19T19:19:03.28,1,"Flying
+<br>When Cyclone Sire dies, you may put three +1/+1 counters on target land you control. If you do, that land becomes a 0/0 Elemental creature with haste that's still a land.",0.04,0.34,5.99,0.1,,Foil,U,54,Creature — Elemental,3,4,<em>The rampaging Roil creates life out of the most volatile elements.</em>
+111027,Cyclone Sire,Cyclone Sire,https://tcgplayer-cdn.tcgplayer.com/product/111027_200w.jpg,1,1693,https://cpt.tcgcsv.com/zqV,2023-07-19T19:19:03.28,1,"Flying
+<br>When Cyclone Sire dies, you may put three +1/+1 counters on target land you control. If you do, that land becomes a 0/0 Elemental creature with haste that's still a land.",0.01,0.25,3.99,0.11,,Normal,U,54,Creature — Elemental,3,4,<em>The rampaging Roil creates life out of the most volatile elements.</em>
+111028,Dazzling Reflection,Dazzling Reflection,https://tcgplayer-cdn.tcgplayer.com/product/111028_200w.jpg,1,1693,https://cpt.tcgcsv.com/BqV,2024-07-13T16:32:10.903,1,"You gain life equal to target creature's power. The next time that creature would deal damage this turn, prevent that damage.",0.25,0.46,1.8,0.43,,Foil,C,17,Instant,,,"<em>“The light of a felidar’s horns can give even an Eldrazi pause.”
+<br>
+—Zarra, lullmage</em>"
+111028,Dazzling Reflection,Dazzling Reflection,https://tcgplayer-cdn.tcgplayer.com/product/111028_200w.jpg,1,1693,https://cpt.tcgcsv.com/BqV,2024-07-13T16:32:10.903,1,"You gain life equal to target creature's power. The next time that creature would deal damage this turn, prevent that damage.",0.01,0.2,999.99,0.07,,Normal,C,17,Instant,,,"<em>“The light of a felidar’s horns can give even an Eldrazi pause.”
+<br>
+—Zarra, lullmage</em>"
+111029,Devour in Flames,Devour in Flames,https://tcgplayer-cdn.tcgplayer.com/product/111029_200w.jpg,1,1693,https://cpt.tcgcsv.com/CqV,2023-07-19T19:24:45.78,1,"As an addition cost to cast Devour in Flames, return a land you control to its owner's hand.
+<br>Devour in Flames deals 5 damage to target creature or planeswalker.",0.01,0.24,3.0,0.06,,Normal,U,106,Sorcery,,,<em>Ob Nixilis had prepared for every eventuality—except Chandra Nalaar.</em>
+111029,Devour in Flames,Devour in Flames,https://tcgplayer-cdn.tcgplayer.com/product/111029_200w.jpg,1,1693,https://cpt.tcgcsv.com/CqV,2023-07-19T19:24:45.78,1,"As an addition cost to cast Devour in Flames, return a land you control to its owner's hand.
+<br>Devour in Flames deals 5 damage to target creature or planeswalker.",0.12,0.4,1.99,0.22,,Foil,U,106,Sorcery,,,<em>Ob Nixilis had prepared for every eventuality—except Chandra Nalaar.</em>
+111030,Eldrazi Aggressor,Eldrazi Aggressor,https://tcgplayer-cdn.tcgplayer.com/product/111030_200w.jpg,1,1693,https://cpt.tcgcsv.com/DqV,2024-07-13T16:44:34.643,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Eldrazi Aggressor has haste as long as you control another colorless creature.",0.01,0.2,999.0,0.05,,Normal,C,95,Creature — Eldrazi Drone,2,3,"<em>“They employ a foul sort of teamwork.”
+<br>
+—General Tazri, allied commander</em>"
+111030,Eldrazi Aggressor,Eldrazi Aggressor,https://tcgplayer-cdn.tcgplayer.com/product/111030_200w.jpg,1,1693,https://cpt.tcgcsv.com/DqV,2024-07-13T16:44:34.643,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Eldrazi Aggressor has haste as long as you control another colorless creature.",0.08,0.42,1.51,0.36,,Foil,C,95,Creature — Eldrazi Drone,2,3,"<em>“They employ a foul sort of teamwork.”
+<br>
+—General Tazri, allied commander</em>"
+111031,Elemental Uprising,Elemental Uprising,https://tcgplayer-cdn.tcgplayer.com/product/111031_200w.jpg,1,1693,https://cpt.tcgcsv.com/FqV,2023-07-19T20:19:47.48,1,Target land you control becomes a 4/4 Elemental creature with haste until end of turn. It's still a land. It must be blocked this turn if able.,0.1,0.4,7.17,,0.24,Foil,C,130,Instant,,,<em>“My heart and Zendikar’s beat as one. Together we will endure.” <br>—Nissa Revane</em>
+111031,Elemental Uprising,Elemental Uprising,https://tcgplayer-cdn.tcgplayer.com/product/111031_200w.jpg,1,1693,https://cpt.tcgcsv.com/FqV,2023-07-19T20:19:47.48,1,Target land you control becomes a 4/4 Elemental creature with haste until end of turn. It's still a land. It must be blocked this turn if able.,0.01,0.2,7.17,0.18,0.01,Normal,C,130,Instant,,,<em>“My heart and Zendikar’s beat as one. Together we will endure.” <br>—Nissa Revane</em>
+111032,Essence Depleter,Essence Depleter,https://tcgplayer-cdn.tcgplayer.com/product/111032_200w.jpg,1,1693,https://cpt.tcgcsv.com/GqV,2024-07-13T16:58:00.503,1,"Devoid <em>(This card has no color.)</em>
+<br>
+1C: Target opponent loses 1 life and you gain 1 life. <em>(C represents colorless mana.)</em>",0.01,0.25,2.01,0.06,,Normal,U,69,Creature — Eldrazi Drone,2,3,
+111032,Essence Depleter,Essence Depleter,https://tcgplayer-cdn.tcgplayer.com/product/111032_200w.jpg,1,1693,https://cpt.tcgcsv.com/GqV,2024-07-13T16:58:00.503,1,"Devoid <em>(This card has no color.)</em>
+<br>
+1C: Target opponent loses 1 life and you gain 1 life. <em>(C represents colorless mana.)</em>",0.14,0.54,1.86,0.58,,Foil,U,69,Creature — Eldrazi Drone,2,3,
+111033,Expedition Raptor,Expedition Raptor,https://tcgplayer-cdn.tcgplayer.com/product/111033_200w.jpg,1,1693,https://cpt.tcgcsv.com/HqV,2023-07-19T20:21:08.287,1,"Flying
+<br>When Expedition Raptor enters the battlefield, support 2. <em>(Put a +1/+1 counter on each of up to two other target creatures.)</em>",0.01,0.2,5.0,0.04,,Normal,C,18,Creature — Bird,2,2,
+111033,Expedition Raptor,Expedition Raptor,https://tcgplayer-cdn.tcgplayer.com/product/111033_200w.jpg,1,1693,https://cpt.tcgcsv.com/HqV,2023-07-19T20:21:08.287,1,"Flying
+<br>When Expedition Raptor enters the battlefield, support 2. <em>(Put a +1/+1 counter on each of up to two other target creatures.)</em>",0.05,0.27,2.0,0.1,,Foil,C,18,Creature — Bird,2,2,
+111034,Grasp of Darkness,Grasp of Darkness,https://tcgplayer-cdn.tcgplayer.com/product/111034_200w.jpg,1,1693,https://cpt.tcgcsv.com/JqV,2025-05-15T19:29:42.437,1,Target creature gets -4/-4 until end of turn.,0.22,0.43,3.5,0.34,,Foil,U,85,Instant,,,"<em>“I welcome the use of even the foulest magic if it will rid us of the monstrosities that plague our world.” <br>—Munda, ambush leader</em>"
+111034,Grasp of Darkness,Grasp of Darkness,https://tcgplayer-cdn.tcgplayer.com/product/111034_200w.jpg,1,1693,https://cpt.tcgcsv.com/JqV,2025-05-15T19:29:42.437,1,Target creature gets -4/-4 until end of turn.,0.01,0.25,50.0,0.1,,Normal,U,85,Instant,,,"<em>“I welcome the use of even the foulest magic if it will rid us of the monstrosities that plague our world.” <br>—Munda, ambush leader</em>"
+111035,Gravity Negator,Gravity Negator,https://tcgplayer-cdn.tcgplayer.com/product/111035_200w.jpg,1,1693,https://cpt.tcgcsv.com/KqV,2023-07-19T20:30:52.837,1,"Devoid <em>(This card has no color.)</em>
+<br>Flying
+<br>Whenever Gravity Negator attacks, you may pay C. If you do, another target creature gains flying until end of turn. <em>(C represents colorless mana.)</em>",0.1,0.44,5.99,0.38,,Foil,C,45,Creature — Eldrazi Drone,2,3,
+111035,Gravity Negator,Gravity Negator,https://tcgplayer-cdn.tcgplayer.com/product/111035_200w.jpg,1,1693,https://cpt.tcgcsv.com/KqV,2023-07-19T20:30:52.837,1,"Devoid <em>(This card has no color.)</em>
+<br>Flying
+<br>Whenever Gravity Negator attacks, you may pay C. If you do, another target creature gains flying until end of turn. <em>(C represents colorless mana.)</em>",0.01,0.2,5.0,0.04,,Normal,C,45,Creature — Eldrazi Drone,2,3,
+111036,Grip of the Roil,Grip of the Roil,https://tcgplayer-cdn.tcgplayer.com/product/111036_200w.jpg,1,1693,https://cpt.tcgcsv.com/LqV,2026-02-18T15:23:04.593,1,"Surge 1U <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Tap target creature. It doesn't untap during its controller's next untap step. 
+<br>Draw a card.",0.15,0.45,7.17,0.45,0.44,Foil,U,56,Instant,,,
+111036,Grip of the Roil,Grip of the Roil,https://tcgplayer-cdn.tcgplayer.com/product/111036_200w.jpg,1,1693,https://cpt.tcgcsv.com/LqV,2026-02-18T15:23:04.593,1,"Surge 1U <em>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</em>
+<br>Tap target creature. It doesn't untap during its controller's next untap step. 
+<br>Draw a card.",0.01,0.25,20.0,0.05,,Normal,U,56,Instant,,,
+111037,Harvester Troll,Harvester Troll,https://tcgplayer-cdn.tcgplayer.com/product/111037_200w.jpg,1,1693,https://cpt.tcgcsv.com/MqV,2025-05-15T19:29:42.53,1,"When Harvester Troll enters the battlefield, you may sacrifice a creature or land. If you do, put two +1/+1 counters on Harvester Troll.",0.01,0.25,2.01,0.02,,Normal,U,133,Creature — Troll,2,3,"<em>Having no interest in the greater conflict, the trolls continue to prey upon whatever wanders into their domain.</em>"
+111037,Harvester Troll,Harvester Troll,https://tcgplayer-cdn.tcgplayer.com/product/111037_200w.jpg,1,1693,https://cpt.tcgcsv.com/MqV,2025-05-15T19:29:42.53,1,"When Harvester Troll enters the battlefield, you may sacrifice a creature or land. If you do, put two +1/+1 counters on Harvester Troll.",0.08,0.4,7.17,0.4,0.25,Foil,U,133,Creature — Troll,2,3,"<em>Having no interest in the greater conflict, the trolls continue to prey upon whatever wanders into their domain.</em>"
+111038,Havoc Sower,Havoc Sower,https://tcgplayer-cdn.tcgplayer.com/product/111038_200w.jpg,1,1693,https://cpt.tcgcsv.com/NqV,2023-07-19T20:33:01.107,1,"Devoid <em>(This card has no color.)</em>
+<br>1C: Havoc Sower gets +2/+1 until end of turn. <em>(C represents colorless mana.)</em>",0.2,0.42,3.0,0.3,,Foil,U,71,Creature — Eldrazi Drone,3,3,<em>It grew with a terrible swiftness.</em>
+111038,Havoc Sower,Havoc Sower,https://tcgplayer-cdn.tcgplayer.com/product/111038_200w.jpg,1,1693,https://cpt.tcgcsv.com/NqV,2023-07-19T20:33:01.107,1,"Devoid <em>(This card has no color.)</em>
+<br>1C: Havoc Sower gets +2/+1 until end of turn. <em>(C represents colorless mana.)</em>",0.01,0.24,2.02,0.06,,Normal,U,71,Creature — Eldrazi Drone,3,3,<em>It grew with a terrible swiftness.</em>
+111039,Holdout Settlement,Holdout Settlement,https://tcgplayer-cdn.tcgplayer.com/product/111039_200w.jpg,1,1693,https://cpt.tcgcsv.com/PqV,2025-05-15T19:29:42.617,1,"T: Add C to your mana pool. <em>(C represents colorless mana.)</em>
+<br>
+T, Tap an untapped creature you control: Add one mana of any color to your mana pool.",0.13,0.29,999.99,0.24,,Normal,C,172,Land,,,"<em>Even in areas of profound devastation, the hedrons remained intact.</em>"
+111039,Holdout Settlement,Holdout Settlement,https://tcgplayer-cdn.tcgplayer.com/product/111039_200w.jpg,1,1693,https://cpt.tcgcsv.com/PqV,2025-05-15T19:29:42.617,1,"T: Add C to your mana pool. <em>(C represents colorless mana.)</em>
+<br>
+T, Tap an untapped creature you control: Add one mana of any color to your mana pool.",6.0,8.8,18.99,8.55,,Foil,C,172,Land,,,"<em>Even in areas of profound devastation, the hedrons remained intact.</em>"
+111040,Immobilizer Eldrazi,Immobilizer Eldrazi,https://tcgplayer-cdn.tcgplayer.com/product/111040_200w.jpg,1,1693,https://cpt.tcgcsv.com/QqV,2024-07-13T17:17:06.17,1,"Devoid <em>(This card has no color.)</em>
+<br>
+2C: Each creature with toughness greater than its power can't block this turn. <em>(C represents colorless mana.)</em>",0.09,0.41,1.99,0.25,,Foil,U,97,Creature — Eldrazi Drone,2,1,<em>It denied the Zendikari the chance to stand and die fighting.</em>
+111040,Immobilizer Eldrazi,Immobilizer Eldrazi,https://tcgplayer-cdn.tcgplayer.com/product/111040_200w.jpg,1,1693,https://cpt.tcgcsv.com/QqV,2024-07-13T17:17:06.17,1,"Devoid <em>(This card has no color.)</em>
+<br>
+2C: Each creature with toughness greater than its power can't block this turn. <em>(C represents colorless mana.)</em>",0.01,0.25,3.0,0.11,,Normal,U,97,Creature — Eldrazi Drone,2,1,<em>It denied the Zendikari the chance to stand and die fighting.</em>
+111041,Iona's Blessing,Ionas Blessing,https://tcgplayer-cdn.tcgplayer.com/product/111041_200w.jpg,1,1693,https://cpt.tcgcsv.com/RqV,2024-07-13T17:19:05.877,1,"Enchant creature
+<br>
+Enchanted creature gets +2/+2, has vigilance, and can block an additional creature.",0.01,0.25,1.9,0.09,,Normal,U,21,Enchantment — Aura,,,"<em>""Walk now in my light. When the rest of the world closes its eyes, you will still see.""
+<br>
+—Iona</em>"
+111041,Iona's Blessing,Ionas Blessing,https://tcgplayer-cdn.tcgplayer.com/product/111041_200w.jpg,1,1693,https://cpt.tcgcsv.com/RqV,2024-07-13T17:19:05.877,1,"Enchant creature
+<br>
+Enchanted creature gets +2/+2, has vigilance, and can block an additional creature.",0.1,0.4,1.79,0.26,,Foil,U,21,Enchantment — Aura,,,"<em>""Walk now in my light. When the rest of the world closes its eyes, you will still see.""
+<br>
+—Iona</em>"
+111042,Isolation Zone,Isolation Zone,https://tcgplayer-cdn.tcgplayer.com/product/111042_200w.jpg,1,1693,https://cpt.tcgcsv.com/SqV,2026-01-02T16:16:30.777,1,"When Isolation Zone enters the battlefield, exile target creature or enchantment an opponent controls until Isolation Zone leaves the battlefield. <em>(That permanent returns under its owner's control.)</em>",0.01,0.2,7.17,0.03,0.01,Normal,C,22,Enchantment,,,"<em>When properly aligned, hedrons become powerful tools of binding.</em>"
+111042,Isolation Zone,Isolation Zone,https://tcgplayer-cdn.tcgplayer.com/product/111042_200w.jpg,1,1693,https://cpt.tcgcsv.com/SqV,2026-01-02T16:16:30.777,1,"When Isolation Zone enters the battlefield, exile target creature or enchantment an opponent controls until Isolation Zone leaves the battlefield. <em>(That permanent returns under its owner's control.)</em>",0.1,0.37,14.81,,0.19,Foil,C,22,Enchantment,,,"<em>When properly aligned, hedrons become powerful tools of binding.</em>"
+111043,Kazuul's Toll Collector,Kazuuls Toll Collector,https://tcgplayer-cdn.tcgplayer.com/product/111043_200w.jpg,1,1693,https://cpt.tcgcsv.com/TqV,2023-07-19T20:46:32.513,1,0: Attach target Equipment you control to Kazuul's Toll Collector. Activate this ability only any time you could cast a sorcery.,0.17,0.39,1.8,0.24,,Foil,U,112,Creature — Ogre Warrior,3,2,"<em>Travelers are advised to bring extra swords, preferably shiny ones.</em>"
+111043,Kazuul's Toll Collector,Kazuuls Toll Collector,https://tcgplayer-cdn.tcgplayer.com/product/111043_200w.jpg,1,1693,https://cpt.tcgcsv.com/TqV,2023-07-19T20:46:32.513,1,0: Attach target Equipment you control to Kazuul's Toll Collector. Activate this ability only any time you could cast a sorcery.,0.01,0.25,999.0,0.13,,Normal,U,112,Creature — Ogre Warrior,3,2,"<em>Travelers are advised to bring extra swords, preferably shiny ones.</em>"
+111044,Kor Scythemaster,Kor Scythemaster,https://tcgplayer-cdn.tcgplayer.com/product/111044_200w.jpg,1,1693,https://cpt.tcgcsv.com/VqV,2023-07-19T20:47:13.48,1,Kor Scythemaster has first strike as long as it's attacking.,0.1,0.34,5.99,0.32,,Foil,C,23,Creature — Kor Soldier Ally,3,1,<em>The kor of Zendikar are known for quiet determination in the face of overwhelming odds.</em>
+111044,Kor Scythemaster,Kor Scythemaster,https://tcgplayer-cdn.tcgplayer.com/product/111044_200w.jpg,1,1693,https://cpt.tcgcsv.com/VqV,2023-07-19T20:47:13.48,1,Kor Scythemaster has first strike as long as it's attacking.,0.01,0.2,20.0,0.04,,Normal,C,23,Creature — Kor Soldier Ally,3,1,<em>The kor of Zendikar are known for quiet determination in the face of overwhelming odds.</em>
+111045,Kor Sky Climber,Kor Sky Climber,https://tcgplayer-cdn.tcgplayer.com/product/111045_200w.jpg,1,1693,https://cpt.tcgcsv.com/WqV,2023-07-19T20:47:53.06,1,1W: Kor Sky Climber gains flying until end of turn.,0.05,0.29,5.99,,,Foil,C,24,Creature — Kor Soldier Ally,3,2,"<em>“With rope, I can fly as far as the rope can reach. But with light, the sky is the limit.”</em>"
+111045,Kor Sky Climber,Kor Sky Climber,https://tcgplayer-cdn.tcgplayer.com/product/111045_200w.jpg,1,1693,https://cpt.tcgcsv.com/WqV,2023-07-19T20:47:53.06,1,1W: Kor Sky Climber gains flying until end of turn.,0.01,0.2,999.0,0.09,0.01,Normal,C,24,Creature — Kor Soldier Ally,3,2,"<em>“With rope, I can fly as far as the rope can reach. But with light, the sky is the limit.”</em>"
+111046,Kozilek's Pathfinder,Kozileks Pathfinder,https://tcgplayer-cdn.tcgplayer.com/product/111046_200w.jpg,1,1693,https://cpt.tcgcsv.com/XqV,2024-07-13T17:21:57.227,1,C: Target creature can't block Kozilek's Pathfinder this turn. <em>(C represents colorless mana.)</em>,0.01,0.21,20.0,0.09,,Normal,C,5,Creature — Eldrazi,5,5,"<em>“We didn’t know where it came from or where it was going. All we knew was that we did not matter.”<br>—Akiri, kor line-slinger</em>"
+111046,Kozilek's Pathfinder,Kozileks Pathfinder,https://tcgplayer-cdn.tcgplayer.com/product/111046_200w.jpg,1,1693,https://cpt.tcgcsv.com/XqV,2024-07-13T17:21:57.227,1,C: Target creature can't block Kozilek's Pathfinder this turn. <em>(C represents colorless mana.)</em>,0.15,0.48,1.73,0.48,,Foil,C,5,Creature — Eldrazi,5,5,"<em>“We didn’t know where it came from or where it was going. All we knew was that we did not matter.”<br>—Akiri, kor line-slinger</em>"
+111047,Kozilek's Shrieker,Kozileks Shrieker,https://tcgplayer-cdn.tcgplayer.com/product/111047_200w.jpg,1,1693,https://cpt.tcgcsv.com/ZqV,2023-07-19T20:51:30.313,1,"Devoid <em>(This card has no color.)</em>
+<br>C: Kozilek's Shrieker gets +1/+0 and gains menace until end of turn. <em>(It can't be blocked except by two or more creatures. C represents colorless mana.)</em>",0.01,0.2,2.8,0.05,,Normal,C,73,Creature — Eldrazi Drone,3,2,<em>Listen to the sound of defeat.</em>
+111047,Kozilek's Shrieker,Kozileks Shrieker,https://tcgplayer-cdn.tcgplayer.com/product/111047_200w.jpg,1,1693,https://cpt.tcgcsv.com/ZqV,2023-07-19T20:51:30.313,1,"Devoid <em>(This card has no color.)</em>
+<br>C: Kozilek's Shrieker gets +1/+0 and gains menace until end of turn. <em>(It can't be blocked except by two or more creatures. C represents colorless mana.)</em>",0.05,0.34,1.53,0.18,,Foil,C,73,Creature — Eldrazi Drone,3,2,<em>Listen to the sound of defeat.</em>
+111048,Kozilek's Translator,Kozileks Translator,https://tcgplayer-cdn.tcgplayer.com/product/111048_200w.jpg,1,1693,https://cpt.tcgcsv.com/-qV,2026-05-27T17:16:36.683,1,"Devoid <em>(This card has no color.)</em>
+<br>Pay 1 life: Add C to your mana pool. Activate this ability only once each turn. <em>(C represents colorless mana.)</em>",0.21,0.49,9.62,0.48,0.57,Foil,C,74,Creature — Eldrazi Drone,3,5,"<em>From nothingness, sustenance.</em>"
+111048,Kozilek's Translator,Kozileks Translator,https://tcgplayer-cdn.tcgplayer.com/product/111048_200w.jpg,1,1693,https://cpt.tcgcsv.com/-qV,2026-05-27T17:16:36.683,1,"Devoid <em>(This card has no color.)</em>
+<br>Pay 1 life: Add C to your mana pool. Activate this ability only once each turn. <em>(C represents colorless mana.)</em>",0.01,0.2,2.8,0.07,,Normal,C,74,Creature — Eldrazi Drone,3,5,"<em>From nothingness, sustenance.</em>"
+111049,Lead by Example,Lead by Example,https://tcgplayer-cdn.tcgplayer.com/product/111049_200w.jpg,1,1693,https://cpt.tcgcsv.com/_qV,2023-07-19T20:53:01.243,1,Support 2. <em>(Put a +1/+1 counter on each of up to two target creatures.)</em>,0.01,0.2,7.17,0.15,0.01,Normal,C,134,Instant,,,"<em>Gideon and Nissa carved a path through the Eldrazi swarm, and their Zendikari allies charged into the fray behind them.</em>"
+111049,Lead by Example,Lead by Example,https://tcgplayer-cdn.tcgplayer.com/product/111049_200w.jpg,1,1693,https://cpt.tcgcsv.com/_qV,2023-07-19T20:53:01.243,1,Support 2. <em>(Put a +1/+1 counter on each of up to two target creatures.)</em>,0.06,0.34,7.17,0.31,0.24,Foil,C,134,Instant,,,"<em>Gideon and Nissa carved a path through the Eldrazi swarm, and their Zendikari allies charged into the fray behind them.</em>"
+111050,Loam Larva,Loam Larva,https://tcgplayer-cdn.tcgplayer.com/product/111050_200w.jpg,1,1693,https://cpt.tcgcsv.com/0rV,2023-07-20T12:41:49.277,1,"When Loam Larva enters the battlefield, you may search your library for a basic land card, reveal it, then shuffle your library and put that card on top of it.",0.01,0.2,20.0,0.06,,Normal,C,135,Creature — Insect,1,3,<em>The forest floor of Murasa is home to life as diverse and vibrant as that of the canopy above.</em>
+111050,Loam Larva,Loam Larva,https://tcgplayer-cdn.tcgplayer.com/product/111050_200w.jpg,1,1693,https://cpt.tcgcsv.com/0rV,2023-07-20T12:41:49.277,1,"When Loam Larva enters the battlefield, you may search your library for a basic land card, reveal it, then shuffle your library and put that card on top of it.",0.1,0.37,4.99,0.27,,Foil,C,135,Creature — Insect,1,3,<em>The forest floor of Murasa is home to life as diverse and vibrant as that of the canopy above.</em>
+111051,Make a Stand,Make a Stand,https://tcgplayer-cdn.tcgplayer.com/product/111051_200w.jpg,1,1693,https://cpt.tcgcsv.com/2rV,2023-07-20T12:42:18.42,1,"Creatures you control get +1/+0 and gain indestructible until end of turn. <em>(Damage and effects that say ""destroy"" don't destroy them.)</em>",0.24,0.53,4.99,0.53,,Foil,U,26,Instant,,,"<em>For a moment they stood tall, all fear forgotten.</em>"
+111051,Make a Stand,Make a Stand,https://tcgplayer-cdn.tcgplayer.com/product/111051_200w.jpg,1,1693,https://cpt.tcgcsv.com/2rV,2023-07-20T12:42:18.42,1,"Creatures you control get +1/+0 and gain indestructible until end of turn. <em>(Damage and effects that say ""destroy"" don't destroy them.)</em>",0.01,0.25,3.09,0.19,,Normal,U,26,Instant,,,"<em>For a moment they stood tall, all fear forgotten.</em>"
+111052,Makindi Aeronaut,Makindi Aeronaut,https://tcgplayer-cdn.tcgplayer.com/product/111052_200w.jpg,1,1693,https://cpt.tcgcsv.com/3rV,2026-02-18T15:23:09.477,1,Flying,0.01,0.38,7.17,0.05,0.05,Foil,C,27,Creature — Kor Scout Ally,1,3,<em>“The Eldrazi have surprised us before. It’s my job to make sure that never happens again.”</em>
+111052,Makindi Aeronaut,Makindi Aeronaut,https://tcgplayer-cdn.tcgplayer.com/product/111052_200w.jpg,1,1693,https://cpt.tcgcsv.com/3rV,2026-02-18T15:23:09.477,1,Flying,0.01,0.2,5.0,0.04,0.02,Normal,C,27,Creature — Kor Scout Ally,1,3,<em>“The Eldrazi have surprised us before. It’s my job to make sure that never happens again.”</em>
+111053,Malakir Soothsayer,Malakir Soothsayer,https://tcgplayer-cdn.tcgplayer.com/product/111053_200w.jpg,1,1693,https://cpt.tcgcsv.com/5rV,2025-05-15T19:29:42.707,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: You draw a card and you lose 1 life.",0.01,0.25,1.8,0.08,,Normal,U,87,Creature — Vampire Shaman Ally,4,4,<em>“Your blood whispers secrets your mind could never comprehend.</em>
+111053,Malakir Soothsayer,Malakir Soothsayer,https://tcgplayer-cdn.tcgplayer.com/product/111053_200w.jpg,1,1693,https://cpt.tcgcsv.com/5rV,2025-05-15T19:29:42.707,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: You draw a card and you lose 1 life.",0.09,0.38,1.89,0.25,,Foil,U,87,Creature — Vampire Shaman Ally,4,4,<em>“Your blood whispers secrets your mind could never comprehend.</em>
+111054,Maw of Kozilek,Maw of Kozilek,https://tcgplayer-cdn.tcgplayer.com/product/111054_200w.jpg,1,1693,https://cpt.tcgcsv.com/6rV,2024-07-13T17:27:04.397,1,"Devoid <em>(This card has no color.)</em>
+<br>
+C: Maw of Kozilek gets +2/-2 until end of turn. <em>(C represents colorless mana.)</em>",0.01,0.2,2.26,0.07,,Normal,C,99,Creature — Eldrazi Drone,2,5,"<em>“The Eldrazi make worse than ruins—they make a world where not even ruins stand.”
+<br>—Gideon Jura</em>"
+111054,Maw of Kozilek,Maw of Kozilek,https://tcgplayer-cdn.tcgplayer.com/product/111054_200w.jpg,1,1693,https://cpt.tcgcsv.com/6rV,2024-07-13T17:27:04.397,1,"Devoid <em>(This card has no color.)</em>
+<br>
+C: Maw of Kozilek gets +2/-2 until end of turn. <em>(C represents colorless mana.)</em>",0.06,0.37,1.99,0.16,,Foil,C,99,Creature — Eldrazi Drone,2,5,"<em>“The Eldrazi make worse than ruins—they make a world where not even ruins stand.”
+<br>—Gideon Jura</em>"
+111055,Mighty Leap,Mighty Leap,https://tcgplayer-cdn.tcgplayer.com/product/111055_200w.jpg,1,1693,https://cpt.tcgcsv.com/7rV,2023-07-20T12:45:27.98,1,Target creature gets +2/+2 and gains flying until end of turn.,0.01,0.2,7.17,0.05,0.01,Normal,C,28,Instant,,,"<em>“We may have lost faith in our gods, but we are far from losing faith in ourselves.” <br>—Munda, ambush leader</em>"
+111055,Mighty Leap,Mighty Leap,https://tcgplayer-cdn.tcgplayer.com/product/111055_200w.jpg,1,1693,https://cpt.tcgcsv.com/7rV,2023-07-20T12:45:27.98,1,Target creature gets +2/+2 and gains flying until end of turn.,0.08,0.3,5.99,,,Foil,C,28,Instant,,,"<em>“We may have lost faith in our gods, but we are far from losing faith in ourselves.” <br>—Munda, ambush leader</em>"
+111056,Natural State,Natural State,https://tcgplayer-cdn.tcgplayer.com/product/111056_200w.jpg,1,1693,https://cpt.tcgcsv.com/8rV,2026-06-24T04:35:11.92,1,Destroy target artifact or enchantment with converted mana cost 3 or less.,0.88,1.63,7.17,1.62,1.59,Foil,C,136,Instant,,,"<em>""Killing the Eldrazi is not enough. We must erase all memory of them from this world.""<br>—Greenweaver Mina</em>"
+111056,Natural State,Natural State,https://tcgplayer-cdn.tcgplayer.com/product/111056_200w.jpg,1,1693,https://cpt.tcgcsv.com/8rV,2026-06-24T04:35:11.92,1,Destroy target artifact or enchantment with converted mana cost 3 or less.,0.01,0.25,7.17,0.24,0.02,Normal,C,136,Instant,,,"<em>""Killing the Eldrazi is not enough. We must erase all memory of them from this world.""<br>—Greenweaver Mina</em>"
+111057,Negate,Negate,https://tcgplayer-cdn.tcgplayer.com/product/111057_200w.jpg,1,1693,https://cpt.tcgcsv.com/9rV,2025-10-31T19:20:05.453,1,Counter target noncreature spell.,0.35,0.6,2.44,0.6,,Foil,C,59,Instant,,,"<em>“Eventually, everything returns to silence.”
+<br>
+—Zarra, lullmage</em>"
+111057,Negate,Negate,https://tcgplayer-cdn.tcgplayer.com/product/111057_200w.jpg,1,1693,https://cpt.tcgcsv.com/9rV,2025-10-31T19:20:05.453,1,Counter target noncreature spell.,0.01,0.25,20.0,0.15,,Normal,C,59,Instant,,,"<em>“Eventually, everything returns to silence.”
+<br>
+—Zarra, lullmage</em>"
+111058,Netcaster Spider,Netcaster Spider,https://tcgplayer-cdn.tcgplayer.com/product/111058_200w.jpg,1,1693,https://cpt.tcgcsv.com/brV,2026-05-27T17:16:04.357,1,"Reach <em>(This creature can block creatures with flying.)</em>
+<br>Whenever Netcaster Spider blocks a creature with flying, Netcaster Spider gets +2/+0 until end of turn.",0.01,0.2,5.0,0.1,,Normal,C,137,Creature — Spider,2,3,"<em>In the jungles of Tazeem, aerial assault is not always advantageous.</em>"
+111058,Netcaster Spider,Netcaster Spider,https://tcgplayer-cdn.tcgplayer.com/product/111058_200w.jpg,1,1693,https://cpt.tcgcsv.com/brV,2026-05-27T17:16:04.357,1,"Reach <em>(This creature can block creatures with flying.)</em>
+<br>Whenever Netcaster Spider blocks a creature with flying, Netcaster Spider gets +2/+0 until end of turn.",0.05,0.4,7.17,0.36,0.23,Foil,C,137,Creature — Spider,2,3,"<em>In the jungles of Tazeem, aerial assault is not always advantageous.</em>"
+111059,Nissa's Judgment,Nissas Judgment,https://tcgplayer-cdn.tcgplayer.com/product/111059_200w.jpg,1,1693,https://cpt.tcgcsv.com/crV,2023-07-20T13:01:14.503,1,"Support 2. <em>(Put a +1/+1 counter on each of up to two target creatures.)</em>
+<br>Choose up to one target creature an opponent controls. Each creature you control with a +1/+1 counter on it deals damage equal to its power to that creature.",0.06,0.33,1.84,0.24,,Foil,U,139,Sorcery,,,
+111059,Nissa's Judgment,Nissas Judgment,https://tcgplayer-cdn.tcgplayer.com/product/111059_200w.jpg,1,1693,https://cpt.tcgcsv.com/crV,2023-07-20T13:01:14.503,1,"Support 2. <em>(Put a +1/+1 counter on each of up to two target creatures.)</em>
+<br>Choose up to one target creature an opponent controls. Each creature you control with a +1/+1 counter on it deals damage equal to its power to that creature.",0.01,0.25,20.0,0.09,,Normal,U,139,Sorcery,,,
+111060,Null Caller,Null Caller,https://tcgplayer-cdn.tcgplayer.com/product/111060_200w.jpg,1,1693,https://cpt.tcgcsv.com/drV,2023-07-20T13:01:47.877,1,"3B, Exile a creature card from your graveyard: Put a 2/2 black Zombie creature token onto the battlefield.",0.05,0.37,1.79,0.24,,Foil,U,88,Creature — Vampire Shaman,2,4,"<em>Zendikar’s defenders include both healers and vampires. One way or another, the fallen will return to the fight.</em>"
+111060,Null Caller,Null Caller,https://tcgplayer-cdn.tcgplayer.com/product/111060_200w.jpg,1,1693,https://cpt.tcgcsv.com/drV,2023-07-20T13:01:47.877,1,"3B, Exile a creature card from your graveyard: Put a 2/2 black Zombie creature token onto the battlefield.",0.01,0.25,3.15,0.07,,Normal,U,88,Creature — Vampire Shaman,2,4,"<em>Zendikar’s defenders include both healers and vampires. One way or another, the fallen will return to the fight.</em>"
+111061,Oblivion Strike,Oblivion Strike,https://tcgplayer-cdn.tcgplayer.com/product/111061_200w.jpg,1,1693,https://cpt.tcgcsv.com/frV,2023-07-20T13:05:07.87,1,"Devoid <em>(This card has no color.)</em>
+<br>Exile target creature.",0.2,0.4,1.99,0.25,0.2,Foil,C,75,Sorcery,,,<em>It’s bad enough to be torn to pieces. It’s worse by far to be torn from the world itself.</em>
+111061,Oblivion Strike,Oblivion Strike,https://tcgplayer-cdn.tcgplayer.com/product/111061_200w.jpg,1,1693,https://cpt.tcgcsv.com/frV,2023-07-20T13:05:07.87,1,"Devoid <em>(This card has no color.)</em>
+<br>Exile target creature.",0.01,0.2,5.0,0.08,,Normal,C,75,Sorcery,,,<em>It’s bad enough to be torn to pieces. It’s worse by far to be torn from the world itself.</em>
+111062,Ondu War Cleric,Ondu War Cleric,https://tcgplayer-cdn.tcgplayer.com/product/111062_200w.jpg,1,1693,https://cpt.tcgcsv.com/grV,2023-07-20T13:05:26.913,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: You gain 2 life.",0.16,0.4,5.99,0.5,,Foil,C,31,Creature — Human Cleric Ally,2,2,"<em>“I will follow the light of Iona into battle, and I will know no fear.”</em>"
+111062,Ondu War Cleric,Ondu War Cleric,https://tcgplayer-cdn.tcgplayer.com/product/111062_200w.jpg,1,1693,https://cpt.tcgcsv.com/grV,2023-07-20T13:05:26.913,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: You gain 2 life.",0.01,0.2,7.17,0.15,0.01,Normal,C,31,Creature — Human Cleric Ally,2,2,"<em>“I will follow the light of Iona into battle, and I will know no fear.”</em>"
+111063,Press into Service,Press into Service,https://tcgplayer-cdn.tcgplayer.com/product/111063_200w.jpg,1,1693,https://cpt.tcgcsv.com/hrV,2025-11-21T01:33:34.847,1,"Support 2. <em>(Put a +1/+1 counter on each of up to two target creatures.)</em>
+<br>Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn.",0.01,0.25,7.17,0.16,0.01,Normal,U,114,Sorcery,,,
+111063,Press into Service,Press into Service,https://tcgplayer-cdn.tcgplayer.com/product/111063_200w.jpg,1,1693,https://cpt.tcgcsv.com/hrV,2025-11-21T01:33:34.847,1,"Support 2. <em>(Put a +1/+1 counter on each of up to two target creatures.)</em>
+<br>Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn.",0.11,0.42,1.99,0.58,,Foil,U,114,Sorcery,,,
+111064,Pulse of Murasa,Pulse of Murasa,https://tcgplayer-cdn.tcgplayer.com/product/111064_200w.jpg,1,1693,https://cpt.tcgcsv.com/jrV,2025-10-31T19:20:05.517,1,Return target creature or land card from a graveyard to its owner's hand. You gain 6 life.,0.77,1.1,4.59,1.11,,Foil,C,141,Instant,,,"<em>“Little flower twirl and bloom, arise from this your rocky tomb. Little warrior slash and brawl, be born again to free us all.”</em>"
+111064,Pulse of Murasa,Pulse of Murasa,https://tcgplayer-cdn.tcgplayer.com/product/111064_200w.jpg,1,1693,https://cpt.tcgcsv.com/jrV,2025-10-31T19:20:05.517,1,Return target creature or land card from a graveyard to its owner's hand. You gain 6 life.,0.01,0.25,7.84,0.14,,Normal,C,141,Instant,,,"<em>“Little flower twirl and bloom, arise from this your rocky tomb. Little warrior slash and brawl, be born again to free us all.”</em>"
+111065,Reality Hemorrhage,Reality Hemorrhage,https://tcgplayer-cdn.tcgplayer.com/product/111065_200w.jpg,1,1693,https://cpt.tcgcsv.com/krV,2025-11-13T05:33:46.17,1,"Devoid <em>(This card has no color.)</em>
+<br>Reality Hemorrhage deals 2 damage to target creature or player.",0.16,0.4,1.99,0.23,,Foil,C,100,Instant,,,<em>Tarek could not tell whether he was losing his blood or his mind.</em>
+111065,Reality Hemorrhage,Reality Hemorrhage,https://tcgplayer-cdn.tcgplayer.com/product/111065_200w.jpg,1,1693,https://cpt.tcgcsv.com/krV,2025-11-13T05:33:46.17,1,"Devoid <em>(This card has no color.)</em>
+<br>Reality Hemorrhage deals 2 damage to target creature or player.",0.01,0.2,20.0,0.16,0.01,Normal,C,100,Instant,,,<em>Tarek could not tell whether he was losing his blood or his mind.</em>
+111066,Roiling Waters,Roiling Waters,https://tcgplayer-cdn.tcgplayer.com/product/111066_200w.jpg,1,1693,https://cpt.tcgcsv.com/lrV,2024-07-13T17:42:09.533,1,Return up to two target creatures your opponent controls to their owners' hands. Target player draws two cards.,0.05,0.4,14.81,,0.23,Foil,U,62,Sorcery,,,"<em>“The Roil may be unpredictable, but it is not uncontrollable.”
+<br>
+—Noyan Dar, Tazeem roilmage</em>"
+111066,Roiling Waters,Roiling Waters,https://tcgplayer-cdn.tcgplayer.com/product/111066_200w.jpg,1,1693,https://cpt.tcgcsv.com/lrV,2024-07-13T17:42:09.533,1,Return up to two target creatures your opponent controls to their owners' hands. Target player draws two cards.,0.01,0.25,7.17,0.03,0.01,Normal,U,62,Sorcery,,,"<em>“The Roil may be unpredictable, but it is not uncontrollable.”
+<br>
+—Noyan Dar, Tazeem roilmage</em>"
+111067,Ruin in Their Wake,Ruin in Their Wake,https://tcgplayer-cdn.tcgplayer.com/product/111067_200w.jpg,1,1693,https://cpt.tcgcsv.com/mrV,2023-07-20T13:11:08.113,1,"Devoid <em>(This card has no color.)</em>
+<br>Search your library for a basic land card and reveal it. You may put that card onto the battlefield tapped if you control a land named Wastes. Otherwise, put that card into your hand. Then shuffle your library.",0.14,0.44,3.5,0.23,,Foil,U,122,Sorcery,,,
+111067,Ruin in Their Wake,Ruin in Their Wake,https://tcgplayer-cdn.tcgplayer.com/product/111067_200w.jpg,1,1693,https://cpt.tcgcsv.com/mrV,2023-07-20T13:11:08.113,1,"Devoid <em>(This card has no color.)</em>
+<br>Search your library for a basic land card and reveal it. You may put that card onto the battlefield tapped if you control a land named Wastes. Otherwise, put that card into your hand. Then shuffle your library.",0.01,0.25,7.17,0.12,0.09,Normal,U,122,Sorcery,,,
+111068,Saddleback Lagac,Saddleback Lagac,https://tcgplayer-cdn.tcgplayer.com/product/111068_200w.jpg,1,1693,https://cpt.tcgcsv.com/nrV,2025-05-15T19:29:43.007,1,"When Saddleback Lagac enters the battlefield, support 2. <em>(Put a +1/+1 counter on each of up to two other target creatures.)</em>",0.01,0.2,10.59,0.03,,Normal,C,142,Creature — Lizard,3,1,"<em>“A good lagac will carry you through thick and thin. A bad one . . . well, it’s a tasty dinner.”
+<br>
+—Raff Slugeater, goblin shortcutter</em>"
+111068,Saddleback Lagac,Saddleback Lagac,https://tcgplayer-cdn.tcgplayer.com/product/111068_200w.jpg,1,1693,https://cpt.tcgcsv.com/nrV,2025-05-15T19:29:43.007,1,"When Saddleback Lagac enters the battlefield, support 2. <em>(Put a +1/+1 counter on each of up to two other target creatures.)</em>",0.08,0.4,7.17,0.4,0.24,Foil,C,142,Creature — Lizard,3,1,"<em>“A good lagac will carry you through thick and thin. A bad one . . . well, it’s a tasty dinner.”
+<br>
+—Raff Slugeater, goblin shortcutter</em>"
+111069,Searing Light,Searing Light,https://tcgplayer-cdn.tcgplayer.com/product/111069_200w.jpg,1,1693,https://cpt.tcgcsv.com/prV,2026-10-13T02:34:31.223,1,Destroy target attacking or blocking creature with power 2 or less.,0.01,0.4,5.99,0.07,0.01,Foil,C,33,Instant,,,<em>“Light can lay bare our fears. It can also make them go away.” <br>—Nazra of the Stone Havens</em>
+111069,Searing Light,Searing Light,https://tcgplayer-cdn.tcgplayer.com/product/111069_200w.jpg,1,1693,https://cpt.tcgcsv.com/prV,2026-10-13T02:34:31.223,1,Destroy target attacking or blocking creature with power 2 or less.,0.01,0.2,7.3,0.14,,Normal,C,33,Instant,,,<em>“Light can lay bare our fears. It can also make them go away.” <br>—Nazra of the Stone Havens</em>
+111070,Seed Guardian,Seed Guardian,https://tcgplayer-cdn.tcgplayer.com/product/111070_200w.jpg,1,1693,https://cpt.tcgcsv.com/qrV,2023-07-20T13:13:13.537,1,"Reach
+<br>When Seed Guardian dies, put an X/X green Elemental creature token onto the battlefield, where X is the number of creature cards in your graveyard.",0.05,0.5,5.0,,,Foil,U,143,Creature — Elemental,3,4,<em>It is a reminder that spring will always follow winter.</em>
+111070,Seed Guardian,Seed Guardian,https://tcgplayer-cdn.tcgplayer.com/product/111070_200w.jpg,1,1693,https://cpt.tcgcsv.com/qrV,2023-07-20T13:13:13.537,1,"Reach
+<br>When Seed Guardian dies, put an X/X green Elemental creature token onto the battlefield, where X is the number of creature cards in your graveyard.",0.01,0.25,20.0,0.06,,Normal,U,143,Creature — Elemental,3,4,<em>It is a reminder that spring will always follow winter.</em>
+111071,Sky Scourer,Sky Scourer,https://tcgplayer-cdn.tcgplayer.com/product/111071_200w.jpg,1,1693,https://cpt.tcgcsv.com/rrV,2024-07-13T17:46:47.57,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Flying
+<br>
+Whenever you cast a colorless spell, Sky Scourer gets +1/+0 until end of turn.",0.01,0.2,7.17,0.1,0.01,Normal,C,78,Creature — Eldrazi Drone,1,2,"<em>“The Eldrazi are nothing if not thorough.”
+<br>
+—Jace Beleren</em>"
+111071,Sky Scourer,Sky Scourer,https://tcgplayer-cdn.tcgplayer.com/product/111071_200w.jpg,1,1693,https://cpt.tcgcsv.com/rrV,2024-07-13T17:46:47.57,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Flying
+<br>
+Whenever you cast a colorless spell, Sky Scourer gets +1/+0 until end of turn.",0.06,0.32,1.82,0.2,,Foil,C,78,Creature — Eldrazi Drone,1,2,"<em>“The Eldrazi are nothing if not thorough.”
+<br>
+—Jace Beleren</em>"
+111072,Slaughter Drone,Slaughter Drone,https://tcgplayer-cdn.tcgplayer.com/product/111072_200w.jpg,1,1693,https://cpt.tcgcsv.com/srV,2023-07-20T13:15:23.47,1,"Devoid <em>(This card has no color.)</em>
+<br>C: Slaughter Drone gains deathtouch until end of turn. <em>(Any amount of damage it deals to a creature is enough to destroy it. C represents colorless mana.)</em>",0.01,0.2,3.0,0.04,,Normal,C,79,Creature — Eldrazi Drone,2,2,"<em>It kills what is, making way for what should not be.</em>"
+111072,Slaughter Drone,Slaughter Drone,https://tcgplayer-cdn.tcgplayer.com/product/111072_200w.jpg,1,1693,https://cpt.tcgcsv.com/srV,2023-07-20T13:15:23.47,1,"Devoid <em>(This card has no color.)</em>
+<br>C: Slaughter Drone gains deathtouch until end of turn. <em>(Any amount of damage it deals to a creature is enough to destroy it. C represents colorless mana.)</em>",0.13,0.4,1.67,0.18,,Foil,C,79,Creature — Eldrazi Drone,2,2,"<em>It kills what is, making way for what should not be.</em>"
+111073,Slip Through Space,Slip Through Space,https://tcgplayer-cdn.tcgplayer.com/product/111073_200w.jpg,1,1693,https://cpt.tcgcsv.com/trV,2026-04-22T03:17:59.627,1,"Devoid <em>(This card has no color.)</em>
+<br>Target creature can't be blocked this turn.
+<br>Draw a card.",2.75,4.97,10.66,4.96,,Foil,C,47,Sorcery,,,"<em>The Eldrazi twisted in a direction that had no name, and a frontal assault became a panicked rout.</em>"
+111073,Slip Through Space,Slip Through Space,https://tcgplayer-cdn.tcgplayer.com/product/111073_200w.jpg,1,1693,https://cpt.tcgcsv.com/trV,2026-04-22T03:17:59.627,1,"Devoid <em>(This card has no color.)</em>
+<br>Target creature can't be blocked this turn.
+<br>Draw a card.",0.15,0.36,20.0,0.34,,Normal,C,47,Sorcery,,,"<em>The Eldrazi twisted in a direction that had no name, and a frontal assault became a panicked rout.</em>"
+111074,Sparkmage's Gambit,Sparkmages Gambit,https://tcgplayer-cdn.tcgplayer.com/product/111074_200w.jpg,1,1693,https://cpt.tcgcsv.com/vrV,2026-03-23T17:54:21.173,1,Sparkmage's Gambit deals 1 damage to each of up to two target creatures. Those creatures can't block this turn.,0.01,0.2,10.59,0.04,,Normal,C,117,Sorcery,,,"<em>“A touch of lightning, and anyone can be taught to dance.”
+<br>
+—Tobin, sparkmage</em>"
+111074,Sparkmage's Gambit,Sparkmages Gambit,https://tcgplayer-cdn.tcgplayer.com/product/111074_200w.jpg,1,1693,https://cpt.tcgcsv.com/vrV,2026-03-23T17:54:21.173,1,Sparkmage's Gambit deals 1 damage to each of up to two target creatures. Those creatures can't block this turn.,0.1,0.31,7.17,0.27,0.18,Foil,C,117,Sorcery,,,"<em>“A touch of lightning, and anyone can be taught to dance.”
+<br>
+—Tobin, sparkmage</em>"
+111075,Spawnbinder Mage,Spawnbinder Mage,https://tcgplayer-cdn.tcgplayer.com/product/111075_200w.jpg,1,1693,https://cpt.tcgcsv.com/wrV,2025-05-15T19:29:43.193,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: Tap target creature.",0.01,0.2,20.0,0.1,0.01,Normal,C,35,Creature — Human Wizard Ally,2,4,<em>“Follow me. Step lightly. And resist the urge to kick them.”</em>
+111075,Spawnbinder Mage,Spawnbinder Mage,https://tcgplayer-cdn.tcgplayer.com/product/111075_200w.jpg,1,1693,https://cpt.tcgcsv.com/wrV,2025-05-15T19:29:43.193,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: Tap target creature.",0.05,0.4,7.3,0.3,,Foil,C,35,Creature — Human Wizard Ally,2,4,<em>“Follow me. Step lightly. And resist the urge to kick them.”</em>
+111076,Stalking Drone,Stalking Drone,https://tcgplayer-cdn.tcgplayer.com/product/111076_200w.jpg,1,1693,https://cpt.tcgcsv.com/xrV,2023-07-20T13:19:18.8,1,"Devoid <em>(This card has no color.)</em>
+<br>C: Stalking Drone gets +1/+2 until end of turn. Activate this ability only once each turn. <em>(C represents colorless mana.)</em>",0.01,0.21,3.0,0.04,0.04,Normal,C,124,Creature — Eldrazi Drone,2,2,"<em>As the Eldrazi adapted to the jungles of Zendikar, some took on the tactics of more familiar predators.</em>"
+111076,Stalking Drone,Stalking Drone,https://tcgplayer-cdn.tcgplayer.com/product/111076_200w.jpg,1,1693,https://cpt.tcgcsv.com/xrV,2023-07-20T13:19:18.8,1,"Devoid <em>(This card has no color.)</em>
+<br>C: Stalking Drone gets +1/+2 until end of turn. Activate this ability only once each turn. <em>(C represents colorless mana.)</em>",0.1,0.37,7.3,0.35,,Foil,C,124,Creature — Eldrazi Drone,2,2,"<em>As the Eldrazi adapted to the jungles of Zendikar, some took on the tactics of more familiar predators.</em>"
+111077,Steppe Glider,Steppe Glider,https://tcgplayer-cdn.tcgplayer.com/product/111077_200w.jpg,1,1693,https://cpt.tcgcsv.com/zrV,2023-07-20T13:19:38.007,1,"Flying, vigilance
+<br>1W: Target creature with a +1/+1 counter on it gains flying and vigilance until end of turn.",0.08,0.35,1.88,0.1,,Foil,U,36,Creature — Elemental,2,4,<em>It glides over the landscape. It also happens to be one.</em>
+111077,Steppe Glider,Steppe Glider,https://tcgplayer-cdn.tcgplayer.com/product/111077_200w.jpg,1,1693,https://cpt.tcgcsv.com/zrV,2023-07-20T13:19:38.007,1,"Flying, vigilance
+<br>1W: Target creature with a +1/+1 counter on it gains flying and vigilance until end of turn.",0.01,0.25,2.01,0.04,,Normal,U,36,Creature — Elemental,2,4,<em>It glides over the landscape. It also happens to be one.</em>
+111078,Stoneforge Acolyte,Stoneforge Acolyte,https://tcgplayer-cdn.tcgplayer.com/product/111078_200w.jpg,1,1693,https://cpt.tcgcsv.com/BrV,2023-07-21T13:03:25.8,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: Look at the top four cards of your library. You may reveal an Equipment card from among them and put it into your hand. Put the rest on the bottom of your library in any order.",0.18,0.5,1.88,0.61,,Foil,U,38,Creature — Kor Artificer Ally,1,2,<em>The stone speaks. We are merely interpreters.</em>
+111078,Stoneforge Acolyte,Stoneforge Acolyte,https://tcgplayer-cdn.tcgplayer.com/product/111078_200w.jpg,1,1693,https://cpt.tcgcsv.com/BrV,2023-07-21T13:03:25.8,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: Look at the top four cards of your library. You may reveal an Equipment card from among them and put it into your hand. Put the rest on the bottom of your library in any order.",0.01,0.25,50.0,0.11,,Normal,U,38,Creature — Kor Artificer Ally,1,2,<em>The stone speaks. We are merely interpreters.</em>
+111079,Strider Harness,Strider Harness,https://tcgplayer-cdn.tcgplayer.com/product/111079_200w.jpg,1,1693,https://cpt.tcgcsv.com/CrV,2024-07-13T17:54:10.83,1,"Equipped creature gets +1/+1 and has haste.
+<br>
+Equip 1",0.01,0.25,20.0,0.06,,Normal,U,167,Artifact — Equipment,,,"<em>“Sometimes being fast is as important as being smart.”
+<br>
+—Ryza, Oran-Rief scout</em>"
+111079,Strider Harness,Strider Harness,https://tcgplayer-cdn.tcgplayer.com/product/111079_200w.jpg,1,1693,https://cpt.tcgcsv.com/CrV,2024-07-13T17:54:10.83,1,"Equipped creature gets +1/+1 and has haste.
+<br>
+Equip 1",0.09,0.39,1.59,0.1,,Foil,U,167,Artifact — Equipment,,,"<em>“Sometimes being fast is as important as being smart.”
+<br>
+—Ryza, Oran-Rief scout</em>"
+111080,Sweep Away,Sweep Away,https://tcgplayer-cdn.tcgplayer.com/product/111080_200w.jpg,1,1693,https://cpt.tcgcsv.com/DrV,2023-07-21T13:07:51.047,1,"Return target creature to its owner's hand. If that creature is attacking, you may put it on top of its owner's library instead.",0.09,0.4,5.99,0.49,,Foil,C,64,Instant,,,<em>The Roil takes many forms. It also takes many victims.</em>
+111080,Sweep Away,Sweep Away,https://tcgplayer-cdn.tcgplayer.com/product/111080_200w.jpg,1,1693,https://cpt.tcgcsv.com/DrV,2023-07-21T13:07:51.047,1,"Return target creature to its owner's hand. If that creature is attacking, you may put it on top of its owner's library instead.",0.01,0.2,7.29,0.14,0.01,Normal,C,64,Instant,,,<em>The Roil takes many forms. It also takes many victims.</em>
+111081,Tajuru Pathwarden,Tajuru Pathwarden,https://tcgplayer-cdn.tcgplayer.com/product/111081_200w.jpg,1,1693,https://cpt.tcgcsv.com/FrV,2023-07-21T13:08:41.15,1,"Vigilance, trample",0.01,0.2,2.0,0.04,,Normal,C,145,Creature — Elf Warrior Ally,5,4,"<em>“My people blazed these pathways long ago, before the Eldrazi came. We will ride them long after the Eldrazi are gone.”</em>"
+111081,Tajuru Pathwarden,Tajuru Pathwarden,https://tcgplayer-cdn.tcgplayer.com/product/111081_200w.jpg,1,1693,https://cpt.tcgcsv.com/FrV,2023-07-21T13:08:41.15,1,"Vigilance, trample",0.15,0.4,3.0,0.25,,Foil,C,145,Creature — Elf Warrior Ally,5,4,"<em>“My people blazed these pathways long ago, before the Eldrazi came. We will ride them long after the Eldrazi are gone.”</em>"
+111082,Tar Snare,Tar Snare,https://tcgplayer-cdn.tcgplayer.com/product/111082_200w.jpg,1,1693,https://cpt.tcgcsv.com/GrV,2024-07-13T17:56:29.95,1,Target creature gets -3/-2 until end of turn.,0.08,0.38,14.35,0.25,,Foil,C,90,Instant,,,"<em>The amorphous, magically animated residue known as the Fathom Sludge lurks in the Hagra Cistern, attacking its prey with pseudopods and dragging it down to be digested.</em>"
+111082,Tar Snare,Tar Snare,https://tcgplayer-cdn.tcgplayer.com/product/111082_200w.jpg,1,1693,https://cpt.tcgcsv.com/GrV,2024-07-13T17:56:29.95,1,Target creature gets -3/-2 until end of turn.,0.01,0.2,5.0,0.03,,Normal,C,90,Instant,,,"<em>The amorphous, magically animated residue known as the Fathom Sludge lurks in the Hagra Cistern, attacking its prey with pseudopods and dragging it down to be digested.</em>"
+111083,Tears of Valakut,Tears of Valakut,https://tcgplayer-cdn.tcgplayer.com/product/111083_200w.jpg,1,1693,https://cpt.tcgcsv.com/HrV,2023-07-21T13:09:18.783,1,"Tears of Valakut can't be countered by spells or abilities.
+<br>Tears of Valakut deals 5 damage to target creature with flying.",0.13,0.39,3.99,0.19,,Foil,U,118,Instant,,,"<em>When Kozilek destroyed Sea Gate, distant Valakut could not contain its grief.</em>"
+111083,Tears of Valakut,Tears of Valakut,https://tcgplayer-cdn.tcgplayer.com/product/111083_200w.jpg,1,1693,https://cpt.tcgcsv.com/HrV,2023-07-21T13:09:18.783,1,"Tears of Valakut can't be countered by spells or abilities.
+<br>Tears of Valakut deals 5 damage to target creature with flying.",0.01,0.25,498.0,0.07,,Normal,U,118,Instant,,,"<em>When Kozilek destroyed Sea Gate, distant Valakut could not contain its grief.</em>"
+111084,Thought Harvester,Thought Harvester,https://tcgplayer-cdn.tcgplayer.com/product/111084_200w.jpg,1,1693,https://cpt.tcgcsv.com/JrV,2024-07-13T17:57:37.2,1,"Devoid <em>(This card has no color.)</em>
+<br>Flying
+<br>Whenever you cast a colorless spell, target opponent exiles the top card of his or her library.",0.15,0.49,4.99,0.43,,Foil,U,48,Creature — Eldrazi Drone,2,4,"<em>""I never thought I'd miss the gomazoa.""
+<br>
+—Trinda, Hada spy patrol</em>"
+111084,Thought Harvester,Thought Harvester,https://tcgplayer-cdn.tcgplayer.com/product/111084_200w.jpg,1,1693,https://cpt.tcgcsv.com/JrV,2024-07-13T17:57:37.2,1,"Devoid <em>(This card has no color.)</em>
+<br>Flying
+<br>Whenever you cast a colorless spell, target opponent exiles the top card of his or her library.",0.01,0.25,5.0,0.15,,Normal,U,48,Creature — Eldrazi Drone,2,4,"<em>""I never thought I'd miss the gomazoa.""
+<br>
+—Trinda, Hada spy patrol</em>"
+111085,Umara Entangler,Umara Entangler,https://tcgplayer-cdn.tcgplayer.com/product/111085_200w.jpg,1,1693,https://cpt.tcgcsv.com/KrV,2025-05-15T19:29:43.343,1,"Prowess <em>(Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)</em>",0.05,0.37,4.99,0.17,,Foil,C,65,Creature — Merfolk Rogue Ally,2,1,"<em>""Sea Gate is gone, the Halimar basin empty. But rebuild the seawall and give these waters time, and they will fill the basin anew.""</em>"
+111085,Umara Entangler,Umara Entangler,https://tcgplayer-cdn.tcgplayer.com/product/111085_200w.jpg,1,1693,https://cpt.tcgcsv.com/KrV,2025-05-15T19:29:43.343,1,"Prowess <em>(Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)</em>",0.01,0.2,5.0,0.05,,Normal,C,65,Creature — Merfolk Rogue Ally,2,1,"<em>""Sea Gate is gone, the Halimar basin empty. But rebuild the seawall and give these waters time, and they will fill the basin anew.""</em>"
+111086,Unity of Purpose,Unity of Purpose,https://tcgplayer-cdn.tcgplayer.com/product/111086_200w.jpg,1,1693,https://cpt.tcgcsv.com/LrV,2024-07-13T18:02:54.49,1,"Support 2. <em>(Put a +1/+1 counter on each of up to two target creatures.)</em>
+<br>
+Untap each creature you control with a +1/+1 counter on it.",0.01,0.25,12.99,0.07,,Normal,U,66,Instant,,,"<em>Faced with the novel problem of inspiring an army, Jace asked himself: ""What would Gideon say?""</em>"
+111086,Unity of Purpose,Unity of Purpose,https://tcgplayer-cdn.tcgplayer.com/product/111086_200w.jpg,1,1693,https://cpt.tcgcsv.com/LrV,2024-07-13T18:02:54.49,1,"Support 2. <em>(Put a +1/+1 counter on each of up to two target creatures.)</em>
+<br>
+Untap each creature you control with a +1/+1 counter on it.",0.12,0.39,2.99,0.19,,Foil,U,66,Instant,,,"<em>Faced with the novel problem of inspiring an army, Jace asked himself: ""What would Gideon say?""</em>"
+111087,Unnatural Endurance,Unnatural Endurance,https://tcgplayer-cdn.tcgplayer.com/product/111087_200w.jpg,1,1693,https://cpt.tcgcsv.com/MrV,2024-07-13T18:04:09.947,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Target creature gets +2/+0 until end of turn. Regenerate it.",0.2,0.47,1.99,0.2,,Foil,C,80,Instant,,,"<em>""Eldrazi don't die easy. Sometimes they don't die at all.""
+<br>
+—Yon Basrel, Oran-Rief survivalist</em>"
+111087,Unnatural Endurance,Unnatural Endurance,https://tcgplayer-cdn.tcgplayer.com/product/111087_200w.jpg,1,1693,https://cpt.tcgcsv.com/MrV,2024-07-13T18:04:09.947,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Target creature gets +2/+0 until end of turn. Regenerate it.",0.01,0.2,5.0,0.06,,Normal,C,80,Instant,,,"<em>""Eldrazi don't die easy. Sometimes they don't die at all.""
+<br>
+—Yon Basrel, Oran-Rief survivalist</em>"
+111088,Untamed Hunger,Untamed Hunger,https://tcgplayer-cdn.tcgplayer.com/product/111088_200w.jpg,1,1693,https://cpt.tcgcsv.com/NrV,2026-02-18T15:23:19.013,1,"Enchant creature
+<br>
+Enchanted creature gets +2/+1 and has menace. <em>(It can't be blocked except by two or more creatures.)</em>",0.01,0.2,1.8,0.07,,Normal,C,91,Enchantment — Aura,,,"<em>""Mindlessness is not weakness. When we are lost to hunger we are unstoppable.""
+<br>
+—Drana, Kalastria bloodchief</em>"
+111088,Untamed Hunger,Untamed Hunger,https://tcgplayer-cdn.tcgplayer.com/product/111088_200w.jpg,1,1693,https://cpt.tcgcsv.com/NrV,2026-02-18T15:23:19.013,1,"Enchant creature
+<br>
+Enchanted creature gets +2/+1 and has menace. <em>(It can't be blocked except by two or more creatures.)</em>",0.05,0.4,7.17,0.42,0.4,Foil,C,91,Enchantment — Aura,,,"<em>""Mindlessness is not weakness. When we are lost to hunger we are unstoppable.""
+<br>
+—Drana, Kalastria bloodchief</em>"
+111089,Vampire Envoy,Vampire Envoy,https://tcgplayer-cdn.tcgplayer.com/product/111089_200w.jpg,1,1693,https://cpt.tcgcsv.com/PrV,2024-07-13T18:05:17.973,1,"Flying
+<br>
+Whenever Vampire Envoy becomes tapped, you gain 1 life.",0.01,0.2,20.0,0.14,,Normal,C,92,Creature — Vampire Cleric Ally,1,4,"<em>""Zendikar will fight until it has bled its last.""</em>"
+111089,Vampire Envoy,Vampire Envoy,https://tcgplayer-cdn.tcgplayer.com/product/111089_200w.jpg,1,1693,https://cpt.tcgcsv.com/PrV,2024-07-13T18:05:17.973,1,"Flying
+<br>
+Whenever Vampire Envoy becomes tapped, you gain 1 life.",0.15,0.49,1.75,0.39,,Foil,C,92,Creature — Vampire Cleric Ally,1,4,"<em>""Zendikar will fight until it has bled its last.""</em>"
+111090,Vines of the Recluse,Vines of the Recluse,https://tcgplayer-cdn.tcgplayer.com/product/111090_200w.jpg,1,1693,https://cpt.tcgcsv.com/QrV,2024-07-13T18:06:00.77,1,Target creature gets +1/+2 and gains reach until end of turn. Untap it.,0.01,0.24,3.0,0.24,0.01,Normal,C,146,Instant,,,"<em>""The most elegant solutions are found in nature. You just have to know where to look.""</em>"
+111090,Vines of the Recluse,Vines of the Recluse,https://tcgplayer-cdn.tcgplayer.com/product/111090_200w.jpg,1,1693,https://cpt.tcgcsv.com/QrV,2024-07-13T18:06:00.77,1,Target creature gets +1/+2 and gains reach until end of turn. Untap it.,0.08,0.33,5.99,0.1,,Foil,C,146,Instant,,,"<em>""The most elegant solutions are found in nature. You just have to know where to look.""</em>"
+111091,Visions of Brutality,Visions of Brutality,https://tcgplayer-cdn.tcgplayer.com/product/111091_200w.jpg,1,1693,https://cpt.tcgcsv.com/RrV,2024-07-13T18:06:45.283,1,"Devoid <em>(This card has no color.)</em>
+<br>Enchant creature
+<br>Enchanted creature can't block.
+<br>Whenever enchanted creature deals damage, its controller loses that much life.",0.1,0.33,4.99,0.2,,Normal,U,81,Enchantment — Aura,,,
+111091,Visions of Brutality,Visions of Brutality,https://tcgplayer-cdn.tcgplayer.com/product/111091_200w.jpg,1,1693,https://cpt.tcgcsv.com/RrV,2024-07-13T18:06:45.283,1,"Devoid <em>(This card has no color.)</em>
+<br>Enchant creature
+<br>Enchanted creature can't block.
+<br>Whenever enchanted creature deals damage, its controller loses that much life.",1.2,3.12,12.98,3.98,,Foil,U,81,Enchantment — Aura,,,
+111092,Void Shatter,Void Shatter,https://tcgplayer-cdn.tcgplayer.com/product/111092_200w.jpg,1,1693,https://cpt.tcgcsv.com/SrV,2026-09-14T20:14:44.38,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Counter target spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard.",0.08,0.29,20.0,0.27,,Normal,U,49,Instant,,,<em>Eldrazi break concentration like glass.</em>
+111092,Void Shatter,Void Shatter,https://tcgplayer-cdn.tcgplayer.com/product/111092_200w.jpg,1,1693,https://cpt.tcgcsv.com/SrV,2026-09-14T20:14:44.38,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Counter target spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard.",0.66,2.15,19.95,2.15,0.67,Foil,U,49,Instant,,,<em>Eldrazi break concentration like glass.</em>
+111093,Wall of Resurgence,Wall of Resurgence,https://tcgplayer-cdn.tcgplayer.com/product/111093_200w.jpg,1,1693,https://cpt.tcgcsv.com/TrV,2024-07-13T18:09:43.757,1,"Defender
+<br>
+When Wall of Resurgence enters the battlefield, you may put three +1/+1 counters on target land you control. If you do, that land becomes a 0/0 Elemental creature with haste that's still a land.",0.01,0.25,3.0,0.11,,Normal,U,39,Creature — Wall,0,6,
+111093,Wall of Resurgence,Wall of Resurgence,https://tcgplayer-cdn.tcgplayer.com/product/111093_200w.jpg,1,1693,https://cpt.tcgcsv.com/TrV,2024-07-13T18:09:43.757,1,"Defender
+<br>
+When Wall of Resurgence enters the battlefield, you may put three +1/+1 counters on target land you control. If you do, that land becomes a 0/0 Elemental creature with haste that's still a land.",0.17,0.47,5.99,0.25,,Foil,U,39,Creature — Wall,0,6,
+111094,Warden of Geometries,Warden of Geometries,https://tcgplayer-cdn.tcgplayer.com/product/111094_200w.jpg,1,1693,https://cpt.tcgcsv.com/VrV,2026-03-07T01:03:06.423,1,"Vigilance
+<br>T: Add C to your mana pool. <em>(C represents colorless mana.)</em>",0.31,0.58,5.0,0.53,,Foil,C,11,Creature — Eldrazi Drone,2,3,"<em>The wastelands disorient even the most experienced scouts, making them easy prey for Kozilek's drones.</em>"
+111094,Warden of Geometries,Warden of Geometries,https://tcgplayer-cdn.tcgplayer.com/product/111094_200w.jpg,1,1693,https://cpt.tcgcsv.com/VrV,2026-03-07T01:03:06.423,1,"Vigilance
+<br>T: Add C to your mana pool. <em>(C represents colorless mana.)</em>",0.01,0.28,20.0,0.3,,Normal,C,11,Creature — Eldrazi Drone,2,3,"<em>The wastelands disorient even the most experienced scouts, making them easy prey for Kozilek's drones.</em>"
+111095,Witness the End,Witness the End,https://tcgplayer-cdn.tcgplayer.com/product/111095_200w.jpg,1,1693,https://cpt.tcgcsv.com/WrV,2024-07-13T18:17:37.51,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Target opponent exiles two cards from his or her hand and loses 2 life.",0.19,0.42,5.99,0.33,,Foil,C,82,Sorcery,,,"<em>""Ulamog stood before us at Sea Gate, ready to succumb . . . and then Kozilek arose. Whatever hope I had for our world died.""
+<br>
+—Vandri, Kalastria emissary</em>"
+111095,Witness the End,Witness the End,https://tcgplayer-cdn.tcgplayer.com/product/111095_200w.jpg,1,1693,https://cpt.tcgcsv.com/WrV,2024-07-13T18:17:37.51,1,"Devoid <em>(This card has no color.)</em>
+<br>
+Target opponent exiles two cards from his or her hand and loses 2 life.",0.01,0.2,20.0,0.04,,Normal,C,82,Sorcery,,,"<em>""Ulamog stood before us at Sea Gate, ready to succumb . . . and then Kozilek arose. Whatever hope I had for our world died.""
+<br>
+—Vandri, Kalastria emissary</em>"
+111096,Zada's Commando,Zadas Commando,https://tcgplayer-cdn.tcgplayer.com/product/111096_200w.jpg,1,1693,https://cpt.tcgcsv.com/XrV,2024-07-13T18:18:45.147,1,"First strike
+<br>
+<em>Cohort</em> — T, Tap an untapped Ally you control: Zada's Commando deals 1 damage to target opponent.",0.05,0.32,14.09,,,Foil,C,120,Creature — Goblin Archer Ally,2,1,"<em>""There's a word for someone who brings too much gear to battle: 'survivor.'""
+<br>
+—Zada of Slab Haven</em>"
+111096,Zada's Commando,Zadas Commando,https://tcgplayer-cdn.tcgplayer.com/product/111096_200w.jpg,1,1693,https://cpt.tcgcsv.com/XrV,2024-07-13T18:18:45.147,1,"First strike
+<br>
+<em>Cohort</em> — T, Tap an untapped Ally you control: Zada's Commando deals 1 damage to target opponent.",0.01,0.2,999.0,0.04,,Normal,C,120,Creature — Goblin Archer Ally,2,1,"<em>""There's a word for someone who brings too much gear to battle: 'survivor.'""
+<br>
+—Zada of Slab Haven</em>"
+111097,Zulaport Chainmage,Zulaport Chainmage,https://tcgplayer-cdn.tcgplayer.com/product/111097_200w.jpg,1,1693,https://cpt.tcgcsv.com/ZrV,2024-07-13T18:20:03.49,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: Target opponent loses 2 life.",0.01,0.2,7.17,0.08,0.01,Normal,C,93,Creature — Human Shaman Ally,4,2,<em>The chains obey her. Everything else would do best to get out of her way.</em>
+111097,Zulaport Chainmage,Zulaport Chainmage,https://tcgplayer-cdn.tcgplayer.com/product/111097_200w.jpg,1,1693,https://cpt.tcgcsv.com/ZrV,2024-07-13T18:20:03.49,1,"<em>Cohort</em> — T, Tap an untapped Ally you control: Target opponent loses 2 life.",0.1,0.49,5.99,0.49,,Foil,C,93,Creature — Human Shaman Ally,4,2,<em>The chains obey her. Everything else would do best to get out of her way.</em>
+111199,Eldrazi Scion Token (001),Eldrazi Scion Token 001,https://tcgplayer-cdn.tcgplayer.com/product/111199_200w.jpg,1,1693,https://cpt.tcgcsv.com/_tV,2026-01-21T01:55:27.24,1,Sacrifice this creature: Add C to your mana pool.,0.01,0.24,7.29,0.11,,Normal,T,1,Token Creature — Eldrazi Scion,1,1,
+111200,Eldrazi Scion Token (002),Eldrazi Scion Token 002,https://tcgplayer-cdn.tcgplayer.com/product/111200_200w.jpg,1,1693,https://cpt.tcgcsv.com/0vV,2026-01-21T01:56:05.077,1,Sacrifice this creature: Add C to your mana pool.,0.03,0.25,7.17,0.18,0.1,Normal,T,2,Token Creature — Eldrazi Scion,1,1,
+111201,Eldrazi Scion Token (003),Eldrazi Scion Token 003,https://tcgplayer-cdn.tcgplayer.com/product/111201_200w.jpg,1,1693,https://cpt.tcgcsv.com/2vV,2024-07-13T16:47:06.187,1,Sacrifice this creature: Add C to your mana pool.,0.03,0.21,2.04,0.19,0.15,Normal,T,3,Token Creature — Eldrazi Scion,1,1,
+111202,Eldrazi Scion Token (004),Eldrazi Scion Token 004,https://tcgplayer-cdn.tcgplayer.com/product/111202_200w.jpg,1,1693,https://cpt.tcgcsv.com/3vV,2026-03-02T17:04:07.697,1,Sacrifice this creature: Add C to your mana pool.,0.06,0.29,7.17,0.26,0.2,Normal,T,4,Token Creature — Eldrazi Scion,1,1,
+111203,Eldrazi Scion Token (005),Eldrazi Scion Token 005,https://tcgplayer-cdn.tcgplayer.com/product/111203_200w.jpg,1,1693,https://cpt.tcgcsv.com/5vV,2024-07-13T16:48:47.69,1,Sacrifice this creature: Add C to your mana pool.,0.06,0.25,2.0,0.12,,Normal,T,5,Token Creature — Eldrazi Scion,1,1,
+111204,Eldrazi Scion Token (006),Eldrazi Scion Token 006,https://tcgplayer-cdn.tcgplayer.com/product/111204_200w.jpg,1,1693,https://cpt.tcgcsv.com/6vV,2025-05-15T19:29:43.597,1,Sacrifice this creature: Add C to your mana pool.,0.08,0.25,1.79,0.21,,Normal,T,6,Token Creature — Eldrazi Scion,1,1,
+111205,Angel Token,Angel Token,https://tcgplayer-cdn.tcgplayer.com/product/111205_200w.jpg,1,1693,https://cpt.tcgcsv.com/7vV,2024-07-13T18:20:40.307,1,Flying,0.2,0.47,9.04,0.39,,Normal,T,7,Token Creature — Angel,3,3,
+111206,Zombie Token,Zombie Token,https://tcgplayer-cdn.tcgplayer.com/product/111206_200w.jpg,1,1693,https://cpt.tcgcsv.com/8vV,2026-08-28T16:08:18.18,1,,0.08,0.25,7.21,0.21,0.16,Normal,T,8,Token Creature — Zombie,2,2,
+111207,Elemental Token (009),Elemental Token 009,https://tcgplayer-cdn.tcgplayer.com/product/111207_200w.jpg,1,1693,https://cpt.tcgcsv.com/9vV,2024-07-13T18:21:09.313,1,,0.01,0.2,1.9,0.09,,Normal,T,9,Token Creature — Elemental,3,1,
+111208,Elemental Token (010),Elemental Token 010,https://tcgplayer-cdn.tcgplayer.com/product/111208_200w.jpg,1,1693,https://cpt.tcgcsv.com/bvV,2024-07-13T18:20:54.53,1,,0.01,0.25,7.2,0.15,,Normal,T,10,Token Creature — Elemental,*,*,
+111209,Plant Token,Plant Token,https://tcgplayer-cdn.tcgplayer.com/product/111209_200w.jpg,1,1693,https://cpt.tcgcsv.com/cvV,2024-07-13T17:35:53.363,1,,0.15,0.27,3.0,0.24,,Normal,T,11,Token Creature — Plant,0,1,
+111283,Oath of the Gatewatch - Hedron Prerelease Box,Oath of the Gatewatch Hedron Prerelease Box,https://tcgplayer-cdn.tcgplayer.com/product/111283_200w.jpg,1,1693,https://cpt.tcgcsv.com/HwV,2016-01-28T12:37:19.667,1,,40.06,44.46,48.85,40.84,,Normal,,,,,,

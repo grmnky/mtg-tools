@@ -1,0 +1,91 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extP,extT,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extFlavorText
+38662,Ball Lightning,Ball Lightning,https://tcgplayer-cdn.tcgplayer.com/product/38662_200w.jpg,1,89,https://cpt.tcgcsv.com/gtk,2024-06-14T18:05:53.517,1,R,12,Creature — Elemental,6,1,"Trample, haste
+<br>
+At the beginning of the end step, sacrifice Ball Lightning.",0.5,1.0,5.0,0.77,,Foil,
+38663,Barbarian Ring,Barbarian Ring,https://tcgplayer-cdn.tcgplayer.com/product/38663_200w.jpg,1,89,https://cpt.tcgcsv.com/htk,2024-06-14T18:06:28.843,1,U,28,Land,,,"T: Add R to your mana pool. Barbarian Ring deals 1 damage to you.
+<br>
+<em>Threshold</em> — R, T, Sacrifice Barbarian Ring: Barbarian Ring deals 2 damage to target creature or player. Activate this ability only if seven or more cards are in your graveyard.",0.5,0.92,6.98,0.93,,Foil,
+38664,Boggart Ram-Gang,Boggart Ram Gang,https://tcgplayer-cdn.tcgplayer.com/product/38664_200w.jpg,1,89,https://cpt.tcgcsv.com/jtk,2024-06-14T18:07:27.513,1,U,13,Creature — Goblin Warrior,3,3,"Haste
+<br>
+Wither <em>(This deals damage to creatures in the form of -1/-1 counters.)</em>",0.15,0.47,7.3,0.36,,Foil,"<em>""We're going to need a bigger gate.""
+<br>
+—Bowen, Barrenton guardcaptain</em>"
+38665,Browbeat,Browbeat,https://tcgplayer-cdn.tcgplayer.com/product/38665_200w.jpg,1,89,https://cpt.tcgcsv.com/ktk,2024-06-14T18:11:18.337,1,U,21,Sorcery,,,"Any player may have Browbeat deal 5 damage to him or her. If no one does, target player draws three cards.",0.2,0.53,7.56,0.46,,Foil,"<em>""Even the threat of power has power.""
+<br>
+—Jeska, warrior adept</em>"
+38666,Chain Lightning,Chain Lightning,https://tcgplayer-cdn.tcgplayer.com/product/38666_200w.jpg,1,89,https://cpt.tcgcsv.com/ltk,2024-06-14T18:11:43.343,1,C,16,Sorcery,,,"Chain Lightning deals 3 damage to target creature or player. Then that player or that creature's controller may pay RR. If the player does, he or she may copy this spell and may choose a new target for that copy.",0.5,1.45,7.99,1.74,,Foil,
+38667,Cinder Pyromancer,Cinder Pyromancer,https://tcgplayer-cdn.tcgplayer.com/product/38667_200w.jpg,1,89,https://cpt.tcgcsv.com/mtk,2026-03-11T05:01:19.71,1,C,9,Creature — Elemental Shaman,0,1,"T: Cinder Pyromancer deals 1 damage to target player.
+<br>
+Whenever you cast a red spell, you may untap Cinder Pyromancer.",0.39,0.82,4.0,0.83,0.4,Foil,"<em>""If the whole world burns, I'll never grow cold.""</em>"
+38668,Figure of Destiny,Figure of Destiny,https://tcgplayer-cdn.tcgplayer.com/product/38668_200w.jpg,1,89,https://cpt.tcgcsv.com/ntk,2026-06-15T13:50:00.507,1,R,5,Creature — Kithkin,1,1,"(R/W): Figure of Destiny becomes a 2/2 Kithkin Spirit.
+<br>
+(R/W)(R/W)(R/W): If Figure of Destiny is a Spirit, it becomes a 4/4 Kithkin Spirit Warrior. 
+<br>(R/W)(R/W)(R/W)(R/W)(R/W)(R/W): If Figure of Destiny is a Warrior, it becomes an 8/8 Kithkin Spirit Warrior Avatar with flying and first strike.",0.19,0.58,20.0,0.38,0.4,Foil,
+38669,Fire Servant,Fire Servant,https://tcgplayer-cdn.tcgplayer.com/product/38669_200w.jpg,1,89,https://cpt.tcgcsv.com/ptk,2024-06-14T18:14:47.127,1,U,15,Creature — Elemental,4,3,"If a red instant or sorcery spell you control would deal damage, it deals double that damage instead.",0.3,0.87,5.99,0.87,,Foil,"<em>""Elemental fire shimmers with rose hues and, unlike terrestrial blazes, smolders long after it's extinguished.""
+<br>
+—Jestus Dreya,</em> Of Elements and Eternity"
+38670,Fireball,Fireball,https://tcgplayer-cdn.tcgplayer.com/product/38670_200w.jpg,1,89,https://cpt.tcgcsv.com/qtk,2024-06-14T18:19:27.053,1,U,27,Sorcery,,,"Fireball deals X damage divided evenly, rounded down, among any number of target creatures and/or players.
+<br>
+Fireball costs 1 more to cast for each target beyond the first.",0.1,0.4,3.0,0.3,,Foil,
+38671,Fireblast,Fireblast,https://tcgplayer-cdn.tcgplayer.com/product/38671_200w.jpg,1,89,https://cpt.tcgcsv.com/rtk,2025-12-06T01:23:25.463,1,C,26,Instant,,,"You may sacrifice two Mountains rather than pay Fireblast's mana cost.
+<br>
+Fireblast deals 4 damage to target creature or player.",1.47,2.87,15.6,1.84,3.33,Foil,<em>Embermages aren't well known for their diplomatic skills.</em>
+38672,Flames of the Blood Hand,Flames of the Blood Hand,https://tcgplayer-cdn.tcgplayer.com/product/38672_200w.jpg,1,89,https://cpt.tcgcsv.com/stk,2024-06-14T18:21:25.78,1,U,22,Instant,,,"Flames of the Blood Hand deals 4 damage to target player. The damage can't be prevented. If that player would gain life this turn, that player gains no life instead.",0.15,0.44,4.15,0.26,,Foil,<em>Many ogres extracted blood oaths from the oni they summoned. Others simply extracted blood.</em>
+38673,Ghitu Encampment,Ghitu Encampment,https://tcgplayer-cdn.tcgplayer.com/product/38673_200w.jpg,1,89,https://cpt.tcgcsv.com/ttk,2024-06-14T18:22:09.157,1,U,29,Land,,,"Ghitu Encampment enters the battlefield tapped.
+<br>
+T: Add R to your mana pool.
+<br>
+1R: Ghitu Encampment becomes a 2/1 red Warrior creature with first strike until end of turn. It's still a land.",0.1,0.4,7.17,0.22,0.19,Foil,
+38674,Grim Lavamancer,Grim Lavamancer,https://tcgplayer-cdn.tcgplayer.com/product/38674_200w.jpg,1,89,https://cpt.tcgcsv.com/vtk,2024-06-14T18:24:35.393,1,R,1,Creature — Human Wizard,1,1,"R, T, Exile two cards from your graveyard: Grim Lavamancer deals 2 damage to target creature or player.",0.25,0.87,14.99,0.92,,Foil,"<em>""Fools dig for water, corpses, or gold. The earth's real treasure is far deeper.""</em>"
+38675,Hammer of Bogardan,Hammer of Bogardan,https://tcgplayer-cdn.tcgplayer.com/product/38675_200w.jpg,1,89,https://cpt.tcgcsv.com/wtk,2024-06-14T19:29:31.577,1,R,23,Sorcery,,,"Hammer of Bogardan deals 3 damage to target creature or player.
+<br>
+2RRR: Return Hammer of Bogardan from your graveyard to your hand. Activate this ability only during your upkeep.",0.19,0.56,49.0,0.57,,Foil,
+38676,Hellspark Elemental,Hellspark Elemental,https://tcgplayer-cdn.tcgplayer.com/product/38676_200w.jpg,1,89,https://cpt.tcgcsv.com/xtk,2024-06-14T19:30:04.343,1,U,6,Creature — Elemental,3,1,"Trample, haste
+<br>
+At the beginning of the end step, sacrifice Hellspark Elemental.
+<br>
+Unearth 1R <em>(1R: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Unearth only as a sorcery.)</em>",0.15,0.41,3.0,0.29,0.19,Foil,
+38677,Jackal Pup,Jackal Pup,https://tcgplayer-cdn.tcgplayer.com/product/38677_200w.jpg,1,89,https://cpt.tcgcsv.com/ztk,2025-12-05T07:12:02.713,1,U,2,Creature — Hound,2,1,"Whenever Jackal Pup is dealt damage, it deals that much damage to you.",0.08,0.36,7.3,0.3,,Foil,"<em>The first morning after acquiring her familiar, the wizard awoke with fleabites and mange.</em>"
+38678,"Jaya Ballard, Task Mage",Jaya Ballard Task Mage,https://tcgplayer-cdn.tcgplayer.com/product/38678_200w.jpg,1,89,https://cpt.tcgcsv.com/Btk,2024-06-14T19:32:59.903,1,R,10,Legendary Creature — Human Spellshaper,2,2,"R, T, Discard a card: Destroy target blue permanent.
+<br>
+1R, T, Discard a card: Jaya Ballard, Task Mage deals 3 damage to target creature or player. A creature dealt damage this way can't be regenerated this turn.
+<br>
+5RR, T, Discard a card: Jaya Ballard deals 6 damage to each creature and each player.",0.2,0.49,19.0,0.37,0.39,Foil,
+38679,Keldon Champion,Keldon Champion,https://tcgplayer-cdn.tcgplayer.com/product/38679_200w.jpg,1,89,https://cpt.tcgcsv.com/Ctk,2024-06-14T19:33:28.513,1,U,14,Creature — Human Barbarian,3,2,"Haste
+<br>
+Echo 2RR <em>(At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)</em>
+<br>
+When Keldon Champion enters the battlefield, it deals 3 damage to target player.",0.04,0.4,7.17,0.18,0.18,Foil,
+38680,Keldon Marauders,Keldon Marauders,https://tcgplayer-cdn.tcgplayer.com/product/38680_200w.jpg,1,89,https://cpt.tcgcsv.com/Dtk,2025-10-23T22:39:09.707,1,C,7,Creature — Human Warrior,3,3,"Vanishing 2 <em>(This permanent enters the battlefield with two time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)</em>
+<br>
+When Keldon Marauders enters the battlefield or leaves the battlefield, it deals 1 damage to target player.",0.09,0.38,7.3,0.35,0.16,Foil,
+38681,Lightning Bolt,Lightning Bolt,https://tcgplayer-cdn.tcgplayer.com/product/38681_200w.jpg,1,89,https://cpt.tcgcsv.com/Ftk,2026-03-23T21:42:06.29,1,C,17,Instant,,,Lightning Bolt deals 3 damage to target creature or player.,0.98,1.81,15.02,1.81,,Foil,
+38682,Mogg Fanatic,Mogg Fanatic,https://tcgplayer-cdn.tcgplayer.com/product/38682_200w.jpg,1,89,https://cpt.tcgcsv.com/Gtk,2024-06-14T19:34:54.86,1,U,3,Creature — Goblin,1,1,Sacrifice Mogg Fanatic: Mogg Fanatic deals 1 damage to target creature or player.,0.15,0.4,4.99,0.31,,Foil,"<em>""I got it! I got it! I—""</em>"
+38683,Mogg Flunkies,Mogg Flunkies,https://tcgplayer-cdn.tcgplayer.com/product/38683_200w.jpg,1,89,https://cpt.tcgcsv.com/Htk,2025-12-05T07:15:15.637,1,C,8,Creature — Goblin,3,3,Mogg Flunkies can't attack or block alone.,0.05,0.3,7.17,0.3,0.18,Foil,<em>They'll attack whatever's in front of them—as long as you tell them where that is.</em>
+38684,Mountain (32),Mountain 32,https://tcgplayer-cdn.tcgplayer.com/product/38684_200w.jpg,1,89,https://cpt.tcgcsv.com/Jtk,2024-06-14T19:36:50.32,1,L,32,Basic Land — Mountain,,,,0.16,0.35,7.3,0.28,,Foil,
+38685,Pillage,Pillage,https://tcgplayer-cdn.tcgplayer.com/product/38685_200w.jpg,1,89,https://cpt.tcgcsv.com/Ktk,2024-06-14T19:37:33.857,1,U,24,Sorcery,,,Destroy target artifact or land. It can't be regenerated.,0.1,0.4,3.0,0.31,,Foil,
+38686,Price of Progress,Price of Progress,https://tcgplayer-cdn.tcgplayer.com/product/38686_200w.jpg,1,89,https://cpt.tcgcsv.com/Ltk,2025-12-05T07:19:52.23,1,U,18,Instant,,,Price of Progress deals damage to each player equal to twice the number of nonbasic lands that player controls.,6.1,9.15,41.05,8.97,9.24,Foil,<em>Man versus nature is not a fair fight.</em>
+38687,Reverberate,Reverberate,https://tcgplayer-cdn.tcgplayer.com/product/38687_200w.jpg,1,89,https://cpt.tcgcsv.com/Mtk,2024-06-14T19:39:43.913,1,R,20,Instant,,,Copy target instant or sorcery spell. You may choose new targets for the copy.,3.19,4.49,8.71,4.5,,Foil,"<em>""I'm not indecisive. I just don't like to limit my options.""
+<br>
+—Maxti, pyromancer</em>"
+38688,Spark Elemental,Spark Elemental,https://tcgplayer-cdn.tcgplayer.com/product/38688_200w.jpg,1,89,https://cpt.tcgcsv.com/Ntk,2024-06-24T13:17:19.047,1,U,4,Creature — Elemental,3,1,"Trample, haste
+<br>
+At the beginning of the end step, sacrifice Spark Elemental.",0.1,0.4,4.99,0.29,,Foil,"<em>Vulshok shamans could never keep them alive for more than a few seconds, yet those few seconds seemed to be enough.</em>"
+38689,Sudden Impact,Sudden Impact,https://tcgplayer-cdn.tcgplayer.com/product/38689_200w.jpg,1,89,https://cpt.tcgcsv.com/Ptk,2024-06-14T19:41:34.14,1,U,25,Instant,,,Sudden Impact deals damage equal to the number of cards in target player's hand to that player.,0.08,0.35,7.3,0.17,,Foil,"<em>""Some say it's better to think before you act. While those people are considering all the options, that's usually when I kill them.""
+<br>
+—Dravus, lava mage</em>"
+38690,Teetering Peaks,Teetering Peaks,https://tcgplayer-cdn.tcgplayer.com/product/38690_200w.jpg,1,89,https://cpt.tcgcsv.com/Qtk,2024-06-14T19:49:21.7,1,C,30,Land,,,"Teetering Peaks enters the battlefield tapped.
+<br>
+When Teetering Peaks enters the battlefield, target creature gets +2/+0 until end of turn.
+<br>
+T: Add R to your mana pool.",0.08,0.35,7.17,0.25,0.15,Foil,
+38691,Thunderbolt,Thunderbolt,https://tcgplayer-cdn.tcgplayer.com/product/38691_200w.jpg,1,89,https://cpt.tcgcsv.com/Rtk,2024-06-14T19:50:05.243,1,C,19,Instant,,,Choose one — Thunderbolt deals 3 damage to target player; or Thunderbolt deals 4 damage to target creature with flying.,0.01,0.3,3.0,0.21,,Foil,"<em>""Most wizards consider a thunderbolt to be a proper retort.""
+<br>
+—Ertai, wizard adept</em>"
+38692,Vulshok Sorcerer,Vulshok Sorcerer,https://tcgplayer-cdn.tcgplayer.com/product/38692_200w.jpg,1,89,https://cpt.tcgcsv.com/Stk,2024-06-14T19:50:36.367,1,C,11,Creature — Human Shaman,1,1,"Haste
+<br>
+T: Vulshok Sorcerer deals 1 damage to target creature or player.",0.05,0.41,4.99,0.36,,Foil,"<em>Vulshok sorcerers train by leaping into electrified storm clouds. Dead or alive, they come back down with smiles on their faces.</em>"
+77352,Mountain (31),Mountain 31,https://tcgplayer-cdn.tcgplayer.com/product/77352_200w.jpg,1,89,https://cpt.tcgcsv.com/3ZD,2024-06-14T19:35:39.54,1,L,31,Basic Land — Mountain,,,,0.19,0.35,7.17,0.3,0.24,Foil,
+77353,Mountain (33),Mountain 33,https://tcgplayer-cdn.tcgplayer.com/product/77353_200w.jpg,1,89,https://cpt.tcgcsv.com/5ZD,2024-06-14T19:37:04.647,1,L,33,Basic Land — Mountain,,,,0.11,0.31,3.0,0.26,,Foil,
+77354,Mountain (34),Mountain 34,https://tcgplayer-cdn.tcgplayer.com/product/77354_200w.jpg,1,89,https://cpt.tcgcsv.com/6ZD,2026-01-14T18:19:18.427,1,L,34,Basic Land — Mountain,,,,0.11,0.39,7.17,0.31,0.13,Foil,
+78736,Premium Deck Series: Fire and Lightning Deck,Premium Deck Series Fire and Lightning Deck,https://tcgplayer-cdn.tcgplayer.com/product/78736_200w.jpg,1,89,https://cpt.tcgcsv.com/LvF,2022-12-23T16:18:15.667,1,,,,,,,60.0,64.47,109.99,64.47,,Normal,

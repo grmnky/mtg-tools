@@ -1,0 +1,119 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extP,extT,extOracleText,extFlavorText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName
+268610,"Arvinox, the Mind Flail",Arvinox the Mind Flail,https://tcgplayer-cdn.tcgplayer.com/product/268610_200w.jpg,1,3054,https://cpt.tcgcsv.com/ds93,2026-05-30T00:44:09.653,1,M,1,Legendary Enchantment Creature — Horror,9,9,"Arvinox, the Mind Flail isn’t a creature unless you control three or more permanents you don’t own.
+<br>At the beginning of your end step, exile the bottom card of each opponent’s library face down. For as long as those cards remain exiled, you may look at them, you may cast permanent spells from among them, and you may spend mana as though it were mana of any color to cast those spells.",<em>(=SLD 340)</em>,0.23,0.51,25.46,0.45,0.49,Normal
+268613,"Bjorna, Nightfall Alchemist",Bjorna Nightfall Alchemist,https://tcgplayer-cdn.tcgplayer.com/product/268613_200w.jpg,1,3054,https://cpt.tcgcsv.com/hs93,2026-01-12T21:04:00.793,1,R,2,Legendary Creature — Human,1,3,"T, Sacrifice an artifact: Bjorna, Nightfall Alchemist deals 1 damage to target creature. Goad that creature. <em>(Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.)</em>
+<br>Friends forever <em>(You can have two commanders if both have friends forever.)</em>",<em>(=SLD 344)</em>,0.09,0.45,9999.0,0.36,0.36,Normal
+268615,"Cecily, Haunted Mage",Cecily Haunted Mage,https://tcgplayer-cdn.tcgplayer.com/product/268615_200w.jpg,1,3054,https://cpt.tcgcsv.com/ks93,2026-08-20T13:34:40.083,1,R,3,Legendary Creature — Human Wizard,3,5,"Your maximum hand size is eleven.
+<br>Whenever Cecily, Haunted Mage attacks, you draw a card and you lose 1 life. Then if you have eleven or more cards in your hand, you may cast an instant or sorcery spell from your hand without paying its mana cost.
+<br>Friends forever <em>(You can have two commanders if both have friends forever.)</em>",<em>(=SLD 343)</em>,0.25,0.49,7.23,0.38,,Normal
+268617,"Elmar, Ulvenwald Informant",Elmar Ulvenwald Informant,https://tcgplayer-cdn.tcgplayer.com/product/268617_200w.jpg,1,3054,https://cpt.tcgcsv.com/ms93,2022-07-01T19:12:16.117,1,R,4,Legendary Creature — Human,3,2,"Haste
+<br>Whenever you cast your second spell each turn, untap target creature, then investigate. <em>(Create a colorless Clue artifact token with “2, Sacrifice this artifact: Draw a card.”)</em>
+<br>Friends forever <em>(You can have two commanders if both have friends forever.)</em>",<em>(=SLD 345)</em>,0.1,0.43,20.0,0.4,,Normal
+268618,"Hargilde, Kindly Runechanter",Hargilde Kindly Runechanter,https://tcgplayer-cdn.tcgplayer.com/product/268618_200w.jpg,1,3054,https://cpt.tcgcsv.com/ns93,2026-02-16T23:23:49.143,1,R,5,Legendary Creature — Human,2,3,"T: Add 2. Spend this mana only to cast artifact spells or activate abilities of artifacts.
+<br>Friends forever <em>(You can have two commanders if both have friends forever.)</em>",<em>(=SLD 342)</em>,0.15,0.4,9999.0,0.34,0.27,Normal
+268619,"Othelm, Sigardian Outcast",Othelm Sigardian Outcast,https://tcgplayer-cdn.tcgplayer.com/product/268619_200w.jpg,1,3054,https://cpt.tcgcsv.com/ps93,2026-06-19T01:20:40.597,1,R,6,Legendary Creature — Human,2,2,"2, T: Choose target creature card in your graveyard that was put there from the battlefield this turn. Return it to the battlefield tapped.
+<br>Friends forever <em>(You can have two commanders if both have friends forever.)</em>",<em>(=SLD 346)</em>,0.24,0.47,8.44,0.37,,Normal
+268621,"Sophina, Spearsage Deserter",Sophina Spearsage Deserter,https://tcgplayer-cdn.tcgplayer.com/product/268621_200w.jpg,1,3054,https://cpt.tcgcsv.com/rs93,2025-05-15T20:13:55.927,1,R,7,Legendary Creature — Human Soldier,4,4,"Menace
+<br>Whenever Sophina, Spearsage Deserter attacks, investigate once for each nontoken attacking creature.
+<br>Friends forever <em>(You can have two commanders if both have friends forever.)</em>",<em>(=SLD 341)</em>,0.2,0.4,20.0,0.36,,Normal
+268623,"Wernog, Rider's Chaplain",Wernog Riders Chaplain,https://tcgplayer-cdn.tcgplayer.com/product/268623_200w.jpg,1,3054,https://cpt.tcgcsv.com/ts93,2026-02-18T20:23:22.477,1,R,8,Legendary Creature — Human,1,2,"When Wernog, Rider’s Chaplain enters or leaves the battlefield, each opponent may investigate. Each opponent who doesn’t loses 1 life. You investigate X times, where X is one plus the number of opponents who investigated this way.
+<br>Friends forever <em>(You can have two commanders if both have friends forever.)</em>",<em>(=SLD 347)</em>,0.39,0.89,43.14,0.75,0.84,Normal
+268625,Havengul Laboratory,Havengul Laboratory,https://tcgplayer-cdn.tcgplayer.com/product/268625_200w.jpg,1,3054,https://cpt.tcgcsv.com/ws93,2022-12-09T11:35:35.803,2,R,9,Legendary Land,,,"T: Add C.
+<br>4, T: Investigate.
+<br>At the beginning of your end step, if you sacrificed three or more clues this turn, transform Havengul Laboratory.
+<br><br>---------------------
+<br><strong>Havengul Mystery</strong>
+<br>When this land transforms into Havengul Mystery, return target creature card from your graveyard to the battlefield.
+<br>When the creature put onto the battlefield with Havengul Mystery leaves the battlefield, transform Havengul Mystery.
+<br>T, Pay 1 life: Add B.",<em>(=SLD 609)</em>,0.33,0.58,19.99,0.5,0.52,Normal
+475511,"Vikya, Scorching Stalwart",Vikya Scorching Stalwart,https://tcgplayer-cdn.tcgplayer.com/product/475511_200w.jpg,1,3054,https://cpt.tcgcsv.com/fdQ5,2026-03-17T16:33:57.867,1,R,11,Legendary Creature — Human Warrior,2,4,"Training <em>(Whenever this creature attacks with another creature with greater power, put a +1/+1 counter on this creature.)</em>
+<br>
+4R, UT, Discard a card: Vikya, Scorching Stalwart deals damage equal to its power to any target. If excess damage was dealt to a creature this way, draw a card. <em>(UT is the untap symbol.)</em>",<em>(=SLD 429)</em>,0.13,0.4,20.0,0.36,0.18,Normal
+475512,"Maarika, Brutal Gladiator",Maarika Brutal Gladiator,https://tcgplayer-cdn.tcgplayer.com/product/475512_200w.jpg,1,3054,https://cpt.tcgcsv.com/gdQ5,2026-08-26T19:14:50.887,1,R,15,Legendary Creature — Human Warrior,7,4,"Maarika, Brutal Gladiator must be blocked if able.
+<br>
+As long as it's your turn, Maarika has indestructible.
+<br>
+Whenever Maarika deals damage to a creature, if that creature was dealt excess damage this turn, that creature's controller sacrifices a noncreature, nonland permanent.",<em>(=SLD 435)</em>,1.16,2.2,14.08,2.0,2.5,Normal
+475513,Aisha of Sparks and Smoke,Aisha of Sparks and Smoke,https://tcgplayer-cdn.tcgplayer.com/product/475513_200w.jpg,1,3054,https://cpt.tcgcsv.com/hdQ5,2026-03-20T22:42:31.72,1,R,12,Legendary Creature — Human Warrior,4,2,"Prowess <em>(Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)</em>
+<br>
+(R/W): Aisha of Sparks and Smoke gains first strike until end of turn.
+<br>
+Whenever Aisha deals combat damage, you may cast a sorcery spell from your hand with mana value less than or equal to that damage without paying its mana cost.",<em>(=SLD 430)</em>,0.25,0.62,7.17,0.57,0.59,Normal
+475514,The Howling Abomination,The Howling Abomination,https://tcgplayer-cdn.tcgplayer.com/product/475514_200w.jpg,1,3054,https://cpt.tcgcsv.com/jdQ5,2025-12-11T21:24:09.233,1,R,13,Legendary Creature — Human Beast Warrior,5,5,"Haste
+<br>
+The Howling Abomination has trample as long as you've cast three or more spells this turn.
+<br>
+Whenever The Howling Abomination becomes the target of a spell, it gets +2/+2 until end of turn and deals 2 damage to each opponent.",<em>(=SLD 431)</em>,0.01,0.43,20.0,0.35,,Normal
+475515,"Baldin, Century Herdmaster",Baldin Century Herdmaster,https://tcgplayer-cdn.tcgplayer.com/product/475515_200w.jpg,1,3054,https://cpt.tcgcsv.com/kdQ5,2026-03-16T19:31:28.617,1,R,10,Legendary Creature — Human Warrior,0,7,"As long as it's your turn, each creature assigns combat damage equal to its toughness rather than its power.
+<br>
+Whenever Baldin, Century Herdmaster attacks, up to one hundred target creatures each get +0/+X until end of turn, where X is the number of cards in your hand.",<em>(=SLD 428)</em>,0.3,1.15,9.99,1.15,0.75,Normal
+475516,"Zethi, Arcane Blademaster",Zethi Arcane Blademaster,https://tcgplayer-cdn.tcgplayer.com/product/475516_200w.jpg,1,3054,https://cpt.tcgcsv.com/ldQ5,2026-03-20T22:43:35.947,1,R,17,Legendary Creature — Human Soldier,3,3,"Multikicker (W/U)
+<br>
+When Zethi, Arcane Blademaster enters the battlefield, exile up to X target instant cards from your graveyard, where X is the number of times Zethi was kicked. Put a kick counter on each of them.
+<br>
+Whenever Zethi attacks, copy each exiled card you own with a kick counter on it. You may cast the copies.",<em>(=SLD 432)</em>,1.58,3.14,11.59,3.2,3.46,Normal
+475517,"Immard, the Stormcleaver",Immard the Stormcleaver,https://tcgplayer-cdn.tcgplayer.com/product/475517_200w.jpg,1,3054,https://cpt.tcgcsv.com/mdQ5,2025-05-15T20:13:56.517,1,R,14,Legendary Creature — Human Soldier,4,4,"Whenever Immard, the Stormcleaver enters the battlefield or attacks, put a charge counter on it or remove one from it. When you remove a counter this way, choose one —
+<br>
+• Immard deals 4 damage to any target.
+<br>
+• Immard gains lifelink and indestructible until end of turn.",<em>(=SLD 434)</em>,0.19,0.48,6.69,0.39,,Normal
+475518,"Tadeas, Juniper Ascendant",Tadeas Juniper Ascendant,https://tcgplayer-cdn.tcgplayer.com/product/475518_200w.jpg,1,3054,https://cpt.tcgcsv.com/ndQ5,2025-02-03T14:53:19.653,1,R,16,Legendary Creature — Human Monk,1,3,"Reach
+<br>
+Tadeas has hexproof unless it's attacking.
+<br>
+Whenever a creature you control with reach attacks, untap it and it can't be blocked by creatures with greater power this combat.
+<br>
+Whenever one or more creatures you control deal combat damage to a player, draw a card.",<em>(=SLD 433)</em>,0.59,1.01,19.99,0.8,0.74,Normal
+513290,"Malik, Grim Manipulator",Malik Grim Manipulator,https://tcgplayer-cdn.tcgplayer.com/product/513290_200w.jpg,1,3054,https://cpt.tcgcsv.com/Qk76,2026-05-08T00:33:18.773,1,M,23,Legendary Creature — Human Rogue,4,3,"When Malik, Grim Manipulator enters the battlefield, you and target opponent each secretly choose a creature that player controls. Then those choices are revealed, and that player sacrifices those creatures.
+<br>
+Whenever an opponent sacrifices a creature, you create a Treasure token.",,4.0,5.41,35.94,5.08,5.24,Normal
+513291,"Gregor, Shrewd Magistrate",Gregor Shrewd Magistrate,https://tcgplayer-cdn.tcgplayer.com/product/513291_200w.jpg,1,3054,https://cpt.tcgcsv.com/Rk76,2026-02-16T11:56:24.27,1,M,21,Legendary Creature — Human Advisor,1,3,"Skulk <em>(This creature can't be blocked by creatures with greater power.)</em>
+<br>
+Whenever Gregor, Shrewd Magistrate deals combat damage to a player, draw cards equal to its power.",,3.57,5.5,96.95,4.24,4.59,Normal
+513292,"Hansk, Slayer Zealot",Hansk Slayer Zealot,https://tcgplayer-cdn.tcgplayer.com/product/513292_200w.jpg,1,3054,https://cpt.tcgcsv.com/Sk76,2025-10-10T01:43:38.67,1,M,22,Legendary Creature — Human Archer,4,4,"At the beginning of your upkeep, target opponent creates three Walker tokens. <em>(They're 2/2 black Zombie creatures.)</em>
+<br>
+T: Hansk, Slayer Zealot deals 2 damage to target creature.
+<br>
+Whenever a Zombie an opponent controls dies, draw a card.",,4.6,8.1,97.14,7.39,7.38,Normal
+513294,"Enkira, Hostile Scavenger",Enkira Hostile Scavenger,https://tcgplayer-cdn.tcgplayer.com/product/513294_200w.jpg,1,3054,https://cpt.tcgcsv.com/Vk76,2025-10-10T00:42:47.893,1,M,20,Legendary Creature — Human Warrior,3,3,"When Enkira, Hostile Scavenger enters the battlefield, create two Walker tokens. <em>(They're 2/2 black Zombie creatures.)</em>
+<br>
+As long as Enkira is equipped, it must be blocked if able.
+<br>
+Whenever Enkira and at least two Zombies attack, Enkira gains indestructible until end of turn/",,0.6,1.0,9999.0,0.98,1.12,Normal
+513295,"Greymond, Avacyn's Stalwart",Greymond Avacyns Stalwart,https://tcgplayer-cdn.tcgplayer.com/product/513295_200w.jpg,1,3054,https://cpt.tcgcsv.com/Wk76,2026-03-16T13:31:14.197,1,M,18,Legendary Creature — Human Soldier,3,4,"As Greymond, Avacyn's Stalwart enters the battlefield, choose two abilities from among first strike, vigilance, and lifelink.
+<br>
+Humans you control have each of the chosen abilities.
+<br>
+As long as you control four or more Humans, Humans you control get +2/+2.",,38.51,59.53,689.99,52.97,53.27,Normal
+513296,Gisa's Favorite Shovel,Gisas Favorite Shovel,https://tcgplayer-cdn.tcgplayer.com/product/513296_200w.jpg,1,3054,https://cpt.tcgcsv.com/Xk76,2023-09-08T04:03:58.997,1,M,19,Legendary Artifact — Equipment,,,"Equipped creature gets +2/+0 and has menace.
+<br>
+Whenever equipped creature attacks, defending player sacrifices a creature. If they do, you create a Walker token. <em>(It's a 2/2 black Zombie creature.)</em>
+<br>
+Equip 4",,20.33,25.9,115.21,25.65,39.98,Normal
+630002,"Rashel, Fist of Torm",Rashel Fist of Torm,https://tcgplayer-cdn.tcgplayer.com/product/630002_200w.jpg,1,3054,https://cpt.tcgcsv.com/3037,2026-06-01T23:12:46.573,1,R,24,Legendary Creature — Human Knight,2,4,"Double strike
+<br>Auras you control have exalted. <em>(Whenever a creature you control attacks alone, it gets +1/+1 until end of turn for each instance of exalted among permanents you control.)",,13.0,15.82,75.98,15.01,15.98,Normal
+630003,"Mathise, Surge Channeler",Mathise Surge Channeler,https://tcgplayer-cdn.tcgplayer.com/product/630003_200w.jpg,1,3054,https://cpt.tcgcsv.com/5037,2025-05-02T18:05:08.363,1,R,25,Legendary Creature — Human Elf Shaman,1,1,"Whenever you cast an instant or sorcery spell with mana value 3 or greater, roll a d20.
+<br>1-9 | Each player draws a card.
+<br>10-19 | You draw a card.
+<br>20 | Copy that spell. You may choose new targets for the copy.",,4.95,7.09,15.0,6.09,,Normal
+630004,"Evin, Waterdeep Opportunist",Evin Waterdeep Opportunist,https://tcgplayer-cdn.tcgplayer.com/product/630004_200w.jpg,1,3054,https://cpt.tcgcsv.com/6037,2025-05-02T18:08:35.643,1,R,26,Legendary Creature — Human Rogue,2,4,"Menace
+<br>Ward—Sacrifice a creature.
+<br>Forge, Neverwinter Charalatan gets a +2/+0 for each Treasure you control.
+<br>Whenever one or more players sacrifice one or more creatures, you create a tapped Treasure token. This ability triggers only once each turn.",,10.68,12.64,9999.0,11.45,,Normal
+630005,"Jurin, Leading the Charge",Jurin Leading the Charge,https://tcgplayer-cdn.tcgplayer.com/product/630005_200w.jpg,1,3054,https://cpt.tcgcsv.com/7037,2025-05-02T18:12:23.057,1,R,27,Legendary Creature — Human Barbarian,4,6,"Haste
+<br>Holga, Relentless Rager must be blocked if able.
+<br>Whenever Holga attacks, each creature you control attacking a player gets +1/+0 until end of turn for reach creature that player controls.",,1.24,1.99,14.0,1.29,,Normal
+630006,Themberchaud,Themberchaud,https://tcgplayer-cdn.tcgplayer.com/product/630006_200w.jpg,1,3054,https://cpt.tcgcsv.com/8037,2026-02-12T18:29:50.14,1,R,28,Legendary Creature — Dragon,5,5,"Trample
+<br>When Themberchaud enters the battlefield, he deals X damage to each other creature without flying and each player, where X is the number of Mountains you control.
+<br>You may exert Themberchaud as he attacks. When you do, he gains flying until end of turn. <em>(An exerted creature won’t untap during your next untap step.)</em>",,19.05,24.97,113.16,22.87,24.96,Normal
+630007,"Casal, Lurkwood Pathfinder",Casal Lurkwood Pathfinder,https://tcgplayer-cdn.tcgplayer.com/product/630007_200w.jpg,1,3054,https://cpt.tcgcsv.com/9037,2025-05-02T18:17:22.65,2,R,29,Legendary Creature — Tiefling Druid // Bird Bear,3,3,"<strong>Casal, Lurkwood Pathfinder 3G</strong>
+<br>Vigilance
+<br>When Casal enters, search your library for a Forest card, put it onto the battlefield tapped, then shuffle.
+<br>Whenever Casal attacks, you may pay 1G. If you do, transform her.
+<br>
+<br><strong>Casal, Pathbreaker Owlbear</strong>
+<br>Vigilance, trample
+<br>When this creature transforms into Casal, Pathbreaker Owlbear, other legendary creatures you control get +2/+2 and gain trample until end of turn.
+<br>At the beginning of your upkeep, transform Casal.",,30.6,34.66,9999.0,28.49,,Normal
+630008,"Bohn, Beguiling Balladeer",Bohn Beguiling Balladeer,https://tcgplayer-cdn.tcgplayer.com/product/630008_200w.jpg,1,3054,https://cpt.tcgcsv.com/b037,2026-11-16T18:35:05.837,1,R,30,Legendary Creature — Human Bard,3,3,"Each nonland card in your hand without foretell has foretell. Its foretell cost is equal to its mana cost reduced by 2. <em>(During your turn, you may pay 2 and exile it from your hand face down. Cast it on a later turn for its foretell cost.)</em>
+<br>Whenever you cast your second spell each turn, goad target creature an opponent controls.",,7.99,10.54,50.79,9.25,10.18,Normal

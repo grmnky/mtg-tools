@@ -1,0 +1,145 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extNumber,extSubType,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName
+484633,Towashi,Towashi,https://tcgplayer-cdn.tcgplayer.com/product/484633_200w.jpg,1,23109,https://cpt.tcgcsv.com/HST5,2023-09-18T19:37:16.993,1,T,67,Plane — Kamigawa,"Modified creatures you control have trample and ""Whenever this creature deals combat damage to a player or planeswalker, draw a card."" <em>(Equipment, Auras you control, and counters are modifications.)</em>
+<br>
+Whenever chaos ensues, distribute three +1/+1 counters among one, two, or three target creatures you control.",1.06,2.41,6.11,1.51,,Normal
+484634,Spatial Merging,Spatial Merging,https://tcgplayer-cdn.tcgplayer.com/product/484634_200w.jpg,1,23109,https://cpt.tcgcsv.com/JST5,2023-07-23T12:08:56.29,1,T,158,Phenomenon,"When you encounter Spatial Merging, reveal cards from the top of your planar deck until you reveal two plane cards. Simultaneously planeswalk to both of them. Put all other cards revealed this way on the bottom of your planar deck in any order.",0.14,0.44,5.0,0.33,,Normal
+484637,Isle of Vesuva,Isle of Vesuva,https://tcgplayer-cdn.tcgplayer.com/product/484637_200w.jpg,1,23109,https://cpt.tcgcsv.com/MST5,2023-07-23T12:03:09.337,1,T,147,Plane — Dominaria,"Whenever a nontoken creature enters the battlefield, its controller creates a token that's a copy of that creature.
+<br>
+Whenever chaos ensues, destroy target creature and all other creatures with the same name as that creature.",0.01,0.38,5.22,0.32,,Normal
+490480,Panopticon,Panopticon,https://tcgplayer-cdn.tcgplayer.com/product/490480_200w.jpg,1,23109,https://cpt.tcgcsv.com/DcX5,2023-07-23T12:07:02.737,1,T,153,Plane — Mirrodin,"When you planeswalk to Panopticon, draw a card.
+<br>
+At the beginning of your draw step, draw an additional card.
+<br>
+Whenever chaos ensues, draw a card.",0.29,0.58,5.22,0.46,,Normal
+490481,Nyx,Nyx,https://tcgplayer-cdn.tcgplayer.com/product/490481_200w.jpg,1,23109,https://cpt.tcgcsv.com/FcX5,2023-07-23T12:06:19.88,1,T,61,Plane — Theros,"Nontoken creatures are enchantments in addition to their other types.
+<br>
+<em>Constellation</em> — Whenever an enchantment enters the battlefield under your control, you gain 1 life.
+<br>
+Whenever chaos ensues, choose a color. Add an amount of mana of that color equal to your devotion to that color.",1.99,4.18,7.99,3.97,,Normal
+490482,Esper,Esper,https://tcgplayer-cdn.tcgplayer.com/product/490482_200w.jpg,1,23109,https://cpt.tcgcsv.com/GcX5,2023-07-23T12:01:10.413,1,T,49,Plane — Alara,"Artifact spells cost 1 less to cast.
+<br>
+Whenever chaos ensues, creatures you control that are white, blue, and/or black become artifacts in addition to their other types until end of turn. Then each artifact creature you control gains vigilance, menace, and lifelink until end of turn.",1.06,7.62,9.99,7.16,,Normal
+490483,Jund,Jund,https://tcgplayer-cdn.tcgplayer.com/product/490483_200w.jpg,1,23109,https://cpt.tcgcsv.com/HcX5,2023-07-23T12:03:29.583,1,T,148,Plane — Alara,"Whenever a player casts a creature spell that's black, red, or green, it gains devour 5. <em>(As the creature enters the battlefield, its controller may sacrifice any number of creatures. The creature enters the battlefield with five times that many +1/+1 counters on it.)</em>
+<br>
+Whenever chaos ensues, create two 1/1 red Goblin creature tokens.",0.15,0.4,5.22,0.26,,Normal
+491254,Grove of the Dreampods,Grove of the Dreampods,https://tcgplayer-cdn.tcgplayer.com/product/491254_200w.jpg,1,23109,https://cpt.tcgcsv.com/6wX5,2023-07-23T12:02:21.313,1,T,145,Plane — Fabacin,"When you planeswalk to Grove of the Dreampods and at the beginning of your upkeep, reveal cards from the top of your library until you reveal a creature card. Put that card onto the battlefield and the rest on the bottom of your library in a random order.
+<br>
+Whenever chaos ensues, return target creature card from your graveyard to the battlefield.",0.16,0.3,5.22,0.24,,Normal
+491255,Bloodhill Bastion,Bloodhill Bastion,https://tcgplayer-cdn.tcgplayer.com/product/491255_200w.jpg,1,23109,https://cpt.tcgcsv.com/7wX5,2023-10-12T16:45:04.95,1,T,140,Plane — Equilor,"Whenever a creature enters the battlefield, it gains double strike and haste until end of turn.
+<br>
+Whenever chaos ensues, exile target nontoken creature you control, then return it to the battlefield under your control.",0.21,0.44,6.49,0.36,,Normal
+491257,The Golden City of Orazca,The Golden City of Orazca,https://tcgplayer-cdn.tcgplayer.com/product/491257_200w.jpg,1,23109,https://cpt.tcgcsv.com/9wX5,2023-07-23T12:11:04.067,1,T,52,Plane — Ixalan,"Ascend <em>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</em>
+<br>
+Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. Then draw a card if you have the city's blessing.
+<br>
+Whenever chaos ensues, you may put a permanent card from your hand onto the battlefield tapped.",0.37,1.58,5.99,0.99,,Normal
+491258,Kharasha Foothills,Kharasha Foothills,https://tcgplayer-cdn.tcgplayer.com/product/491258_200w.jpg,1,23109,https://cpt.tcgcsv.com/bwX5,2023-07-23T12:04:08.27,1,T,149,Plane — Mongseng,"Whenever a creature you control attacks a player, for each other opponent, you may create a token that's a copy of that creature, tapped and attacking that opponent. Exile those tokens at the beginning of the next end step.
+<br>
+Whenever chaos ensues, you may sacrifice any number of creatures. If you do, Kharasha Foothills deals that much damage to target creature.",0.2,0.43,16.03,0.29,,Normal
+491260,Chaotic Aether,Chaotic Aether,https://tcgplayer-cdn.tcgplayer.com/product/491260_200w.jpg,1,23109,https://cpt.tcgcsv.com/dwX5,2023-07-23T11:59:56.79,1,T,141,Phenomenon,"When you encounter Chaotic Aether, each blank roll of the planar die is a Chaos roll until a player planeswalks away from a plane. <em>(Then planeswalk away from this phenomenon.)</em>",0.23,0.44,5.75,0.34,,Normal
+491261,Riptide Island,Riptide Island,https://tcgplayer-cdn.tcgplayer.com/product/491261_200w.jpg,1,23109,https://cpt.tcgcsv.com/fwX5,2023-07-23T12:08:06.53,1,T,64,Plane — Dominaria,"When you planeswalk to Riptide Island and at the beginning of your upkeep, create two 1/1 colorless Sliver creature tokens.
+<br>
+Whenever chaos ensues, Slivers you control gain haste and get +X/+X until end of turn, where X is the number of Slivers you control.",1.06,5.66,8.0,5.63,,Normal
+491262,The Great Aerie,The Great Aerie,https://tcgplayer-cdn.tcgplayer.com/product/491262_200w.jpg,1,23109,https://cpt.tcgcsv.com/gwX5,2023-07-23T12:11:19.623,1,T,53,Plane — Tarkir,"When you planeswalk to The Great Aerie and at the beginning of your upkeep, bolster 3. <em>(Choose a creature with the least toughness among creatures you control and put three +1/+1 counters on it.)</em>
+<br>
+Whenever chaos ensues, choose up to one target creature you control and up to one target creature an opponent controls. Each of those creatures deals damage equal to its toughness to the other.",0.35,1.49,5.22,1.35,,Normal
+491263,Megaflora Jungle,Megaflora Jungle,https://tcgplayer-cdn.tcgplayer.com/product/491263_200w.jpg,1,23109,https://cpt.tcgcsv.com/hwX5,2023-07-23T12:04:56.14,1,T,57,Plane — Gargantikar,"Each creature with mana value 2 or less gets +2/+2.
+<br>
+Whenever chaos ensues, create a 1/1 green Insect creature token with flying named Butterfly.",0.98,1.88,5.22,1.04,,Normal
+491271,Mutual Epiphany,Mutual Epiphany,https://tcgplayer-cdn.tcgplayer.com/product/491271_200w.jpg,1,23109,https://cpt.tcgcsv.com/rwX5,2023-07-23T12:05:16.147,1,T,151,Phenomenon,"When you encounter Mutual Epiphany, each player draws four cards. <em>(Then planeswalk away from this phenomenon.)</em>",0.21,0.4,19.95,0.31,,Normal
+491274,Sokenzan,Sokenzan,https://tcgplayer-cdn.tcgplayer.com/product/491274_200w.jpg,1,23109,https://cpt.tcgcsv.com/vwX5,2023-07-23T12:08:40.4,1,T,157,Plane — Kamigawa,"All creatures get +1/+1 and have haste.
+<br>
+Whenever chaos ensues, untap all creatures that attacked this turn. If it's a main phase, there is an additional combat phase after this phase, followed by an additional main phase.",0.3,0.51,19.95,0.36,,Normal
+491277,Inys Haen,Inys Haen,https://tcgplayer-cdn.tcgplayer.com/product/491277_200w.jpg,1,23109,https://cpt.tcgcsv.com/zwX5,2023-07-23T12:02:52.977,1,T,54,Plane — Cridhe,"When you planeswalk to Inys Haen and at the beginning of your upkeep, mill three cards.
+<br>
+When you planeswalk away from Inys Haen, each player returns all land cards from their graveyard to the battlefield tapped.
+<br>
+Whenever chaos ensues, return target nonland card from your graveyard to your hand.",1.86,4.99,19.95,3.1,,Normal
+491524,Stensia,Stensia,https://tcgplayer-cdn.tcgplayer.com/product/491524_200w.jpg,1,23109,https://cpt.tcgcsv.com/vDX5,2023-07-23T12:09:10.607,1,T,159,Plane — Innistrad,"Whenever a creature deals damage to one or more players for the first time each turn, put a +1/+1 counter on it.
+<br>
+Whenever chaos ensues, each creature you control gains ""T: This creature deals 1 damage to target player or planeswalker."" until end of turn.",0.11,0.45,8888.0,0.25,,Normal
+491526,Ghirapur,Ghirapur,https://tcgplayer-cdn.tcgplayer.com/product/491526_200w.jpg,1,23109,https://cpt.tcgcsv.com/xDX5,2023-07-23T12:01:42.67,1,T,51,Plane — Kaladesh,"At the beginning of combat on your turn, until end of turn, each noncreature, non-Vehicle artifact you control becomes a 5/3 Vehicle in addition to its other types and gains trample, haste, and crew 2.
+<br>
+Whenever chaos ensues, return target noncreature artifact card from your graveyard to your hand.",0.98,3.14,11.44,3.14,,Normal
+491528,The Pit,The Pit,https://tcgplayer-cdn.tcgplayer.com/product/491528_200w.jpg,1,23109,https://cpt.tcgcsv.com/BDX5,2023-07-23T12:11:50.567,1,T,63,Plane — The Abyss,"When you planeswalk to The Pit, each player creates their choice of a 3/3 white Angel creature token with flying or a 6/6 black Demon creature token with flying, trample, and ""At the beginning of your upkeep, sacrifice another creature. If you can't, this creature deals 6 damage to you.""
+<br>
+Whenever chaos ensues, each player sacrifices a nonartifact creature.",1.06,2.0,6.48,1.52,,Normal
+491532,Stronghold Furnace,Stronghold Furnace,https://tcgplayer-cdn.tcgplayer.com/product/491532_200w.jpg,1,23109,https://cpt.tcgcsv.com/GDX5,2023-07-23T12:09:41.42,1,T,160,Plane — Rath,"If a source would deal damage to a permanent or player, it deals double that damage instead.
+<br>
+Whenever chaos ensues, Stronghold Furnace deals 1 damage to any target.",0.12,0.4,5.22,0.29,,Normal
+491535,Naktamun,Naktamun,https://tcgplayer-cdn.tcgplayer.com/product/491535_200w.jpg,1,23109,https://cpt.tcgcsv.com/KDX5,2023-07-23T12:05:31.863,1,T,58,Plane — Amonkhet,"Each creature card in your graveyard has embalm. Its embalm cost is equal to its mana cost. <em>(Exile a creature card from your graveyard and pay its embalm cost: Create a token that's a copy of it, except it's a white Zombie in addition to its other types with no mana cost. Embalm only as a sorcery.)</em>",1.06,3.68,9.93,1.79,,Normal
+491537,Enigma Ridges,Enigma Ridges,https://tcgplayer-cdn.tcgplayer.com/product/491537_200w.jpg,1,23109,https://cpt.tcgcsv.com/MDX5,2023-07-23T12:00:52.613,1,T,48,Plane — Echoir,"When you planeswalk to Enigma Ridges, each player who controls fewer lands than the player who controls the most lands searches their library for a number of basic land cards less than or equal to the difference, reveals them, puts them into their hand, then shuffles.
+<br>
+Whenever chaos ensues, draw a card, then you may put a land card from your hand onto the battlefield.",0.49,1.36,19.95,0.83,,Normal
+491539,The Caldaia,The Caldaia,https://tcgplayer-cdn.tcgplayer.com/product/491539_200w.jpg,1,23109,https://cpt.tcgcsv.com/PDX5,2023-07-23T12:10:33.233,1,T,47,Plane — Capenna,"Creature spells you cast from your hand have blitz 3. <em>(If you cast a spell for its blitz cost, it gains haste and ""When this creature dies, draw a card."" Sacrifice it at the beginning of the next end step.)</em>
+<br>
+Whenever chaos ensues, return target creature card from your graveyard to your hand.",2.66,4.87,19.95,3.34,,Normal
+491541,Norn's Seedcore,Norns Seedcore,https://tcgplayer-cdn.tcgplayer.com/product/491541_200w.jpg,1,23109,https://cpt.tcgcsv.com/RDX5,2023-07-23T12:06:05.797,1,T,60,Plane — New Phyrexia,"When you planeswalk to Norn's Seedcore, chaos ensues.
+<br>
+Whenever chaos ensues, reveal cards from the top of your planar deck until you reveal a plane card. Planeswalk to it, except don't planeswalk away from any plane. Put the rest of the revealed cards on the bottom of your planar deck in any order.",0.97,1.71,19.95,1.55,,Normal
+491544,The Aether Flues,The Aether Flues,https://tcgplayer-cdn.tcgplayer.com/product/491544_200w.jpg,1,23109,https://cpt.tcgcsv.com/VDX5,2023-07-23T12:10:16.6,1,T,139,Plane — Iquatana,"When you planeswalk to The Aether Flues and at the beginning of your upkeep, you may sacrifice a creature. If you do, reveal cards from the top of your library until you reveal a creature card, put that card onto the battlefield, then shuffle all other cards revealed this way into your library.
+<br>
+Whenever chaos ensues, you may put a creature card from your hand onto the battlefield.",0.16,0.58,5.22,0.36,,Normal
+491547,Unyaro,Unyaro,https://tcgplayer-cdn.tcgplayer.com/product/491547_200w.jpg,1,23109,https://cpt.tcgcsv.com/ZDX5,2023-07-23T12:13:27.9,1,T,68,Plane — Zhalfir,"At the beginning of your end step, if you planeswalked to Unyaro this turn, untap all creatures. They phase out until a player planeswalks. <em>(Treat them and anything attached to them as though they didn't exist.)</em>
+<br>
+Whenever chaos ensues, create two 2/2 white and blue Knight creature tokens with vigilance.",5.12,8.22,19.95,8.22,,Normal
+491549,Valor's Reach,Valors Reach,https://tcgplayer-cdn.tcgplayer.com/product/491549_200w.jpg,1,23109,https://cpt.tcgcsv.com/_DX5,2023-07-23T12:13:43.65,1,T,69,Plane — Kylem,"Whenever your team attacks with exactly two creatures, those creatures gain double strike until end of turn.
+<br>
+Whenever chaos ensues, untap up to two target creatures your team controls. If it's a main phase, there is an additional combat phase after this phase, followed by an additional main phase.",0.47,0.63,19.95,0.57,,Normal
+491551,Planewide Disaster,Planewide Disaster,https://tcgplayer-cdn.tcgplayer.com/product/491551_200w.jpg,1,23109,https://cpt.tcgcsv.com/2FX5,2023-07-23T12:07:27.337,1,T,154,Phenomenon,"When you encounter Planewide Disaster, destroy all creatures. <em>(Then planeswalk away from this phenomenon.)</em>",0.15,0.35,7.32,0.28,,Normal
+491552,Truga Jungle,Truga Jungle,https://tcgplayer-cdn.tcgplayer.com/product/491552_200w.jpg,1,23109,https://cpt.tcgcsv.com/3FX5,2023-07-23T12:12:47.363,1,T,161,Plane — Ergamon,"All lands have ""T: Add one mana of any color.""
+<br>
+Whenever chaos ensues, reveal the top three cards of your library. Put all land cards revealed this way into your hand and the rest on the bottom of your library in any order.",0.19,0.4,19.95,0.28,,Normal
+491555,The Western Cloud,The Western Cloud,https://tcgplayer-cdn.tcgplayer.com/product/491555_200w.jpg,1,23109,https://cpt.tcgcsv.com/7FX5,2023-07-23T12:12:04.247,1,T,70,Plane — Gobakhan,"Prevent all damage that would be dealt to creatures and planeswalkers you control.
+<br>
+Whenever chaos ensues, create three tapped Treasure tokens. They each deal 1 damage to each creature and each planeswalker.",2.45,5.42,8.99,2.45,,Normal
+491556,Turri Island,Turri Island,https://tcgplayer-cdn.tcgplayer.com/product/491556_200w.jpg,1,23109,https://cpt.tcgcsv.com/8FX5,2023-07-23T12:13:04.007,1,T,162,Plane — Ir,"Creature spells cost 2 less to cast.
+<br>
+Whenever chaos ensues, reveal the top three cards of your library. Put all creature cards revealed this way into your hand and the rest into your graveyard.",0.14,0.4,19.95,0.27,,Normal
+491557,Reality Shaping,Reality Shaping,https://tcgplayer-cdn.tcgplayer.com/product/491557_200w.jpg,1,23109,https://cpt.tcgcsv.com/9FX5,2023-07-23T12:07:51.57,1,T,155,Phenomenon,"When you encounter Reality Shaping, starting with you, each player may put a permanent card from their hand onto the battlefield. <em>(Then planeswalk away from this phenomenon.)</em>",0.15,0.44,19.95,0.26,,Normal
+491558,Ketria,Ketria,https://tcgplayer-cdn.tcgplayer.com/product/491558_200w.jpg,1,23109,https://cpt.tcgcsv.com/bFX5,2023-07-23T12:03:46.003,1,T,55,Plane — Ikoria,"When you planeswalk to Ketria and at the beginning of your upkeep, put your choice of a vigilance, menace, or trample counter on target creature you control.
+<br>
+Whenever chaos ensues, exile cards from the top of your library until you exile a nonland permanent card. Put that card onto the battlefield or into your hand.",1.08,4.97,13.07,2.81,,Normal
+491559,Gavony,Gavony,https://tcgplayer-cdn.tcgplayer.com/product/491559_200w.jpg,1,23109,https://cpt.tcgcsv.com/cFX5,2023-07-23T12:01:29.063,1,T,142,Plane — Innistrad,"All creatures have vigilance.
+<br>
+Whenever chaos ensues, creatures you control gain indestructible until end of turn.",0.12,0.48,19.95,0.29,,Normal
+491560,New Argive,New Argive,https://tcgplayer-cdn.tcgplayer.com/product/491560_200w.jpg,1,23109,https://cpt.tcgcsv.com/dFX5,2023-07-23T12:05:46.83,1,T,59,Plane — Dominaria,"Whenever a historic creature you control attacks, it gets +2/+2 until end of turn. <em>(Artifacts, legendaries, and Sagas are historic.)</em>
+<br>
+Whenever chaos ensues, reveal cards from the top of your library until you reveal a historic card. Put that card into your hand and the rest on the bottom of your library in a random order.",2.64,8.54,8.99,2.81,,Normal
+491561,Ten Wizards Mountain,Ten Wizards Mountain,https://tcgplayer-cdn.tcgplayer.com/product/491561_200w.jpg,1,23109,https://cpt.tcgcsv.com/fFX5,2023-07-23T12:09:56.753,1,T,66,Plane — Shenmeng,"Whenever you roll the planar die, put a +1/+1 counter on up to one target creature.
+<br>
+Whenever chaos ensues, creatures you control gain flying until end of turn.",2.05,4.0,8.99,2.77,,Normal
+491562,The Fertile Lands of Saulvinia,The Fertile Lands of Saulvinia,https://tcgplayer-cdn.tcgplayer.com/product/491562_200w.jpg,1,23109,https://cpt.tcgcsv.com/gFX5,2023-07-23T12:10:47.947,1,T,50,Plane — Antausia,"Whenever a player taps a land for mana, that player adds one mana of any type that land produced.
+<br>
+Whenever chaos ensues, reveal cards from the top of your planar deck until you reveal a plane card. Chaos ensues on that plane. Then put all cards revealed this way on the bottom of your planar deck in any order.",0.26,0.9,19.95,0.86,,Normal
+491563,The Wilds,The Wilds,https://tcgplayer-cdn.tcgplayer.com/product/491563_200w.jpg,1,23109,https://cpt.tcgcsv.com/hFX5,2023-07-23T12:12:20.387,1,T,71,Plane — Eldraine,"When you planeswalk to The Wilds and at the beginning of your upkeep, create a Food token.
+<br>
+Whenever chaos ensues, target player sacrifices a creature. If they do, you create a Food token. You create two Food tokens instead if the sacrificed creature's toughness was 4 or greater.",1.06,3.01,9.47,3.17,,Normal
+491564,Selesnya Loft Gardens,Selesnya Loft Gardens,https://tcgplayer-cdn.tcgplayer.com/product/491564_200w.jpg,1,23109,https://cpt.tcgcsv.com/jFX5,2023-07-23T12:08:22.73,1,T,156,Plane — Ravnica,"If an effect would create one or more tokens, it creates twice that many of those tokens instead.
+<br>
+If an effect would put one or more counters on a permanent, it puts twice that many of those counters on that permanent instead.
+<br>
+Whenever chaos ensues, until end of turn, whenever you tap a land for mana, add one mana of any type that land produced.",0.01,0.44,5.22,0.28,,Normal
+491565,Hedron Fields of Agadeem,Hedron Fields of Agadeem,https://tcgplayer-cdn.tcgplayer.com/product/491565_200w.jpg,1,23109,https://cpt.tcgcsv.com/kFX5,2023-07-23T12:02:36.4,1,T,146,Plane — Zendikar,"Creatures with power 7 or greater can't attack or block.
+<br>
+Whenever chaos ensues, create a 7/7 colorless Eldrazi creature token with annihilator 1. <em>(Whenever it attacks, defending player sacrifices a permanent.)</em>",0.23,0.48,19.95,0.29,,Normal
+491566,Paliano,Paliano,https://tcgplayer-cdn.tcgplayer.com/product/491566_200w.jpg,1,23109,https://cpt.tcgcsv.com/lFX5,2023-07-23T12:06:49.327,1,T,62,Plane — Fiora,"When one or more creatures you control deal combat damage to a player, if there is no monarch, you become the monarch.
+<br>
+Whenever chaos ensues, create a 1/1 black Assassin creature token with deathtouch and haste.",5.22,6.69,19.95,5.4,,Normal
+491567,The Great Forest,The Great Forest,https://tcgplayer-cdn.tcgplayer.com/product/491567_200w.jpg,1,23109,https://cpt.tcgcsv.com/mFX5,2023-07-23T12:11:33.327,1,T,144,Plane — Lorwyn,"Each creature assigns combat damage equal to its toughness rather than its power.
+<br>
+Whenever chaos ensues, creatures you control get +0/+2 and gain trample until end of turn.",0.1,0.54,4.7,0.33,,Normal
+491568,Undercity Reaches,Undercity Reaches,https://tcgplayer-cdn.tcgplayer.com/product/491568_200w.jpg,1,23109,https://cpt.tcgcsv.com/nFX5,2023-04-21T04:04:54.413,1,T,163,Plane — Ravnica,"Whenever a creature deals combat damage to a player, its controller may draw a card.
+<br>
+Whenever chaos ensues, you have no maximum hand size for the rest of the game.",0.29,0.56,7.47,0.38,,Normal
+491569,Krosa,Krosa,https://tcgplayer-cdn.tcgplayer.com/product/491569_200w.jpg,1,23109,https://cpt.tcgcsv.com/pFX5,2023-07-23T12:04:27.543,1,T,150,Plane — Dominaria,"All creatures get +2/+2.
+<br>
+Whenever chaos ensues, you may add WUBRG.",0.32,0.63,19.95,0.54,,Normal
+491570,Littjara,Littjara,https://tcgplayer-cdn.tcgplayer.com/product/491570_200w.jpg,1,23109,https://cpt.tcgcsv.com/qFX5,2023-07-23T12:04:43.33,1,T,56,Plane — Kaldheim,"When you planeswalk to Littjara and at the beginning of your upkeep, create a 2/2 blue Shapeshifter creature token with changeling. <em>(It is every creature type.)</em>",5.22,6.99,19.95,5.23,,Normal
+491571,Strixhaven,Strixhaven,https://tcgplayer-cdn.tcgplayer.com/product/491571_200w.jpg,1,23109,https://cpt.tcgcsv.com/rFX5,2023-07-23T12:09:26.683,1,T,65,Plane — Arcavios,"Instant and sorcery spells players cast have demonstrate. <em>(Whenever a player casts an instant or sorcery spell, they may copy it. If they do, they choose an opponent to also copy it. Players may choose new targets for their copies.)</em>",0.83,1.48,19.95,1.31,,Normal
+491572,Glimmervoid Basin,Glimmervoid Basin,https://tcgplayer-cdn.tcgplayer.com/product/491572_200w.jpg,1,23109,https://cpt.tcgcsv.com/sFX5,2023-07-23T12:02:04.8,1,T,143,Plane — Mirrodin,"Whenever a player casts an instant or sorcery spell with a single target, that player copies that spell for each other spell, permanent, card not on the battlefield, and/or player the spell could target. Each copy targets a different one of them.
+<br>
+Whenever chaos ensues, choose target creature. Each player except that creature's controller creates a token that's a copy of that creature.",0.18,0.4,5.22,0.32,,Normal
+491573,Orochi Colony,Orochi Colony,https://tcgplayer-cdn.tcgplayer.com/product/491573_200w.jpg,1,23109,https://cpt.tcgcsv.com/tFX5,2023-07-23T12:06:34.28,1,T,152,Plane — Kamigawa,"Whenever a creature you control deals combat damage to a player, you may search your library for a basic land card, put it onto the battlefield tapped, then shuffle.
+<br>
+Whenever chaos ensues, target creature can't be blocked this turn.",0.07,0.4,19.95,0.29,,Normal

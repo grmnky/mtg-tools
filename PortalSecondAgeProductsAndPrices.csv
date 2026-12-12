@@ -1,0 +1,316 @@
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,extRarity,extSubType,extP,extT,extOracleText,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extFlavorText,extNumber,extUPC
+86,Abyssal Nightstalker,Abyssal Nightstalker,https://tcgplayer-cdn.tcgplayer.com/product/86_200w.jpg,1,87,https://cpt.tcgcsv.com/L2,2025-05-20T20:46:52.257,1,U,Creature — Nightstalker,2,2,"If Abyssal Nightstalker attacks and isn’t blocked, your opponent chooses and discards a card from his or her hand. <em>(Ignore this effect if your opponent doesn’t have any cards.)</em>",0.35,0.51,7.3,0.51,,Normal,,,
+87,Air Elemental,Air Elemental,https://tcgplayer-cdn.tcgplayer.com/product/87_200w.jpg,1,87,https://cpt.tcgcsv.com/M2,2025-05-20T20:48:46.54,1,U,Creature — Elemental,4,4,Flying,0.04,0.33,1.62,0.12,,Normal,"<em>As insubstantial, and as powerful, as the wind that carries it.</em>",,
+88,Alaborn Cavalier,Alaborn Cavalier,https://tcgplayer-cdn.tcgplayer.com/product/88_200w.jpg,1,87,https://cpt.tcgcsv.com/N2,2025-05-20T20:50:02.737,1,U,Creature — Knight,2,2,"If Alaborn Cavalier attacks, you may choose to tap any one creature. <em>(Tapped creatures can't block.)</em>",0.2,0.43,7.3,0.3,,Normal,"<em>""Course he ran! </em>I <em>wouldn't want to stare down that barrel, either!""
+<br>
+—Alaborn soldier</em>",,
+89,Alaborn Grenadier,Alaborn Grenadier,https://tcgplayer-cdn.tcgplayer.com/product/89_200w.jpg,1,87,https://cpt.tcgcsv.com/P2,2025-05-20T20:52:29.087,1,C,Creature — Soldier,2,2,Attacking doesn’t cause Alaborn Grenadier to tap.,0.1,0.44,7.17,0.41,0.18,Normal,"<em>""Ever proud, ever vigilant.""
+<br>
+—Grenadier motto</em>",,
+90,Alaborn Musketeer,Alaborn Musketeer,https://tcgplayer-cdn.tcgplayer.com/product/90_200w.jpg,1,87,https://cpt.tcgcsv.com/Q2,2025-05-20T20:52:58.253,1,C,Creature — Soldier,2,1,Alaborn Musketeer can block creatures with flying.,0.19,0.4,14.99,0.35,0.19,Normal,<em>Muskets gave the Alaborn army an advantage it had long lacked—air defense.</em>,,
+91,Alaborn Trooper,Alaborn Trooper,https://tcgplayer-cdn.tcgplayer.com/product/91_200w.jpg,1,87,https://cpt.tcgcsv.com/R2,2025-05-20T20:53:29.653,1,C,Creature — Soldier,2,3,,0.04,0.25,7.17,0.28,0.1,Normal,"<em>""I dedicate my body to my country
+<br>
+And my life to my King.""
+<br>
+—Alaborn Soldier's Oath</em>",,
+92,Alaborn Veteran,Alaborn Veteran,https://tcgplayer-cdn.tcgplayer.com/product/92_200w.jpg,1,87,https://cpt.tcgcsv.com/S2,2025-05-20T20:56:33.303,1,R,Creature — Knight,2,2,"On your turn, before you attack, you may tap Alaborn Veteran to give any one creature +2/+2 until the end of the turn.",0.24,0.74,47.0,0.75,,Normal,,,
+93,Alaborn Zealot,Alaborn Zealot,https://tcgplayer-cdn.tcgplayer.com/product/93_200w.jpg,1,87,https://cpt.tcgcsv.com/T2,2025-05-20T20:56:58.157,1,U,Creature — Soldier,1,1,"If Alaborn Zealot blocks, destroy both Alaborn Zealot and the creature it blocks. <em>(Destroy both creatures before you deal damage.)</em>",3.11,3.67,6.36,4.33,,Normal,,,
+94,Alluring Scent,Alluring Scent,https://tcgplayer-cdn.tcgplayer.com/product/94_200w.jpg,1,87,https://cpt.tcgcsv.com/V2,2025-05-20T20:59:32.877,1,R,Sorcery,,,"Choose any one creature. This turn, all creatures able to block it do so.",1.75,3.0,6.45,3.46,,Normal,<em>No earthly armor is protection against this sweetness.</em>,,
+95,Ancient Craving,Ancient Craving,https://tcgplayer-cdn.tcgplayer.com/product/95_200w.jpg,1,87,https://cpt.tcgcsv.com/W2,2025-05-20T20:59:57.387,1,R,Sorcery,,,Draw 3 cards. You lose 3 life.,2.13,4.69,199.99,5.0,,Normal,"<em>""Knowledge demands sacrifice.""
+<br>
+—Tojira, swamp queen</em>",,
+96,Angel of Fury,Angel of Fury,https://tcgplayer-cdn.tcgplayer.com/product/96_200w.jpg,1,87,https://cpt.tcgcsv.com/X2,2025-05-20T21:00:16.557,1,R,Creature — Angel,3,5,"Flying
+<br>
+If Angel of Fury is put into your graveyard from play, you may choose to shuffle Angel of Fury into your library.",1.23,3.62,96.95,4.27,1.3,Normal,,,
+97,Angel of Mercy,Angel of Mercy,https://tcgplayer-cdn.tcgplayer.com/product/97_200w.jpg,1,87,https://cpt.tcgcsv.com/Z2,2025-05-21T11:35:51.88,1,U,Creature — Angel,3,3,"Flying
+<br>
+When Angel of Mercy comes into play from your hand, you gain 3 life.",0.14,0.38,7.17,0.28,0.23,Normal,,,
+98,Angelic Blessing,Angelic Blessing,https://tcgplayer-cdn.tcgplayer.com/product/98_200w.jpg,1,87,https://cpt.tcgcsv.com/-2,2025-05-21T11:40:37.207,1,C,Sorcery,,,Any one creature gets +3/+3 and gains flying until the end of the turn.,0.17,0.35,1.71,0.35,,Normal,<em>The man who rose up to fight was not the same man knocked down.</em>,,
+99,Angelic Wall,Angelic Wall,https://tcgplayer-cdn.tcgplayer.com/product/99_200w.jpg,1,87,https://cpt.tcgcsv.com/_2,2025-05-21T11:41:17.67,1,C,Creature — Wall,0,4,"Flying
+<br>
+Walls can't attack.",0.4,1.41,96.95,6.42,,Normal,"<em>Be at peace, and observe its beauty. Be at war, and feel its justice.</em>",,
+100,Apprentice Sorcerer,Apprentice Sorcerer,https://tcgplayer-cdn.tcgplayer.com/product/100_200w.jpg,1,87,https://cpt.tcgcsv.com/03,2025-05-21T11:43:37.343,1,U,Creature — Wizard,1,1,"On your turn, before you attack, you may tap Apprentice Sorcerer to have it deal 1 damage to any one creature or player.",0.12,0.75,42.99,0.75,,Normal,,,
+101,Archangel,Archangel,https://tcgplayer-cdn.tcgplayer.com/product/101_200w.jpg,1,87,https://cpt.tcgcsv.com/23,2025-05-21T11:43:48.633,1,R,Creature — Angel,5,5,"Flying
+<br>
+Attacking doesn’t cause Archangel to tap.",3.99,6.07,37.67,7.11,37.64,Normal,,,
+102,Armageddon,Armageddon,https://tcgplayer-cdn.tcgplayer.com/product/102_200w.jpg,1,87,https://cpt.tcgcsv.com/33,2025-05-21T11:46:18.45,1,R,Sorcery,,,Destroy all lands. <em>(This includes your lands.)</em>,25.49,37.19,129.99,38.6,,Normal,<em>War destroys more than just the land. War destroys hope.</em>,,
+103,Armored Galleon,Armored Galleon,https://tcgplayer-cdn.tcgplayer.com/product/103_200w.jpg,1,87,https://cpt.tcgcsv.com/53,2025-05-21T11:47:30.807,1,U,Creature — Ship,5,4,Armored Galleon can’t attack unless the defending player has an island in play.,0.44,1.0,2.48,1.1,,Normal,"<em>""Information equals profits. Our merchants sell it, or our pirates use it.""
+<br>
+—Jefan, Talas ship captain</em>",,
+104,Armored Griffin,Armored Griffin,https://tcgplayer-cdn.tcgplayer.com/product/104_200w.jpg,1,87,https://cpt.tcgcsv.com/63,2025-05-21T11:58:13.743,1,U,Creature — Griffin,2,3,"Flying
+<br>
+Attacking doesn’t cause Armored Griffin to tap.",0.14,0.42,14.99,0.28,,Normal,,,
+105,Barbtooth Wurm,Barbtooth Wurm,https://tcgplayer-cdn.tcgplayer.com/product/105_200w.jpg,1,87,https://cpt.tcgcsv.com/73,2025-05-21T11:59:46.913,1,C,Creature — Wurm,6,4,,0.3,0.6,5.0,0.8,,Normal,<em>In its lair lies a carpet of bones.</em>,,
+106,Bargain,Bargain,https://tcgplayer-cdn.tcgplayer.com/product/106_200w.jpg,1,87,https://cpt.tcgcsv.com/83,2025-05-21T12:01:22.987,1,U,Sorcery,,,Your opponent draws a card. You gain 7 life.,0.82,1.0,1.34,1.01,,Normal,<em>Bargaining with a goblin is like trading with a child; both believe they already own everything.</em>,,
+107,Bear Cub,Bear Cub,https://tcgplayer-cdn.tcgplayer.com/product/107_200w.jpg,1,87,https://cpt.tcgcsv.com/93,2025-05-21T12:02:51.023,1,C,Creature — Bear,2,2,,0.75,1.72,14.99,1.75,,Normal,"<em>Every little cub has its mother's teeth to guard it.
+<br>
+—Elvish saying</em>",,
+108,Bee Sting,Bee Sting,https://tcgplayer-cdn.tcgplayer.com/product/108_200w.jpg,1,87,https://cpt.tcgcsv.com/b3,2025-05-21T12:07:17.167,1,U,Sorcery,,,Bee Sting deals 2 damage to any one creature or player.,0.1,0.3,2.99,0.16,,Normal,"<em>Busy as a bumblebee, blistered as a goblin.
+<br>
+—Alaborn saying</em>",,
+109,Blaze,Blaze,https://tcgplayer-cdn.tcgplayer.com/product/109_200w.jpg,1,87,https://cpt.tcgcsv.com/c3,2025-05-21T12:09:07.383,1,U,Sorcery,,,Blaze deals X damage to any one creature or player.,0.26,0.77,96.9,2.03,1.97,Normal,"<em>""This isn't what I meant by 'facing the heat of battle!'""
+<br>
+—Jefan, Talas ship captain</em>",,
+110,Bloodcurdling Scream,Bloodcurdling Scream,https://tcgplayer-cdn.tcgplayer.com/product/110_200w.jpg,1,87,https://cpt.tcgcsv.com/d3,2025-05-21T12:17:42.703,1,U,Sorcery,,,Any one creature gets +X/+0 until the end of the turn.,0.35,0.87,16.89,0.87,0.64,Normal,"<em>""I have all the weapons my enemies have—and far deeper rage.""
+<br>
+—Tojira, swamp queen</em>",,
+111,Breath of Life,Breath of Life,https://tcgplayer-cdn.tcgplayer.com/product/111_200w.jpg,1,87,https://cpt.tcgcsv.com/f3,2025-05-21T12:23:14.47,1,C,Sorcery,,,Take any one creature card from your graveyard and put that creature into play. Treat it as though you just played it from your hand.,0.42,0.71,16.89,1.46,6.81,Normal,,,
+112,Brimstone Dragon,Brimstone Dragon,https://tcgplayer-cdn.tcgplayer.com/product/112_200w.jpg,1,87,https://cpt.tcgcsv.com/g3,2025-05-21T12:25:53.95,1,R,Creature — Dragon,6,6,"Flying
+<br>
+Brimstone Dragon is unaffected by summoning sickness.",3.41,4.25,249.99,4.2,,Normal,,,
+113,Brutal Nightstalker,Brutal Nightstalker,https://tcgplayer-cdn.tcgplayer.com/product/113_200w.jpg,1,87,https://cpt.tcgcsv.com/h3,2025-05-21T12:26:11.263,1,U,Creature — Nightstalker,3,2,"When Brutal Nightstalker comes into play from your hand, you may force your opponent to choose and discard a card from his or her hand.",0.2,0.5,7.17,0.69,0.2,Normal,,,
+114,Chorus of Woe,Chorus of Woe,https://tcgplayer-cdn.tcgplayer.com/product/114_200w.jpg,1,87,https://cpt.tcgcsv.com/j3,2025-05-21T12:28:34.803,1,C,Sorcery,,,All your creatures get +1/+0 until the end of the turn.,0.09,0.3,7.17,0.3,0.25,Normal,"<em>When nightstalkers sing, nothing in creation sleeps.</em>",,
+115,Coastal Wizard,Coastal Wizard,https://tcgplayer-cdn.tcgplayer.com/product/115_200w.jpg,1,87,https://cpt.tcgcsv.com/k3,2025-05-21T12:32:39.187,1,R,Creature — Wizard,1,1,"On your turn, before you attack, you may tap Coastal Wizard to return it and any one other creature to their owners’ hands.",1.87,2.7,5.6,2.99,,Normal,,,
+116,Coercion,Coercion,https://tcgplayer-cdn.tcgplayer.com/product/116_200w.jpg,1,87,https://cpt.tcgcsv.com/l3,2025-05-21T12:33:04.487,1,U,Sorcery,,,Look at your opponent’s hand and choose a card. Your opponent discards that card.,0.06,0.3,3.08,0.3,,Normal,"<em>""Human tenderness is simply weakness in a pretty package.""
+<br>
+—Tojira, swamp queen</em>",,
+117,Cruel Edict,Cruel Edict,https://tcgplayer-cdn.tcgplayer.com/product/117_200w.jpg,1,87,https://cpt.tcgcsv.com/m3,2025-05-21T12:34:35.73,1,C,Sorcery,,,Your opponent chooses one of his or her creatures. Destroy that creature.,0.18,0.49,3.0,0.53,,Normal,"<em>""Such a fragile organ, the brain.""
+<br>
+—Tojira, swamp queen</em>",,
+118,Cunning Giant,Cunning Giant,https://tcgplayer-cdn.tcgplayer.com/product/118_200w.jpg,1,87,https://cpt.tcgcsv.com/n3,2025-05-21T12:35:44.137,1,R,Creature — Giant,4,4,"If Cunning Giant attacks and isn’t blocked, you may choose to have it deal its damage to any one of your opponent’s creatures instead of to him or her.",1.6,2.2,12.67,2.19,2.3,Normal,,,
+119,Dakmor Bat,Dakmor Bat,https://tcgplayer-cdn.tcgplayer.com/product/119_200w.jpg,1,87,https://cpt.tcgcsv.com/p3,2025-05-21T12:37:33.593,1,C,Creature — Bat,1,1,Flying,0.11,0.37,2.34,0.19,,Normal,<em>The bat thrives on what underestimates it.</em>,,
+120,Dakmor Plague,Dakmor Plague,https://tcgplayer-cdn.tcgplayer.com/product/120_200w.jpg,1,87,https://cpt.tcgcsv.com/q3,2025-05-21T12:37:57.147,1,U,Sorcery,,,Dakmor Plague deals 3 damage to each creature and player. <em>(This includes your creatures and you.)</em>,0.25,0.47,7.17,0.47,0.25,Normal,<em>The tiniest cough can be deadlier than the fiercest dragon.</em>,,
+121,Dakmor Scorpion,Dakmor Scorpion,https://tcgplayer-cdn.tcgplayer.com/product/121_200w.jpg,1,87,https://cpt.tcgcsv.com/r3,2025-05-21T12:40:19.863,1,C,Creature — Scorpion,2,1,,0.05,0.25,7.17,0.21,0.06,Normal,"<em>A scorpion this big you won't find curled up in your boot. Maybe</em> around <em>your boot, but not</em> in <em>it.</em>",,
+122,Dakmor Sorceress,Dakmor Sorceress,https://tcgplayer-cdn.tcgplayer.com/product/122_200w.jpg,1,87,https://cpt.tcgcsv.com/s3,2025-05-21T12:42:15.877,1,R,Creature — Wizard,*,4,Dakmor Sorceress has power equal to the number of swamp cards you have in play. <em>(This includes both tapped and untapped swamp cards.)</em>,4.99,6.62,19.85,15.04,,Normal,,,
+123,Dark Offering,Dark Offering,https://tcgplayer-cdn.tcgplayer.com/product/123_200w.jpg,1,87,https://cpt.tcgcsv.com/t3,2025-05-21T12:42:44.733,1,U,Sorcery,,,Destroy any one creature that isn't black. You gain 3 life.,0.2,0.38,5.0,0.24,,Normal,"<em>""Our greatest hope has become our enemy's greatest triumph.""
+<br>
+—Restela, Alaborn marshal</em>",,
+124,Deathcoil Wurm,Deathcoil Wurm,https://tcgplayer-cdn.tcgplayer.com/product/124_200w.jpg,1,87,https://cpt.tcgcsv.com/v3,2025-05-21T12:42:58.337,1,R,Creature — Wurm,7,6,"If Deathcoil Wurm attacks and is blocked, you may choose to have it deal its damage to the defending player instead of to the creatures blocking it.",4.36,6.35,16.99,7.02,,Normal,,,
+125,Deep Wood,Deep Wood,https://tcgplayer-cdn.tcgplayer.com/product/125_200w.jpg,1,87,https://cpt.tcgcsv.com/w3,2025-05-21T12:44:13.643,1,U,Sorcery,,,"Play Deep Wood only after you're attacked, before you declare blockers.
+<br>
+This turn, all damage dealt to you by attacking creatures is reduced to 0.",0.27,0.47,16.89,0.4,,Normal,,,
+126,Deja Vu,Deja Vu,https://tcgplayer-cdn.tcgplayer.com/product/126_200w.jpg,1,87,https://cpt.tcgcsv.com/x3,2026-07-01T19:17:50.763,1,C,Sorcery,,,Return any one sorcery card from your graveyard to your hand.,0.2,0.51,7.17,0.54,0.2,Normal,<em>History is the study of repetition.</em>,,
+127,Denizen of the Deep,Denizen of the Deep,https://tcgplayer-cdn.tcgplayer.com/product/127_200w.jpg,1,87,https://cpt.tcgcsv.com/z3,2025-05-21T12:56:59.12,1,R,Creature — Serpent,11,11,"When Denizen of the Deep comes into play from your hand, return all your other creatures from play to your hand.",5.98,8.96,56.42,9.48,6.58,Normal,,,
+128,Earthquake,Earthquake,https://tcgplayer-cdn.tcgplayer.com/product/128_200w.jpg,1,87,https://cpt.tcgcsv.com/B3,2025-05-21T12:58:03.863,1,R,Sorcery,,,Earthquake deals X damage to each player and each creature without flying. <em>(This includes you and your creatures without flying.)</em>,23.98,29.99,30.83,19.59,,Normal,,,
+129,Exhaustion,Exhaustion,https://tcgplayer-cdn.tcgplayer.com/product/129_200w.jpg,1,87,https://cpt.tcgcsv.com/C3,2026-11-11T02:51:43.297,1,R,Sorcery,,,"At the beginning of your opponent's next turn, he or she skips untapping creatures and lands.",0.73,1.2,12.58,1.26,1.3,Normal,,,
+130,Extinguish,Extinguish,https://tcgplayer-cdn.tcgplayer.com/product/130_200w.jpg,1,87,https://cpt.tcgcsv.com/D3,2025-05-21T13:01:12.5,1,C,Sorcery,,,"Play Extinguish only in response to another player playing a sorcery. That sorcery has no effect, and that player puts it into his or her graveyard.",0.12,0.4,16.89,0.49,,Normal,,,
+131,Eye Spy,Eye Spy,https://tcgplayer-cdn.tcgplayer.com/product/131_200w.jpg,1,87,https://cpt.tcgcsv.com/F3,2025-05-21T13:01:22.487,1,U,Sorcery,,,Look at the top card of any player’s library. You may choose to put that card back on top of that library or into that player’s graveyard.,0.15,0.4,2.99,0.17,,Normal,,,
+132,False Summoning,False Summoning,https://tcgplayer-cdn.tcgplayer.com/product/132_200w.jpg,1,87,https://cpt.tcgcsv.com/G3,2025-05-21T14:01:14.82,1,C,Sorcery,,,"Play False Summoning only in response to another player playing a creature. That creature card has no effect, and that player puts it into his or her graveyard.",0.21,0.4,46.89,0.28,0.21,Normal,,,
+133,Festival of Trokin,Festival of Trokin,https://tcgplayer-cdn.tcgplayer.com/product/133_200w.jpg,1,87,https://cpt.tcgcsv.com/H3,2025-05-21T14:03:25.257,1,C,Sorcery,,,"For each creature you have in play, you gain 2 life.",0.5,1.52,92.29,5.24,92.26,Normal,<em>Everyone loves a good sale.</em>,,
+134,Forest (151),Forest 151,https://tcgplayer-cdn.tcgplayer.com/product/134_200w.jpg,1,87,https://cpt.tcgcsv.com/J3,2025-12-02T04:06:53.597,1,L,Land,,,,0.5,1.54,111.0,1.55,1.75,Normal,,151,
+137,Foul Spirit,Foul Spirit,https://tcgplayer-cdn.tcgplayer.com/product/137_200w.jpg,1,87,https://cpt.tcgcsv.com/M3,2025-05-21T14:12:04.74,1,U,Creature — Spirit,3,2,"Flying
+<br>
+When Foul Spirit comes into play from your hand, destroy one of your lands.",0.2,0.52,16.89,0.52,0.37,Normal,,,
+138,Goblin Cavaliers,Goblin Cavaliers,https://tcgplayer-cdn.tcgplayer.com/product/138_200w.jpg,1,87,https://cpt.tcgcsv.com/N3,2025-05-21T14:12:36.127,1,C,Creature — Goblins,3,2,,0.09,0.34,7.3,0.34,0.16,Normal,<em>They get along so well with their goats because they're practically goats themselves.</em>,,
+139,Goblin Firestarter,Goblin Firestarter,https://tcgplayer-cdn.tcgplayer.com/product/139_200w.jpg,1,87,https://cpt.tcgcsv.com/P3,2025-05-21T14:22:50.23,1,U,Creature — Goblin,1,1,"On your turn, before you attack, you may destroy Goblin Firestarter to have it deal 1 damage to any one creature or player.",0.3,0.71,96.95,0.84,14.72,Normal,,,
+140,Goblin General,Goblin General,https://tcgplayer-cdn.tcgplayer.com/product/140_200w.jpg,1,87,https://cpt.tcgcsv.com/Q3,2025-05-21T14:23:13.37,1,R,Creature — Goblin,1,1,"When Goblin General attacks, all your Goblins get +1/+1 until the end of the turn.",4.05,6.49,599.99,7.88,,Normal,"<em>Lead, follow, or run around like crazy.</em>",,
+141,Goblin Glider,Goblin Glider,https://tcgplayer-cdn.tcgplayer.com/product/141_200w.jpg,1,87,https://cpt.tcgcsv.com/R3,2025-05-21T14:26:01.403,1,C,Creature — Goblin,1,1,"Flying
+<br>
+Goblin Glider can’t block.",0.16,0.39,2.99,0.38,,Normal,"<em>The goblins call the gliders ""death from above."" Everyone else calls them ""clods in the clouds.""</em>",,
+142,Goblin Lore,Goblin Lore,https://tcgplayer-cdn.tcgplayer.com/product/142_200w.jpg,1,87,https://cpt.tcgcsv.com/S3,2026-02-18T22:48:29.977,1,U,Sorcery,,,Draw four cards and put them into your hand. Then discard three cards at random from your hand.,2.28,4.9,76.89,4.92,2.28,Normal,"<em>""I done forgot more than you'll ever know, pipsqueak.""
+<br>
+""Yeah—that's your problem.""</em>",,
+143,Goblin Matron,Goblin Matron,https://tcgplayer-cdn.tcgplayer.com/product/143_200w.jpg,1,87,https://cpt.tcgcsv.com/T3,2025-05-21T14:26:43.46,1,U,Creature — Goblin,1,1,"When Goblin Matron comes into play from your hand, search your library for a Goblin card and put that card into your hand. Shuffle your library afterwards.",2.35,9.97,14.99,5.41,8.97,Normal,,,
+144,Goblin Mountaineer,Goblin Mountaineer,https://tcgplayer-cdn.tcgplayer.com/product/144_200w.jpg,1,87,https://cpt.tcgcsv.com/V3,2025-05-21T14:28:03.64,1,C,Creature — Goblin,1,1,"Mountainwalk <em>(If defending player has any mountains in play, Goblin Mountaineer can't be blocked.)</em>",0.17,0.5,7.17,1.14,1.05,Normal,"<em>Goblin mountaineer, barely keeps his family fed.</em>",,
+145,Goblin Piker,Goblin Piker,https://tcgplayer-cdn.tcgplayer.com/product/145_200w.jpg,1,87,https://cpt.tcgcsv.com/W3,2025-05-21T14:28:25.67,1,C,Creature — Goblin,2,1,,0.05,0.25,9.62,0.19,0.13,Normal,"<em>Once he'd worked out which end of the thing was sharp, he was promoted to guard duty.</em>",,
+146,Goblin Raider,Goblin Raider,https://tcgplayer-cdn.tcgplayer.com/product/146_200w.jpg,1,87,https://cpt.tcgcsv.com/X3,2025-05-21T14:32:08.033,1,C,Creature — Goblin,2,2,Goblin Raider can't block.,0.04,0.26,7.17,0.26,0.1,Normal,"<em>""I seen lots o' fights. To win ya gotta bash hard and not get bashed back.""
+<br>
+—Goblin grunt</em>",,
+147,Goblin War Cry,Goblin War Cry,https://tcgplayer-cdn.tcgplayer.com/product/147_200w.jpg,1,87,https://cpt.tcgcsv.com/Z3,2025-05-21T14:34:47.08,1,U,Sorcery,,,Your opponent chooses one of his or her creatures. Only that creature can block this turn.,2.91,3.82,92.37,4.83,92.37,Normal,"<em>""Goblins cry, soldiers fly.
+<br>
+Stones fly, soldiers die!""</em>",,
+148,Goblin War Strike,Goblin War Strike,https://tcgplayer-cdn.tcgplayer.com/product/148_200w.jpg,1,87,https://cpt.tcgcsv.com/-3,2026-02-17T17:25:15.18,1,C,Sorcery,,,Goblin War Strike deals to your opponent damage equal to the number of Goblin cards you have in play. <em>(This includes both tapped and untapped Goblin cards.)</em>,2.02,4.46,159.99,4.7,3.65,Normal,,,
+149,Golden Bear,Golden Bear,https://tcgplayer-cdn.tcgplayer.com/product/149_200w.jpg,1,87,https://cpt.tcgcsv.com/_3,2025-05-21T14:38:48.84,1,C,Creature — Bear,4,3,,0.35,1.63,10.0,1.71,,Normal,<em>The elvish scout was scrupulous about the truth. She told the traders that gold lay nearby.</em>,,
+150,Hand of Death,Hand of Death,https://tcgplayer-cdn.tcgplayer.com/product/150_200w.jpg,1,87,https://cpt.tcgcsv.com/05,2025-05-21T14:40:26.553,1,C,Sorcery,,,Destroy any one creature that isn't black.,0.09,0.26,7.17,0.16,0.14,Normal,<em>The touch of death is never gentle.</em>,,
+151,Harmony of Nature,Harmony of Nature,https://tcgplayer-cdn.tcgplayer.com/product/151_200w.jpg,1,87,https://cpt.tcgcsv.com/25,2025-05-21T14:40:49.4,1,U,Sorcery,,,Tap any number of your creatures. You gain 4 life for each creature tapped this way. <em>(Tapped creatures can’t block.)</em>,1.22,1.83,19.99,1.83,,Normal,,,
+152,Hidden Horror,Hidden Horror,https://tcgplayer-cdn.tcgplayer.com/product/152_200w.jpg,1,87,https://cpt.tcgcsv.com/35,2025-05-21T14:47:17.71,1,R,Creature — Horror,4,4,"When Hidden Horror comes into play from your hand, choose and discard a creature card from your hand or destroy Hidden Horror.",0.9,1.22,4.95,1.1,,Normal,,,
+153,Hurricane,Hurricane,https://tcgplayer-cdn.tcgplayer.com/product/153_200w.jpg,1,87,https://cpt.tcgcsv.com/55,2025-05-21T14:47:35.223,1,R,Sorcery,,,Hurricane deals X damage to each player and each creature with flying. <em>(This includes you and your creatures with flying.)</em>,0.35,1.33,499.99,1.26,1.99,Normal,,,
+154,Ironhoof Ox,Ironhoof Ox,https://tcgplayer-cdn.tcgplayer.com/product/154_200w.jpg,1,87,https://cpt.tcgcsv.com/65,2026-02-18T22:55:20.85,1,U,Creature — Ox,4,4,Ironhoof Ox can't be blocked by more than one creature.,0.1,0.47,16.99,0.29,0.1,Normal,<em>The good news is it's vegetarian. The bad news is it just doesn't like you.</em>,,
+155,Island (154),Island 154,https://tcgplayer-cdn.tcgplayer.com/product/155_200w.jpg,1,87,https://cpt.tcgcsv.com/75,2025-05-21T14:50:13.8,1,L,Land,,,,0.5,1.03,7.17,1.03,0.84,Normal,,154,
+158,Jagged Lightning,Jagged Lightning,https://tcgplayer-cdn.tcgplayer.com/product/158_200w.jpg,1,87,https://cpt.tcgcsv.com/b5,2025-05-21T14:52:33.577,1,U,Sorcery,,,Choose any two creatures. Jagged Lightning deals 3 damage to each of them. <em>(You can’t play Jagged Lightning unless you can choose two creatures to damage.)</em>,0.18,0.4,12.99,0.3,,Normal,,,
+159,Just Fate,Just Fate,https://tcgplayer-cdn.tcgplayer.com/product/159_200w.jpg,1,87,https://cpt.tcgcsv.com/c5,2025-05-21T14:54:18.667,1,R,Sorcery,,,"Play Just Fate only after you're attacked, before you declare blockers.
+<br>
+Destroy any one attacking creature.",0.46,0.77,639.99,1.67,,Normal,,,
+160,Kiss of Death,Kiss of Death,https://tcgplayer-cdn.tcgplayer.com/product/160_200w.jpg,1,87,https://cpt.tcgcsv.com/d5,2025-05-21T14:55:23.94,1,U,Sorcery,,,Kiss of Death deals 4 damage to your opponent. You gain 4 life.,0.47,0.7,2.59,0.68,,Normal,"<em>""I'd sooner lock lips with a viper. At least I might walk away from</em> that<em>.""
+<br>
+—Elvish scout</em>",,
+161,Lava Axe,Lava Axe,https://tcgplayer-cdn.tcgplayer.com/product/161_200w.jpg,1,87,https://cpt.tcgcsv.com/f5,2025-05-21T14:55:42.037,1,C,Sorcery,,,Lava Axe deals 5 damage to your opponent.,0.14,0.3,7.26,0.24,,Normal,<em>Meant to cut through the body and burn straight to the soul.</em>,,
+162,Lone Wolf,Lone Wolf,https://tcgplayer-cdn.tcgplayer.com/product/162_200w.jpg,1,87,https://cpt.tcgcsv.com/g5,2026-02-17T17:26:17.183,1,U,Creature — Wolf,2,2,"If Lone Wolf attacks and is blocked, you may choose to have it deal its damage to the defending player instead of to the creatures blocking it.",0.44,1.81,92.32,4.2,92.32,Normal,,,
+163,Lurking Nightstalker,Lurking Nightstalker,https://tcgplayer-cdn.tcgplayer.com/product/163_200w.jpg,1,87,https://cpt.tcgcsv.com/h5,2025-05-21T15:20:11.583,1,C,Creature — Nightstalker,1,1,"If Lurking Nightstalker attacks, it gets +2/+0 until the end of the turn.",0.11,0.4,7.17,0.25,0.25,Normal,<em>The shadows know.</em>,,
+164,Lynx,Lynx,https://tcgplayer-cdn.tcgplayer.com/product/164_200w.jpg,1,87,https://cpt.tcgcsv.com/j5,2025-05-21T15:23:23.14,1,C,Creature — Cat,2,1,"Forestwalk <em>(If defending player has any forests in play, Lynx can't be blocked.)</em>",0.3,0.9,95.39,1.3,,Normal,"<em>Rarely seen, hardly heard, never caught.</em>",,
+165,Magma Giant,Magma Giant,https://tcgplayer-cdn.tcgplayer.com/product/165_200w.jpg,1,87,https://cpt.tcgcsv.com/k5,2025-05-21T15:26:57.04,1,R,Creature — Giant,5,5,"When Magma Giant comes into play from your hand, it deals 2 damage to each creature and player. <em>(This includes you and your creatures, including Magma Giant.)</em>",0.81,1.5,4.99,1.81,,Normal,,,
+166,Mind Rot,Mind Rot,https://tcgplayer-cdn.tcgplayer.com/product/166_200w.jpg,1,87,https://cpt.tcgcsv.com/l5,2025-05-21T15:28:26.773,1,C,Sorcery,,,"Your opponent chooses and discards two cards from his or her hand. <em>(If your opponent has only one card, he or she discards it.)</em>",0.06,0.25,7.17,0.13,0.08,Normal,,,
+167,Moaning Spirit,Moaning Spirit,https://tcgplayer-cdn.tcgplayer.com/product/167_200w.jpg,1,87,https://cpt.tcgcsv.com/m5,2025-05-21T15:28:48.013,1,C,Creature — Spirit,2,1,Flying,0.09,0.35,7.17,0.25,0.19,Normal,<em>The dead sing their own lullabies.</em>,,
+168,Monstrous Growth,Monstrous Growth,https://tcgplayer-cdn.tcgplayer.com/product/168_200w.jpg,1,87,https://cpt.tcgcsv.com/n5,2025-05-21T15:29:16.197,1,C,Sorcery,,,Any one creature gets +4/+4 until the end of the turn.,0.15,0.4,7.17,0.36,0.2,Normal,<em>The nightstalkers' little game of tease-the-squirrel suddenly took an unexpected turn.</em>,,
+169,Mountain (157),Mountain 157,https://tcgplayer-cdn.tcgplayer.com/product/169_200w.jpg,1,87,https://cpt.tcgcsv.com/p5,2026-03-24T01:37:30.637,1,L,Land,,,,0.23,0.72,7.17,0.45,0.49,Normal,,157,
+172,Muck Rats,Muck Rats,https://tcgplayer-cdn.tcgplayer.com/product/172_200w.jpg,1,87,https://cpt.tcgcsv.com/s5,2025-05-21T15:31:50.697,1,C,Creature — Rats,1,1,,0.14,0.47,7.17,0.39,0.46,Normal,"<em>""Just as some fool said it couldn't get worse, the rats began to show up.""
+<br>
+—Alaborn soldier</em>",,
+173,Mystic Denial,Mystic Denial,https://tcgplayer-cdn.tcgplayer.com/product/173_200w.jpg,1,87,https://cpt.tcgcsv.com/t5,2025-05-21T15:32:04.277,1,U,Sorcery,,,"Play Mystic Denial only in response to another player playing a creature or a sorcery. That card has no effect, and that player puts it into his or her graveyard.",0.14,0.41,6.99,0.19,,Normal,,,
+174,Natural Spring,Natural Spring,https://tcgplayer-cdn.tcgplayer.com/product/174_200w.jpg,1,87,https://cpt.tcgcsv.com/v5,2025-05-21T15:32:27.113,1,C,Sorcery,,,You gain 8 life.,0.09,0.38,1.81,0.31,,Normal,<em>The dying ask for water because they know it contains life.</em>,,
+175,Nature's Lore,Natures Lore,https://tcgplayer-cdn.tcgplayer.com/product/175_200w.jpg,1,87,https://cpt.tcgcsv.com/w5,2025-05-21T15:33:52.73,1,C,Sorcery,,,Search your library for a forest card and put that forest into play. Shuffle your library afterwards.,3.27,5.0,69.99,5.52,9.07,Normal,"<em>""Every seed planted is another lesson the forest can teach us.""
+<br>
+—Arathel, elvish queen</em>",,
+176,Nightstalker Engine,Nightstalker Engine,https://tcgplayer-cdn.tcgplayer.com/product/176_200w.jpg,1,87,https://cpt.tcgcsv.com/x5,2025-05-21T15:34:17.04,1,R,Creature — Nightstalker,*,3,Nightstalker Engine has power equal to the number of creature cards in your graveyard.,0.37,0.69,5.0,0.71,,Normal,"<em>Part metal, part bone, and all death.</em>",,
+177,Norwood Archers,Norwood Archers,https://tcgplayer-cdn.tcgplayer.com/product/177_200w.jpg,1,87,https://cpt.tcgcsv.com/z5,2026-03-04T22:41:17.367,1,C,Creature — Elves,3,3,Norwood Archers can block creatures with flying.,0.19,0.77,16.89,0.79,0.65,Normal,"<em>""'Air superiority?' Now while our archers scan the skies.""
+<br>
+—Elvish scout</em>",,
+178,Norwood Priestess,Norwood Priestess,https://tcgplayer-cdn.tcgplayer.com/product/178_200w.jpg,1,87,https://cpt.tcgcsv.com/B5,2025-05-21T15:43:54.493,1,R,Creature — Elf,1,1,"On your turn, before you attack, you may tap Norwood Priestess to put any green creature from your hand into play without paying for it.",27.18,39.97,122.19,38.58,39.97,Normal,,,
+179,Norwood Ranger,Norwood Ranger,https://tcgplayer-cdn.tcgplayer.com/product/179_200w.jpg,1,87,https://cpt.tcgcsv.com/C5,2025-05-21T15:45:59.853,1,C,Creature — Elf,1,2,,0.09,0.3,7.17,0.35,0.09,Normal,<em>Some trees bear deadly fruit.</em>,,
+180,Norwood Riders,Norwood Riders,https://tcgplayer-cdn.tcgplayer.com/product/180_200w.jpg,1,87,https://cpt.tcgcsv.com/D5,2026-10-16T19:41:56.55,1,C,Creature — Elves,3,3,Norwood Riders can't be blocked by more than one creature.,0.3,0.74,3.99,0.8,,Normal,"<em>""Trade my moose? Sure—when I find a</em> horse <em>that can spear ten goblins at a time!""</em>",,
+181,Norwood Warrior,Norwood Warrior,https://tcgplayer-cdn.tcgplayer.com/product/181_200w.jpg,1,87,https://cpt.tcgcsv.com/F5,2025-05-21T15:48:48.2,1,C,Creature — Elf,2,2,"If Norwood Warrior attacks and is blocked, it gets +1/+1 until the end of the turn.",0.19,0.6,9.99,0.63,0.45,Normal,"<em>""The woods hold peace for those who desire it, but those who seek battle will find me.""</em>",,
+182,Obsidian Giant,Obsidian Giant,https://tcgplayer-cdn.tcgplayer.com/product/182_200w.jpg,1,87,https://cpt.tcgcsv.com/G5,2025-05-21T15:50:22.693,1,U,Creature — Giant,4,4,,0.05,0.3,9.99,0.33,0.11,Normal,"<em>After a while, ships stopped sailing within his reach.</em>",,
+183,Ogre Arsonist,Ogre Arsonist,https://tcgplayer-cdn.tcgplayer.com/product/183_200w.jpg,1,87,https://cpt.tcgcsv.com/H5,2025-05-21T15:50:48.283,1,U,Creature — Ogre,3,3,"When Ogre Arsonist comes into play from your hand, destroy any one land. <em>(If you’re the only one with lands, destroy one of them.)</em>",0.23,0.75,16.89,0.25,,Normal,,,
+184,Ogre Berserker,Ogre Berserker,https://tcgplayer-cdn.tcgplayer.com/product/184_200w.jpg,1,87,https://cpt.tcgcsv.com/J5,2025-05-21T15:52:51.423,1,C,Creature — Ogre,4,2,Ogre Berserker is unaffected by summoning sickness.,0.03,0.3,7.17,0.06,0.05,Normal,"<em>The machine does the growling, so the ogre's free to smile.</em>",,
+185,Ogre Taskmaster,Ogre Taskmaster,https://tcgplayer-cdn.tcgplayer.com/product/185_200w.jpg,1,87,https://cpt.tcgcsv.com/K5,2025-05-21T15:57:31.31,1,U,Creature — Ogre,4,3,Ogre Taskmaster can’t block.,0.25,0.6,19.97,0.98,0.25,Normal,"<em>Three little goblins, enjoying their brew. One bumped an ogre, and then there were two.</em>",,
+186,Ogre Warrior,Ogre Warrior,https://tcgplayer-cdn.tcgplayer.com/product/186_200w.jpg,1,87,https://cpt.tcgcsv.com/L5,2025-05-21T15:57:48.27,1,C,Creature — Ogre,3,3,,0.07,0.26,2.33,0.22,,Normal,<em>Assault and battery included.</em>,,
+187,Path of Peace,Path of Peace,https://tcgplayer-cdn.tcgplayer.com/product/187_200w.jpg,1,87,https://cpt.tcgcsv.com/M5,2025-05-21T16:01:46.73,1,C,Sorcery,,,Destroy any one creature. That creature's owner gains 4 life.,0.06,0.3,7.17,0.19,0.1,Normal,"<em>""You could die famous or you could die old. I chose old.""
+<br>
+—Former soldier</em>",,
+188,Piracy,Piracy,https://tcgplayer-cdn.tcgplayer.com/product/188_200w.jpg,1,87,https://cpt.tcgcsv.com/N5,2025-05-21T16:03:56.953,1,R,Sorcery,,,"This turn, you may tap your opponent’s lands to help pay for your spells.",60.74,70.1,210.0,71.25,,Normal,"<em>The sea gives, and the sea takes. Some just help with the taking.</em>",,
+189,Plains (160),Plains 160,https://tcgplayer-cdn.tcgplayer.com/product/189_200w.jpg,1,87,https://cpt.tcgcsv.com/P5,2026-02-18T22:59:28.73,1,L,Land,,,,0.4,0.62,7.17,0.59,0.63,Normal,,160,
+192,Plated Wurm,Plated Wurm,https://tcgplayer-cdn.tcgplayer.com/product/192_200w.jpg,1,87,https://cpt.tcgcsv.com/S5,2025-05-21T16:06:24.7,1,C,Creature — Wurm,4,5,,0.07,0.3,4.99,0.27,,Normal,"<em>""I'd hate to see the bird that could get</em> this <em>wurm!""
+<br>
+—Alaborn soldier</em>",,
+193,Predatory Nightstalker,Predatory Nightstalker,https://tcgplayer-cdn.tcgplayer.com/product/193_200w.jpg,1,87,https://cpt.tcgcsv.com/T5,2025-05-21T16:09:20.28,1,U,Creature — Nightstalker,3,2,"When Predatory Nightstalker comes into play from your hand, you may force your opponent to destroy any one of his or her creatures. <em>(Your opponent chooses the creature.)</em>",0.35,1.06,29.98,1.31,1.38,Normal,,,
+194,Prowling Nightstalker,Prowling Nightstalker,https://tcgplayer-cdn.tcgplayer.com/product/194_200w.jpg,1,87,https://cpt.tcgcsv.com/V5,2025-05-21T16:09:42.98,1,C,Creature — Nightstalker,2,2,Prowling Nightstalker can’t be blocked except by other black creatures.,0.03,0.25,7.17,0.23,0.1,Normal,"<em>Silent as a serpent, twisted as a lone bog tree, evil as Tojira's heart.</em>",,
+195,Raging Goblin,Raging Goblin,https://tcgplayer-cdn.tcgplayer.com/product/195_200w.jpg,1,87,https://cpt.tcgcsv.com/W5,2025-05-21T16:12:15.633,1,C,Creature — Goblin,1,1,Raging Goblin is unaffected by summoning sickness.,0.1,0.29,9.62,0.28,0.21,Normal,"<em>He raged at the world, at his family, at his life. But mostly he just raged.</em>",,
+196,Raiding Nightstalker,Raiding Nightstalker,https://tcgplayer-cdn.tcgplayer.com/product/196_200w.jpg,1,87,https://cpt.tcgcsv.com/X5,2025-05-21T16:12:53.533,1,C,Creature — Nightstalker,2,2,"Swampwalk <em>(If defending player has any swamps in play, Raiding Nightstalker can't be blocked.)</em>",0.09,0.38,7.17,0.27,0.23,Normal,"<em>""Our steeds need food, water, stabling. Theirs just need prey.""
+<br>
+—Restela, Alaborn marshal</em>",,
+197,Rain of Daggers,Rain of Daggers,https://tcgplayer-cdn.tcgplayer.com/product/197_200w.jpg,1,87,https://cpt.tcgcsv.com/Z5,2025-05-21T16:13:12.377,1,R,Sorcery,,,"Destroy all your opponent’s creatures. For each creature destroyed this way, you lose 2 life.",1.89,3.38,129.99,3.3,4.29,Normal,"<em>Knives in the sky, cries in the air, and blood on the ground.</em>",,
+198,Raise Dead,Raise Dead,https://tcgplayer-cdn.tcgplayer.com/product/198_200w.jpg,1,87,https://cpt.tcgcsv.com/-5,2025-05-21T16:14:54.6,1,U,Sorcery,,,Return any one creature from your graveyard to your hand.,0.1,0.35,16.89,0.23,,Normal,"<em>""Life from death is part of the natural cycle. This is merely a shortcut.""
+<br>
+—Tojira, swamp queen</em>",,
+199,Rally the Troops,Rally the Troops,https://tcgplayer-cdn.tcgplayer.com/product/199_200w.jpg,1,87,https://cpt.tcgcsv.com/_5,2025-05-21T16:16:26.763,1,U,Sorcery,,,"Play Rally the Troops only after you're attacked, before you declare blockers.
+<br>
+Untap all your creatures.",0.71,0.86,14.99,0.86,,Normal,,,
+200,Ravenous Rats,Ravenous Rats,https://tcgplayer-cdn.tcgplayer.com/product/200_200w.jpg,1,87,https://cpt.tcgcsv.com/06,2025-05-21T16:17:44.697,1,C,Creature — Rats,1,1,"When Ravenous Rats comes into play from your hand, your opponent chooses and discards a card from his or her hand. <em>(Ignore this effect if your opponent doesn’t have any cards.)</em>",3.7,5.27,96.95,5.41,6.33,Normal,,,
+201,Razorclaw Bear,Razorclaw Bear,https://tcgplayer-cdn.tcgplayer.com/product/201_200w.jpg,1,87,https://cpt.tcgcsv.com/26,2025-05-21T16:18:12.703,1,R,Creature — Bear,3,3,"If Razorclaw Bear attacks and is blocked, it gets +2/+2 until the end of the turn.",25.71,35.64,67.9,29.57,,Normal,"<em>One razorclaw is three bears too many.
+<br>
+—Elvish saying</em>",,
+202,Relentless Assault,Relentless Assault,https://tcgplayer-cdn.tcgplayer.com/product/202_200w.jpg,1,87,https://cpt.tcgcsv.com/36,2025-05-21T16:18:22.64,1,R,Sorcery,,,Untap all your creatures that attacked this turn. You may declare an additional attack this turn.,3.34,4.49,7.0,3.4,,Normal,,,
+203,Remove,Remove,https://tcgplayer-cdn.tcgplayer.com/product/203_200w.jpg,1,87,https://cpt.tcgcsv.com/56,2026-03-12T16:21:57.423,1,U,Sorcery,,,"Play Remove only after you're attacked, before you declare blockers.
+<br>
+Return any one attacking creature to its owner's hand.",0.34,0.5,149.99,0.89,0.39,Normal,,,
+204,Renewing Touch,Renewing Touch,https://tcgplayer-cdn.tcgplayer.com/product/204_200w.jpg,1,87,https://cpt.tcgcsv.com/66,2025-11-11T05:33:13.13,1,U,Sorcery,,,Choose any number of creature cards in your graveyard and shuffle them into your library.,0.99,2.32,96.95,3.65,7.8,Normal,<em>Death just encourages life the more.</em>,,
+205,Return of the Nightstalkers,Return of the Nightstalkers,https://tcgplayer-cdn.tcgplayer.com/product/205_200w.jpg,1,87,https://cpt.tcgcsv.com/76,2025-05-21T16:19:52.667,1,R,Sorcery,,,Return all the Nightstalker cards from your graveyard to play. Then destroy all your swamps. <em>(Treat these Nightstalkers as though they just came into play from your hand.)</em>,0.43,0.84,2499.99,0.87,,Normal,,,
+206,Righteous Charge,Righteous Charge,https://tcgplayer-cdn.tcgplayer.com/product/206_200w.jpg,1,87,https://cpt.tcgcsv.com/86,2025-05-21T16:20:39.187,1,C,Sorcery,,,All your creatures get +2/+2 until the end of the turn.,0.1,0.38,9.99,0.35,,Normal,"<em>""Bravery shines brightest in a pure soul.""
+<br>
+—Restela, Alaborn marshal</em>",,
+207,Righteous Fury,Righteous Fury,https://tcgplayer-cdn.tcgplayer.com/product/207_200w.jpg,1,87,https://cpt.tcgcsv.com/96,2025-05-21T16:21:24.767,1,R,Sorcery,,,"Destroy all tapped creatures. For each creature destroyed this way, you gain 2 life. <em>(This includes your creatures.)</em>",9.33,15.24,112.17,13.79,15.96,Normal,,,
+208,River Bear,River Bear,https://tcgplayer-cdn.tcgplayer.com/product/208_200w.jpg,1,87,https://cpt.tcgcsv.com/b6,2025-05-21T16:21:54.333,1,U,Creature — Bear,3,3,"Islandwalk <em>(If defending player has any islands in play, River Bear can't be blocked.)</em>",1.19,3.05,9.99,2.92,,Normal,"<em>The bears had been isolated on an island for hundreds of years, until the island sank and the bears didn't.</em>",,
+209,Salvage,Salvage,https://tcgplayer-cdn.tcgplayer.com/product/209_200w.jpg,1,87,https://cpt.tcgcsv.com/c6,2025-05-21T16:25:32.41,1,C,Sorcery,,,Take any one card from your graveyard and put that card on top of your library.,0.46,0.62,289.99,0.53,,Normal,"<em>""What was taken shall be restored.""
+<br>
+—Arathel, elvish queen</em>",,
+210,Screeching Drake,Screeching Drake,https://tcgplayer-cdn.tcgplayer.com/product/210_200w.jpg,1,87,https://cpt.tcgcsv.com/d6,2025-05-21T16:26:24.877,1,C,Creature — Drake,2,2,"Flying
+<br>
+When Screeching Drake comes into play from your hand, draw a card, then choose and discard a card from your hand.",0.08,0.34,7.3,0.34,,Normal,,,
+211,Sea Drake,Sea Drake,https://tcgplayer-cdn.tcgplayer.com/product/211_200w.jpg,1,87,https://cpt.tcgcsv.com/f6,2025-05-21T16:26:39.97,1,U,Creature — Drake,4,3,"Flying
+<br>
+When Sea Drake comes into play from your hand, return any two of your lands from play to your hand.",0.92,1.88,49.99,1.76,0.92,Normal,,,
+212,Sleight of Hand,Sleight of Hand,https://tcgplayer-cdn.tcgplayer.com/product/212_200w.jpg,1,87,https://cpt.tcgcsv.com/g6,2025-05-21T16:26:52.25,1,C,Sorcery,,,Look at the top two cards of your library. Put one of them into your hand and the other on the bottom of your library.,8.86,12.46,39.72,14.01,11.0,Normal,,,
+213,Spitting Earth,Spitting Earth,https://tcgplayer-cdn.tcgplayer.com/product/213_200w.jpg,1,87,https://cpt.tcgcsv.com/h6,2025-05-21T16:28:34.817,1,C,Sorcery,,,Spitting Earth deals to any one creature damage equal to the number of mountains you have in play. <em>(This includes both tapped and untapped mountains.)</em>,0.12,0.3,9.99,0.31,0.22,Normal,,,
+214,Steam Catapult,Steam Catapult,https://tcgplayer-cdn.tcgplayer.com/product/214_200w.jpg,1,87,https://cpt.tcgcsv.com/j6,2025-05-21T16:29:00.09,1,R,Creature — Soldiers,2,3,"On your turn, before you attack, you may tap Steam Catapult to destroy any one tapped creature.",3.07,5.75,7.8,6.37,,Normal,"<em>""You idiots! Turn it around! Turn it around!""</em>",,
+215,Steam Frigate,Steam Frigate,https://tcgplayer-cdn.tcgplayer.com/product/215_200w.jpg,1,87,https://cpt.tcgcsv.com/k6,2025-05-21T16:30:34.567,1,C,Creature — Ship,3,3,Steam Frigate can’t attack unless the defending player has an island in play.,0.1,0.35,3.0,0.45,,Normal,"<em>""Is it merchants or is it pirates?""
+<br>
+""It's Talas—there's no difference.""</em>",,
+216,Stone Rain,Stone Rain,https://tcgplayer-cdn.tcgplayer.com/product/216_200w.jpg,1,87,https://cpt.tcgcsv.com/l6,2025-11-11T05:23:10.117,1,C,Sorcery,,,Destroy any one land.,0.27,0.61,96.95,0.58,,Normal,<em>There goes the neighborhood!</em>,,
+217,Swamp (164),Swamp 164,https://tcgplayer-cdn.tcgplayer.com/product/217_200w.jpg,1,87,https://cpt.tcgcsv.com/m6,2026-03-24T01:34:40.82,1,L,Land,,,,2.92,4.28,7.29,4.28,5.04,Normal,,164,
+220,Swarm of Rats,Swarm of Rats,https://tcgplayer-cdn.tcgplayer.com/product/220_200w.jpg,1,87,https://cpt.tcgcsv.com/q6,2025-05-21T16:32:48.48,1,C,Creature — Rats,*,1,Swarm of Rats has power equal to the number of Rat cards you have in play. <em>(This includes both tapped and untapped Rat cards.)</em>,1.49,2.15,5.38,2.12,,Normal,,,
+221,Sylvan Basilisk,Sylvan Basilisk,https://tcgplayer-cdn.tcgplayer.com/product/221_200w.jpg,1,87,https://cpt.tcgcsv.com/r6,2025-05-21T16:41:05.027,1,R,Creature — Basilisk,2,4,"If Sylvan Basilisk attacks and is blocked, destroy all creatures blocking it. <em>(Destroy the creatures before they deal damage. The Basilisk doesn’t damage your opponent.)</em>",0.55,1.16,79.99,1.16,,Normal,,,
+222,Sylvan Yeti,Sylvan Yeti,https://tcgplayer-cdn.tcgplayer.com/product/222_200w.jpg,1,87,https://cpt.tcgcsv.com/s6,2025-05-21T16:41:28.953,1,R,Creature — Beast,*,4,Sylvan Yeti has power equal to the number of cards you have in your hand.,1.91,2.58,7.99,5.12,,Normal,"<em>The deeper the wood, the greater its strength.</em>",,
+223,Talas Air Ship,Talas Air Ship,https://tcgplayer-cdn.tcgplayer.com/product/223_200w.jpg,1,87,https://cpt.tcgcsv.com/t6,2025-05-21T16:42:19.823,1,C,Creature — Ship,3,2,Flying,0.04,0.26,4.99,0.14,,Normal,"<em>""Their ships pollute our air as they themselves pollute our forest.""
+<br>
+—Arathel, elvish queen</em>",,
+224,Talas Explorer,Talas Explorer,https://tcgplayer-cdn.tcgplayer.com/product/224_200w.jpg,1,87,https://cpt.tcgcsv.com/v6,2026-06-25T17:38:22.207,1,C,Creature — Merchant,1,1,"Flying
+<br>
+When Talas Explorer comes into play from your hand, look at your opponent's hand.",0.18,0.4,3.98,0.29,0.24,Normal,,,
+225,Talas Merchant,Talas Merchant,https://tcgplayer-cdn.tcgplayer.com/product/225_200w.jpg,1,87,https://cpt.tcgcsv.com/w6,2026-06-25T17:38:41.903,1,C,Creature — Merchant,1,3,,0.04,0.25,7.17,0.1,0.08,Normal,<em>The trader let loose a laugh that made all around him check their purses.</em>,,
+226,Talas Researcher,Talas Researcher,https://tcgplayer-cdn.tcgplayer.com/product/226_200w.jpg,1,87,https://cpt.tcgcsv.com/x6,2025-11-11T00:03:37.347,1,R,Creature — Wizard,1,1,"On your turn, before you attack, you may tap Talas Researcher to draw a card.",0.69,1.32,2499.99,1.32,0.7,Normal,"<em>From time, knowledge.
+<br>
+From knowledge, power.</em>",,
+227,Talas Scout,Talas Scout,https://tcgplayer-cdn.tcgplayer.com/product/227_200w.jpg,1,87,https://cpt.tcgcsv.com/z6,2025-05-21T16:50:21.177,1,C,Creature — Pirate,1,2,Flying,0.09,0.34,4.99,0.2,,Normal,"<em>""Scouting a battle before you fight it is just good business.""
+<br>
+—Jefan, Talas ship captain</em>",,
+228,Talas Warrior,Talas Warrior,https://tcgplayer-cdn.tcgplayer.com/product/228_200w.jpg,1,87,https://cpt.tcgcsv.com/B6,2025-05-21T16:50:39.157,1,R,Creature — Pirate,2,2,Talas Warrior can't be blocked.,2.81,4.7,2499.99,4.55,4.06,Normal,<em>The sea is in their blood. Literally.</em>,,
+229,Temple Acolyte,Temple Acolyte,https://tcgplayer-cdn.tcgplayer.com/product/229_200w.jpg,1,87,https://cpt.tcgcsv.com/C6,2025-05-21T16:54:07.227,1,C,Creature — Cleric,1,3,"When Temple Acolyte comes into play from your hand, you gain 3 life.",0.1,0.35,7.3,0.24,,Normal,"<em>Young, yes. Inexperienced, yes. Weak? Don't count on it.</em>",,
+230,Temple Elder,Temple Elder,https://tcgplayer-cdn.tcgplayer.com/product/230_200w.jpg,1,87,https://cpt.tcgcsv.com/D6,2025-05-21T16:54:35.213,1,U,Creature — Cleric,1,2,"On your turn, before you attack, you may tap Temple Elder to gain 1 life.",0.1,0.39,7.17,0.31,0.25,Normal,"<em>""Give us breath. Give us life. Prepare us for the day we make.""
+<br>
+—The Alaborn ""Rite of Battle""</em>",,
+231,Temporal Manipulation,Temporal Manipulation,https://tcgplayer-cdn.tcgplayer.com/product/231_200w.jpg,1,87,https://cpt.tcgcsv.com/F6,2025-05-21T16:54:53.917,1,R,Sorcery,,,You take another turn after this one.,15.98,22.4,94.64,21.39,22.39,Normal,<em>Doing something at the last minute isn't so bad when you can make that minute last.</em>,,
+232,Theft of Dreams,Theft of Dreams,https://tcgplayer-cdn.tcgplayer.com/product/232_200w.jpg,1,87,https://cpt.tcgcsv.com/G6,2025-05-21T16:58:25.51,1,U,Sorcery,,,"For each tapped creature your opponent has in play, you draw a card.",0.25,0.5,6.99,0.52,,Normal,"<em>""First they fight, then they sleep, then they dream. And finally I receive my reward.""</em>",,
+233,Tidal Surge,Tidal Surge,https://tcgplayer-cdn.tcgplayer.com/product/233_200w.jpg,1,87,https://cpt.tcgcsv.com/H6,2025-05-21T16:58:53.17,1,C,Sorcery,,,"Tap any one, two, or three creatures without flying. <em>(Tapped creatures can't block.)</em>",0.19,0.59,2.14,0.64,,Normal,"<em>Four little goblins, trapped by the sea. One teased a serpent, and then there were three.</em>",,
+234,Time Ebb,Time Ebb,https://tcgplayer-cdn.tcgplayer.com/product/234_200w.jpg,1,87,https://cpt.tcgcsv.com/J6,2025-05-21T17:01:02.807,1,C,Sorcery,,,Return any one creature from play to the top of its owner's library.,0.05,0.31,7.17,0.31,0.1,Normal,"<em>""The ogre had come from out of the blue, so that's where I sent it back.""
+<br>
+—Talas wizard</em>",,
+235,Touch of Brilliance,Touch of Brilliance,https://tcgplayer-cdn.tcgplayer.com/product/235_200w.jpg,1,87,https://cpt.tcgcsv.com/K6,2025-05-21T17:01:23.14,1,C,Sorcery,,,Draw two cards.,0.1,0.3,1.71,0.15,,Normal,"<em>""I don't want what I don't have. I want more of what I</em> do <em>have.</em>",,
+236,Town Sentry,Town Sentry,https://tcgplayer-cdn.tcgplayer.com/product/236_200w.jpg,1,87,https://cpt.tcgcsv.com/L6,2025-05-21T17:03:15.643,1,C,Creature — Soldier,2,2,"If Town Sentry blocks, it gets +0/+2 until the end of the turn.",0.01,0.3,7.17,0.32,0.19,Normal,"<em>""So he gots a sword. Big deal.""
+<br>
+""Yeah, it's a big deal—it's a big sword!""
+<br>
+—Two goblins outside the gates of Trokin</em>",,
+237,Tree Monkey,Tree Monkey,https://tcgplayer-cdn.tcgplayer.com/product/237_200w.jpg,1,87,https://cpt.tcgcsv.com/M6,2025-05-21T17:03:41.29,1,C,Creature — Monkey,1,1,Tree Monkey can block creatures with flying.,0.3,1.4,16.13,1.67,15.36,Normal,"<em>""They serve the world best on a platter with shallots and onions.""
+<br>
+—Talas sailor</em>",,
+238,Tremor,Tremor,https://tcgplayer-cdn.tcgplayer.com/product/238_200w.jpg,1,87,https://cpt.tcgcsv.com/N6,2025-05-21T17:04:09.257,1,C,Sorcery,,,Tremor deals 1 damage to each creature without flying. <em>(This includes your creatures without flying.)</em>,0.18,0.4,1.86,0.38,,Normal,"<em>One little goblin shook up the ground. When the dust cleared, no one was found.</em>",,
+239,Trokin High Guard,Trokin High Guard,https://tcgplayer-cdn.tcgplayer.com/product/239_200w.jpg,1,87,https://cpt.tcgcsv.com/P6,2025-05-21T17:05:35.613,1,C,Creature — Knight,3,3,,0.08,0.3,7.17,0.11,0.09,Normal,<em>Battle tempers soldiers as fire tempers steel.</em>,,
+240,Undo,Undo,https://tcgplayer-cdn.tcgplayer.com/product/240_200w.jpg,1,87,https://cpt.tcgcsv.com/Q6,2025-05-21T17:05:52.68,1,U,Sorcery,,,Return any two creatures from play to their owner’s hand. <em>(You can’t play Undo unless you can choose two creatures to return.)</em>,0.17,0.48,1.94,0.44,,Normal,,,
+241,Untamed Wilds,Untamed Wilds,https://tcgplayer-cdn.tcgplayer.com/product/241_200w.jpg,1,87,https://cpt.tcgcsv.com/R6,2025-05-21T20:56:21.08,1,U,Sorcery,,,"Search your library for a plains, island, swamp, mountain, or forest card and put that land into play. Shuffle your library afterwards.",0.25,0.75,96.95,0.8,0.56,Normal,,,
+242,Vampiric Spirit,Vampiric Spirit,https://tcgplayer-cdn.tcgplayer.com/product/242_200w.jpg,1,87,https://cpt.tcgcsv.com/S6,2025-05-21T20:56:46.73,1,R,Creature — Spirit,4,3,"Flying
+<br>
+When Vampiric Spirit comes into play from your hand, you lose 4 life. <em>(The person who plays Vampiric Spirit loses the life.)</em>",0.94,1.34,4.6,1.47,,Normal,,,
+243,Vengeance,Vengeance,https://tcgplayer-cdn.tcgplayer.com/product/243_200w.jpg,1,87,https://cpt.tcgcsv.com/T6,2025-05-21T20:57:49.85,1,U,Sorcery,,,Destroy any one tapped creature.,0.2,0.49,7.3,0.48,,Normal,<em>A bullet renders all sizes equal.</em>,,
+244,Volcanic Hammer,Volcanic Hammer,https://tcgplayer-cdn.tcgplayer.com/product/244_200w.jpg,1,87,https://cpt.tcgcsv.com/V6,2025-05-21T20:58:08.44,1,C,Sorcery,,,Volcanic Hammer deals 3 damage to any one creature or player.,0.12,0.47,25.0,0.5,23.43,Normal,<em>Fire finds its form in the heat of the forge.</em>,,
+245,Volunteer Militia,Volunteer Militia,https://tcgplayer-cdn.tcgplayer.com/product/245_200w.jpg,1,87,https://cpt.tcgcsv.com/W6,2025-05-21T20:58:26.857,1,C,Creature — Soldier,1,2,,0.05,0.29,7.3,0.28,,Normal,<em>People fight hardest on their own soil.</em>,,
+246,Warrior's Stand,Warriors Stand,https://tcgplayer-cdn.tcgplayer.com/product/246_200w.jpg,1,87,https://cpt.tcgcsv.com/X6,2025-05-22T11:53:29.59,1,U,Sorcery,,,"Play Warrior’s Stand only after you're attacked, before you declare blockers.
+<br>
+All your creatures get +2/+2 until the end of the turn.",0.19,0.38,1.73,0.3,,Normal,,,
+247,Wild Griffin,Wild Griffin,https://tcgplayer-cdn.tcgplayer.com/product/247_200w.jpg,1,87,https://cpt.tcgcsv.com/Z6,2025-05-22T11:54:46.14,1,C,Creature — Griffin,2,2,Flying,0.03,0.32,7.17,0.32,0.03,Normal,"<em>Two little goblins, out in the sun. Down came a griffin, and then there was one.</em>",,
+248,Wild Ox,Wild Ox,https://tcgplayer-cdn.tcgplayer.com/product/248_200w.jpg,1,87,https://cpt.tcgcsv.com/-6,2025-05-22T11:56:42.713,1,U,Creature — Ox,3,3,"Swampwalk <em>(If defending player has any swamps in play, Wild Ox can't be blocked.)</em>",0.12,0.44,7.17,0.32,0.12,Normal,"<em>It has the run of the swamps, and it knows it.</em>",,
+249,Wildfire,Wildfire,https://tcgplayer-cdn.tcgplayer.com/product/249_200w.jpg,1,87,https://cpt.tcgcsv.com/_6,2025-05-22T11:57:15.697,1,R,Sorcery,,,You destroy four of your lands and your opponent destroys four of his or her lands. Then Wildfire deals 4 damage to each creature. <em>(This includes your creatures.)</em>,3.92,7.78,29.0,9.18,5.39,Normal,,,
+250,Wind Sail,Wind Sail,https://tcgplayer-cdn.tcgplayer.com/product/250_200w.jpg,1,87,https://cpt.tcgcsv.com/07,2025-05-21T14:00:41.567,1,C,Sorcery,,,Any one or two creatures gain flying until the end of the turn.,0.05,0.3,7.17,0.3,0.15,Normal,<em>It pays to be at home both on the sea</em> and <em>in the sky.</em>,,
+21548,Forest (152),Forest 152,https://tcgplayer-cdn.tcgplayer.com/product/21548_200w.jpg,1,87,https://cpt.tcgcsv.com/-Db,2025-05-21T14:06:03.267,1,L,Land,,,,0.62,1.0,10.63,0.97,,Normal,,152,
+21549,Forest (153),Forest 153,https://tcgplayer-cdn.tcgplayer.com/product/21549_200w.jpg,1,87,https://cpt.tcgcsv.com/_Db,2025-05-21T14:07:50.79,1,L,Land,,,,0.82,1.09,111.0,1.09,,Normal,,153,
+21550,Island (156),Island 156,https://tcgplayer-cdn.tcgplayer.com/product/21550_200w.jpg,1,87,https://cpt.tcgcsv.com/0Fb,2025-05-21T14:52:15.713,1,L,Land,,,,0.99,1.99,9.55,2.05,1.03,Normal,,156,
+21551,Island (155),Island 155,https://tcgplayer-cdn.tcgplayer.com/product/21551_200w.jpg,1,87,https://cpt.tcgcsv.com/2Fb,2026-07-01T19:15:29.157,1,L,Land,,,,0.9,1.38,8.44,1.39,1.38,Normal,,155,
+21552,Mountain (158),Mountain 158,https://tcgplayer-cdn.tcgplayer.com/product/21552_200w.jpg,1,87,https://cpt.tcgcsv.com/3Fb,2025-11-12T21:43:45.493,1,L,Land,,,,0.5,1.07,92.6,1.07,92.6,Normal,,158,
+21553,Mountain (159),Mountain 159,https://tcgplayer-cdn.tcgplayer.com/product/21553_200w.jpg,1,87,https://cpt.tcgcsv.com/5Fb,2026-09-15T17:21:32.64,1,L,Land,,,,2.46,4.43,42.65,4.43,41.72,Normal,,159,
+21554,Plains (161),Plains 161,https://tcgplayer-cdn.tcgplayer.com/product/21554_200w.jpg,1,87,https://cpt.tcgcsv.com/6Fb,2025-05-21T16:05:49.13,1,L,Land,,,,0.5,0.72,5.0,0.71,,Normal,,161,
+21555,Plains (162),Plains 162,https://tcgplayer-cdn.tcgplayer.com/product/21555_200w.jpg,1,87,https://cpt.tcgcsv.com/7Fb,2025-05-21T16:06:00.9,1,L,Land,,,,1.39,2.79,22.34,3.01,,Normal,,162,
+21556,Swamp (163),Swamp 163,https://tcgplayer-cdn.tcgplayer.com/product/21556_200w.jpg,1,87,https://cpt.tcgcsv.com/8Fb,2025-05-21T16:31:57.877,1,L,Land,,,,0.5,1.14,7.51,1.61,5.89,Normal,,163,
+21557,Swamp (165),Swamp 165,https://tcgplayer-cdn.tcgplayer.com/product/21557_200w.jpg,1,87,https://cpt.tcgcsv.com/9Fb,2025-05-21T16:32:27.19,1,L,Land,,,,0.75,1.94,11.2,1.79,1.98,Normal,,165,
+27299,Portal Second Age - Booster Box,Portal Second Age Booster Box,https://tcgplayer-cdn.tcgplayer.com/product/27299_200w.jpg,1,87,https://cpt.tcgcsv.com/_Wd,2013-05-09T12:13:41.653,1,,,,,,2999.99,2999.99,89905.4,,,Normal,,,
+27361,Portal Second Age - Booster Pack,Portal Second Age Booster Pack,https://tcgplayer-cdn.tcgplayer.com/product/27361_200w.jpg,1,87,https://cpt.tcgcsv.com/fZd,2013-05-09T12:13:41.653,1,,,,,,50.0,56.43,79.69,56.35,,Normal,,,
+96282,Portal Second Age 2 Player Starter Deck,Portal Second Age 2 Player Starter Deck,https://tcgplayer-cdn.tcgplayer.com/product/96282_200w.jpg,1,87,https://cpt.tcgcsv.com/GwN,2026-07-27T19:42:32.343,1,,,,,"Contents:
+<br>• Two 30-card preconstructed decks
+<br>• Two playmats (paper)
+<br>• A Play guide
+<br>• A Rulebook
+<br>• 1 Portal Second Age 15-card booster pack",,,,,,,,,
+96283,Portal Second Age 2 Player Starter Display (12),Portal Second Age 2 Player Starter Display 12,https://tcgplayer-cdn.tcgplayer.com/product/96283_200w.jpg,1,87,https://cpt.tcgcsv.com/HwN,2015-02-24T15:03:42,0,,,,,,,,,,,,,,
+175142,Portal Second Age Theme Deck - Goblin Fire,Portal Second Age Theme Deck Goblin Fire,https://tcgplayer-cdn.tcgplayer.com/product/175142_200w.jpg,1,87,https://cpt.tcgcsv.com/S3q2,2018-08-31T20:02:39.697,1,,,,,"On the Mythical island of Caliman an age of peace has come to an end. The inhabitants prepare to battle for mastery of their realm.
+<br>Can you harness the forces of war for your own ends, or will you fall beneath their power?
+<br>""Goblin Fire"" beats your opponent with a pack of wild creatures and the firepower to burn through defenses. Press the attack with your Goblins or incinerate the opposition with decisive flame spells.
+<br>""Goblin Fire"" will ignite your game.",100.0,100.0,100.0,99.95,,Normal,,,
+175150,Portal Second Age Theme Deck - Martial Law,Portal Second Age Theme Deck Martial Law,https://tcgplayer-cdn.tcgplayer.com/product/175150_200w.jpg,1,87,https://cpt.tcgcsv.com/05q2,2018-08-31T20:15:00.647,1,,,,,"On the Mythical island of Caliman an age of peace has come to an end. The inhabitants prepare to battle for mastery of their realm.
+<br>Can you harness the forces of war for your own ends, or will you fall beneath their power?
+<br>""Martial Law"" will overrun your opponent with a small army of fast, white creatures. Charge across the field of battle with the soldiers of Alaborn or rule the skies with fierce Griffins.
+<br>""Martial Law"" will keep you in command.",59.95,59.95,59.95,,,Normal,,,
+175158,Portal Second Age Theme Deck - Nature's Assault,Portal Second Age Theme Deck Natures Assault,https://tcgplayer-cdn.tcgplayer.com/product/175158_200w.jpg,1,87,https://cpt.tcgcsv.com/b5q2,2018-08-31T20:23:07.947,1,,,,,"On the Mythical island of Caliman an age of peace has come to an end. The inhabitants prepare to battle for mastery of their realm.
+<br>Can you harness the forces of war for your own ends, or will you fall beneath their power?
+<br>""Nature's Assault"" marshals the forces of nature and hurls them at your opponent. Attack with waves of monstrous creatures or defend with courageous Elvish warriors.
+<br>""Nature's Assault"" is ready to tangle.",59.95,59.95,59.95,59.95,,Normal,,,
+175160,Portal Second Age Theme Deck - The Nightstalkers,Portal Second Age Theme Deck The Nightstalkers,https://tcgplayer-cdn.tcgplayer.com/product/175160_200w.jpg,1,87,https://cpt.tcgcsv.com/d5q2,2018-08-31T20:24:33.687,1,,,,,"On the Mythical island of Caliman an age of peace has come to an end. The inhabitants prepare to battle for mastery of their realm.
+<br>Can you harness the forces of war for your own ends, or will you fall beneath their power?
+<br>""The Nightstalkers"" deck is designed to sow discord. Hammer your opponent with discard effects and creature destruction. Then send in your creatures and take away the game.
+<br>""The Nightstalkers"" will give your opponent the creeps.",,,,,,,,,
+175162,Portal Second Age Theme Deck - Spellweaver,Portal Second Age Theme Deck Spellweaver,https://tcgplayer-cdn.tcgplayer.com/product/175162_200w.jpg,1,87,https://cpt.tcgcsv.com/g5q2,2018-08-31T20:27:03.72,1,,,,,"On the Mythical island of Caliman an age of peace has come to an end. The inhabitants prepare to battle for mastery of their realm.
+<br>Can you harness the forces of war for your own ends, or will you fall beneath their power?
+<br>""Spellweaver"" brings powerful blue magic to your hand. With this deck you can counter your opponent's spells or draw additional cards. Once you've gained control, your creatures move in for a crushing blow.
+<Br>""Spellweaver,"" Victory is looming.",59.95,59.98,60.0,,,Normal,,,
+708396,Portal Second Age - Starter Set Gift Box,Portal Second Age Starter Set Gift Box,https://tcgplayer-cdn.tcgplayer.com/product/708396_200w.jpg,1,87,https://cpt.tcgcsv.com/XmH7,2026-07-27T20:01:12.857,1,,,,,"Contents:
+<br>• Two 30-card preconstructed decks
+<br>• Two playmats (paper)
+<br>• A Play guide
+<br>• A Rulebook
+<br>• 2 Portal Second Age 15-card booster pack
+<br>• 2 score-keeping beads
+<br>• A checklist of all the cards in the Portal Second Age set",179.97,179.97,179.97,,,Normal,,,
+708400,Portal Second Age - Theme Deck Case,Portal Second Age Theme Deck Case,https://tcgplayer-cdn.tcgplayer.com/product/708400_200w.jpg,1,87,https://cpt.tcgcsv.com/0nH7,2026-07-28T11:57:38.953,0,,,,,"Each Portal Second Age - Theme Deck Case contains 15 Portal Second Age pre-constructed decks, 3 of each of the 5 Portal Second Age theme decks:
+<br>• Goblin Fire
+<br>• Martial Law
+<br>• Nature's Assault
+<br>• Spellweaver
+<br>• The Nightstalkers.",,,,,,,,,742818170420
+708401,Portal Second Age - Demo Game Booster Pack,Portal Second Age Demo Game Booster Pack,https://tcgplayer-cdn.tcgplayer.com/product/708401_200w.jpg,1,87,https://cpt.tcgcsv.com/2nH7,2026-07-28T12:17:21.517,1,,,,,"Each Portal Second Age Demo Game contains 24 game cards from <em>Magic: The Gathering—Portal Second Age</em>, a tip card, and an instruction sheet—everything two players need to play their first <em>Magic</em> games.",69.0,69.0,69.0,,,Normal,,,742818170437
